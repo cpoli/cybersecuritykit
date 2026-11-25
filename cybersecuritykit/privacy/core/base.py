@@ -12,13 +12,22 @@ __all__: list[str] = [
     "CensusReconstruction",
     "CensusStat",
     "CensusTables",
+    "ClassificationData",
     "DisclosureResult",
+    "DPSGDResult",
     "EquivalenceClass",
+    "ExponentialChoice",
     "GeneralizedRecord",
+    "LaplaceRelease",
     "LinkageResult",
     "Person",
+    "PrivacyBudget",
+    "PrivacyLoss",
     "QueryRelease",
     "RandomizedResponseResult",
+    "RapporEstimate",
+    "RapporReports",
+    "RDPAccount",
     "ReconstructionResult",
     "Resident",
     "TrackerAttack",
@@ -352,3 +361,205 @@ class CensusReconstruction:
 
     solutions: tuple[tuple[Resident, ...], ...]
     truncated: bool
+
+
+@dataclass(frozen=True)
+class LaplaceRelease:
+    """Noisy releases of one numeric query by the Laplace mechanism.
+
+    Attributes
+    ----------
+    value : float
+        The true answer, which is never published.
+    sensitivity : float
+        Largest change of the answer between neighbouring datasets.
+    epsilon : float
+    scale : float
+        Laplace scale :math:`b = \\Delta / \\varepsilon`.
+    releases : tuple of float
+        Independent noisy answers.
+    """
+
+    value: float
+    sensitivity: float
+    epsilon: float
+    scale: float
+    releases: tuple[float, ...]
+
+
+@dataclass(frozen=True)
+class ExponentialChoice:
+    """A selection by the exponential mechanism.
+
+    Attributes
+    ----------
+    candidates : tuple of str
+    scores : tuple of float
+        Utility of each candidate on the private data.
+    probabilities : tuple of float
+        Selection probability of each candidate.
+    choices : tuple of str
+        Independent selections.
+    """
+
+    candidates: tuple[str, ...]
+    scores: tuple[float, ...]
+    probabilities: tuple[float, ...]
+    choices: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class PrivacyBudget:
+    """An :math:`(\\varepsilon, \\delta)` differential privacy guarantee.
+
+    Attributes
+    ----------
+    epsilon : float
+    delta : float
+    """
+
+    epsilon: float
+    delta: float
+
+
+@dataclass(frozen=True)
+class PrivacyLoss:
+    """Sampled privacy loss of ``k`` composed Laplace releases.
+
+    Attributes
+    ----------
+    epsilon : float
+        Per-release budget.
+    k : int
+        Number of composed releases.
+    losses : tuple of float
+        One total privacy loss per sampled transcript.
+    mean : float
+    """
+
+    epsilon: float
+    k: int
+    losses: tuple[float, ...]
+    mean: float
+
+
+@dataclass(frozen=True)
+class RDPAccount:
+    """A Renyi differential privacy ledger converted to :math:`(\\varepsilon, \\delta)`.
+
+    Attributes
+    ----------
+    alphas : tuple of float
+        Renyi orders tracked.
+    rdp : tuple of float
+        Composed Renyi epsilon at each order.
+    epsilons : tuple of float
+        The :math:`(\\varepsilon, \\delta)` epsilon each order implies.
+    epsilon : float
+        The best of ``epsilons``.
+    alpha : float
+        The order that attains it.
+    steps : int
+    delta : float
+    """
+
+    alphas: tuple[float, ...]
+    rdp: tuple[float, ...]
+    epsilons: tuple[float, ...]
+    epsilon: float
+    alpha: float
+    steps: int
+    delta: float
+
+
+@dataclass(frozen=True)
+class ClassificationData:
+    """A synthetic two-class dataset in the plane.
+
+    Attributes
+    ----------
+    features : tuple of tuple of float
+        One ``(x1, x2)`` point per example.
+    labels : tuple of int
+        Class 0 or 1 of each example.
+    """
+
+    features: tuple[tuple[float, float], ...]
+    labels: tuple[int, ...]
+
+
+@dataclass(frozen=True)
+class DPSGDResult:
+    """A logistic regression trained by differentially private SGD.
+
+    Attributes
+    ----------
+    weights : tuple of float
+    bias : float
+    accuracy : float
+        Training accuracy of the final model.
+    losses : tuple of float
+        Mean training log loss after each step.
+    epsilon : float
+        Moments-accountant budget at the requested delta; ``inf`` without noise.
+    delta : float
+    """
+
+    weights: tuple[float, ...]
+    bias: float
+    accuracy: float
+    losses: tuple[float, ...]
+    epsilon: float
+    delta: float
+
+
+@dataclass(frozen=True)
+class RapporReports:
+    """One RAPPOR report per client, each a Bloom-filter-sized bit mask.
+
+    Attributes
+    ----------
+    bits : int
+        Bloom filter size :math:`k`.
+    hashes : int
+        Hash functions :math:`h`.
+    f : float
+        Permanent randomized response noise.
+    p : float
+        Instantaneous probability of reporting 1 for a 0 bit.
+    q : float
+        Instantaneous probability of reporting 1 for a 1 bit.
+    reports : tuple of int
+        Bit ``i`` of a report is bit ``i`` of the integer.
+    epsilon : float
+        Longitudinal budget :math:`2h\\ln((1 - f/2)/(f/2))`.
+    """
+
+    bits: int
+    hashes: int
+    f: float
+    p: float
+    q: float
+    reports: tuple[int, ...]
+    epsilon: float
+
+
+@dataclass(frozen=True)
+class RapporEstimate:
+    """Decoded frequencies of candidate strings from RAPPOR reports.
+
+    Attributes
+    ----------
+    candidates : tuple of str
+    counts : tuple of int
+        Reports with each bit set.
+    bloom_estimates : tuple of float
+        Debiased number of true Bloom filters with each bit set.
+    estimates : tuple of float
+        Least-squares count of clients holding each candidate.
+    """
+
+    candidates: tuple[str, ...]
+    counts: tuple[int, ...]
+    bloom_estimates: tuple[float, ...]
+    estimates: tuple[float, ...]
