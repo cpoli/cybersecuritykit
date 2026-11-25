@@ -13,6 +13,7 @@ all but a fraction ``epsilon`` of years, and firms have CARA utility.
 
 from __future__ import annotations
 
+import itertools
 import math
 
 from cybersecuritykit import _validation
@@ -115,12 +116,9 @@ def cyber_insurance(
     _validation.positive(epsilon, "epsilon")
     if epsilon >= 1:
         raise ValueError("epsilon must be in (0, 1)")
-    cumulative, quantile = 0.0, n
-    for k, pk in enumerate(claims):
-        cumulative += pk
-        if cumulative >= 1 - epsilon - 1e-12:
-            quantile = k
-            break
+    # Rounding can leave the total a hair below 1; then every claim is the quantile.
+    totals = enumerate(itertools.accumulate(claims))
+    quantile = next((k for k, total in totals if total >= 1 - epsilon - 1e-12), n)
     premium = loss * quantile / n
     a = risk_aversion
     willingness = math.log(1 - p + p * math.exp(a * loss)) / a

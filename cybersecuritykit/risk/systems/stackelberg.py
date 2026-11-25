@@ -82,8 +82,9 @@ def stackelberg_security(
     for k in range(len(items)):
         if total(k, 0.0) > m + _TOLERANCE:
             continue
-        low, high = 0.0, 1.0
+        low, high = 1.0, 1.0
         if total(k, 1.0) > m + _TOLERANCE:
+            low = 0.0
             for _ in range(200):
                 mid = (low + high) / 2
                 low, high = (mid, high) if total(k, mid) <= m + _TOLERANCE else (low, mid)

@@ -1,4 +1,4 @@
-"""Breakthrough APIs of cybersecuritykit.risk checked against worked examples and published vectors."""
+"""Breakthrough APIs of cybersecuritykit.risk against worked examples and published vectors."""
 
 import math
 

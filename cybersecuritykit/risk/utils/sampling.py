@@ -26,7 +26,7 @@ def non_negative(value: float, name: str) -> float:
 
 
 def poisson(rng: random.Random, lam: float) -> int:
-    """Draw a Poisson count with mean ``lam`` (Knuth's multiplication method, split for large means).
+    """Draw a Poisson count with mean ``lam`` (Knuth's method, in chunks for large means).
 
     Examples
     --------
