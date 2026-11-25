@@ -1,3 +1,190 @@
 """Frozen result dataclasses for :mod:`cybersecuritykit.software`."""
 
-__all__: list[str] = []
+from dataclasses import dataclass
+
+from cybersecuritykit import _validation
+
+__all__: list[str] = [
+    "Instruction",
+    "Layout",
+    "Mitigations",
+    "Program",
+    "Region",
+    "VMResult",
+]
+
+MAX_ASLR_BITS = 8
+
+
+@dataclass(frozen=True)
+class Mitigations:
+    """Switchable defences of the toy VM.
+
+    Attributes
+    ----------
+    canary : bool
+        StackGuard canaries: ``CANARY`` pushes a secret word and ``CHECK`` aborts
+        when it changed. Off, the slot is still reserved but holds zero.
+    wx : bool
+        W^X: code is readable and executable, data and stack readable and
+        writable, never both. Off, every mapped byte is all three.
+    aslr_bits : int
+        Bits of randomization (0 to 8) of the toy libc base and the stack top,
+        in steps of 16 bytes.
+    cfi : bool
+        Control-flow integrity: returns must match a shadow stack and indirect
+        calls must land on an ``ENTRY`` label.
+    """
+
+    canary: bool = False
+    wx: bool = False
+    aslr_bits: int = 0
+    cfi: bool = False
+
+    def __post_init__(self) -> None:
+        for name in ("canary", "wx", "cfi"):
+            if type(getattr(self, name)) is not bool:
+                raise TypeError(f"{name} must be a bool")
+        _validation.integer(self.aslr_bits, "aslr_bits")
+        if self.aslr_bits > MAX_ASLR_BITS:
+            raise ValueError(f"aslr_bits must be at most {MAX_ASLR_BITS}")
+
+
+@dataclass(frozen=True)
+class Instruction:
+    """One decoded toy-VM instruction.
+
+    Attributes
+    ----------
+    address : int
+        Where it starts.
+    mnemonic : str
+        Its name, such as ``"MOVI"``.
+    operands : tuple of int
+        Register numbers and 16-bit immediates, in source order.
+    size : int
+        Its length in bytes.
+    text : str
+        Assembly text, such as ``"MOVI r0, 0x3000"``.
+    """
+
+    address: int
+    mnemonic: str
+    operands: tuple[int, ...]
+    size: int
+    text: str
+
+
+@dataclass(frozen=True)
+class Program:
+    """An assembled toy-VM program.
+
+    Attributes
+    ----------
+    text : bytes
+        Code (and read-only strings), loaded at ``text_base``.
+    data : bytes
+        Writable globals, loaded at ``data_base``.
+    text_base, data_base : int
+        Load addresses.
+    symbols : tuple of (str, int)
+        Every label and its address, sorted by name.
+    """
+
+    text: bytes
+    data: bytes
+    text_base: int
+    data_base: int
+    symbols: tuple[tuple[str, int], ...]
+
+    def address(self, name: str) -> int:
+        """Return the address of label ``name``.
+
+        Raises
+        ------
+        ValueError
+            The program has no such label.
+        """
+        for label, value in self.symbols:
+            if label == name:
+                return value
+        raise ValueError(f"no label {name!r}")
+
+
+@dataclass(frozen=True)
+class Layout:
+    """Where one run placed the randomized parts of memory.
+
+    Attributes
+    ----------
+    libc_base : int
+        Load address of the toy libc.
+    stack_top : int
+        Highest stack address; the environment sits just below it.
+    canary : int
+        The run's canary word, used only when canaries are on.
+    """
+
+    libc_base: int
+    stack_top: int
+    canary: int
+
+
+@dataclass(frozen=True)
+class Region:
+    """A mapped region of toy-VM memory.
+
+    Attributes
+    ----------
+    name : str
+        ``"text"``, ``"data"``, ``"libc"`` or ``"stack"``.
+    start, end : int
+        Half-open address range.
+    permissions : str
+        ``"rwx"``-style flags, such as ``"r-x"``.
+    """
+
+    name: str
+    start: int
+    end: int
+    permissions: str
+
+
+@dataclass(frozen=True)
+class VMResult:
+    """How a toy-VM run ended.
+
+    Attributes
+    ----------
+    outcome : str
+        ``"exit"`` (``HALT``), ``"shell"`` (the toy privileged action ran),
+        ``"abort"`` (a planted ``ABORT``), ``"fault"`` or ``"timeout"``.
+    reason : str
+        A human-readable explanation of the outcome.
+    output : bytes
+        Everything written to the output tape.
+    shell_command : bytes or None
+        The string passed to ``SHELL``, when it ran.
+    steps : int
+        Instructions executed.
+    coverage : frozenset of (int, int)
+        Control-flow edges ``(from, to)`` taken by jumps, branches, calls and returns.
+    layout : Layout
+        The run's libc base, stack top and canary.
+    mitigation : str or None
+        ``"canary"``, ``"wx"`` or ``"cfi"`` when that defence stopped the run.
+    """
+
+    outcome: str
+    reason: str
+    output: bytes
+    shell_command: bytes | None
+    steps: int
+    coverage: frozenset[tuple[int, int]]
+    layout: Layout
+    mitigation: str | None
+
+    @property
+    def crashed(self) -> bool:
+        """Whether the run ended in an ``abort`` or a ``fault``."""
+        return self.outcome in ("abort", "fault")

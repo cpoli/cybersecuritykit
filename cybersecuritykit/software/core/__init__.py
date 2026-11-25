@@ -1,3 +1,19 @@
 """Result types for :mod:`cybersecuritykit.software`."""
 
-__all__: list[str] = []
+from cybersecuritykit.software.core.base import (
+    Instruction,
+    Layout,
+    Mitigations,
+    Program,
+    Region,
+    VMResult,
+)
+
+__all__: list[str] = [
+    "Instruction",
+    "Layout",
+    "Mitigations",
+    "Program",
+    "Region",
+    "VMResult",
+]
