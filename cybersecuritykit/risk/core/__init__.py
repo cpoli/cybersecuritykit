@@ -1,3 +1,17 @@
 """Result types for :mod:`cybersecuritykit.risk`."""
 
-__all__: list[str] = []
+from cybersecuritykit.risk.core.base import (
+    AttackScenario,
+    AttackTreeResult,
+    BasicEvent,
+    FaultTreeResult,
+    Gate,
+)
+
+__all__ = [
+    "AttackScenario",
+    "AttackTreeResult",
+    "BasicEvent",
+    "FaultTreeResult",
+    "Gate",
+]
