@@ -5,19 +5,38 @@ is no socket anywhere in the package, and every address is checked to lie in
 an RFC 5737 documentation block.
 """
 
-from collections.abc import Mapping
+import ipaddress
 from dataclasses import dataclass
-from types import MappingProxyType
-from typing import TypeVar
 
 from cybersecuritykit import _validation
-from cybersecuritykit.network.utils.addresses import check_address, check_port, check_time
+from cybersecuritykit.network.utils.addresses import (
+    check_address,
+    check_mac,
+    check_port,
+    check_prefix,
+    check_time,
+)
 
 __all__: list[str] = [
+    "ANOMALY_KINDS",
+    "ARP_OPS",
+    "ARP_POLICIES",
+    "FIREWALL_ACTIONS",
     "ICMP_TYPES",
     "PROTOCOLS",
+    "RIP_INFINITY",
+    "ROUTE_SOURCES",
     "TCP_FLAGS",
+    "ArpCache",
+    "ArpPacket",
+    "ArpPoisonResult",
+    "FilterResult",
+    "FirewallRule",
     "Packet",
+    "RipUpdate",
+    "Route",
+    "RoutingTable",
+    "RuleAnomaly",
     "SequencePredictionResult",
     "Traffic",
 ]
@@ -32,12 +51,6 @@ ICMP_TYPES = ("echo", "echo-reply", "unreachable", "redirect")
 """ICMP message types the simulations use, carried in :attr:`Packet.flags`."""
 
 _HEADER = {"tcp": 20, "udp": 8, "icmp": 8}
-_K = TypeVar("_K")
-_V = TypeVar("_V")
-
-
-def _freeze(mapping: Mapping[_K, _V]) -> Mapping[_K, _V]:
-    return MappingProxyType(dict(mapping))
 
 
 @dataclass(frozen=True)
@@ -175,3 +188,307 @@ class SequencePredictionResult:
     packets: int
     success: bool
     reason: str
+
+
+ROUTE_SOURCES = ("connected", "static", "rip")
+"""Where a :class:`Route` came from."""
+
+RIP_INFINITY = 16
+"""The RIP metric that means unreachable (RFC 1058)."""
+
+
+@dataclass(frozen=True)
+class Route:
+    """One routing-table entry.
+
+    Attributes
+    ----------
+    prefix : str
+        Destination network in CIDR form, inside an RFC 5737 block.
+    next_hop : str
+        The neighbour to forward to.
+    metric : int
+        Hop count, 0 to :data:`RIP_INFINITY`; 16 means unreachable.
+    source : str
+        One of :data:`ROUTE_SOURCES`.
+    """
+
+    prefix: str
+    next_hop: str
+    metric: int
+    source: str = "rip"
+
+    def __post_init__(self) -> None:
+        check_prefix(self.prefix)
+        check_address(self.next_hop, "next_hop")
+        _validation.integer(self.metric, "metric")
+        if self.metric > RIP_INFINITY:
+            raise ValueError(f"metric must be at most {RIP_INFINITY}")
+        if self.source not in ROUTE_SOURCES:
+            raise ValueError(f"source must be one of {ROUTE_SOURCES}")
+
+
+@dataclass(frozen=True)
+class RoutingTable:
+    """An immutable routing table with longest-prefix-match lookup.
+
+    Attributes
+    ----------
+    routes : tuple of Route
+        At most one route per prefix.
+    """
+
+    routes: tuple[Route, ...]
+
+    def __post_init__(self) -> None:
+        if not all(isinstance(route, Route) for route in self.routes):
+            raise TypeError("routes must be Route instances")
+        object.__setattr__(self, "routes", tuple(self.routes))
+
+    def lookup(self, address: str) -> "Route | None":
+        """The reachable route with the longest prefix containing ``address``, if any."""
+        check_address(address)
+        target = ipaddress.IPv4Address(address)
+        best: Route | None = None
+        best_length = -1
+        for route in self.routes:
+            network = ipaddress.IPv4Network(route.prefix)
+            if route.metric < RIP_INFINITY and target in network:
+                if network.prefixlen > best_length:
+                    best, best_length = route, network.prefixlen
+        return best
+
+
+@dataclass(frozen=True)
+class RipUpdate:
+    """A router's table after processing one RIP response.
+
+    Attributes
+    ----------
+    table : RoutingTable
+        The table after the update.
+    accepted : tuple of Route
+        Routes installed or changed, with the metric plus one.
+    rejected : tuple of Route
+        Advertised routes not installed, with the metric plus one.
+    """
+
+    table: RoutingTable
+    accepted: tuple[Route, ...]
+    rejected: tuple[Route, ...]
+
+
+ARP_OPS = ("request", "reply")
+"""ARP operation codes."""
+
+ARP_POLICIES = ("rfc826", "static")
+"""How an :class:`ArpCache` treats incoming packets."""
+
+_UNKNOWN_MAC = "00:00:5e:00:53:00"
+
+
+@dataclass(frozen=True)
+class ArpPacket:
+    """One simulated ARP packet on an Ethernet segment.
+
+    Attributes
+    ----------
+    op : str
+        ``"request"`` or ``"reply"``.
+    sender_ip, target_ip : str
+        Documentation addresses.
+    sender_mac, target_mac : str
+        RFC 7042 documentation MACs; a request's target MAC is unknown and
+        defaults to ``00:00:5e:00:53:00``.
+    """
+
+    op: str
+    sender_ip: str
+    sender_mac: str
+    target_ip: str
+    target_mac: str = _UNKNOWN_MAC
+
+    def __post_init__(self) -> None:
+        if self.op not in ARP_OPS:
+            raise ValueError(f"op must be one of {ARP_OPS}")
+        check_address(self.sender_ip, "sender_ip")
+        check_mac(self.sender_mac, "sender_mac")
+        check_address(self.target_ip, "target_ip")
+        check_mac(self.target_mac, "target_mac")
+
+
+@dataclass(frozen=True)
+class ArpCache:
+    """A host's IP-to-MAC translation table.
+
+    Attributes
+    ----------
+    owner : str
+        The host's own IP address.
+    entries : tuple of (str, str)
+        ``(ip, mac)`` pairs, at most one per IP.
+    policy : str
+        ``"rfc826"`` merges every packet as RFC 826 prescribes; ``"static"``
+        never changes the table.
+    """
+
+    owner: str
+    entries: tuple[tuple[str, str], ...]
+    policy: str = "rfc826"
+
+    def __post_init__(self) -> None:
+        check_address(self.owner, "owner")
+        if self.policy not in ARP_POLICIES:
+            raise ValueError(f"policy must be one of {ARP_POLICIES}")
+        for entry in self.entries:
+            if len(entry) != 2:
+                raise ValueError("entries must be (ip, mac) pairs")
+            check_address(entry[0], "entry ip")
+            check_mac(entry[1], "entry mac")
+        object.__setattr__(self, "entries", tuple(sorted(dict(self.entries).items())))
+
+    def resolve(self, ip: str) -> "str | None":
+        """The cached MAC for ``ip``, or ``None``."""
+        return dict(self.entries).get(ip)
+
+
+@dataclass(frozen=True)
+class ArpPoisonResult:
+    """Outcome of an ARP-spoofing man-in-the-middle run.
+
+    Attributes
+    ----------
+    policy : str
+        The victim's cache policy.
+    frames : int
+        Frames the victim sent to its gateway.
+    intercepted : int
+        Frames that went to the attacker's MAC instead.
+    fraction : float
+        ``intercepted / frames``.
+    final_mac : str
+        The MAC the victim held for the gateway at the end.
+    """
+
+    policy: str
+    frames: int
+    intercepted: int
+    fraction: float
+    final_mac: str
+
+
+FIREWALL_ACTIONS = ("allow", "deny")
+"""What a :class:`FirewallRule` does with a matching packet."""
+
+ANOMALY_KINDS = ("shadowing", "correlation", "generalization", "redundancy")
+"""The rule-pair anomalies of Al-Shaer and Hamed (2004)."""
+
+_ALL_PORTS = (0, 65535)
+
+
+def _port_range(value: tuple[int, int], name: str) -> None:
+    if not isinstance(value, tuple) or len(value) != 2:
+        raise TypeError(f"{name} must be a (low, high) pair of ports")
+    check_port(value[0], name)
+    check_port(value[1], name)
+    if value[0] > value[1]:
+        raise ValueError(f"{name} must have low <= high")
+
+
+@dataclass(frozen=True)
+class FirewallRule:
+    """One packet-filter rule.
+
+    Attributes
+    ----------
+    action : str
+        ``"allow"`` or ``"deny"``.
+    protocol : str
+        ``"any"`` or one of :data:`PROTOCOLS`.
+    src, dst : str
+        ``"any"`` or a CIDR prefix inside an RFC 5737 block.
+    sport, dport : tuple of int
+        Inclusive port ranges; ICMP packets carry port 0.
+    established : bool
+        Match only TCP packets with ACK set: the stateless test for "a reply
+        to a connection opened from inside", which a forged ACK also passes.
+    name : str
+        A label for reports.
+    """
+
+    action: str
+    protocol: str = "any"
+    src: str = "any"
+    dst: str = "any"
+    sport: tuple[int, int] = _ALL_PORTS
+    dport: tuple[int, int] = _ALL_PORTS
+    established: bool = False
+    name: str = ""
+
+    def __post_init__(self) -> None:
+        if self.action not in FIREWALL_ACTIONS:
+            raise ValueError(f"action must be one of {FIREWALL_ACTIONS}")
+        if self.protocol != "any" and self.protocol not in PROTOCOLS:
+            raise ValueError(f"protocol must be 'any' or one of {PROTOCOLS}")
+        for name in ("src", "dst"):
+            if getattr(self, name) != "any":
+                check_prefix(getattr(self, name), name)
+        _port_range(self.sport, "sport")
+        _port_range(self.dport, "dport")
+        if not isinstance(self.established, bool):
+            raise TypeError("established must be a bool")
+        if self.established and self.protocol not in ("any", "tcp"):
+            raise ValueError("established applies to TCP only")
+
+    def matches(self, packet: Packet) -> bool:
+        """Whether ``packet`` satisfies every field of this rule (statelessly)."""
+        if self.protocol not in ("any", packet.protocol):
+            return False
+        for prefix, address in ((self.src, packet.src), (self.dst, packet.dst)):
+            if prefix != "any" and ipaddress.IPv4Address(address) not in ipaddress.IPv4Network(
+                prefix
+            ):
+                return False
+        if not self.sport[0] <= packet.sport <= self.sport[1]:
+            return False
+        if not self.dport[0] <= packet.dport <= self.dport[1]:
+            return False
+        return not self.established or (packet.protocol == "tcp" and "A" in packet.flags)
+
+
+@dataclass(frozen=True)
+class FilterResult:
+    """A filter's verdict on a packet sequence.
+
+    Attributes
+    ----------
+    decisions : tuple of str
+        ``"allow"`` or ``"deny"`` per packet.
+    matched : tuple of int or None
+        Index of the rule that decided each packet, or ``None`` for the
+        default action or the connection table.
+    allowed, denied : int
+        Totals.
+    """
+
+    decisions: tuple[str, ...]
+    matched: tuple[int | None, ...]
+    allowed: int
+    denied: int
+
+
+@dataclass(frozen=True)
+class RuleAnomaly:
+    """One anomaly between two rules of a first-match rule list.
+
+    Attributes
+    ----------
+    kind : str
+        One of :data:`ANOMALY_KINDS`.
+    first, second : int
+        Indices of the earlier and the later rule.
+    """
+
+    kind: str
+    first: int
+    second: int

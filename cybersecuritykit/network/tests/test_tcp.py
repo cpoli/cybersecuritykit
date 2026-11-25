@@ -87,3 +87,5 @@ def test_sequence_prediction_validates_arguments():
         network.sequence_prediction("tcp")
     with pytest.raises(ValueError, match="background_rate"):
         network.sequence_prediction("bsd42", background_rate=-1.0)
+    with pytest.raises(TypeError, match="background_rate"):
+        network.sequence_prediction("bsd42", background_rate="fast")  # type: ignore[arg-type]

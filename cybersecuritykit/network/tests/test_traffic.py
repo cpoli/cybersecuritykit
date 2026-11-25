@@ -170,3 +170,51 @@ def test_generators_validate_their_arguments():
         network.scan_traffic("198.51.100.66", ["192.0.2.1"], [])
     with pytest.raises(TypeError, match="seed"):
         network.benign_traffic(1.0, 1.0, seed="x")  # type: ignore[arg-type]
+
+
+def test_sessions_that_overrun_the_window_are_dropped_whole():
+    trace = network.benign_traffic(0.05, 400.0, seed=2)
+    assert all(packet.time <= trace.end for packet in trace.packets)
+    full = network.benign_traffic(1.0, 400.0, seed=2)
+    assert len(trace) < len(full)
+
+
+def test_benign_traffic_bounds_the_host_counts():
+    with pytest.raises(ValueError, match="clients"):
+        network.benign_traffic(1.0, 1.0, clients=201)
+    with pytest.raises(ValueError, match="servers"):
+        network.benign_traffic(1.0, 1.0, servers=41)
+
+
+def test_dns_wire_format_matches_rfc_1035():
+    query = network.dns_query(0x1234, "www.example.test")
+    # Header: ID, flags RD, QDCOUNT 1; then 3www7example4test0, QTYPE A, QCLASS IN.
+    assert query == bytes.fromhex("123401000001000000000000") + (
+        b"\x03www\x07example\x04test\x00" + bytes.fromhex("00010001")
+    )
+    response = network.dns_response(0x1234, "www.example.test", ["203.0.113.10"], ttl=60)
+    assert response[:4] == bytes.fromhex("12348180")
+    assert response[-16:] == bytes.fromhex("c00c000100010000003c0004cb00710a")
+    assert len(network.dns_response(1, "example.test", [])) == 12 + 14 + 4
+
+
+def test_dns_wire_rejects_names_outside_example_test_and_wide_ids():
+    with pytest.raises(ValueError, match="16 bits"):
+        network.dns_query(0x10000, "example.test")
+    with pytest.raises(TypeError, match="name"):
+        network.dns_query(1, None)  # type: ignore[arg-type]
+    with pytest.raises(ValueError, match="under it"):
+        network.dns_query(1, "www.example.com")
+    with pytest.raises(ValueError, match="label"):
+        network.dns_query(1, "bad_label.example.test")
+    with pytest.raises(ValueError, match="documentation"):
+        network.dns_response(1, "example.test", ["8.8.8.8"])
+
+
+def test_spoofed_sources_never_impersonate_the_victim():
+    # 5000 draws from 762 documentation hosts would hit the victim about 6 times.
+    flood = network.syn_flood_traffic(
+        "203.0.113.10", duration=5.0, rate=1000.0, responses=False, seed=9
+    )
+    assert len(flood) > 4000
+    assert all(packet.src != "203.0.113.10" for packet in flood.packets)
