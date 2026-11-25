@@ -55,20 +55,28 @@ def claims_distribution(n: int, p: float, correlation: float) -> tuple[float, ..
         raise ValueError("p must be in (0, 1) and correlation in [0, 1)")
     if correlation == 0:
         log = [
-            math.lgamma(n + 1) - math.lgamma(k + 1) - math.lgamma(n - k + 1)
-            + k * math.log(p) + (n - k) * math.log(1 - p)
+            math.lgamma(n + 1)
+            - math.lgamma(k + 1)
+            - math.lgamma(n - k + 1)
+            + k * math.log(p)
+            + (n - k) * math.log(1 - p)
             for k in range(n + 1)
         ]
     else:
         a = p * (1 - correlation) / correlation
         b = (1 - p) * (1 - correlation) / correlation
-
-        def log_beta(x: float, y: float) -> float:
-            return math.lgamma(x) + math.lgamma(y) - math.lgamma(x + y)
-
+        # B(k + a, n - k + b) / B(a, b) as rising factorials: lgamma differences of the
+        # huge a and b of a weak correlation would cancel catastrophically.
+        up_a = [0.0, *itertools.accumulate(math.log(a + i) for i in range(n))]
+        up_b = [0.0, *itertools.accumulate(math.log(b + i) for i in range(n))]
+        up_ab = math.fsum(math.log(a + b + i) for i in range(n))
         log = [
-            math.lgamma(n + 1) - math.lgamma(k + 1) - math.lgamma(n - k + 1)
-            + log_beta(k + a, n - k + b) - log_beta(a, b)
+            math.lgamma(n + 1)
+            - math.lgamma(k + 1)
+            - math.lgamma(n - k + 1)
+            + up_a[k]
+            + up_b[n - k]
+            - up_ab
             for k in range(n + 1)
         ]
     return tuple(round(math.exp(x), 15) for x in log)

@@ -106,7 +106,8 @@ def fault_tree_analysis(
     --------
     >>> from cybersecuritykit import risk
     >>> a, b = risk.BasicEvent("A"), risk.BasicEvent("B")
-    >>> round(risk.fault_tree_analysis(risk.Gate("or", (a, b)), {"A": 0.1, "B": 0.2}).probability, 4)
+    >>> result = risk.fault_tree_analysis(risk.Gate("or", (a, b)), {"A": 0.1, "B": 0.2})
+    >>> round(result.probability, 4)
     0.28
     """
     cut_sets = minimal_cut_sets(tree)

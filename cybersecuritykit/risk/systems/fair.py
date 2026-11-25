@@ -85,7 +85,5 @@ def fair_simulation(
         events = poisson(rng, frequency)
         losses.append(math.fsum(pert(rng, *magnitude) for _ in range(events)))
     ordered = sorted(losses)
-    percentiles = {
-        q: ordered[min(years - 1, math.ceil(q / 100 * years) - 1)] for q in PERCENTILES
-    }
+    percentiles = {q: ordered[min(years - 1, math.ceil(q / 100 * years) - 1)] for q in PERCENTILES}
     return FAIRResult(tuple(losses), math.fsum(losses) / years, percentiles)

@@ -92,4 +92,6 @@ def safeguard_value(
     ale_before = annual_loss_expectancy(before).total
     ale_after = annual_loss_expectancy(after).total
     net = ale_before - ale_after - annual_cost
-    return SafeguardValue(ale_before, ale_after, float(annual_cost), net, net / annual_cost, net > 0)
+    return SafeguardValue(
+        ale_before, ale_after, float(annual_cost), net, net / annual_cost, net > 0
+    )

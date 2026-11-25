@@ -42,9 +42,7 @@ def _needed(t: TargetPayoffs, level: float) -> float:
     return (t.attacker_uncovered - level) / (t.attacker_uncovered - t.attacker_covered)
 
 
-def stackelberg_security(
-    targets: Sequence[TargetPayoffs], resources: float
-) -> StackelbergResult:
+def stackelberg_security(targets: Sequence[TargetPayoffs], resources: float) -> StackelbergResult:
     """Find the strong Stackelberg equilibrium coverage of a security game.
 
     Parameters

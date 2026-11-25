@@ -36,9 +36,7 @@ def _check(exploits: Sequence[Exploit]) -> tuple[Exploit, ...]:
     return items
 
 
-def attack_graph(
-    initial: Collection[str], exploits: Sequence[Exploit], goal: str
-) -> AttackGraph:
+def attack_graph(initial: Collection[str], exploits: Sequence[Exploit], goal: str) -> AttackGraph:
     """Enumerate the states an attacker reaches from ``initial`` and the paths to ``goal``.
 
     An exploit applies in a state when its preconditions hold and it adds at
