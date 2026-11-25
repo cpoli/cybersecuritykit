@@ -16,6 +16,10 @@ from cybersecuritykit.symmetric.systems.des import (
     des_key_schedule,
     DES_SBOXES,
 )
+from cybersecuritykit.symmetric.systems.differential import (
+    difference_distribution_table,
+    differential_attack,
+)
 from cybersecuritykit.symmetric.systems.feistel import (
     feistel_cipher,
     feistel_decrypt,
@@ -24,11 +28,38 @@ from cybersecuritykit.symmetric.systems.feistel import (
     feistel_round_key,
     feistel_round_keys,
 )
+from cybersecuritykit.symmetric.systems.hellman import (
+    hellman_attack,
+    hellman_tables,
+)
 from cybersecuritykit.symmetric.systems.lfsr import (
     berlekamp_massey,
     lfsr_sequence,
 )
+from cybersecuritykit.symmetric.systems.linear import (
+    linear_approximation_table,
+    linear_attack,
+)
 from cybersecuritykit.symmetric.systems.luby_rackoff import luby_rackoff_distinguisher
+from cybersecuritykit.symmetric.systems.mitm import (
+    double_encrypt,
+    meet_in_the_middle,
+)
+from cybersecuritykit.symmetric.systems.modes import (
+    cbc_decrypt,
+    cbc_encrypt,
+    cfb_decrypt,
+    cfb_encrypt,
+    ctr_decrypt,
+    ctr_encrypt,
+    ecb_decrypt,
+    ecb_encrypt,
+    ofb_decrypt,
+    ofb_encrypt,
+    pkcs7_pad,
+    pkcs7_unpad,
+    repeated_blocks,
+)
 from cybersecuritykit.symmetric.systems.slide import slide_attack
 from cybersecuritykit.symmetric.systems.spn import (
     avalanche,
@@ -55,15 +86,36 @@ __all__: list[str] = [
     "des_decrypt",
     "des_encrypt",
     "des_key_schedule",
+    "difference_distribution_table",
+    "differential_attack",
     "feistel_cipher",
     "feistel_decrypt",
     "feistel_encrypt",
     "feistel_round_function",
     "feistel_round_key",
     "feistel_round_keys",
+    "hellman_attack",
+    "hellman_tables",
     "berlekamp_massey",
     "lfsr_sequence",
+    "linear_approximation_table",
+    "linear_attack",
     "luby_rackoff_distinguisher",
+    "double_encrypt",
+    "meet_in_the_middle",
+    "cbc_decrypt",
+    "cbc_encrypt",
+    "cfb_decrypt",
+    "cfb_encrypt",
+    "ctr_decrypt",
+    "ctr_encrypt",
+    "ecb_decrypt",
+    "ecb_encrypt",
+    "ofb_decrypt",
+    "ofb_encrypt",
+    "pkcs7_pad",
+    "pkcs7_unpad",
+    "repeated_blocks",
     "slide_attack",
     "HEYS_SBOX",
     "avalanche",
