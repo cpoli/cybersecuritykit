@@ -1,3 +1,17 @@
 """Result types for :mod:`cybersecuritykit.symmetric`."""
 
-__all__: list[str] = []
+from cybersecuritykit.symmetric.core.base import (
+    AvalancheResult,
+    BlockCipher,
+    LinearComplexityResult,
+    LubyRackoffResult,
+    SlideAttackResult,
+)
+
+__all__: list[str] = [
+    "AvalancheResult",
+    "BlockCipher",
+    "LinearComplexityResult",
+    "LubyRackoffResult",
+    "SlideAttackResult",
+]
