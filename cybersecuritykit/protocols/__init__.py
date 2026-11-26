@@ -66,6 +66,10 @@ from cybersecuritykit.protocols.systems.dolev_yao import (
     dolev_yao_derivable,
     pair,
 )
+from cybersecuritykit.protocols.systems.eke import (
+    dictionary_attack,
+    eke_exchange,
+)
 from cybersecuritykit.protocols.systems.kerberos import (
     kerberos_ap_request,
     kerberos_login,
@@ -149,10 +153,12 @@ __all__: list[str] = [
     "dh_keypair",
     "dh_mitm",
     "dh_shared_secret",
+    "dictionary_attack",
     "discrete_log",
     "dolev_yao",
     "dolev_yao_closure",
     "dolev_yao_derivable",
+    "eke_exchange",
     "kerberos_ap_request",
     "kerberos_login",
     "kerberos_realm",
