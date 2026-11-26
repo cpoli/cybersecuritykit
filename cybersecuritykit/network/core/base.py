@@ -21,6 +21,7 @@ __all__: list[str] = [
     "ANOMALY_KINDS",
     "ARP_OPS",
     "ARP_POLICIES",
+    "DNS_POISON_METHODS",
     "FIREWALL_ACTIONS",
     "ICMP_TYPES",
     "PROTOCOLS",
@@ -33,6 +34,7 @@ __all__: list[str] = [
     "ArpPacket",
     "ArpPoisonResult",
     "BackscatterResult",
+    "DnsPoisonResult",
     "FilterResult",
     "FirewallRule",
     "HostStack",
@@ -683,3 +685,49 @@ class BackscatterResult:
     observed: int
     estimated_rate: float
     relative_error: float
+
+
+DNS_POISON_METHODS = ("classic", "kaminsky")
+"""Attack styles of :func:`~cybersecuritykit.network.systems.dns.dns_cache_poisoning`."""
+
+
+@dataclass(frozen=True)
+class DnsPoisonResult:
+    """The outcome of racing forged answers against a resolver's real one.
+
+    Attributes
+    ----------
+    method : str
+        One of :data:`DNS_POISON_METHODS`.
+    randomize_ports : bool
+        Whether the resolver picks a random source port per query.
+    space : int
+        Values an off-path attacker must guess: transaction IDs, times
+        source ports when those are random.
+    spoofs : int
+        Forged answers per race.
+    races : int
+        Races the attacker ran.
+    success : bool
+        Whether a forged answer was accepted.
+    races_to_success : int or None
+        The race that won, counting from 1.
+    time_to_success : float or None
+        Seconds from the first race to the winning one.
+    expected_races : float
+        ``space / spoofs``, the mean of the geometric number of races.
+    target : str
+        What a win poisons: one name for the classic race, the whole zone
+        for Kaminsky's forged referral.
+    """
+
+    method: str
+    randomize_ports: bool
+    space: int
+    spoofs: int
+    races: int
+    success: bool
+    races_to_success: int | None
+    time_to_success: float | None
+    expected_races: float
+    target: str

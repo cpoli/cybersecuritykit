@@ -4,6 +4,7 @@ from cybersecuritykit.network.core.base import (
     ANOMALY_KINDS,
     ARP_OPS,
     ARP_POLICIES,
+    DNS_POISON_METHODS,
     FIREWALL_ACTIONS,
     ICMP_TYPES,
     PROTOCOLS,
@@ -16,6 +17,7 @@ from cybersecuritykit.network.core.base import (
     ArpPacket,
     ArpPoisonResult,
     BackscatterResult,
+    DnsPoisonResult,
     FilterResult,
     FirewallRule,
     HostStack,
@@ -40,6 +42,10 @@ from cybersecuritykit.network.systems.arp import (
     arp_receive,
 )
 from cybersecuritykit.network.systems.backscatter import backscatter
+from cybersecuritykit.network.systems.dns import (
+    EPHEMERAL_PORTS,
+    dns_cache_poisoning,
+)
 from cybersecuritykit.network.systems.firewall import filter_packets
 from cybersecuritykit.network.systems.marking import (
     marking_bound,
@@ -87,6 +93,7 @@ __all__: list[str] = [
     "ANOMALY_KINDS",
     "ARP_OPS",
     "ARP_POLICIES",
+    "DNS_POISON_METHODS",
     "FIREWALL_ACTIONS",
     "ICMP_TYPES",
     "PROTOCOLS",
@@ -99,6 +106,7 @@ __all__: list[str] = [
     "ArpPacket",
     "ArpPoisonResult",
     "BackscatterResult",
+    "DnsPoisonResult",
     "FilterResult",
     "FirewallRule",
     "HostStack",
@@ -120,6 +128,8 @@ __all__: list[str] = [
     "arp_poison",
     "arp_receive",
     "backscatter",
+    "EPHEMERAL_PORTS",
+    "dns_cache_poisoning",
     "filter_packets",
     "marking_bound",
     "packet_marking",
