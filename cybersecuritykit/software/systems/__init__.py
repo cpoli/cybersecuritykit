@@ -4,6 +4,13 @@ from cybersecuritykit.software.systems.aslr import (
     aslr_brute_force,
     expected_attempts,
 )
+from cybersecuritykit.software.systems.format_string import (
+    CANARY_SLOT,
+    FORMAT_BUFFER,
+    format_string_leak,
+    format_string_target,
+    format_string_write,
+)
 from cybersecuritykit.software.systems.overflow import (
     FINGERD_BUFFER,
     SMASH_BUFFER,
@@ -41,6 +48,7 @@ __all__: list[str] = [
     "anderson_overflow",
     "aslr_brute_force",
     "assemble",
+    "CANARY_SLOT",
     "DATA_BASE",
     "disassemble",
     "expected_attempts",
@@ -48,6 +56,10 @@ __all__: list[str] = [
     "fingerd_attack",
     "FINGERD_BUFFER",
     "fingerd_target",
+    "FORMAT_BUFFER",
+    "format_string_leak",
+    "format_string_target",
+    "format_string_write",
     "function_pointer_attack",
     "function_pointer_target",
     "LIBC_BASE",
