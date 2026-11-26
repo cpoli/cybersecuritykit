@@ -60,6 +60,10 @@ from cybersecuritykit.symmetric.systems.linear import (
     linear_attack,
 )
 from cybersecuritykit.symmetric.systems.luby_rackoff import luby_rackoff_distinguisher
+from cybersecuritykit.symmetric.systems.mac import (
+    cbc_mac,
+    cbc_mac_forge,
+)
 from cybersecuritykit.symmetric.systems.mitm import (
     double_encrypt,
     meet_in_the_middle,
@@ -90,6 +94,10 @@ from cybersecuritykit.symmetric.systems.spn import (
     spn_permute,
     spn_round_keys,
     spn_substitute,
+)
+from cybersecuritykit.symmetric.systems.square import (
+    integral_sums,
+    square_attack,
 )
 
 __all__: list[str] = [
@@ -137,6 +145,8 @@ __all__: list[str] = [
     "linear_approximation_table",
     "linear_attack",
     "luby_rackoff_distinguisher",
+    "cbc_mac",
+    "cbc_mac_forge",
     "double_encrypt",
     "meet_in_the_middle",
     "cbc_decrypt",
@@ -162,4 +172,6 @@ __all__: list[str] = [
     "spn_permute",
     "spn_round_keys",
     "spn_substitute",
+    "integral_sums",
+    "square_attack",
 ]
