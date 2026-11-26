@@ -28,6 +28,12 @@ from cybersecuritykit.auth.core.base import (
     WebAuthnCredential,
     ZipfFit,
 )
+from cybersecuritykit.auth.systems.biometrics import (
+    daugman_false_match,
+    equal_error_rate,
+    far_frr,
+    iris_scores,
+)
 from cybersecuritykit.auth.systems.chap import (
     chap_challenge,
     chap_dictionary_attack,
@@ -45,6 +51,11 @@ from cybersecuritykit.auth.systems.dictionary import (
     RULES,
     dictionary_attack,
     mangle,
+)
+from cybersecuritykit.auth.systems.honeywords import (
+    honeychecker_login,
+    honeyword_attack,
+    honeywords,
 )
 from cybersecuritykit.auth.systems.lamport import (
     lamport_chain,
@@ -92,6 +103,12 @@ from cybersecuritykit.auth.systems.storage import (
     precomputed_attack,
     verify_password,
 )
+from cybersecuritykit.auth.systems.webauthn import (
+    phishing_campaign,
+    webauthn_get,
+    webauthn_register,
+    webauthn_verify,
+)
 from cybersecuritykit.auth.systems.zipf import zipf_fit
 
 __all__: list[str] = [
@@ -131,15 +148,22 @@ __all__: list[str] = [
     "chap_response",
     "chap_verify",
     "complies",
+    "daugman_false_match",
     "dictionary_attack",
     "eks_hash",
+    "equal_error_rate",
+    "far_frr",
     "guessing_attack",
     "guessing_metrics",
     "guesswork_bits",
     "hash_password",
+    "honeychecker_login",
+    "honeyword_attack",
+    "honeywords",
     "hotp",
     "hotp_guess_probability",
     "hotp_verify",
+    "iris_scores",
     "lamport_chain",
     "lamport_server",
     "lamport_verify",
@@ -148,6 +172,7 @@ __all__: list[str] = [
     "min_entropy",
     "password_file",
     "pcfg_guesses",
+    "phishing_campaign",
     "precomputed_attack",
     "rainbow_coverage",
     "rainbow_lookup",
@@ -163,5 +188,8 @@ __all__: list[str] = [
     "tradeoff_attack",
     "train_pcfg",
     "verify_password",
+    "webauthn_get",
+    "webauthn_register",
+    "webauthn_verify",
     "zipf_fit",
 ]

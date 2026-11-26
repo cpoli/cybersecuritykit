@@ -73,6 +73,8 @@ def test_vocabulary_and_complies_reject_bad_arguments():
     with pytest.raises(ValueError):
         auth.synthetic_vocabulary(0)
     with pytest.raises(ValueError):
+        auth.synthetic_vocabulary(10001)
+    with pytest.raises(ValueError):
         auth.complies("abc", "strong")
     with pytest.raises(TypeError):
         auth.complies(b"abc", "none")

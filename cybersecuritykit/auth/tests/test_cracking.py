@@ -118,6 +118,8 @@ def test_pcfg_guesses_are_sorted_on_synthetic_corpora(seed):
 
 
 def test_pcfg_rejects_bad_arguments():
+    with pytest.raises(TypeError):
+        auth.segment(b"Kabo12")
     with pytest.raises(ValueError):
         auth.train_pcfg([])
     with pytest.raises(ValueError):

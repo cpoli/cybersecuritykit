@@ -65,6 +65,9 @@ def test_a_captured_exchange_falls_to_an_offline_dictionary():
     assert dict(result.cracked) == {"alice": "kabo"}
     assert result.guess_numbers["alice"] == 2 and result.hashes == 2 + 2 + 1
     assert result.fraction == 0.5
+    # Once every exchange is cracked the attack stops guessing.
+    early = auth.chap_dictionary_attack(exchanges[:1], ["kabo", "mela", "tusi"])
+    assert early.guesses == 1 and early.hashes == 1
 
 
 def test_chap_rejects_bad_arguments():

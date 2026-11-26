@@ -124,6 +124,8 @@ def test_verify_rejects_a_non_string_code_and_bad_windows():
     with pytest.raises(ValueError):
         auth.totp_verify(RFC4226_KEY, "755224", 0, window=-1)
     with pytest.raises(TypeError):
+        auth.totp_verify(RFC4226_KEY, 755224, 0)
+    with pytest.raises(TypeError):
         auth.totp(RFC4226_KEY, "59")
     with pytest.raises(ValueError):
         auth.totp(RFC4226_KEY, 59, step=0)

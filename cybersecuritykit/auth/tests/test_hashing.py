@@ -78,5 +78,7 @@ def test_storing_less_memory_costs_more_hashes():
 def test_memory_hard_rejects_bad_arguments():
     with pytest.raises(ValueError):
         auth.memory_hard_hash("kabo", b"salt", 2)
+    with pytest.raises(TypeError):
+        auth.memory_hard_hash(b"kabo", b"salt", 8)
     with pytest.raises(ValueError):
         auth.tradeoff_attack(auth.memory_hard_hash("kabo", b"salt", 8), stored_every=0)
