@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from cybersecuritykit import _validation
 
 __all__: list[str] = [
+    "Gadget",
     "Instruction",
     "Layout",
     "Mitigations",
@@ -224,3 +225,22 @@ class SmashResult:
     expected_rate: float
     environment_sizes: tuple[int, ...]
     target_address: int
+
+
+@dataclass(frozen=True)
+class Gadget:
+    """A short instruction sequence ending in ``RET``, reusable in a ROP chain.
+
+    Attributes
+    ----------
+    address : int
+        Where it starts; it need not be an instruction boundary of the program.
+    instructions : tuple of Instruction
+        The decoded sequence, ``RET`` last.
+    text : str
+        The sequence as assembly, joined with ``"; "``.
+    """
+
+    address: int
+    instructions: tuple[Instruction, ...]
+    text: str

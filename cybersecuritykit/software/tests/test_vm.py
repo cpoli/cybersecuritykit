@@ -303,12 +303,13 @@ def test_the_seed_fixes_the_layout_and_aslr_moves_it():
     aslr = software.Mitigations(aslr_bits=8)
     layouts = {software.run(program, mitigations=aslr, seed=s).layout for s in range(40)}
     assert len({layout.libc_base for layout in layouts}) > 20
-    assert software.run(program, mitigations=aslr, seed=3).layout == software.run(
-        program, mitigations=aslr, seed=3
-    ).layout
+    assert (
+        software.run(program, mitigations=aslr, seed=3).layout
+        == software.run(program, mitigations=aslr, seed=3).layout
+    )
     for layout in layouts:
         assert 0x4000 <= layout.libc_base < 0x5000 and layout.libc_base % 16 == 0
-        assert 0xE010 <= layout.stack_top <= 0xF000 and 1 <= layout.canary < 0x10000
+        assert 0xDF10 <= layout.stack_top <= 0xEF00 and 1 <= layout.canary < 0x10000
 
 
 def test_environment_shifts_the_stack_down():
@@ -326,11 +327,14 @@ def test_memory_map_lists_regions_and_their_permissions():
     regions = software.memory_map(program)
     assert [r.name for r in regions] == ["text", "data", "libc", "stack"]
     assert {r.permissions for r in regions} == {"rwx"}
-    assert regions[3].end == software.STACK_TOP
+    assert regions[3].end == 0xF000 > software.STACK_TOP
     moved = software.memory_map(program, software.Mitigations(aslr_bits=4), seed=5)
-    assert moved[2].start == software.run(
-        program, mitigations=software.Mitigations(aslr_bits=4), seed=5
-    ).layout.libc_base
+    assert (
+        moved[2].start
+        == software.run(
+            program, mitigations=software.Mitigations(aslr_bits=4), seed=5
+        ).layout.libc_base
+    )
 
 
 def test_disassembly_round_trips_the_text():

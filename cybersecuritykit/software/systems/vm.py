@@ -3,7 +3,7 @@
 The machine has four 16-bit registers ``r0``-``r3``, a stack pointer, and 64 KiB
 of byte-addressed little-endian memory split into regions: program text at
 ``0x1000``, writable data at ``0x3000``, a toy libc at ``0x4000`` and a stack
-below ``0xF000``. Programs are written in a small assembly language (see
+below ``0xEF00``. Programs are written in a small assembly language (see
 :func:`assemble`) and start in libc's ``_start``, which calls ``main``, so the
 stack holds a return address into libc as on a real system.
 
@@ -56,11 +56,11 @@ DATA_BASE = 0x3000
 """int: Load address of a program's data."""
 LIBC_BASE = 0x4000
 """int: Load address of the toy libc without ASLR."""
-STACK_TOP = 0xF000
-"""int: Highest stack address without ASLR."""
+STACK_TOP = 0xEF00
+"""int: Top of the stack without ASLR; 256 bytes above it stay mapped, like argv."""
 
 _MEMORY = 0x10000
-_STACK_SIZE = 0x2000
+_STACK_START, _STACK_END = 0xD000, 0xF000
 _SLIDE = 0x10
 _MAX_ENVIRONMENT = 0x100
 _MAX_STRING = 64
@@ -245,7 +245,7 @@ def _assemble(
             if len(args) != len(kinds):
                 raise ValueError(f"line {lineno}: {op} takes {len(kinds)} operand(s)")
             out.append(opcode)
-            for kind, arg in zip(kinds, args):
+            for kind, arg in zip(kinds, args, strict=True):
                 if kind == "r":
                     if re.fullmatch(r"r[0-3]", arg) is None:
                         raise ValueError(f"line {lineno}: {arg!r} is not a register r0-r3")
@@ -391,7 +391,7 @@ def _regions(program: Program, mitigations: Mitigations, layout: Layout) -> tupl
         Region("text", program.text_base, program.text_base + max(len(program.text), 1), code),
         Region("data", program.data_base, program.data_base + max(len(program.data), 1), data),
         Region("libc", layout.libc_base, layout.libc_base + len(libc.text), code),
-        Region("stack", STACK_TOP - _STACK_SIZE, STACK_TOP, data),
+        Region("stack", _STACK_START, _STACK_END, data),
     )
 
 
@@ -472,7 +472,9 @@ class _Machine:
         self.mitigations, self.layout = mitigations, layout
         libc = _libc(layout.libc_base)
         for region in _regions(program, mitigations, layout):
-            flags = sum(f for f, c in zip((_R, _W, _X), region.permissions) if c != "-")
+            flags = sum(
+                f for f, c in zip((_R, _W, _X), region.permissions, strict=True) if c != "-"
+            )
             self.perm[region.start : region.end] = bytes([flags]) * (region.end - region.start)
         for base, blob in (
             (program.text_base, program.text),
