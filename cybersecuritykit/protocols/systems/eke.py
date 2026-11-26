@@ -53,9 +53,7 @@ def _password(value: str, name: str) -> str:
     return value
 
 
-def _run(
-    password_a: str, password_b: str, group: DHGroup, seed: int
-) -> tuple[EKEResult, int, int]:
+def _run(password_a: str, password_b: str, group: DHGroup, seed: int) -> tuple[EKEResult, int, int]:
     rng = random.Random(seed)
     g, p = _primitive_root(group), group.p
     a, b = rng.randrange(2, p - 1), rng.randrange(2, p - 1)
@@ -165,8 +163,8 @@ def dictionary_attack(
         candidates = tuple(
             w
             for w in words
-            if 0 < sent_a * pow(_mask(w, g), -1, g.p) % g.p
-            and 0 < sent_b * pow(_mask(w, g), -1, g.p) % g.p
+            if sent_a * pow(_mask(w, g), -1, g.p) % g.p > 0
+            and sent_b * pow(_mask(w, g), -1, g.p) % g.p > 0
         )
     recovered = candidates[0] if len(candidates) == 1 else None
     return DictionaryAttackResult(protocol, candidates, len(words), recovered)

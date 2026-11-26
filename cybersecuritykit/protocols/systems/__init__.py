@@ -35,6 +35,7 @@ from cybersecuritykit.protocols.systems.kerberos import (
     kerberos_realm,
     kerberos_serve,
 )
+from cybersecuritykit.protocols.systems.krack import krack_attack
 from cybersecuritykit.protocols.systems.model_checking import (
     lowe_attack,
     model_check,
@@ -48,6 +49,7 @@ from cybersecuritykit.protocols.systems.negotiation import (
     logjam_attack,
     ssl_negotiate,
 )
+from cybersecuritykit.protocols.systems.renegotiation import tls_renegotiation
 from cybersecuritykit.protocols.systems.rsa import (
     bleichenbacher_attack,
     pkcs1_conforming,
@@ -60,9 +62,20 @@ from cybersecuritykit.protocols.systems.rsa import (
     rsa_sign,
     rsa_verify,
 )
+from cybersecuritykit.protocols.systems.sigma import signed_dh
+from cybersecuritykit.protocols.systems.signal import (
+    double_ratchet,
+    ratchet_compromise,
+    x3dh,
+)
+from cybersecuritykit.protocols.systems.tls13 import (
+    TLS13_ATTACKS,
+    tls13_handshake,
+)
 
 __all__: list[str] = [
     "CIPHER_SUITES",
+    "TLS13_ATTACKS",
     "ban_analyze",
     "ban_and",
     "ban_believes",
@@ -83,11 +96,13 @@ __all__: list[str] = [
     "dolev_yao",
     "dolev_yao_closure",
     "dolev_yao_derivable",
+    "double_ratchet",
     "eke_exchange",
     "kerberos_ap_request",
     "kerberos_login",
     "kerberos_realm",
     "kerberos_serve",
+    "krack_attack",
     "logjam_attack",
     "lowe_attack",
     "model_check",
@@ -96,6 +111,7 @@ __all__: list[str] = [
     "pkcs1_conforming",
     "pkcs1_decrypt",
     "pkcs1_encrypt",
+    "ratchet_compromise",
     "reflection_attack",
     "rsa_decrypt",
     "rsa_encrypt",
@@ -103,5 +119,9 @@ __all__: list[str] = [
     "rsa_keygen",
     "rsa_sign",
     "rsa_verify",
+    "signed_dh",
     "ssl_negotiate",
+    "tls13_handshake",
+    "tls_renegotiation",
+    "x3dh",
 ]

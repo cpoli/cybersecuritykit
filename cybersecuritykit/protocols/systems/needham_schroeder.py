@@ -30,9 +30,7 @@ def _nonce(rng: random.Random) -> int:
     return rng.getrandbits(64)
 
 
-def needham_schroeder(
-    *, timestamps: bool = False, now: int = 0, seed: int = DEFAULT_SEED
-) -> NSRun:
+def needham_schroeder(*, timestamps: bool = False, now: int = 0, seed: int = DEFAULT_SEED) -> NSRun:
     """Run the five-message shared-key protocol between A, B and the server S.
 
     Parameters

@@ -23,9 +23,7 @@ def test_primality_matches_trial_division_below_two_thousand():
     def slow(n):
         return n > 1 and all(n % d for d in range(2, int(n**0.5) + 1))
 
-    assert [n for n in range(2000) if is_probable_prime(n)] == [
-        n for n in range(2000) if slow(n)
-    ]
+    assert [n for n in range(2000) if is_probable_prime(n)] == [n for n in range(2000) if slow(n)]
 
 
 def test_primality_rejects_carmichael_numbers_and_accepts_a_mersenne_prime():
@@ -59,16 +57,14 @@ def test_hkdf_matches_rfc_5869_test_case_1():
     info = bytes.fromhex("f0f1f2f3f4f5f6f7f8f9")
     okm = hkdf(ikm, salt=salt, info=info, length=42)
     assert okm.hex() == (
-        "3cb25f25faacd57a90434f64d0362f2a2d2d0a90cf1a5a4c5db02d56ecc4c5bf"
-        "34007208d5b887185865"
+        "3cb25f25faacd57a90434f64d0362f2a2d2d0a90cf1a5a4c5db02d56ecc4c5bf34007208d5b887185865"
     )
 
 
 def test_hkdf_matches_rfc_5869_test_case_3_with_empty_salt_and_info():
     okm = hkdf(bytes.fromhex("0b" * 22), length=42)
     assert okm.hex() == (
-        "8da4e775a563c18f715f802a063c5a31b8a11f5c5ee1879ec3454e5f3c738d2d"
-        "9d201395faa4b61a96c8"
+        "8da4e775a563c18f715f802a063c5a31b8a11f5c5ee1879ec3454e5f3c738d2d9d201395faa4b61a96c8"
     )
 
 

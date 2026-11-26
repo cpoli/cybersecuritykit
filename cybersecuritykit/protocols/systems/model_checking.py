@@ -162,34 +162,42 @@ def model_check(protocol: str = "nspk", *, max_states: int = 100_000) -> ModelCh
         if alice[0] == "idle":
             for peer in ("B", "I"):
                 m = _first(_NA, "A", peer)
-                moves.append((
-                    (("wait", peer), bob, knowledge | {m}),
-                    (("A", peer, str(m)),),
-                ))
+                moves.append(
+                    (
+                        (("wait", peer), bob, knowledge | {m}),
+                        (("A", peer, str(m)),),
+                    )
+                )
         if alice[0] == "wait":
             for n in nonces:
                 m = _second(fixed, _NA, n, alice[1], "A")
                 if _synthesizable(m, closed):
                     reply = _third(n, alice[1])
-                    moves.append((
-                        (("done", alice[1]), bob, knowledge | {reply}),
-                        (("I", "A", str(m)), ("A", alice[1], str(reply))),
-                    ))
+                    moves.append(
+                        (
+                            (("done", alice[1]), bob, knowledge | {reply}),
+                            (("I", "A", str(m)), ("A", alice[1], str(reply))),
+                        )
+                    )
         if bob[0] == "idle":
             for n in nonces:
                 for claimed in ("A", "I"):
                     m = _first(n, claimed, "B")
                     if _synthesizable(m, closed):
                         reply = _second(fixed, n, _NB, "B", claimed)
-                        moves.append((
-                            (alice, ("wait", claimed), knowledge | {reply}),
-                            (("I", "B", str(m)), ("B", claimed, str(reply))),
-                        ))
+                        moves.append(
+                            (
+                                (alice, ("wait", claimed), knowledge | {reply}),
+                                (("I", "B", str(m)), ("B", claimed, str(reply))),
+                            )
+                        )
         if bob[0] == "wait" and _synthesizable(_third(_NB, "B"), closed):
-            moves.append((
-                (alice, ("done", bob[1]), knowledge),
-                (("I", "B", str(_third(_NB, "B"))),),
-            ))
+            moves.append(
+                (
+                    (alice, ("done", bob[1]), knowledge),
+                    (("I", "B", str(_third(_NB, "B"))),),
+                )
+            )
         for state, step in moves:
             if state not in seen:
                 seen.add(state)

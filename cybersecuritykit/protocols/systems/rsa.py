@@ -136,7 +136,8 @@ def rsa_decrypt(private: RSAPrivateKey, c: int, *, crt: bool = False) -> int:
     --------
     >>> from cybersecuritykit import protocols
     >>> keys = protocols.rsa_key(61, 53, e=17)
-    >>> protocols.rsa_decrypt(keys.private, 2790), protocols.rsa_decrypt(keys.private, 2790, crt=True)
+    >>> c = 2790
+    >>> protocols.rsa_decrypt(keys.private, c), protocols.rsa_decrypt(keys.private, c, crt=True)
     (65, 65)
     """
     _validation.integer(c, "c")

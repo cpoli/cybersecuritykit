@@ -66,7 +66,9 @@ def dh_group(bits: int = 64, *, seed: int = DEFAULT_SEED) -> DHGroup:
     return _group(bits, seed)
 
 
-def dh_keypair(group: DHGroup, *, private: int | None = None, seed: int = DEFAULT_SEED) -> DHKeyPair:
+def dh_keypair(
+    group: DHGroup, *, private: int | None = None, seed: int = DEFAULT_SEED
+) -> DHKeyPair:
     """A key pair :math:`(x, g^x \\bmod p)`, with :math:`x` drawn from ``seed`` unless given.
 
     Examples

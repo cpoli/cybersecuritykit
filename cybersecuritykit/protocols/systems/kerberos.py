@@ -159,9 +159,7 @@ def kerberos_login(
     )
 
 
-def kerberos_ap_request(
-    ticket: KerberosTicket, *, now: int, seed: int = DEFAULT_SEED
-) -> APRequest:
+def kerberos_ap_request(ticket: KerberosTicket, *, now: int, seed: int = DEFAULT_SEED) -> APRequest:
     """Build a service request: the ticket plus a fresh authenticator stamped ``now``.
 
     Examples
@@ -176,7 +174,9 @@ def kerberos_ap_request(
     _validation.seed(seed)
     nonce = random.Random(seed).randbytes(8)
     body = pack(ticket.client.encode(), encode_int(now))
-    return APRequest(ticket.client, ticket.service, ticket.ticket, seal_box(ticket.session_key, body, nonce))
+    return APRequest(
+        ticket.client, ticket.service, ticket.ticket, seal_box(ticket.session_key, body, nonce)
+    )
 
 
 def _verdict(

@@ -141,9 +141,7 @@ def _consequences(f: BANFormula, known: frozenset[BANFormula]) -> set[BANFormula
     return out
 
 
-def ban_analyze(
-    assumptions: Iterable[BANFormula], goals: Iterable[BANFormula]
-) -> BANResult:
+def ban_analyze(assumptions: Iterable[BANFormula], goals: Iterable[BANFormula]) -> BANResult:
     """Apply the BAN rules to ``assumptions`` until nothing new follows, then check ``goals``.
 
     Examples

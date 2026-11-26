@@ -78,7 +78,7 @@ def seal_box(key: bytes, plaintext: bytes, nonce: bytes) -> bytes:
     """
     _validation.byte_string(plaintext, "plaintext")
     stream = keystream(key, nonce, len(plaintext))
-    ciphertext = bytes(a ^ b for a, b in zip(plaintext, stream))
+    ciphertext = bytes(a ^ b for a, b in zip(plaintext, stream, strict=True))
     return pack(nonce, ciphertext, _tag(key, nonce, ciphertext))
 
 
@@ -98,7 +98,7 @@ def open_box(key: bytes, box: bytes) -> bytes:
     if not hmac.compare_digest(tag, _tag(key, nonce, ciphertext)):
         raise ValueError("authentication failed")
     stream = keystream(key, nonce, len(ciphertext))
-    return bytes(a ^ b for a, b in zip(ciphertext, stream))
+    return bytes(a ^ b for a, b in zip(ciphertext, stream, strict=True))
 
 
 def pack(*fields: bytes) -> bytes:

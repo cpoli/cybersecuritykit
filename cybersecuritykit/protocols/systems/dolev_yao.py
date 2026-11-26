@@ -28,7 +28,7 @@ __all__: list[str] = [
 
 
 def pair(*terms: Term) -> Term:
-    """Right-nested pairing, so ``pair(x, y, z)`` is :math:`\\langle x, \\langle y, z \\rangle\\rangle`.
+    """Right-nested pairing: ``pair(x, y, z)`` is :math:`\\langle x, \\langle y, z\\rangle\\rangle`.
 
     Examples
     --------
@@ -91,9 +91,7 @@ def dolev_yao_closure(knowledge: Iterable[Term]) -> tuple[frozenset[Term], tuple
         for term in current:
             if isinstance(term, Pair):
                 learnt.update((term.left, term.right))
-            elif isinstance(term, Encrypted) and _synthesizable(
-                _decryption_key(term.key), current
-            ):
+            elif isinstance(term, Encrypted) and _synthesizable(_decryption_key(term.key), current):
                 learnt.add(term.body)
         if learnt <= current:
             return current, tuple(sizes)
@@ -121,7 +119,8 @@ def dolev_yao(knowledge: Iterable[Term], target: Term) -> DolevYaoResult:
     Examples
     --------
     >>> from cybersecuritykit import protocols
-    >>> Atom, Enc, Pk, Sk = protocols.Atom, protocols.Encrypted, protocols.PublicKey, protocols.PrivateKey
+    >>> Atom, Enc = protocols.Atom, protocols.Encrypted
+    >>> Pk, Sk = protocols.PublicKey, protocols.PrivateKey
     >>> result = protocols.dolev_yao({Enc(Atom("K"), Pk("I")), Sk("I")}, Atom("K"))
     >>> result.derivable, result.sizes
     (True, (2, 3))
