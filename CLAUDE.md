@@ -38,6 +38,8 @@ mypy
 
 # docs: re-executes every examples/*/*/plot_*.py; warnings are errors (nitpicky = True)
 cd docs && MPLBACKEND=Agg make html && MPLBACKEND=Agg make doctest
+# while working on one domain: run only its gallery examples (others render, unexecuted)
+cd docs && CYBERSECURITYKIT_GALLERY=symmetric MPLBACKEND=Agg make html
 
 python -m build
 ```
