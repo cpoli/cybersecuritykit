@@ -53,7 +53,10 @@ def claims_distribution(n: int, p: float, correlation: float) -> tuple[float, ..
     _validation.probability(correlation, "correlation")
     if p in (0, 1) or correlation == 1:
         raise ValueError("p must be in (0, 1) and correlation in [0, 1)")
-    if correlation == 0:
+    # Beta-binomial a + b = (1 - rho) / rho; a zero or subnormal rho makes it infinite,
+    # which is the binomial limit.
+    scale = (1 - correlation) / correlation if correlation else math.inf
+    if math.isinf(scale):
         log = [
             math.lgamma(n + 1)
             - math.lgamma(k + 1)
@@ -63,8 +66,8 @@ def claims_distribution(n: int, p: float, correlation: float) -> tuple[float, ..
             for k in range(n + 1)
         ]
     else:
-        a = p * (1 - correlation) / correlation
-        b = (1 - p) * (1 - correlation) / correlation
+        a = p * scale
+        b = (1 - p) * scale
         # B(k + a, n - k + b) / B(a, b) as rising factorials: lgamma differences of the
         # huge a and b of a weak correlation would cancel catastrophically.
         up_a = [0.0, *itertools.accumulate(math.log(a + i) for i in range(n))]

@@ -133,6 +133,11 @@ def test_insurance_parameter_limits():
         rk.cyber_insurance(10, 0.1, 0.1, 1.0, 1.0, epsilon=1.0)
 
 
+def test_subnormal_correlation_gives_the_binomial_distribution():
+    # (1 - rho) / rho overflows to infinity, so the beta-binomial must fall back.
+    assert rk.claims_distribution(1, 0.5, 5e-324) == rk.claims_distribution(1, 0.5, 0.0)
+
+
 def test_insurance_with_a_vanishing_epsilon_prices_every_claim():
     # Rounded probabilities need not reach 1 - 1e-300, so the premium covers all n claims.
     result = rk.cyber_insurance(2_000, 0.5, 0.0, 1.0, 1.0, epsilon=1e-300)
