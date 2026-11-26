@@ -120,6 +120,18 @@ def test_a_system_without_a_way_to_enter_the_right_is_proved_safe():
     assert result.states == 1 + 2 + 4  # each process creates up to two files
 
 
+def test_commands_that_commute_reach_each_state_once():
+    m = access.access_matrix({("alice", "f"): {"own"}}, subjects=["bob"])
+    result = access.hru_safety(access.hru_system(m, [CONFER_READ]), "write", 4, 0)
+    assert not result.leaked and result.exhausted
+    assert result.states == 4  # nobody, alice, bob, or both may read f
+
+
+def test_a_system_takes_only_commands():
+    with pytest.raises(TypeError, match="HRUCommand"):
+        access.hru_system(access.access_matrix({}, subjects=["alice"]), ["confer_read"])
+
+
 def test_hitting_the_depth_bound_leaves_safety_unknown():
     system = access.hru_system(access.access_matrix({}, subjects=["alice"]), [CREATE_FILE])
     result = access.hru_safety(system, "read", max_depth=1, max_creates=5)

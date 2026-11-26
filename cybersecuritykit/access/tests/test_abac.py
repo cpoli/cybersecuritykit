@@ -46,6 +46,8 @@ def test_deny_overrides_stops_at_the_first_deny():
     result = access.abac_decide(policy, request(**{"subject.id": "mallory"}))
     assert (result.decision, result.rule, result.evaluated) == ("Deny", 0, 1)
     assert access.abac_decide(policy, request()).evaluated == 2
+    twice = access.abac_policy([DOCTOR_IN_HOURS, DOCTOR_IN_HOURS], "deny-overrides")
+    assert access.abac_decide(twice, request()).rule == 0
 
 
 def test_permit_overrides_and_first_applicable_choose_differently():
@@ -81,6 +83,10 @@ def test_abac_inputs_are_validated():
         access.abac_condition("subject.role", "in", "doctor")
     with pytest.raises(TypeError):
         access.abac_condition("environment.hour", ">=", True)
+    with pytest.raises(TypeError, match="int"):
+        access.abac_condition("environment.hour", ">=", "eight")
+    with pytest.raises(TypeError, match="ABACCondition"):
+        access.abac_rule("Permit", ["subject.role == doctor"])
     with pytest.raises(ValueError, match="effect"):
         access.abac_rule("Maybe", [])
     with pytest.raises(ValueError, match="combining"):

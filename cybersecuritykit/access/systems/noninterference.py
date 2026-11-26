@@ -20,6 +20,7 @@ property only up to that bound.
 
 from collections.abc import Callable, Hashable, Mapping, Sequence
 from itertools import product
+from typing import cast
 
 from cybersecuritykit import _validation
 from cybersecuritykit.access.core.base import NoninterferenceResult, StateMachine
@@ -92,7 +93,7 @@ def noninterference(
     _validation.integer(length, "length", minimum=1)
     if observer not in machine.levels:
         raise ValueError(f"observer {observer!r} has no level")
-    inputs = []
+    inputs: list[tuple[str, str]] = []
     for user, cmds in commands.items():
         if user not in machine.levels:
             raise ValueError(f"user {user!r} has no level")
@@ -131,7 +132,7 @@ def shared_file_machine(policy: str) -> StateMachine:
         raise ValueError(f"policy must be one of {_POLICIES}")
 
     def step(state: Hashable, user: str, command: str) -> Hashable:
-        high_file, low_file, locks, low_got = state  # type: ignore[misc]
+        high_file, low_file, locks, low_got = cast(_State, state)
         slot = 1 if policy == "partitioned" and user == "high" else 0
         if command == "write":
             if user == "low" or policy == "none":
@@ -151,7 +152,8 @@ def shared_file_machine(policy: str) -> StateMachine:
     def observe(state: Hashable, user: str) -> Hashable:
         if user == "high":
             return state
-        return (state[1], state[3])  # type: ignore[index]
+        current = cast(_State, state)
+        return (current[1], current[3])
 
     return state_machine(("", "", (None, None), True), step, observe, {"high": 1, "low": 0})
 
@@ -161,6 +163,9 @@ def _run(machine: StateMachine, sequence: Sequence[tuple[str, str]]) -> Hashable
     for user, command in sequence:
         state = machine.step(state, user, command)
     return state
+
+
+_State = tuple[str, str, tuple[str | None, ...], bool]
 
 
 def _set(locks: tuple[str | None, ...], slot: int, holder: str | None) -> tuple[str | None, ...]:

@@ -1,4 +1,4 @@
-"""Anderson's reference monitor and Saltzer-Schroeder least privilege, via cybersecuritykit.access."""
+"""Anderson's reference monitor and Saltzer-Schroeder least privilege, via csk.access."""
 
 import pytest
 

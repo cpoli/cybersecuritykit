@@ -298,7 +298,10 @@ def turing_machine_hru(
     _validation.integer(head, "head")
     if head >= len(cells):
         raise ValueError("head must index a tape cell")
-    states, symbols = {label(start, "state"), label(halt, "state")}, {label(blank, "symbol"), *cells}
+    states, symbols = (
+        {label(start, "state"), label(halt, "state")},
+        {label(blank, "symbol"), *cells},
+    )
     commands: list[HRUCommand] = []
     for (q, x), (p, y, move) in transitions.items():
         if move not in ("L", "R"):
@@ -307,7 +310,9 @@ def turing_machine_hru(
         symbols |= {x, y}
         rewrite = [("delete", q, "s", "s"), ("delete", x, "s", "s"), ("enter", y, "s", "s")]
         if move == "L":
-            left = [(op, r, "t" if a == "s" else a, "t" if b == "s" else b) for op, r, a, b in rewrite]
+            left = [
+                (op, r, "t" if a == "s" else a, "t" if b == "s" else b) for op, r, a, b in rewrite
+            ]
             commands.append(
                 hru_command(
                     f"{q}{x}L",

@@ -33,9 +33,7 @@ def _scalar(value: object, name: str) -> Value:
     return value
 
 
-def abac_condition(
-    attribute: str, operator: str, value: Value | Iterable[Value]
-) -> ABACCondition:
+def abac_condition(attribute: str, operator: str, value: Value | Iterable[Value]) -> ABACCondition:
     """One attribute test, such as ``abac_condition("environment.hour", ">=", 8)``.
 
     Raises
@@ -49,8 +47,9 @@ def abac_condition(
     Examples
     --------
     >>> from cybersecuritykit import access
-    >>> access.abac_condition("subject.role", "in", ["doctor", "nurse"]).value == {"doctor", "nurse"}
-    True
+    >>> c = access.abac_condition("subject.role", "in", ["doctor", "nurse"])
+    >>> sorted(c.value)
+    ['doctor', 'nurse']
     """
     label(attribute, "attribute")
     if operator not in _OPERATORS:

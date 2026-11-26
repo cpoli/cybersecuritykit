@@ -52,6 +52,9 @@ def test_an_owner_grants_and_revokes_any_right():
     revoked = access.matrix_revoke(granted, "alice", "carol", "report", "write")
     assert not access.matrix_allows(revoked, "carol", "report", "write")
     assert m.rights("carol", "report") == frozenset()  # the original is unchanged
+    both = access.matrix_grant(granted, "alice", "carol", "report", "read")
+    partly = access.matrix_revoke(both, "alice", "carol", "report", "write")
+    assert partly.rights("carol", "report") == {"read"}
 
 
 def test_the_copy_flag_lets_a_holder_pass_on_the_plain_right():

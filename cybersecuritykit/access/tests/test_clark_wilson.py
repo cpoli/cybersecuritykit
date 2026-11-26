@@ -35,7 +35,11 @@ def test_a_user_holding_both_halves_of_a_duty_is_flagged():
     assert access.separation_of_duty_violations(LEDGER, ["transfer", "approve"]) == ()
     risky = access.clark_wilson_policy(
         certified={"transfer": {"a"}, "approve": {"a"}},
-        authorized=[("clerk", "transfer", {"a"}), ("clerk", "approve", {"a"}), ("boss", "approve", {"a"})],
+        authorized=[
+            ("clerk", "transfer", {"a"}),
+            ("clerk", "approve", {"a"}),
+            ("boss", "approve", {"a"}),
+        ],
     )
     assert access.separation_of_duty_violations(risky, ["transfer", "approve"]) == ("clerk",)
 
@@ -72,6 +76,10 @@ def test_clark_wilson_inputs_are_validated():
     with pytest.raises(ValueError, match="no implementation"):
         access.clark_wilson_run(sloppy, {"a": 1}, [("boss", "approve", ("a",), 1)])
     with pytest.raises(ValueError, match="unknown"):
-        access.clark_wilson_run(LEDGER, {"alice_acct": 1}, [("clerk", "transfer", ("alice_acct", "x"), 1)])
+        access.clark_wilson_run(
+            LEDGER, {"alice_acct": 1}, [("clerk", "transfer", ("alice_acct", "x"), 1)]
+        )
     with pytest.raises(ValueError):
-        access.clark_wilson_run(LEDGER, {"alice_acct": 1}, [("clerk", "transfer", ("alice_acct", "bob_acct"), -1)])
+        access.clark_wilson_run(
+            LEDGER, {"alice_acct": 1}, [("clerk", "transfer", ("alice_acct", "bob_acct"), -1)]
+        )

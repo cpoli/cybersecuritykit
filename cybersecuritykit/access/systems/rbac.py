@@ -58,9 +58,7 @@ def _closure(hierarchy: frozenset[tuple[str, str]], roles: Iterable[str]) -> fro
     return frozenset(found)
 
 
-def _violated(
-    constraints: tuple[tuple[frozenset[str], int], ...], roles: frozenset[str]
-) -> bool:
+def _violated(constraints: tuple[tuple[frozenset[str], int], ...], roles: frozenset[str]) -> bool:
     return any(len(group & roles) >= n for group, n in constraints)
 
 

@@ -84,16 +84,15 @@ def clark_wilson_check(
     return ClarkWilsonDecision(True, "ok", user, tp)
 
 
-def separation_of_duty_violations(
-    policy: ClarkWilsonPolicy, tps: Sequence[str]
-) -> tuple[str, ...]:
+def separation_of_duty_violations(policy: ClarkWilsonPolicy, tps: Sequence[str]) -> tuple[str, ...]:
     """Users authorized for every procedure in ``tps``, which should be split.
 
     Examples
     --------
     >>> from cybersecuritykit import access
     >>> p = access.clark_wilson_policy(
-    ...     {"pay": {"a"}, "approve": {"a"}}, [("clerk", "pay", {"a"}), ("clerk", "approve", {"a"})])
+    ...     {"pay": {"a"}, "approve": {"a"}},
+    ...     [("clerk", "pay", {"a"}), ("clerk", "approve", {"a"})])
     >>> access.separation_of_duty_violations(p, ["pay", "approve"])
     ('clerk',)
     """
@@ -125,7 +124,8 @@ def clark_wilson_run(
     Examples
     --------
     >>> from cybersecuritykit import access
-    >>> p = access.clark_wilson_policy({"transfer": {"a", "b"}}, [("clerk", "transfer", {"a", "b"})])
+    >>> p = access.clark_wilson_policy(
+    ...     {"transfer": {"a", "b"}}, [("clerk", "transfer", {"a", "b"})])
     >>> run = access.clark_wilson_run(p, {"a": 5, "b": 0}, [("clerk", "transfer", ("a", "b"), 2)])
     >>> dict(run.state), run.valid
     ({'a': 3, 'b': 2}, (True,))

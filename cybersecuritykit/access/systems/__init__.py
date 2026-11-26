@@ -7,13 +7,13 @@ from cybersecuritykit.access.systems.abac import (
     abac_rule,
 )
 from cybersecuritykit.access.systems.biba import (
+    BIBA_MODES,
     biba_allows,
     biba_low_water_mark,
-    BIBA_MODES,
 )
 from cybersecuritykit.access.systems.blp import (
-    blp_allows,
     BLP_MODES,
+    blp_allows,
     dominates,
     level_join,
     level_meet,
@@ -58,8 +58,8 @@ from cybersecuritykit.access.systems.matrix import (
 )
 from cybersecuritykit.access.systems.monitor import reference_monitor
 from cybersecuritykit.access.systems.noninterference import (
-    noninterference,
     SHARED_FILE_COMMANDS,
+    noninterference,
     shared_file_machine,
     state_machine,
 )
@@ -78,13 +78,17 @@ from cybersecuritykit.access.systems.take_grant import (
     take_grant_share,
 )
 from cybersecuritykit.access.systems.tcsec import (
-    tcsec_rating,
     TCSEC_REQUIREMENTS,
+    tcsec_rating,
 )
 from cybersecuritykit.access.systems.trust_management import (
+    POLICY,
     assertion,
     compliance_check,
-    POLICY,
+)
+from cybersecuritykit.access.systems.zanzibar import (
+    relation_tuple,
+    zanzibar_check,
 )
 
 __all__: list[str] = [
@@ -146,4 +150,6 @@ __all__: list[str] = [
     "abac_decide",
     "abac_policy",
     "abac_rule",
+    "relation_tuple",
+    "zanzibar_check",
 ]

@@ -1,4 +1,4 @@
-"""Role-based access control with hierarchies and separation of duty, via cybersecuritykit.access."""
+"""Role-based access control with hierarchies and separation of duty, via csk.access."""
 
 import pytest
 
@@ -87,3 +87,5 @@ def test_rbac_inputs_are_validated():
         access.rbac_policy([], [], ssd=[({"a", "b"}, 1)])
     with pytest.raises(ValueError, match="pair"):
         access.rbac_policy([], [("a", "read")])
+    with pytest.raises(ValueError, match="pair"):
+        access.rbac_policy([], [("a",)])

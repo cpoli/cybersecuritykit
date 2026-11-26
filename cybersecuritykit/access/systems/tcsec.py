@@ -56,7 +56,8 @@ def tcsec_rating(features: Iterable[str]) -> TCSECRating:
     known = {f for _, added in TCSEC_REQUIREMENTS for f in added}
     if have - known:
         raise ValueError(f"unknown features {sorted(have - known)}")
-    rating, satisfied = "D", []
+    rating = "D"
+    satisfied: list[str] = []
     for name, added in TCSEC_REQUIREMENTS:
         missing = sorted(set(added) - have)
         if missing:
