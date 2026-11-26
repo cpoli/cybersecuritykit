@@ -361,6 +361,12 @@ that cannot be simulated faithfully.
   1990), oil and vinegar is Kipnis-Patarin-Goubin (EUROCRYPT 1999) with
   Patarin's balanced scheme (1997) in the text, and Fiat-Shamir with aborts
   is ASIACRYPT 2009, not 2012.
+- 2026-11-26: S5 `auth` done: 17 breakthroughs, each with its own gallery
+  example. CTSS and the first password-file leak (1962) dropped, since its
+  only sources are later recollections and it has no mechanism to implement;
+  it is mentioned in the Wilkes entry instead. The other [check] date was
+  verified: Wilkes's one-way storage is in *Time-Sharing Computer Systems*
+  (1968).
 
 ## Verification
 

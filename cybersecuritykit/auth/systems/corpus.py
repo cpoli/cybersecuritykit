@@ -23,7 +23,10 @@ __all__ = [
 ]
 
 POLICIES = ("none", "basic8", "basic16", "comprehensive8")
-"""Composition policies: no rule, Komanduri's ``basic8``, ``basic16`` and ``comprehensive8``."""
+"""The composition policies, in order.
+
+No rule, then Komanduri's ``basic8``, ``basic16`` and ``comprehensive8``.
+"""
 
 _CONSONANTS = "bdfgklmnprstvz"
 _VOWELS = "aeiou"

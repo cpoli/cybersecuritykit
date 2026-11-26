@@ -86,7 +86,8 @@ def dictionary_attack(
     Returns
     -------
     CrackResult
-        The outcome of :func:`guessing_attack` on :func:`mangle`'s guesses.
+        The outcome of :func:`~cybersecuritykit.auth.systems.storage.guessing_attack`
+        on :func:`mangle`'s guesses.
 
     Examples
     --------

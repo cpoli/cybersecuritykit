@@ -25,3 +25,12 @@
   and vinegar and Beullens's attack on Rainbow, and state-vector simulations
   of Shor's period finding and Grover's search; an 18-entry history page,
   18 gallery examples and 18 exercises.
+- `auth`: unsalted and salted password files with crypt(3)-style hashing,
+  bcrypt-style adaptive cost, an Argon2-style memory-hard hash with a
+  trade-off attack, Klein's mangling rules, rainbow tables, Weir's PCFG
+  guessing, seeded synthetic corpora under composition policies, Bonneau's
+  guessing metrics and Zipf fits, Lamport hash chains, CHAP, HOTP and TOTP
+  (RFC 4226 and RFC 6238 vectors) with clock drift, honeywords, Daugman-style
+  iris codes with FAR/FRR, and WebAuthn origin binding against a simulated
+  phishing relay; a 17-entry history page, 17 gallery examples and 17
+  exercises.

@@ -170,8 +170,9 @@ def plot_lookup_cost(
 
     Parameters
     ----------
-    runs : sequence of (RainbowTable, sequence of RainbowLookup)
-        Each table with the lookups made against it.
+    runs : sequence of tuple
+        Pairs of a :class:`~cybersecuritykit.auth.core.base.RainbowTable` and the
+        sequence of :class:`~cybersecuritykit.auth.core.base.RainbowLookup` made against it.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 

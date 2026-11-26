@@ -157,7 +157,8 @@ def rainbow_coverage(table: RainbowTable) -> float:
     Returns
     -------
     float
-        Distinct passwords in columns :math:`0` to :math:`t-1`, over :attr:`RainbowTable.space`.
+        Distinct passwords in columns :math:`0` to :math:`t-1`, over
+        :attr:`~cybersecuritykit.auth.core.base.RainbowTable.space`.
 
     Examples
     --------

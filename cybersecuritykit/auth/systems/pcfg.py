@@ -37,8 +37,8 @@ def segment(password: str) -> tuple[tuple[str, str], ...]:
 
     Returns
     -------
-    tuple of (str, str)
-        ``(label, run)`` pairs such as ``("L4", "kabo")``.
+    tuple of tuple
+        ``(label, run)`` string pairs such as ``("L4", "kabo")``.
 
     Examples
     --------
