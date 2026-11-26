@@ -361,6 +361,11 @@ that cannot be simulated faithfully.
   1990), oil and vinegar is Kipnis-Patarin-Goubin (EUROCRYPT 1999) with
   Patarin's balanced scheme (1997) in the text, and Fiat-Shamir with aborts
   is ASIACRYPT 2009, not 2012.
+- 2026-11-26: S13 `risk` done: 17 breakthroughs, each with its own gallery
+  example. Anderson's 2001 economics paper dropped as an entry, since it has
+  no mechanism of its own to implement, and quoted as the epigraph instead.
+  Fault-tree analysis is dated 1961 (Watson's Launch Control Safety Study)
+  and cyber-insurance 2005 (Böhme, WEIS), with Böhme-Schwartz (2010) cited.
 
 ## Verification
 
