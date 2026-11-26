@@ -25,6 +25,15 @@
   and vinegar and Beullens's attack on Rainbow, and state-vector simulations
   of Shor's period finding and Grover's search; an 18-entry history page,
   18 gallery examples and 18 exercises.
+- `malware`: von Neumann's self-reproducing automaton, Cohen's undecidability
+  argument on a toy language, the Morris worm's reinfection load, SIS
+  epidemics and the Kephart-White and Pastor-Satorras-Vespignani thresholds on
+  random and scale-free graphs, address-book and profile worms, random,
+  hit-list and permutation scanning with the logistic fit, Zou's two-factor
+  model, bandwidth-limited spread, Williamson's throttle, Moore's containment
+  requirements, a kill switch, peer-to-peer takedowns, domain generation under
+  `.test` and default-credential botnets, all as models with no executable
+  payload; a 17-entry history page, 17 gallery examples and 17 exercises.
 - `risk`: fault trees with MOCUS cut sets, attack trees, attack graphs with
   minimal critical sets, Bayesian attack graphs, FIPS 65 annualized loss
   expectancy, FAIR Monte Carlo, windows of vulnerability, CVSS v3.1 base
