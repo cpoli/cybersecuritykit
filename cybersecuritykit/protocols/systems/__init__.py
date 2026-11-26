@@ -7,6 +7,16 @@ from cybersecuritykit.protocols.systems.diffie_hellman import (
     dh_shared_secret,
     discrete_log,
 )
+from cybersecuritykit.protocols.systems.dolev_yao import (
+    dolev_yao,
+    dolev_yao_closure,
+    dolev_yao_derivable,
+    pair,
+)
+from cybersecuritykit.protocols.systems.model_checking import (
+    lowe_attack,
+    model_check,
+)
 from cybersecuritykit.protocols.systems.needham_schroeder import (
     denning_sacco_replay,
     needham_schroeder,
@@ -32,7 +42,13 @@ __all__: list[str] = [
     "dh_mitm",
     "dh_shared_secret",
     "discrete_log",
+    "dolev_yao",
+    "dolev_yao_closure",
+    "dolev_yao_derivable",
+    "lowe_attack",
+    "model_check",
     "needham_schroeder",
+    "pair",
     "pkcs1_conforming",
     "pkcs1_decrypt",
     "pkcs1_encrypt",
