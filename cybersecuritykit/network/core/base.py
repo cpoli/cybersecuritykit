@@ -23,6 +23,7 @@ __all__: list[str] = [
     "ARP_OPS",
     "ARP_POLICIES",
     "DNS_POISON_METHODS",
+    "DOH_TRANSPORTS",
     "FIREWALL_ACTIONS",
     "ICMP_TYPES",
     "PROTOCOLS",
@@ -31,18 +32,22 @@ __all__: list[str] = [
     "SCAN_KINDS",
     "STACK_STYLES",
     "TCP_FLAGS",
+    "AmplificationResult",
     "ArpCache",
     "ArpPacket",
     "ArpPoisonResult",
     "AsGraph",
     "BackscatterResult",
+    "DdosResult",
     "DnsPoisonResult",
     "FilterResult",
     "FirewallRule",
     "HijackResult",
     "HostStack",
     "MarkingResult",
+    "ObserverView",
     "Packet",
+    "ReflectionResult",
     "RipUpdate",
     "Route",
     "RoutingTable",
@@ -851,3 +856,129 @@ class ScanEstimate:
     rate: float
     probes: int
     seconds: float
+
+
+@dataclass(frozen=True)
+class AmplificationResult:
+    """The bandwidth amplification factor of one request and its response.
+
+    Attributes
+    ----------
+    protocol : str
+        The UDP protocol the request uses.
+    request_bytes : int
+        UDP payload bytes of the request.
+    response_bytes : int
+        UDP payload bytes of every response packet together.
+    factor : float
+        ``response_bytes / request_bytes``, Rossow's BAF.
+    """
+
+    protocol: str
+    request_bytes: int
+    response_bytes: int
+    factor: float
+
+
+@dataclass(frozen=True)
+class ReflectionResult:
+    """What a reflection attack delivers to its victim.
+
+    Attributes
+    ----------
+    protocol : str
+        The abused protocol.
+    factor : float
+        Its bandwidth amplification factor.
+    uplink : float
+        Bits per second of spoofed requests the attacker sends.
+    reflectors : int
+        Amplifiers the requests are spread over.
+    per_reflector : float
+        Bits per second each amplifier sends the victim.
+    victim_bandwidth : float
+        ``uplink * factor``, bits per second arriving at the victim.
+    """
+
+    protocol: str
+    factor: float
+    uplink: float
+    reflectors: int
+    per_reflector: float
+    victim_bandwidth: float
+
+
+@dataclass(frozen=True)
+class DdosResult:
+    """Steady state of an anycast DNS service under a flood, with resolver retries.
+
+    Attributes
+    ----------
+    attack : float
+        Attack queries per second (bots times queries per bot).
+    legit : float
+        Legitimate queries per second before retries.
+    legit_load : float
+        Legitimate queries per second including retries.
+    capacity : float
+        Queries per second all sites can answer together.
+    served : float
+        Fraction of queries answered, the same for attack and legitimate ones.
+    resolved : float
+        Fraction of legitimate lookups that succeed within the retries.
+    retry_multiplier : float
+        ``legit_load / legit``.
+    sites_needed : int
+        Sites needed to answer every query, retries included, at the
+        no-retry load ``attack + legit``.
+    """
+
+    attack: float
+    legit: float
+    legit_load: float
+    capacity: float
+    served: float
+    resolved: float
+    retry_multiplier: float
+    sites_needed: int
+
+
+DOH_TRANSPORTS = ("udp53", "doh")
+"""DNS transports an on-path observer can face: plain UDP port 53 or DNS over HTTPS."""
+
+
+@dataclass(frozen=True)
+class ObserverView:
+    """What an on-path observer learns about a browsing session.
+
+    Attributes
+    ----------
+    transport : str
+        One of :data:`DOH_TRANSPORTS`.
+    ech : bool
+        Whether TLS Encrypted Client Hello hides the server name.
+    visited : tuple of str
+        The distinct names the user visited, in order of first visit.
+    hosting : tuple of tuple of str and str
+        ``(name, address)`` for every visited name, sorted by name.
+    from_dns : tuple of str
+        Names read from DNS queries in the clear.
+    from_sni : tuple of str
+        Names read from the TLS Server Name Indication.
+    from_address : tuple of str
+        Names given away by a destination address that hosts no other visited name.
+    identified : tuple of str
+        Every name the observer learns, in visit order.
+    fraction : float
+        ``len(identified) / len(visited)``.
+    """
+
+    transport: str
+    ech: bool
+    visited: tuple[str, ...]
+    hosting: tuple[tuple[str, str], ...]
+    from_dns: tuple[str, ...]
+    from_sni: tuple[str, ...]
+    from_address: tuple[str, ...]
+    identified: tuple[str, ...]
+    fraction: float

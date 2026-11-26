@@ -5,6 +5,7 @@ from cybersecuritykit.network.core.base import (
     ARP_OPS,
     ARP_POLICIES,
     DNS_POISON_METHODS,
+    DOH_TRANSPORTS,
     FIREWALL_ACTIONS,
     ICMP_TYPES,
     PROTOCOLS,
@@ -13,18 +14,22 @@ from cybersecuritykit.network.core.base import (
     SCAN_KINDS,
     STACK_STYLES,
     TCP_FLAGS,
+    AmplificationResult,
     ArpCache,
     ArpPacket,
     ArpPoisonResult,
     AsGraph,
     BackscatterResult,
+    DdosResult,
     DnsPoisonResult,
     FilterResult,
     FirewallRule,
     HijackResult,
     HostStack,
     MarkingResult,
+    ObserverView,
     Packet,
+    ReflectionResult,
     RipUpdate,
     Route,
     RoutingTable,
@@ -36,6 +41,12 @@ from cybersecuritykit.network.core.base import (
     SmurfResult,
     SynFloodResult,
     Traffic,
+)
+from cybersecuritykit.network.systems.amplification import (
+    AMPLIFICATION_FACTORS,
+    bandwidth_amplification,
+    dns_amplification,
+    reflection_attack,
 )
 from cybersecuritykit.network.systems.anomalies import rule_anomalies
 from cybersecuritykit.network.systems.arp import (
@@ -50,9 +61,15 @@ from cybersecuritykit.network.systems.bgp import (
     bgp_hijack,
     random_as_graph,
 )
+from cybersecuritykit.network.systems.ddos import (
+    ddos_capacity,
+)
 from cybersecuritykit.network.systems.dns import (
     EPHEMERAL_PORTS,
     dns_cache_poisoning,
+)
+from cybersecuritykit.network.systems.doh import (
+    doh_observer,
 )
 from cybersecuritykit.network.systems.firewall import filter_packets
 from cybersecuritykit.network.systems.marking import (
@@ -108,6 +125,7 @@ __all__: list[str] = [
     "ARP_OPS",
     "ARP_POLICIES",
     "DNS_POISON_METHODS",
+    "DOH_TRANSPORTS",
     "FIREWALL_ACTIONS",
     "ICMP_TYPES",
     "PROTOCOLS",
@@ -116,18 +134,22 @@ __all__: list[str] = [
     "SCAN_KINDS",
     "STACK_STYLES",
     "TCP_FLAGS",
+    "AmplificationResult",
     "ArpCache",
     "ArpPacket",
     "ArpPoisonResult",
     "AsGraph",
     "BackscatterResult",
+    "DdosResult",
     "DnsPoisonResult",
     "FilterResult",
     "FirewallRule",
     "HijackResult",
     "HostStack",
     "MarkingResult",
+    "ObserverView",
     "Packet",
+    "ReflectionResult",
     "RipUpdate",
     "Route",
     "RoutingTable",
@@ -139,6 +161,12 @@ __all__: list[str] = [
     "SmurfResult",
     "SynFloodResult",
     "Traffic",
+    "AMPLIFICATION_FACTORS",
+    "bandwidth_amplification",
+    "dns_amplification",
+    "reflection_attack",
+    "ddos_capacity",
+    "doh_observer",
     "rule_anomalies",
     "VICTIM",
     "GATEWAY",

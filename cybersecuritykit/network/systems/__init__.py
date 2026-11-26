@@ -1,5 +1,11 @@
 """Models and attacks for :mod:`cybersecuritykit.network`."""
 
+from cybersecuritykit.network.systems.amplification import (
+    AMPLIFICATION_FACTORS,
+    bandwidth_amplification,
+    dns_amplification,
+    reflection_attack,
+)
 from cybersecuritykit.network.systems.anomalies import rule_anomalies
 from cybersecuritykit.network.systems.arp import (
     ATTACKER_HOST,
@@ -13,9 +19,15 @@ from cybersecuritykit.network.systems.bgp import (
     bgp_hijack,
     random_as_graph,
 )
+from cybersecuritykit.network.systems.ddos import (
+    ddos_capacity,
+)
 from cybersecuritykit.network.systems.dns import (
     EPHEMERAL_PORTS,
     dns_cache_poisoning,
+)
+from cybersecuritykit.network.systems.doh import (
+    doh_observer,
 )
 from cybersecuritykit.network.systems.firewall import filter_packets
 from cybersecuritykit.network.systems.marking import (
@@ -57,6 +69,12 @@ from cybersecuritykit.network.systems.zmap import (
 )
 
 __all__: list[str] = [
+    "AMPLIFICATION_FACTORS",
+    "bandwidth_amplification",
+    "dns_amplification",
+    "reflection_attack",
+    "ddos_capacity",
+    "doh_observer",
     "rule_anomalies",
     "VICTIM",
     "GATEWAY",

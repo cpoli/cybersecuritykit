@@ -1,6 +1,7 @@
 """ZMap's cyclic-group scan order and Internet-wide scan times, through the public API."""
 
 import ipaddress
+from itertools import pairwise
 
 import pytest
 
@@ -36,15 +37,12 @@ def test_each_step_multiplies_by_a_primitive_root():
     assert all(pow(g, (p - 1) // q, p) != 1 for q in (2,))  # 256 = 2^8
     elements = [index(a, order.prefix) + 1 for a in order.addresses]
     assert elements[0] == order.start
-    assert all(b == a * g % p for a, b in zip(elements, elements[1:]))
+    assert all(b == a * g % p for a, b in pairwise(elements))
 
 
 def test_the_order_spreads_probes_across_the_block():
     order = network.cyclic_scan_order("198.51.100.0/24", seed=1)
-    steps = [
-        index(b, order.prefix) - index(a, order.prefix)
-        for a, b in zip(order.addresses, order.addresses[1:])
-    ]
+    steps = [index(b, order.prefix) - index(a, order.prefix) for a, b in pairwise(order.addresses)]
     assert sum(abs(s) == 1 for s in steps) < 10
 
 
