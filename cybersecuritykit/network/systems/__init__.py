@@ -8,6 +8,7 @@ from cybersecuritykit.network.systems.arp import (
     arp_poison,
     arp_receive,
 )
+from cybersecuritykit.network.systems.backscatter import backscatter
 from cybersecuritykit.network.systems.firewall import filter_packets
 from cybersecuritykit.network.systems.marking import (
     marking_bound,
@@ -48,6 +49,7 @@ __all__: list[str] = [
     "ATTACKER_HOST",
     "arp_poison",
     "arp_receive",
+    "backscatter",
     "filter_packets",
     "marking_bound",
     "packet_marking",

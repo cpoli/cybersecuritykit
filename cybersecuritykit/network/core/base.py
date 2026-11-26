@@ -32,6 +32,7 @@ __all__: list[str] = [
     "ArpCache",
     "ArpPacket",
     "ArpPoisonResult",
+    "BackscatterResult",
     "FilterResult",
     "FirewallRule",
     "HostStack",
@@ -650,3 +651,35 @@ class MarkingResult:
     marks: tuple[int, ...]
     path: tuple[str, ...]
     complete: bool
+
+
+@dataclass(frozen=True)
+class BackscatterResult:
+    """A network telescope's estimate of a spoofed flood it never saw directly.
+
+    Attributes
+    ----------
+    attack_rate : float
+        The true attack rate in packets per second.
+    duration : float
+        Seconds the telescope watched.
+    telescope_bits : int
+        The telescope covers one :math:`/k` of the IPv4 space, a fraction
+        :math:`2^{-k}`.
+    sent : int
+        Attack packets the victim received.
+    observed : int
+        Victim replies that landed in the telescope.
+    estimated_rate : float
+        ``observed * 2**telescope_bits / duration``.
+    relative_error : float
+        ``|estimated_rate - attack_rate| / attack_rate``.
+    """
+
+    attack_rate: float
+    duration: float
+    telescope_bits: int
+    sent: int
+    observed: int
+    estimated_rate: float
+    relative_error: float
