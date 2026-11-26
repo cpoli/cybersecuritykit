@@ -1,5 +1,5 @@
 r"""
-Modes of operation and the ECB penguin (FIPS 81, 1981)
+Modes of operation and the ECB penguin (FIPS 81, 1980)
 ======================================================
 
 FIPS 81 standardized four ways to use DES on messages longer than a block.
