@@ -83,6 +83,17 @@ from cybersecuritykit.symmetric.systems.modes import (
     pkcs7_unpad,
     repeated_blocks,
 )
+from cybersecuritykit.symmetric.systems.padding_oracle import (
+    make_padding_oracle,
+    padding_oracle_attack,
+)
+from cybersecuritykit.symmetric.systems.rc4 import (
+    fms_attack,
+    fms_weak_ivs,
+    rc4_encrypt,
+    rc4_keystream,
+    wep_encrypt,
+)
 from cybersecuritykit.symmetric.systems.slide import slide_attack
 from cybersecuritykit.symmetric.systems.spn import (
     avalanche,
@@ -162,6 +173,13 @@ __all__: list[str] = [
     "pkcs7_pad",
     "pkcs7_unpad",
     "repeated_blocks",
+    "make_padding_oracle",
+    "padding_oracle_attack",
+    "fms_attack",
+    "fms_weak_ivs",
+    "rc4_encrypt",
+    "rc4_keystream",
+    "wep_encrypt",
     "slide_attack",
     "HEYS_SBOX",
     "avalanche",

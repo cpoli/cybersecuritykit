@@ -76,3 +76,11 @@ def test_spn_rejects_bad_inputs():
         sym.avalanche(lambda x: x, 0)
     with pytest.raises(ValueError):
         sym.avalanche(lambda x: x, 8, samples=0)
+
+
+def test_spn_layers_match_the_worked_round_and_invert():
+    assert sym.spn_substitute(0x0000) == 0xEEEE
+    assert sym.spn_permute(0xEEEE) == 0xFFF0
+    for block in (0, 0x1234, 0xBEEF, 0xFFFF):
+        assert sym.spn_substitute(sym.spn_substitute(block), inverse=True) == block
+        assert sym.spn_permute(sym.spn_permute(block)) == block

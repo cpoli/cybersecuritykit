@@ -110,10 +110,9 @@ def linear_attack(
         k2, k4 = guess >> 4, guess & 0xF
         zero = 0
         for cell, count in enumerate(histogram):
-            if count:
-                c2, c4 = cell >> 5, cell >> 1 & 0xF
-                u = _INVERSE[c2 ^ k2] << 8 | _INVERSE[c4 ^ k4]
-                zero += count * (_parity(u & _OUTPUT_MASK) == cell & 1)
+            c2, c4 = cell >> 5, cell >> 1 & 0xF
+            u = _INVERSE[c2 ^ k2] << 8 | _INVERSE[c4 ^ k4]
+            zero += count * (_parity(u & _OUTPUT_MASK) == cell & 1)
         scores.append(abs(zero / known_plaintexts - 0.5))
     best = max(range(256), key=scores.__getitem__)
     return KeyRecoveryResult((best >> 4) << 8 | (best & 0xF), tuple(scores), known_plaintexts)

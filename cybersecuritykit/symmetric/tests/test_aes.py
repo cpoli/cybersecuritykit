@@ -73,3 +73,13 @@ def test_aes_rejects_bad_inputs():
         sym.aes_encrypt(PLAIN, bytes(16), 11)
     with pytest.raises(ValueError, match="rounds"):
         sym.aes_decrypt(PLAIN, bytes(16), 0)
+
+
+def test_aes_master_key_inverts_the_schedule_and_rejects_bad_inputs():
+    key = bytes.fromhex("2b7e151628aed2a6abf7158809cf4f3c")
+    round_keys = sym.aes_key_expansion(key)
+    assert all(sym.aes_master_key(round_keys[i], i) == key for i in range(11))
+    with pytest.raises(ValueError, match="16 bytes"):
+        sym.aes_master_key(bytes(15), 1)
+    with pytest.raises(ValueError, match="round_index"):
+        sym.aes_master_key(bytes(16), 11)
