@@ -42,6 +42,7 @@ __all__: list[str] = [
     "RuleAnomaly",
     "ScanResult",
     "SequencePredictionResult",
+    "SmurfResult",
     "SynFloodResult",
     "Traffic",
 ]
@@ -590,4 +591,31 @@ class ScanResult:
     states: tuple[tuple[int, str], ...]
     probes: int
     logged: int
+    traffic: Traffic
+
+
+@dataclass(frozen=True)
+class SmurfResult:
+    """The traffic a Smurf attack reflected onto its victim.
+
+    Attributes
+    ----------
+    directed_broadcast : bool
+        Whether the amplifier network's router forwarded directed broadcasts.
+    requests, replies : int
+        Spoofed echo requests sent and echo replies that reached the victim.
+    request_bytes, reply_bytes : int
+        Bytes the attacker sent and bytes the victim received.
+    amplification : float
+        ``reply_bytes / request_bytes``.
+    traffic : Traffic
+        The requests and replies, labelled ``"smurf"``.
+    """
+
+    directed_broadcast: bool
+    requests: int
+    replies: int
+    request_bytes: int
+    reply_bytes: int
+    amplification: float
     traffic: Traffic

@@ -25,6 +25,7 @@ from cybersecuritykit.network.core.base import (
     RuleAnomaly,
     ScanResult,
     SequencePredictionResult,
+    SmurfResult,
     SynFloodResult,
     Traffic,
 )
@@ -54,6 +55,7 @@ __all__: list[str] = [
     "RuleAnomaly",
     "ScanResult",
     "SequencePredictionResult",
+    "SmurfResult",
     "SynFloodResult",
     "Traffic",
 ]

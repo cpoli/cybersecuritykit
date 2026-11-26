@@ -25,6 +25,7 @@ from cybersecuritykit.network.core.base import (
     RuleAnomaly,
     ScanResult,
     SequencePredictionResult,
+    SmurfResult,
     SynFloodResult,
     Traffic,
 )
@@ -41,6 +42,10 @@ from cybersecuritykit.network.systems.routing import rip_update
 from cybersecuritykit.network.systems.scanning import (
     SCANNER,
     port_scan,
+)
+from cybersecuritykit.network.systems.smurf import (
+    AMPLIFIER_BROADCAST,
+    smurf_attack,
 )
 from cybersecuritykit.network.systems.synflood import (
     SYN_COOKIE_MSS,
@@ -96,6 +101,7 @@ __all__: list[str] = [
     "RuleAnomaly",
     "ScanResult",
     "SequencePredictionResult",
+    "SmurfResult",
     "SynFloodResult",
     "Traffic",
     "rule_anomalies",
@@ -108,6 +114,8 @@ __all__: list[str] = [
     "rip_update",
     "SCANNER",
     "port_scan",
+    "AMPLIFIER_BROADCAST",
+    "smurf_attack",
     "SYN_COOKIE_MSS",
     "SYN_COOKIE_PERIOD",
     "check_syn_cookie",

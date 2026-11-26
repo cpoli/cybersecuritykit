@@ -14,6 +14,10 @@ from cybersecuritykit.network.systems.scanning import (
     SCANNER,
     port_scan,
 )
+from cybersecuritykit.network.systems.smurf import (
+    AMPLIFIER_BROADCAST,
+    smurf_attack,
+)
 from cybersecuritykit.network.systems.synflood import (
     SYN_COOKIE_MSS,
     SYN_COOKIE_PERIOD,
@@ -44,6 +48,8 @@ __all__: list[str] = [
     "rip_update",
     "SCANNER",
     "port_scan",
+    "AMPLIFIER_BROADCAST",
+    "smurf_attack",
     "SYN_COOKIE_MSS",
     "SYN_COOKIE_PERIOD",
     "check_syn_cookie",
