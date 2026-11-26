@@ -283,6 +283,11 @@ _CATEGORY_ORDER = [
     "Data and decisions",
 ]
 _GALLERY_SUBPACKAGES = [s["name"] for s in SUBPACKAGES]
+# CYBERSECURITYKIT_GALLERY=<name> executes only that domain's examples; the
+# others are still rendered (so every page and cross-reference resolves) but
+# not run. Unset, every example runs.
+_GALLERY_ONLY = os.environ.get("CYBERSECURITYKIT_GALLERY", "")
+_GALLERY_PATTERN = rf"examples/{re.escape(_GALLERY_ONLY)}/.*plot_" if _GALLERY_ONLY else r"/plot_"
 
 
 def _jupyterlite_install_cell(notebook_content, notebook_filename):
@@ -302,7 +307,7 @@ def _jupyterlite_install_cell(notebook_content, notebook_filename):
 sphinx_gallery_conf = {
     "examples_dirs": [f"../../examples/{name}" for name in _GALLERY_SUBPACKAGES],
     "gallery_dirs": [f"api/gallery/{name}" for name in _GALLERY_SUBPACKAGES],
-    "filename_pattern": r"/plot_",
+    "filename_pattern": _GALLERY_PATTERN,
     "download_all_examples": True,
     "within_subsection_order": "FileNameSortKey",
     "remove_config_comments": True,
