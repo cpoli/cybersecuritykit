@@ -116,7 +116,9 @@ def tracker_attack(
     Examples
     --------
     >>> from cybersecuritykit import privacy
-    >>> attack = privacy.tracker_attack(range(10), lambda r: r == 3, lambda r: r % 2 == 0, k=2, value=float)
+    >>> attack = privacy.tracker_attack(
+    ...     range(10), lambda r: r == 3, lambda r: r % 2 == 0, k=2, value=float
+    ... )
     >>> attack.direct is None, attack.answer
     (True, 3.0)
     """

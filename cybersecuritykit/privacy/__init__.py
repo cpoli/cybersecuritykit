@@ -11,8 +11,12 @@ from cybersecuritykit.privacy.core.base import (
     EquivalenceClass,
     ExponentialChoice,
     GeneralizedRecord,
+    HistogramModel,
+    HomerTest,
+    LabeledRecords,
     LaplaceRelease,
     LinkageResult,
+    MembershipAttack,
     Person,
     PrivacyBudget,
     PrivacyLoss,
@@ -20,13 +24,17 @@ from cybersecuritykit.privacy.core.base import (
     RandomizedResponseResult,
     RapporEstimate,
     RapporReports,
+    Rating,
+    RatingsDataset,
     RDPAccount,
     ReconstructionResult,
     Resident,
+    SparseMatch,
     TrackerAttack,
     Uniqueness,
 )
 from cybersecuritykit.privacy.systems.anonymity import (
+    MAX_LEVELS,
     entropy_l_diversity,
     equivalence_classes,
     generalize,
@@ -34,7 +42,6 @@ from cybersecuritykit.privacy.systems.anonymity import (
     k_anonymity,
     k_anonymize,
     l_diversity,
-    MAX_LEVELS,
     t_closeness,
 )
 from cybersecuritykit.privacy.systems.census import (
@@ -53,9 +60,15 @@ from cybersecuritykit.privacy.systems.dpsgd import (
     sampled_gaussian_rdp,
     synthetic_classification,
 )
+from cybersecuritykit.privacy.systems.genomic import (
+    homer_test,
+    pool_frequencies,
+    population_frequencies,
+    sample_genotypes,
+)
 from cybersecuritykit.privacy.systems.linkage import (
-    linkage_attack,
     QUASI_IDENTIFIERS,
+    linkage_attack,
     uniqueness,
 )
 from cybersecuritykit.privacy.systems.mechanisms import (
@@ -63,11 +76,17 @@ from cybersecuritykit.privacy.systems.mechanisms import (
     laplace_density,
     laplace_mechanism,
 )
+from cybersecuritykit.privacy.systems.membership import (
+    membership_inference,
+    model_confidence,
+    synthetic_records,
+    train_histogram,
+)
 from cybersecuritykit.privacy.systems.population import (
     CONDITIONS,
     REFERENCE_YEAR,
-    synthetic_population,
     ZIP_CODES,
+    synthetic_population,
 )
 from cybersecuritykit.privacy.systems.randomized_response import (
     randomized_response,
@@ -88,6 +107,12 @@ from cybersecuritykit.privacy.systems.renyi import (
     rdp_account,
     rdp_to_dp,
 )
+from cybersecuritykit.privacy.systems.sparse import (
+    auxiliary_information,
+    item_support,
+    sparse_deanonymize,
+    synthetic_ratings,
+)
 from cybersecuritykit.privacy.systems.tracker import (
     restricted_query,
     tracker_attack,
@@ -104,8 +129,12 @@ __all__: list[str] = [
     "EquivalenceClass",
     "ExponentialChoice",
     "GeneralizedRecord",
+    "HistogramModel",
+    "HomerTest",
+    "LabeledRecords",
     "LaplaceRelease",
     "LinkageResult",
+    "MembershipAttack",
     "Person",
     "PrivacyBudget",
     "PrivacyLoss",
@@ -113,9 +142,12 @@ __all__: list[str] = [
     "RandomizedResponseResult",
     "RapporEstimate",
     "RapporReports",
+    "Rating",
+    "RatingsDataset",
     "RDPAccount",
     "ReconstructionResult",
     "Resident",
+    "SparseMatch",
     "TrackerAttack",
     "Uniqueness",
     "MAX_LEVELS",
@@ -137,12 +169,20 @@ __all__: list[str] = [
     "moments_accountant",
     "sampled_gaussian_rdp",
     "synthetic_classification",
+    "homer_test",
+    "pool_frequencies",
+    "population_frequencies",
+    "sample_genotypes",
     "QUASI_IDENTIFIERS",
     "linkage_attack",
     "uniqueness",
     "exponential_mechanism",
     "laplace_density",
     "laplace_mechanism",
+    "membership_inference",
+    "model_confidence",
+    "synthetic_records",
+    "train_histogram",
     "CONDITIONS",
     "REFERENCE_YEAR",
     "ZIP_CODES",
@@ -158,6 +198,10 @@ __all__: list[str] = [
     "laplace_rdp",
     "rdp_account",
     "rdp_to_dp",
+    "auxiliary_information",
+    "item_support",
+    "sparse_deanonymize",
+    "synthetic_ratings",
     "restricted_query",
     "tracker_attack",
 ]

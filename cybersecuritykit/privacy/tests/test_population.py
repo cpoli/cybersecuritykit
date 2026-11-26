@@ -24,9 +24,7 @@ def test_population_is_seeded_and_consistent():
 
 
 def test_custom_zip_codes_and_conditions_are_used():
-    people = privacy.synthetic_population(
-        50, seed=1, zip_codes=("00001",), conditions=("x", "y")
-    )
+    people = privacy.synthetic_population(50, seed=1, zip_codes=("00001",), conditions=("x", "y"))
     assert {p.zip_code for p in people} == {"00001"}
     assert {p.condition for p in people} <= {"x", "y"}
 

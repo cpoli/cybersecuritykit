@@ -321,9 +321,7 @@ def k_anonymize(
     for node in nodes:
         records = [_record(p, node) for p in people]
         groups = _groups(records)
-        kept = tuple(
-            r for r in records if len(groups[(r.zip_code, r.age, r.sex)]) >= k
-        )
+        kept = tuple(r for r in records if len(groups[(r.zip_code, r.age, r.sex)]) >= k)
         suppressed = len(records) - len(kept)
         if suppressed > max_suppressed or not kept:
             continue

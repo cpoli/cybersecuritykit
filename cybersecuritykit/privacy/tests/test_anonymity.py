@@ -152,7 +152,10 @@ def test_impossible_requests_raise():
         (lambda: privacy.k_anonymize((), 2), ValueError),
         (lambda: privacy.k_anonymity(privacy.generalize(TOY[:0], (0, 0, 0))), ValueError),
         (lambda: privacy.t_closeness(privacy.generalize(TOY, (0, 0, 0)), ("flu",)), ValueError),
-        (lambda: privacy.t_closeness(privacy.generalize(TOY, (0, 0, 0)), ("flu", "flu")), ValueError),
+        (
+            lambda: privacy.t_closeness(privacy.generalize(TOY, (0, 0, 0)), ("flu", "flu")),
+            ValueError,
+        ),
     ],
 )
 def test_anonymity_rejects_bad_input(call, error):

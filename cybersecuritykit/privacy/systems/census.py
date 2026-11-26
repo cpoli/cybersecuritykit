@@ -102,8 +102,8 @@ def _sequences(stat: CensusStat, max_age: int) -> Iterator[tuple[int, ...]]:
     def extend(prefix: tuple[int, ...], left: int) -> Iterator[tuple[int, ...]]:
         i = len(prefix)
         if i == c:
-            if left == 0:
-                yield prefix
+            # The bounds below force the last age to equal what is left.
+            yield prefix
             return
         lo = prefix[-1] if prefix else 0
         if c % 2 and i == c // 2:

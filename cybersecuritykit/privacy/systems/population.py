@@ -21,10 +21,10 @@ REFERENCE_YEAR = 2000
 """int: Year at whose 1 January the synthetic ages are counted."""
 
 ZIP_CODES = ("13053", "13058", "13068", "14850", "14853", "14867")
-"""tuple[str, ...]: Invented five-digit ZIP codes sharing prefixes, so generalization has an effect."""
+"""tuple[str, ...]: Invented five-digit ZIP codes sharing prefixes, so generalizing bites."""
 
 CONDITIONS = ("asthma", "diabetes", "flu", "heart disease", "hypertension", "migraine")
-"""tuple[str, ...]: The sensitive attribute's values, in the order of the ``t``-closeness ground distance."""
+"""tuple[str, ...]: The sensitive values, in the order of the ``t``-closeness ground distance."""
 
 
 def synthetic_population(

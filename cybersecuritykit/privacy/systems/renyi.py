@@ -162,6 +162,6 @@ def rdp_account(
         raise ValueError("need one Renyi budget per order and at least one order")
     _validation.integer(steps, "steps", minimum=1)
     composed = tuple(steps * r for r in per_step)
-    epsilons = tuple(rdp_to_dp(r, a, delta) for r, a in zip(composed, orders))
+    epsilons = tuple(rdp_to_dp(r, a, delta) for r, a in zip(composed, orders, strict=False))
     best = min(range(len(orders)), key=epsilons.__getitem__)
     return RDPAccount(orders, composed, epsilons, epsilons[best], orders[best], steps, delta)

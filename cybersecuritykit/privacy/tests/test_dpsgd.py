@@ -91,6 +91,7 @@ def test_clipping_bounds_each_update():
         (lambda: privacy.synthetic_classification(1), ValueError),
         (lambda: privacy.dp_sgd(privacy.synthetic_classification(10), sigma=-1.0), ValueError),
         (lambda: privacy.dp_sgd(privacy.synthetic_classification(10), steps=0), ValueError),
+        (lambda: privacy.dp_sgd(privacy.synthetic_classification(10), sigma=True), TypeError),
         (lambda: privacy.dp_sgd(privacy.synthetic_classification(10), sample_rate=0.0), ValueError),
         (lambda: privacy.dp_sgd(privacy.synthetic_classification(10), clip=0.0), ValueError),
     ],

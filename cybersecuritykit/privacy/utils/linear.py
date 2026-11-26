@@ -11,7 +11,7 @@ def least_squares(rows: Sequence[Sequence[float]], y: Sequence[float]) -> tuple[
     """
     m = len(rows[0])
     a = [[sum(r[i] * r[j] for r in rows) for j in range(m)] for i in range(m)]
-    b = [sum(r[i] * v for r, v in zip(rows, y)) for i in range(m)]
+    b = [sum(r[i] * v for r, v in zip(rows, y, strict=False)) for i in range(m)]
     for col in range(m):
         pivot = max(range(col, m), key=lambda i: abs(a[i][col]))
         if abs(a[pivot][col]) < 1e-9:

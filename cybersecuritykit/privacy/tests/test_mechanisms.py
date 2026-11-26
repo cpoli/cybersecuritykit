@@ -50,7 +50,7 @@ def test_exponential_mechanism_probabilities():
     # P(r) proportional to exp(eps u(r) / (2 Delta)), McSherry and Talwar (2007).
     choice = privacy.exponential_mechanism(["a", "b", "c"], [0.0, 1.0, 3.0], 1.0, 2.0, seed=1)
     weights = [math.exp(u) for u in (0.0, 1.0, 3.0)]
-    for p, w in zip(choice.probabilities, weights):
+    for p, w in zip(choice.probabilities, weights, strict=False):
         assert abs(p - w / sum(weights)) < 1e-12
     assert choice.candidates == ("a", "b", "c") and choice.choices[0] in choice.candidates
 
@@ -77,10 +77,10 @@ def test_large_scores_do_not_overflow():
 def test_exponential_mechanism_is_epsilon_dp(scores, shifts, eps):
     # Neighbouring datasets move every score by at most Delta = 1.
     names = [str(i) for i in range(len(scores))]
-    near = [u + s for u, s in zip(scores, shifts)]
+    near = [u + s for u, s in zip(scores, shifts, strict=False)]
     p = privacy.exponential_mechanism(names, scores, 1.0, eps).probabilities
     q = privacy.exponential_mechanism(names, near, 1.0, eps).probabilities
-    for a, b in zip(p, q):
+    for a, b in zip(p, q, strict=False):
         assert a <= math.exp(eps) * b * (1 + 1e-9)
 
 

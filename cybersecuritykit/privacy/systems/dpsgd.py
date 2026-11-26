@@ -127,9 +127,7 @@ def synthetic_classification(size: int, seed: int = DEFAULT_SEED) -> Classificat
     _validation.seed(seed)
     rng = random.Random(seed)
     labels = tuple(i % 2 for i in range(size))
-    features = tuple(
-        (rng.gauss(3.0 * y - 1.5, 1.0), rng.gauss(3.0 * y - 1.5, 1.0)) for y in labels
-    )
+    features = tuple((rng.gauss(3.0 * y - 1.5, 1.0), rng.gauss(3.0 * y - 1.5, 1.0)) for y in labels)
     return ClassificationData(features, labels)
 
 
@@ -201,7 +199,7 @@ def dp_sgd(
     losses = []
     for _ in range(steps):
         total = [0.0, 0.0, 0.0]
-        for (x1, x2), y in zip(xs, ys):
+        for (x1, x2), y in zip(xs, ys, strict=False):
             if rng.random() >= sample_rate:
                 continue
             r = _sigmoid(w[0] * x1 + w[1] * x2 + b) - y
@@ -217,7 +215,7 @@ def dp_sgd(
         b -= step * total[2]
         losses.append(_log_loss(w, b, data))
     correct = sum(
-        (w[0] * x1 + w[1] * x2 + b > 0) == (y == 1) for (x1, x2), y in zip(xs, ys)
+        (w[0] * x1 + w[1] * x2 + b > 0) == (y == 1) for (x1, x2), y in zip(xs, ys, strict=False)
     )
     if sigma > 0:
         epsilon = moments_accountant(sample_rate, sigma, steps, delta).epsilon
@@ -228,7 +226,7 @@ def dp_sgd(
 
 def _log_loss(w: list[float], b: float, data: ClassificationData) -> float:
     total = 0.0
-    for (x1, x2), y in zip(data.features, data.labels):
+    for (x1, x2), y in zip(data.features, data.labels, strict=False):
         p = min(max(_sigmoid(w[0] * x1 + w[1] * x2 + b), 1e-12), 1 - 1e-12)
         total -= y * math.log(p) + (1 - y) * math.log(1 - p)
     return total / len(data.labels)

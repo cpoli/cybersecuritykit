@@ -29,7 +29,7 @@ def test_without_noise_reports_are_bloom_filters_and_decoding_is_exact():
     reports = privacy.rappor_encode(values, bits=32, hashes=2, f=0.0, p=0.0, q=1.0, seed=1)
     assert reports.reports == tuple(privacy.bloom_filter(v, 32, 2) for v in values)
     estimate = privacy.rappor_decode(reports, PAGES)
-    for page, e in zip(estimate.candidates, estimate.estimates):
+    for page, e in zip(estimate.candidates, estimate.estimates, strict=False):
         assert abs(e - values.count(page)) < 1e-6
     assert reports.epsilon == math.inf
 
@@ -40,10 +40,10 @@ def test_bit_counts_are_debiased():
     reports = privacy.rappor_encode(values, bits=32, hashes=2, f=0.5, p=0.5, q=0.75, seed=3)
     estimate = privacy.rappor_decode(reports, PAGES)
     n = len(values)
-    for i, (c, t) in enumerate(zip(estimate.counts, estimate.bloom_estimates)):
+    for i, (c, t) in enumerate(zip(estimate.counts, estimate.bloom_estimates, strict=False)):
         assert sum((r >> i) & 1 for r in reports.reports) == c
         assert abs(t - (c - (0.5 + 0.5 * 0.75 / 2 - 0.5 * 0.5 / 2) * n) / (0.5 * 0.25)) < 1e-6
-    shares = dict(zip(estimate.candidates, estimate.estimates))
+    shares = dict(zip(estimate.candidates, estimate.estimates, strict=False))
     assert abs(shares["alpha.test"] / n - 0.5) < 0.1
     assert abs(shares["echo.test"] / n) < 0.1
 

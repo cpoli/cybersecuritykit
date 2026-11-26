@@ -54,7 +54,7 @@ def test_rdp_account_composes_by_addition_and_optimises_alpha():
         [privacy.gaussian_rdp(a, sigma) for a in alphas], alphas, steps, delta
     )
     assert account.steps == steps and account.delta == delta
-    for a, r, e in zip(account.alphas, account.rdp, account.epsilons):
+    for a, r, e in zip(account.alphas, account.rdp, account.epsilons, strict=False):
         assert abs(r - steps * a / (2 * sigma**2)) < 1e-12
         assert abs(e - (r + math.log(1 / delta) / (a - 1))) < 1e-12
     assert account.epsilon == min(account.epsilons)

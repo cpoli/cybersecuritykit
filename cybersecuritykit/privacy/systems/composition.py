@@ -63,9 +63,7 @@ def basic_composition(
     return PrivacyBudget(float(sum(eps)), float(sum(ds)))
 
 
-def advanced_composition(
-    epsilon: float, delta: float, k: int, delta_prime: float
-) -> PrivacyBudget:
+def advanced_composition(epsilon: float, delta: float, k: int, delta_prime: float) -> PrivacyBudget:
     r"""The Dwork-Rothblum-Vadhan bound for ``k`` uses of an :math:`(\varepsilon, \delta)` step.
 
     Parameters
@@ -82,7 +80,8 @@ def advanced_composition(
     Returns
     -------
     PrivacyBudget
-        :math:`(\sqrt{2k\ln(1/\delta')}\varepsilon + k\varepsilon(e^\varepsilon-1), k\delta+\delta')`.
+        :math:`\varepsilon' = \sqrt{2k\ln(1/\delta')}\varepsilon + k\varepsilon(e^\varepsilon-1)`
+        and :math:`\delta'' = k\delta + \delta'`.
 
     Examples
     --------

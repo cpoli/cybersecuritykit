@@ -57,7 +57,8 @@ def uniqueness(people: Sequence[Person], quasi: Sequence[str] = QUASI_IDENTIFIER
     --------
     >>> from cybersecuritykit import privacy
     >>> people = privacy.synthetic_population(500, seed=1)
-    >>> privacy.uniqueness(people).fraction > privacy.uniqueness(people, ["zip_code", "sex"]).fraction
+    >>> coarse = privacy.uniqueness(people, ["zip_code", "sex"])
+    >>> privacy.uniqueness(people).fraction > coarse.fraction
     True
     """
     q = _quasi(quasi)

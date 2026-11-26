@@ -18,8 +18,12 @@ __all__: list[str] = [
     "EquivalenceClass",
     "ExponentialChoice",
     "GeneralizedRecord",
+    "HistogramModel",
+    "HomerTest",
+    "LabeledRecords",
     "LaplaceRelease",
     "LinkageResult",
+    "MembershipAttack",
     "Person",
     "PrivacyBudget",
     "PrivacyLoss",
@@ -27,9 +31,12 @@ __all__: list[str] = [
     "RandomizedResponseResult",
     "RapporEstimate",
     "RapporReports",
+    "Rating",
+    "RatingsDataset",
     "RDPAccount",
     "ReconstructionResult",
     "Resident",
+    "SparseMatch",
     "TrackerAttack",
     "Uniqueness",
 ]
@@ -563,3 +570,148 @@ class RapporEstimate:
     counts: tuple[int, ...]
     bloom_estimates: tuple[float, ...]
     estimates: tuple[float, ...]
+
+
+@dataclass(frozen=True)
+class Rating:
+    """One star rating in a sparse ratings release.
+
+    Attributes
+    ----------
+    item : int
+        Item (film) index.
+    stars : int
+        Rating from 1 to 5.
+    day : int
+        Day of the year it was given, 0 to 364.
+    """
+
+    item: int
+    stars: int
+    day: int
+
+
+@dataclass(frozen=True)
+class RatingsDataset:
+    """A synthetic, pseudonymous ratings release: one record per user.
+
+    Attributes
+    ----------
+    records : tuple of tuple of Rating
+        Record ``u`` is everything user ``u`` rated.
+    items : int
+        Size of the catalogue.
+    """
+
+    records: tuple[tuple[Rating, ...], ...]
+    items: int
+
+
+@dataclass(frozen=True)
+class SparseMatch:
+    """Scoreboard of the Narayanan-Shmatikov de-anonymization attack.
+
+    Attributes
+    ----------
+    scores : tuple of float
+        Weighted similarity of the auxiliary information to each record.
+    eccentricity : float
+        ``(best - second best) / standard deviation`` of the scores.
+    phi : float
+        Eccentricity needed to declare a match.
+    match : int or None
+        Index of the matched record, or ``None`` when no record stands out.
+    """
+
+    scores: tuple[float, ...]
+    eccentricity: float
+    phi: float
+    match: int | None
+
+
+@dataclass(frozen=True)
+class HomerTest:
+    """Homer et al.'s test of whether a genotype is in a pooled mixture.
+
+    Attributes
+    ----------
+    distances : tuple of float
+        Per-SNP :math:`D_j = |Y_j - Pop_j| - |Y_j - M_j|`.
+    mean_distance : float
+        Mean of the distances.
+    t_statistic : float
+        One-sample :math:`t` statistic of the distances.
+    threshold : float
+        Statistic above which the individual is declared in the mixture.
+    member : bool
+        Whether the statistic exceeds the threshold.
+    """
+
+    distances: tuple[float, ...]
+    mean_distance: float
+    t_statistic: float
+    threshold: float
+    member: bool
+
+
+@dataclass(frozen=True)
+class LabeledRecords:
+    """Synthetic binary-feature records with binary labels.
+
+    Attributes
+    ----------
+    features : tuple of tuple of int
+        One 0/1 feature vector per record.
+    labels : tuple of int
+        One 0/1 label per record.
+    """
+
+    features: tuple[tuple[int, ...], ...]
+    labels: tuple[int, ...]
+
+
+@dataclass(frozen=True)
+class HistogramModel:
+    """A lookup-table classifier: label counts for every feature vector seen.
+
+    Attributes
+    ----------
+    width : int
+        Number of features.
+    cells : tuple of (tuple of int, tuple of float)
+        ``(features, (count of label 0, count of label 1))`` per cell.
+    smoothing : float
+        Additive (Laplace) smoothing of the confidences.
+    epsilon : float or None
+        Differential privacy budget of the counts, ``None`` when exact.
+    """
+
+    width: int
+    cells: tuple[tuple[tuple[int, ...], tuple[float, float]], ...]
+    smoothing: float
+    epsilon: float | None
+
+
+@dataclass(frozen=True)
+class MembershipAttack:
+    """A threshold membership-inference attack calibrated on shadow models.
+
+    Attributes
+    ----------
+    threshold : float
+        Confidence above which a record is declared a member.
+    accuracy : float
+        Fraction of members and outsiders classified correctly.
+    advantage : float
+        True positive rate minus false positive rate.
+    member_scores : tuple of float
+        Target-model confidence in the true label of each member.
+    outsider_scores : tuple of float
+        The same for each outsider.
+    """
+
+    threshold: float
+    accuracy: float
+    advantage: float
+    member_scores: tuple[float, ...]
+    outsider_scores: tuple[float, ...]
