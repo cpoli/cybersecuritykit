@@ -13,6 +13,12 @@ from cybersecuritykit.protocols.systems.dolev_yao import (
     dolev_yao_derivable,
     pair,
 )
+from cybersecuritykit.protocols.systems.kerberos import (
+    kerberos_ap_request,
+    kerberos_login,
+    kerberos_realm,
+    kerberos_serve,
+)
 from cybersecuritykit.protocols.systems.model_checking import (
     lowe_attack,
     model_check,
@@ -45,6 +51,10 @@ __all__: list[str] = [
     "dolev_yao",
     "dolev_yao_closure",
     "dolev_yao_derivable",
+    "kerberos_ap_request",
+    "kerberos_login",
+    "kerberos_realm",
+    "kerberos_serve",
     "lowe_attack",
     "model_check",
     "needham_schroeder",
