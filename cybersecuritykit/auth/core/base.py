@@ -213,7 +213,7 @@ class RainbowTable:
     @property
     def space(self) -> int:
         """Size of the password space, ``len(alphabet) ** length``."""
-        return len(self.alphabet) ** self.length
+        return int(len(self.alphabet) ** self.length)
 
 
 @dataclass(frozen=True)

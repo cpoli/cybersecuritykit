@@ -169,7 +169,7 @@ def hotp_guess_probability(attempts: int, *, look_ahead: int = 10, digits: int =
     _validation.integer(attempts, "attempts", minimum=1)
     _validation.integer(look_ahead, "look_ahead")
     _validation.integer(digits, "digits", minimum=1)
-    return min(1.0, attempts * (look_ahead + 1) / 10**digits)
+    return min(1.0, attempts * (look_ahead + 1) / 10.0**digits)
 
 
 def _step(time: float, step: int, t0: int) -> int:
