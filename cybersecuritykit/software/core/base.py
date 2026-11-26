@@ -14,10 +14,12 @@ __all__: list[str] = [
     "Layout",
     "Mitigations",
     "Program",
+    "QueryResult",
     "Region",
     "SmashResult",
     "SymbolicPath",
     "VMResult",
+    "XSSResult",
 ]
 
 MAX_ASLR_BITS = 8
@@ -363,3 +365,41 @@ class ConcolicResult:
     inputs: tuple[bytes, ...]
     paths: tuple[tuple[str, ...], ...]
     crash: bytes | None
+
+
+@dataclass(frozen=True)
+class QueryResult:
+    """A login attempt on the toy query language, from :func:`~cybersecuritykit.software.login`.
+
+    Attributes
+    ----------
+    sql : str
+        The statement the page sent.
+    rows : tuple of tuple of str
+        The ``(name, role)`` rows it returned.
+    user : str or None
+        The account logged in as: the first row's name, or None.
+    """
+
+    sql: str
+    rows: tuple[tuple[str, ...], ...]
+    user: str | None
+
+
+@dataclass(frozen=True)
+class XSSResult:
+    """A rendered page, from :func:`~cybersecuritykit.software.reflected_xss`.
+
+    Attributes
+    ----------
+    page : str
+        The HTML sent to the victim's browser.
+    scripts : tuple of str
+        Every script body the page would run.
+    injected : tuple of str
+        The scripts the page's template did not contain.
+    """
+
+    page: str
+    scripts: tuple[str, ...]
+    injected: tuple[str, ...]

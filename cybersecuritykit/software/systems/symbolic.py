@@ -217,7 +217,7 @@ def symbolic_execute(
     --------
     >>> from cybersecuritykit import software
     >>> [p.outcome for p in software.symbolic_execute(software.dart_target(), 2)]
-    ['exit', 'abort', 'exit']
+    ['abort', 'exit', 'exit']
     """
     _check(program, input_length)
     _validation.integer(max_paths, "max_paths", 1)

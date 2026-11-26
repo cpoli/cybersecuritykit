@@ -10,10 +10,12 @@ from cybersecuritykit.software.core.base import (
     Layout,
     Mitigations,
     Program,
+    QueryResult,
     Region,
     SmashResult,
     SymbolicPath,
     VMResult,
+    XSSResult,
 )
 
 __all__: list[str] = [
@@ -26,8 +28,10 @@ __all__: list[str] = [
     "Layout",
     "Mitigations",
     "Program",
+    "QueryResult",
     "Region",
     "SmashResult",
     "SymbolicPath",
     "VMResult",
+    "XSSResult",
 ]
