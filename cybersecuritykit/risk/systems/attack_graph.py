@@ -59,7 +59,7 @@ def attack_graph(initial: Collection[str], exploits: Sequence[Exploit], goal: st
     Raises
     ------
     ValueError
-        Exploit names repeat or the graph exceeds :data:`MAX_STATES` states.
+        Exploit names repeat or the graph exceeds ``MAX_STATES`` states.
 
     Examples
     --------

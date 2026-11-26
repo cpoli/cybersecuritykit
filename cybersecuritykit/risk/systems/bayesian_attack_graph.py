@@ -8,7 +8,7 @@ and all their exploits to succeed, an OR node any one of them. The graph is a
 Bayesian network, so the defender gets both the unconditional risk of each
 state and, once an intrusion detector reports some states, the posterior risk
 of the others. Here inference is exact enumeration over the joint states, so
-graphs are limited to :data:`MAX_NODES` nodes; the paper's cost-benefit
+graphs are limited to ``MAX_NODES`` nodes; the paper's cost-benefit
 optimization of controls is left out.
 """
 

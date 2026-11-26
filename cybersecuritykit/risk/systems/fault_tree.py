@@ -88,7 +88,7 @@ def fault_tree_analysis(
     Parameters
     ----------
     tree : BasicEvent or Gate
-        The top event, with at most :data:`MAX_EVENTS` distinct basic events.
+        The top event, with at most ``MAX_EVENTS`` distinct basic events.
     probabilities : mapping of str to float
         The probability of every basic event.
 

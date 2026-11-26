@@ -37,7 +37,8 @@ def annual_loss_expectancy(threats: Iterable[Threat]) -> LossExpectancy:
     Raises
     ------
     TypeError
-        An item is not a :class:`Threat` or a field is not a number.
+        An item is not a :class:`~cybersecuritykit.risk.core.base.Threat` or a field is not
+        a number.
     ValueError
         A value or rate is negative, an exposure factor is outside [0, 1], or a
         name repeats.

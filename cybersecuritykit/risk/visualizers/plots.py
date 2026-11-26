@@ -52,7 +52,7 @@ def plot_attack_scenarios(result: AttackTreeResult, ax: Axes | None = None) -> A
     Parameters
     ----------
     result : AttackTreeResult
-        From :func:`~cybersecuritykit.risk.cheapest_attack`.
+        From :func:`~cybersecuritykit.risk.systems.attack_tree.cheapest_attack`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -78,7 +78,7 @@ def plot_vulnerability_window(window: VulnerabilityWindow, ax: Axes | None = Non
     Parameters
     ----------
     window : VulnerabilityWindow
-        From :func:`~cybersecuritykit.risk.vulnerability_window`.
+        From :func:`~cybersecuritykit.risk.systems.vulnerability_window.vulnerability_window`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -109,7 +109,7 @@ def plot_gordon_loeb(
     Parameters
     ----------
     v, loss, alpha, beta, breach_class
-        As for :func:`~cybersecuritykit.risk.gordon_loeb`.
+        As for :func:`~cybersecuritykit.risk.systems.gordon_loeb.gordon_loeb`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -137,7 +137,7 @@ def plot_claims_distribution(result: InsuranceResult, ax: Axes | None = None) ->
     Parameters
     ----------
     result : InsuranceResult
-        From :func:`~cybersecuritykit.risk.cyber_insurance`.
+        From :func:`~cybersecuritykit.risk.systems.insurance.cyber_insurance`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -160,7 +160,7 @@ def plot_loss_exceedance(result: FAIRResult, ax: Axes | None = None) -> Axes:
     Parameters
     ----------
     result : FAIRResult
-        From :func:`~cybersecuritykit.risk.fair_simulation`.
+        From :func:`~cybersecuritykit.risk.systems.fair.fair_simulation`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -186,7 +186,7 @@ def plot_stackelberg_coverage(result: StackelbergResult, ax: Axes | None = None)
     Parameters
     ----------
     result : StackelbergResult
-        From :func:`~cybersecuritykit.risk.stackelberg_security`.
+        From :func:`~cybersecuritykit.risk.systems.stackelberg.stackelberg_security`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -210,7 +210,7 @@ def plot_kill_chain(result: KillChainResult, ax: Axes | None = None) -> Axes:
     Parameters
     ----------
     result : KillChainResult
-        From :func:`~cybersecuritykit.risk.kill_chain`.
+        From :func:`~cybersecuritykit.risk.systems.kill_chain.kill_chain`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -235,7 +235,7 @@ def plot_breach_sizes(sizes: Sequence[float], fit: BreachFit, ax: Axes | None = 
     sizes : sequence of float
         The breach sizes that were fitted.
     fit : BreachFit
-        From :func:`~cybersecuritykit.risk.breach_size_fit`.
+        From :func:`~cybersecuritykit.risk.systems.breach_sizes.breach_size_fit`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -265,7 +265,7 @@ def plot_coverage_efficiency(result: EPSSResult, ax: Axes | None = None) -> Axes
     Parameters
     ----------
     result : EPSSResult
-        From :func:`~cybersecuritykit.risk.epss`.
+        From :func:`~cybersecuritykit.risk.systems.epss.epss`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
