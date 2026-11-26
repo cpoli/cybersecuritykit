@@ -1,5 +1,11 @@
 """Models and algorithms for :mod:`cybersecuritykit.access`."""
 
+from cybersecuritykit.access.systems.abac import (
+    abac_condition,
+    abac_decide,
+    abac_policy,
+    abac_rule,
+)
 from cybersecuritykit.access.systems.biba import (
     biba_allows,
     biba_low_water_mark,
@@ -136,4 +142,8 @@ __all__: list[str] = [
     "POLICY",
     "assertion",
     "compliance_check",
+    "abac_condition",
+    "abac_decide",
+    "abac_policy",
+    "abac_rule",
 ]
