@@ -111,7 +111,7 @@ def padding_oracle_attack(
 
     blocks = [iv] + [ciphertext[i : i + n] for i in range(0, len(ciphertext), n)]
     plaintext = bytearray()
-    for previous, block in zip(blocks, blocks[1:]):
+    for previous, block in zip(blocks, blocks[1:], strict=False):
         intermediate = bytearray(n)
         for pos in range(n - 1, -1, -1):
             pad = n - pos

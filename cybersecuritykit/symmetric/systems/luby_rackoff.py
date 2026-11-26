@@ -84,7 +84,7 @@ def luby_rackoff_distinguisher(
         l2 = l1 ^ rng.randrange(1, mask + 1)
         functions: list[dict[int, int]] = [{} for _ in range(rounds)]
 
-        def feistel(left: int, r: int) -> int:
+        def feistel(left: int, r: int, functions: list[dict[int, int]] = functions) -> int:
             for table in functions:
                 if r not in table:
                     table[r] = rng.getrandbits(half_bits)

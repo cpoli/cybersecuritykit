@@ -31,7 +31,9 @@ def _bits(values: Sequence[int], name: str) -> tuple[int, ...]:
     return bits
 
 
-def lfsr_sequence(connection: Sequence[int], initial: Sequence[int], length: int) -> tuple[int, ...]:
+def lfsr_sequence(
+    connection: Sequence[int], initial: Sequence[int], length: int
+) -> tuple[int, ...]:
     """Run a Fibonacci LFSR with taps :math:`c_1, \\dots, c_L`.
 
     Parameters
@@ -100,7 +102,7 @@ def berlekamp_massey(bits: Sequence[int]) -> LinearComplexityResult:
             d ^= (c >> i) & s[n - i]
         if not d:
             m += 1
-        elif 2 * L <= n:
+        elif n >= 2 * L:
             c, b, L, m = c ^ (b << m), c, n + 1 - L, 1
         else:
             c ^= b << m

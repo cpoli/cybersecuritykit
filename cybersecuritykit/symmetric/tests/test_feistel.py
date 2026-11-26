@@ -56,7 +56,9 @@ def test_slide_attack_recovers_the_repeated_round_key():
     key = 0xA7
     for rounds in (4, 33):
         keys = (key,) * rounds
-        result = sym.slide_attack(lambda p: sym.feistel_encrypt(p, keys, 8), 8, 1024, seed=2)
+        result = sym.slide_attack(
+            lambda p, keys=keys: sym.feistel_encrypt(p, keys, 8), 8, 1024, seed=2
+        )
         assert result.key == key
         assert result.slid_pairs >= 1
         assert result.known_plaintexts == 1024
@@ -64,7 +66,7 @@ def test_slide_attack_recovers_the_repeated_round_key():
 
 def test_slide_attack_reports_failure_without_slid_pairs():
     keys = sym.feistel_round_keys(4, 8, seed=1)  # independent round keys: nothing slides
-    result = sym.slide_attack(lambda p: sym.feistel_encrypt(p, keys, 8), 8, 64, seed=3)
+    result = sym.slide_attack(lambda p, keys=keys: sym.feistel_encrypt(p, keys, 8), 8, 64, seed=3)
     assert result.key is None and result.slid_pairs == 0
 
 

@@ -1,20 +1,20 @@
 """Models and algorithms for :mod:`cybersecuritykit.symmetric`."""
 
 from cybersecuritykit.symmetric.systems.aes import (
+    AES_INV_SBOX,
+    AES_SBOX,
     aes_cipher,
     aes_decrypt,
     aes_encrypt,
-    AES_INV_SBOX,
     aes_key_expansion,
     aes_master_key,
-    AES_SBOX,
 )
 from cybersecuritykit.symmetric.systems.des import (
+    DES_SBOXES,
     des_cipher,
     des_decrypt,
     des_encrypt,
     des_key_schedule,
-    DES_SBOXES,
 )
 from cybersecuritykit.symmetric.systems.differential import (
     difference_distribution_table,
@@ -27,6 +27,13 @@ from cybersecuritykit.symmetric.systems.feistel import (
     feistel_round_function,
     feistel_round_key,
     feistel_round_keys,
+)
+from cybersecuritykit.symmetric.systems.gcm import (
+    gcm_decrypt,
+    gcm_encrypt,
+    gcm_forbidden_attack,
+    gf128_multiply,
+    ghash,
 )
 from cybersecuritykit.symmetric.systems.hellman import (
     hellman_attack,
@@ -77,8 +84,8 @@ from cybersecuritykit.symmetric.systems.rc4 import (
 )
 from cybersecuritykit.symmetric.systems.slide import slide_attack
 from cybersecuritykit.symmetric.systems.spn import (
-    avalanche,
     HEYS_SBOX,
+    avalanche,
     spn_cipher,
     spn_decrypt,
     spn_encrypt,
@@ -91,6 +98,7 @@ from cybersecuritykit.symmetric.systems.square import (
     integral_sums,
     square_attack,
 )
+from cybersecuritykit.symmetric.systems.sweet32 import sweet32_attack
 
 __all__: list[str] = [
     "AES_INV_SBOX",
@@ -113,6 +121,11 @@ __all__: list[str] = [
     "feistel_round_function",
     "feistel_round_key",
     "feistel_round_keys",
+    "gcm_decrypt",
+    "gcm_encrypt",
+    "gcm_forbidden_attack",
+    "gf128_multiply",
+    "ghash",
     "hellman_attack",
     "hellman_tables",
     "berlekamp_massey",
@@ -156,4 +169,5 @@ __all__: list[str] = [
     "spn_substitute",
     "integral_sums",
     "square_attack",
+    "sweet32_attack",
 ]

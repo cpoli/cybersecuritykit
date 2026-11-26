@@ -98,9 +98,7 @@ def square_attack(
         rest = rng.randbytes(15)
         texts = [encrypt(bytes([v]) + rest) for v in range(256)]
         for j in range(16):
-            survivors[j] = {
-                k for k in survivors[j] if not _balanced_sum(texts, j, k)
-            }
+            survivors[j] = {k for k in survivors[j] if not _balanced_sum(texts, j, k)}
     candidates = tuple(len(s) for s in survivors)
     if any(c != 1 for c in candidates):
         return SquareAttackResult(None, None, candidates, delta_sets)

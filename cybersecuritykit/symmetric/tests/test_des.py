@@ -38,7 +38,10 @@ def test_key_schedule_first_subkey_from_the_worked_example():
 @given(st.integers(0, MASK64), st.integers(0, MASK64))
 def test_complementation_property(key, plaintext):
     # E(~K, ~P) = ~E(K, P): the reason exhaustive search costs 2^55, not 2^56.
-    assert sym.des_encrypt(plaintext ^ MASK64, key ^ MASK64) == sym.des_encrypt(plaintext, key) ^ MASK64
+    assert (
+        sym.des_encrypt(plaintext ^ MASK64, key ^ MASK64)
+        == sym.des_encrypt(plaintext, key) ^ MASK64
+    )
 
 
 def test_weak_key_makes_encryption_an_involution():

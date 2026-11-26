@@ -46,7 +46,9 @@ def test_hellman_rejects_bad_inputs():
 
 def test_double_encryption_and_meet_in_the_middle():
     k1, k2 = 0x2A7, 0x13C
-    assert sym.double_encrypt(0x1234, k1, k2) == spn_encrypt_under(k2, spn_encrypt_under(k1, 0x1234))
+    assert sym.double_encrypt(0x1234, k1, k2) == spn_encrypt_under(
+        k2, spn_encrypt_under(k1, 0x1234)
+    )
     pairs = [(p, sym.double_encrypt(p, k1, k2)) for p in (0x0000, 0xBEEF, 0x1234)]
     result = sym.meet_in_the_middle(pairs, key_bits=10)
     assert (k1, k2) in result.keys
