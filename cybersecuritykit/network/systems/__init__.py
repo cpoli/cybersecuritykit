@@ -9,6 +9,10 @@ from cybersecuritykit.network.systems.arp import (
     arp_receive,
 )
 from cybersecuritykit.network.systems.backscatter import backscatter
+from cybersecuritykit.network.systems.bgp import (
+    bgp_hijack,
+    random_as_graph,
+)
 from cybersecuritykit.network.systems.dns import (
     EPHEMERAL_PORTS,
     dns_cache_poisoning,
@@ -54,6 +58,8 @@ __all__: list[str] = [
     "arp_poison",
     "arp_receive",
     "backscatter",
+    "bgp_hijack",
+    "random_as_graph",
     "EPHEMERAL_PORTS",
     "dns_cache_poisoning",
     "filter_packets",

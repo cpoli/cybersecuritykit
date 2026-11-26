@@ -11,6 +11,7 @@ from dataclasses import dataclass
 from cybersecuritykit import _validation
 from cybersecuritykit.network.utils.addresses import (
     check_address,
+    check_asn,
     check_mac,
     check_port,
     check_prefix,
@@ -33,10 +34,12 @@ __all__: list[str] = [
     "ArpCache",
     "ArpPacket",
     "ArpPoisonResult",
+    "AsGraph",
     "BackscatterResult",
     "DnsPoisonResult",
     "FilterResult",
     "FirewallRule",
+    "HijackResult",
     "HostStack",
     "MarkingResult",
     "Packet",
@@ -731,3 +734,66 @@ class DnsPoisonResult:
     time_to_success: float | None
     expected_races: float
     target: str
+
+
+@dataclass(frozen=True)
+class AsGraph:
+    """An undirected graph of autonomous systems with documentation ASNs.
+
+    Attributes
+    ----------
+    asns : tuple of int
+        The AS numbers, from the RFC 5398 documentation ranges, sorted.
+    links : tuple of (int, int)
+        Peering links, each with the lower ASN first, sorted.
+    """
+
+    asns: tuple[int, ...]
+    links: tuple[tuple[int, int], ...]
+
+    def __post_init__(self) -> None:
+        asns = tuple(sorted(set(self.asns)))
+        for asn in asns:
+            check_asn(asn)
+        if len(asns) < 2:
+            raise ValueError("an AS graph needs at least two ASes")
+        links = set()
+        for link in self.links:
+            if not isinstance(link, tuple) or len(link) != 2:
+                raise ValueError("each link must be a pair of ASNs")
+            a, b = link
+            if a == b or a not in asns or b not in asns:
+                raise ValueError(f"link {link} must join two different ASes of the graph")
+            links.add((min(a, b), max(a, b)))
+        object.__setattr__(self, "asns", asns)
+        object.__setattr__(self, "links", tuple(sorted(links)))
+
+    def neighbours(self, asn: int) -> tuple[int, ...]:
+        """The ASes linked to ``asn``, sorted."""
+        return tuple(sorted({b if a == asn else a for a, b in self.links if asn in (a, b)}))
+
+
+@dataclass(frozen=True)
+class HijackResult:
+    """Where traffic for a victim's prefix went after a hijack announcement.
+
+    Attributes
+    ----------
+    victim, attacker : int
+        The legitimate and the hijacking origin AS.
+    announced : str
+        The prefix the attacker announced.
+    routes : tuple of (int, int)
+        Each AS with the origin its traffic reaches, sorted by AS.
+    hijacked : tuple of int
+        ASes other than the two origins whose traffic reaches the attacker.
+    fraction : float
+        ``len(hijacked)`` over the number of ASes other than the origins.
+    """
+
+    victim: int
+    attacker: int
+    announced: str
+    routes: tuple[tuple[int, int], ...]
+    hijacked: tuple[int, ...]
+    fraction: float
