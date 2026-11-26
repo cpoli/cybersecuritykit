@@ -136,6 +136,25 @@ napoleon_type_aliases = {
     "XMSSPublicKey": "cybersecuritykit.pqc.core.base.XMSSPublicKey",
     "XMSSSignature": "cybersecuritykit.pqc.core.base.XMSSSignature",
     "XMSSSigned": "cybersecuritykit.pqc.core.base.XMSSSigned",
+    # malware
+    "Automaton": "cybersecuritykit.malware.core.base.Automaton",
+    "BandwidthResult": "cybersecuritykit.malware.core.base.BandwidthResult",
+    "CohenResult": "cybersecuritykit.malware.core.base.CohenResult",
+    "ContactGraph": "cybersecuritykit.malware.core.base.ContactGraph",
+    "EmailWormResult": "cybersecuritykit.malware.core.base.EmailWormResult",
+    "EpidemicCurve": "cybersecuritykit.malware.core.base.EpidemicCurve",
+    "KillSwitchResult": "cybersecuritykit.malware.core.base.KillSwitchResult",
+    "Lineage": "cybersecuritykit.malware.core.base.Lineage",
+    "LogisticFit": "cybersecuritykit.malware.core.base.LogisticFit",
+    "MiraiResult": "cybersecuritykit.malware.core.base.MiraiResult",
+    "MorrisResult": "cybersecuritykit.malware.core.base.MorrisResult",
+    "QuarantineResult": "cybersecuritykit.malware.core.base.QuarantineResult",
+    "RendezvousResult": "cybersecuritykit.malware.core.base.RendezvousResult",
+    "ResilienceResult": "cybersecuritykit.malware.core.base.ResilienceResult",
+    "ScanResult": "cybersecuritykit.malware.core.base.ScanResult",
+    "ThrottleResult": "cybersecuritykit.malware.core.base.ThrottleResult",
+    "ToyProgram": "cybersecuritykit.malware.core.base.ToyProgram",
+    "TwoFactorResult": "cybersecuritykit.malware.core.base.TwoFactorResult",
 }
 
 autodoc_default_options = {
