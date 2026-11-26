@@ -11,8 +11,8 @@ in the same class:
 
 .. math::
 
-   \text{read}(s, o) \iff \operatorname{co}(o) \in H_s
-   \ \vee\ \forall c \in H_s : \operatorname{class}(c) \ne \operatorname{class}(\operatorname{co}(o)).
+   \text{read}(s, o) \iff \operatorname{co}(o) \in H_s \ \vee
+   \ \forall c \in H_s : \operatorname{class}(c) \ne \operatorname{class}(\operatorname{co}(o)).
 
 It may write only if it has read no other company's unsanitized data,
 which it could otherwise copy across the wall. Unlike Bell-LaPadula, the
@@ -49,7 +49,7 @@ requests = [
     ("bob", "bank_b.xls", "read"),
 ]
 wall = access.chinese_wall(requests, datasets, classes)
-for (s, o, m), ok in zip(requests, wall.decisions):
+for (s, o, m), ok in zip(requests, wall.decisions, strict=True):
     print(f"{s} {m:5} {o:11} {ok}")
 assert wall.decisions == (True, True, False, False, True)
 assert wall.accessed["ann"] == ("BankA", "OilX")

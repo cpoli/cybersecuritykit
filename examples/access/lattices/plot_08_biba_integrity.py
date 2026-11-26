@@ -77,8 +77,8 @@ plt.show()
 # %%
 # Exercise
 # --------
-# Give the installer a category ``{"signed"}`` and the system binaries the
-# same category. Which of the four checks change? Explain in terms of the
-# meet.
+# Give the installer the category ``{"signed"}`` but leave the system
+# binaries without it. Which of the four checks change? Explain in terms of
+# dominance.
 #
 # A worked solution is in :doc:`/exercises/access`.

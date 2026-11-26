@@ -50,7 +50,9 @@ assert frozenset({"alice", "bob", "carol"}) in islands
 for x in ["alice", "bob", "carol", "erin"]:
     theorem = access.take_grant_can_share(graph, "r", x, "dave")
     rules = access.take_grant_share(graph, "r", x, "dave")
-    print(f"{x:6} theorem={theorem!s:5} rules={rules.shared!s:5}", [s.rule for s in rules.derivation])
+    print(
+        f"{x:6} theorem={theorem!s:5} rules={rules.shared!s:5}", [s.rule for s in rules.derivation]
+    )
     assert theorem == rules.shared
 
 alice = access.take_grant_share(graph, "r", "alice", "dave")
