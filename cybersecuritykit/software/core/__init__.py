@@ -6,6 +6,7 @@ from cybersecuritykit.software.core.base import (
     Mitigations,
     Program,
     Region,
+    SmashResult,
     VMResult,
 )
 
@@ -15,5 +16,6 @@ __all__: list[str] = [
     "Mitigations",
     "Program",
     "Region",
+    "SmashResult",
     "VMResult",
 ]

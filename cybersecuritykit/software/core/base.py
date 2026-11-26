@@ -10,6 +10,7 @@ __all__: list[str] = [
     "Mitigations",
     "Program",
     "Region",
+    "SmashResult",
     "VMResult",
 ]
 
@@ -188,3 +189,38 @@ class VMResult:
     def crashed(self) -> bool:
         """Whether the run ended in an ``abort`` or a ``fault``."""
         return self.outcome in ("abort", "fault")
+
+
+@dataclass(frozen=True)
+class SmashResult:
+    """Repeated stack smashing against a stack shifted by unknown environment sizes.
+
+    Attributes
+    ----------
+    sled_length : int
+        NOPs in front of the shellcode.
+    jitter : int
+        Largest environment size; each trial draws one uniformly from 0 to it.
+    trials : int
+        Attempts made.
+    successes : int
+        Attempts that reached ``SHELL``.
+    success_rate : float
+        ``successes / trials``.
+    expected_rate : float
+        The landing probability ``(min(sled, jitter) + 1) / (jitter + 1)``.
+    environment_sizes : tuple of int
+        The size drawn for each trial.
+    target_address : int
+        The return address the attacker wrote: the buffer's address with an
+        empty environment.
+    """
+
+    sled_length: int
+    jitter: int
+    trials: int
+    successes: int
+    success_rate: float
+    expected_rate: float
+    environment_sizes: tuple[int, ...]
+    target_address: int
