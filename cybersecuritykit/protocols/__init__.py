@@ -85,6 +85,11 @@ from cybersecuritykit.protocols.systems.needham_schroeder import (
     denning_sacco_replay,
     needham_schroeder,
 )
+from cybersecuritykit.protocols.systems.negotiation import (
+    CIPHER_SUITES,
+    logjam_attack,
+    ssl_negotiate,
+)
 from cybersecuritykit.protocols.systems.rsa import (
     bleichenbacher_attack,
     pkcs1_conforming,
@@ -104,6 +109,7 @@ __all__: list[str] = [
     "BANFormula",
     "BANResult",
     "BleichenbacherResult",
+    "CIPHER_SUITES",
     "DHGroup",
     "DHKeyPair",
     "DictionaryAttackResult",
@@ -164,6 +170,7 @@ __all__: list[str] = [
     "kerberos_login",
     "kerberos_realm",
     "kerberos_serve",
+    "logjam_attack",
     "lowe_attack",
     "model_check",
     "needham_schroeder",
@@ -178,4 +185,5 @@ __all__: list[str] = [
     "rsa_keygen",
     "rsa_sign",
     "rsa_verify",
+    "ssl_negotiate",
 ]
