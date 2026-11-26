@@ -18,6 +18,7 @@ from cybersecuritykit.network.core.base import (
     FilterResult,
     FirewallRule,
     HostStack,
+    MarkingResult,
     Packet,
     RipUpdate,
     Route,
@@ -38,6 +39,10 @@ from cybersecuritykit.network.systems.arp import (
     arp_receive,
 )
 from cybersecuritykit.network.systems.firewall import filter_packets
+from cybersecuritykit.network.systems.marking import (
+    marking_bound,
+    packet_marking,
+)
 from cybersecuritykit.network.systems.routing import rip_update
 from cybersecuritykit.network.systems.scanning import (
     SCANNER,
@@ -94,6 +99,7 @@ __all__: list[str] = [
     "FilterResult",
     "FirewallRule",
     "HostStack",
+    "MarkingResult",
     "Packet",
     "RipUpdate",
     "Route",
@@ -111,6 +117,8 @@ __all__: list[str] = [
     "arp_poison",
     "arp_receive",
     "filter_packets",
+    "marking_bound",
+    "packet_marking",
     "rip_update",
     "SCANNER",
     "port_scan",

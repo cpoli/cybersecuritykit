@@ -35,6 +35,7 @@ __all__: list[str] = [
     "FilterResult",
     "FirewallRule",
     "HostStack",
+    "MarkingResult",
     "Packet",
     "RipUpdate",
     "Route",
@@ -619,3 +620,33 @@ class SmurfResult:
     reply_bytes: int
     amplification: float
     traffic: Traffic
+
+
+@dataclass(frozen=True)
+class MarkingResult:
+    """What a victim learned from edge-sampling marks.
+
+    Attributes
+    ----------
+    path_length : int
+        Routers between the attacker and the victim.
+    p : float
+        Each router's marking probability.
+    packets : int
+        Attack packets the victim received.
+    marks : tuple of int
+        Packets whose final mark came from the router ``k`` hops from the
+        victim, for ``k = 0, 1, ...``.
+    path : tuple of str
+        The routers the victim could chain together from its nearest
+        neighbour outward, listed from the attacker's end.
+    complete : bool
+        Whether ``path`` reaches all the way back to the attacker.
+    """
+
+    path_length: int
+    p: float
+    packets: int
+    marks: tuple[int, ...]
+    path: tuple[str, ...]
+    complete: bool
