@@ -2,7 +2,7 @@
 
 import math
 
-from hypothesis import given, settings
+from hypothesis import example, given, settings
 from hypothesis import strategies as st
 
 import cybersecuritykit as csk
@@ -25,9 +25,11 @@ def test_gate_probability_lies_between_independent_bounds(ps, kind):
 
 
 @given(st.floats(0.0, 10.0))
+@example(1.19e-7)
 def test_cvss_roundup_is_the_smallest_tenth_not_below_the_value(x):
+    # CVSS v3.1 Roundup first rounds to five decimals, so inputs below 5e-6 may round down.
     up = rk.cvss_roundup(x)
-    assert x - 1e-9 <= up < x + 0.1 + 1e-9
+    assert x - 5e-6 <= up < x + 0.1 + 1e-9
     assert abs(up * 10 - round(up * 10)) < 1e-9
 
 
