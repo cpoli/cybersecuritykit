@@ -82,7 +82,7 @@ def plot_security_lattice(
     Parameters
     ----------
     levels : sequence of SecurityLevel
-        Such as :func:`~cybersecuritykit.access.security_lattice`.
+        Such as :func:`~cybersecuritykit.access.systems.blp.security_lattice`.
     highlight : iterable of SecurityLevel, optional
         Levels drawn in red, such as a subject's clearance.
     ax : matplotlib.axes.Axes, optional
@@ -214,7 +214,7 @@ def plot_rbac_scaling(
     users : sequence of int
         Number of users of each policy.
     sizes : sequence of RBACSize
-        :func:`~cybersecuritykit.access.rbac_size` of each policy.
+        :func:`~cybersecuritykit.access.systems.rbac.rbac_size` of each policy.
     ax : matplotlib.axes.Axes, optional
 
     Returns

@@ -366,6 +366,10 @@ that cannot be simulated faithfully.
   no mechanism of its own to implement, and quoted as the epigraph instead.
   Fault-tree analysis is dated 1961 (Watson's Launch Control Safety Study)
   and cyber-insurance 2005 (Böhme, WEIS), with Böhme-Schwartz (2010) cited.
+- 2026-11-26: S6 `access` done: all 17 candidate breakthroughs kept, each with
+  its own gallery example. The Orange Book entry keeps 1985 (DoD
+  5200.28-STD) and cites the 1983 first issue; capability security and
+  signatures cross-link blockchainkit.
 
 ## Verification
 

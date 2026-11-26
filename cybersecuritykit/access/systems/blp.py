@@ -27,7 +27,7 @@ __all__ = [
 ]
 
 BLP_MODES = ("read", "append", "write", "execute")
-"""Bell-LaPadula access modes: observe, alter, observe and alter, neither."""
+"""The Bell-LaPadula access modes (observe, alter, observe and alter, neither)."""
 
 
 def security_level(rank: int, categories: Iterable[str] = ()) -> SecurityLevel:

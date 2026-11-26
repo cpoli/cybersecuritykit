@@ -12,7 +12,7 @@ __all__ = ["label", "labels", "request"]
 
 
 def request(value: AccessRequest) -> AccessRequest:
-    """Return ``value`` if it is an :class:`AccessRequest` of non-empty names."""
+    """Return ``value`` if it is an access request of non-empty names."""
     if not isinstance(value, AccessRequest):
         raise TypeError(f"requests must be AccessRequest, not {type(value).__name__}")
     for field in ("subject", "obj", "right", "path"):

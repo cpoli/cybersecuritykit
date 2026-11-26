@@ -17,7 +17,7 @@ from cybersecuritykit.access.systems.blp import dominates, level_meet
 __all__ = ["BIBA_MODES", "biba_allows", "biba_low_water_mark"]
 
 BIBA_MODES = ("read", "write", "invoke")
-"""Biba access modes: observe, modify, invoke another subject."""
+"""The Biba access modes (observe, modify, invoke another subject)."""
 
 
 def biba_allows(subject: SecurityLevel, obj: SecurityLevel, mode: str) -> bool:

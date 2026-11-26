@@ -73,10 +73,14 @@ def rbac_policy(
 
     Parameters
     ----------
-    user_roles : iterable of (user, role)
-    role_permissions : iterable of (role, (object, right))
-    hierarchy : iterable of (senior, junior), optional
-    ssd, dsd : iterable of (roles, n), optional
+    user_roles : iterable of tuple
+        ``(user, role)`` assignments.
+    role_permissions : iterable of tuple
+        ``(role, (object, right))`` assignments.
+    hierarchy : iterable of tuple, optional
+        ``(senior, junior)`` pairs.
+    ssd, dsd : iterable of tuple, optional
+        ``(roles, n)`` constraints.
         Separation-of-duty limits: no user holds (``ssd``) or activates
         (``dsd``) ``n`` or more of ``roles``; ``n`` is at least 2.
 

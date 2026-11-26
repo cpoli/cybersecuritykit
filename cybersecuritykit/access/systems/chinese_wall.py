@@ -33,8 +33,8 @@ def chinese_wall(
 
     Parameters
     ----------
-    requests : sequence of (subject, object, mode)
-        ``mode`` is ``"read"`` or ``"write"``.
+    requests : sequence of tuple
+        ``(subject, object, mode)`` triples; ``mode`` is ``"read"`` or ``"write"``.
     datasets : mapping
         Object to the company it belongs to.
     conflict_classes : mapping

@@ -336,12 +336,13 @@ models", *1982 IEEE Symposium on Security and Privacy*, 11–20 (1982),
 
 .. minigallery:: ../../examples/access/lattices/plot_09_goguen_meseguer_noninterference.py
 
-1983 -- The Orange Book
+1985 -- The Orange Book
 -----------------------
 
 A buyer of computers for classified work needed a way to compare products'
 security claims. The Department of Defense's Trusted Computer System
-Evaluation Criteria, bound in orange, turned the reference monitor and
+Evaluation Criteria, bound in orange, first issued in 1983 and made a
+DoD standard in 1985, turned the reference monitor and
 Bell-LaPadula into seven classes: D, C1, C2, B1, B2, B3 and A1. Each class
 adds requirements to the one below, from discretionary access control and
 audit (C) through labels and mandatory access control (B) to a formally

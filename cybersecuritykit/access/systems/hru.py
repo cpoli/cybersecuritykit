@@ -56,7 +56,8 @@ def hru_command(
     name : str
     parameters : sequence of str
         Distinct formal parameters.
-    conditions : iterable of (right, subject_parameter, object_parameter)
+    conditions : iterable of tuple
+        ``(right, subject_parameter, object_parameter)`` triples.
     operations : iterable of tuple
         ``("enter", right, s, o)``, ``("delete", right, s, o)``,
         ``("create_subject", s)``, ``("create_object", o)``,

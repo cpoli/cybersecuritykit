@@ -34,7 +34,7 @@ def _object(text: str) -> str:
 
 
 def relation_tuple(text: str) -> RelationTuple:
-    """Parse ``object#relation@user`` into a :class:`RelationTuple`.
+    """Parse ``object#relation@user`` into a relation tuple.
 
     Raises
     ------

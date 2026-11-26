@@ -34,3 +34,13 @@
   games, Herley's value of security advice, heavy-tailed breach-size fits and
   the kill chain; a 17-entry history page, 17 gallery examples and 17
   exercises.
+- `access`: Dennis-Van Horn capabilities, Lampson's access matrix with copy
+  flags, Anderson's reference monitor, Bell-LaPadula and Biba levels on a
+  security lattice (with the low-water mark), a Saltzer-Schroeder
+  least-privilege audit, bounded Harrison-Ruzzo-Ullman safety search with
+  the Turing machine reduction, the take-grant island theorem and rule
+  derivations, Goguen-Meseguer noninterference, Orange Book ratings,
+  Clark-Wilson triples and IVP, Hardy's confused deputy, the Brewer-Nash
+  Chinese wall, RBAC with hierarchies, PolicyMaker compliance checking,
+  XACML-style ABAC combining algorithms and Zanzibar relation tuples; a
+  17-entry history page, 17 gallery examples and 17 exercises.

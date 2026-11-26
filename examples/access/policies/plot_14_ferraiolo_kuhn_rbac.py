@@ -86,7 +86,7 @@ plt.show()
 # %%
 # Exercise
 # --------
-# Flatten the hospital policy with :func:`~cybersecuritykit.access.rbac_to_matrix`.
+# Flatten the hospital policy with :func:`~cybersecuritykit.access.systems.rbac.rbac_to_matrix`.
 # How many matrix cells change when a new nurse joins, and how many RBAC
 # assignments?
 #
