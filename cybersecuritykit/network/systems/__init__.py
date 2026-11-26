@@ -49,6 +49,12 @@ from cybersecuritykit.network.systems.traffic import (
     scan_traffic,
     syn_flood_traffic,
 )
+from cybersecuritykit.network.systems.zmap import (
+    GIGABIT_LINE_RATE,
+    cyclic_scan_order,
+    internet_scan_time,
+    scan_prime,
+)
 
 __all__: list[str] = [
     "rule_anomalies",
@@ -82,4 +88,8 @@ __all__: list[str] = [
     "merge_traffic",
     "scan_traffic",
     "syn_flood_traffic",
+    "GIGABIT_LINE_RATE",
+    "cyclic_scan_order",
+    "internet_scan_time",
+    "scan_prime",
 ]

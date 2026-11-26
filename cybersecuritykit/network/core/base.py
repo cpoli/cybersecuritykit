@@ -47,6 +47,8 @@ __all__: list[str] = [
     "Route",
     "RoutingTable",
     "RuleAnomaly",
+    "ScanEstimate",
+    "ScanOrder",
     "ScanResult",
     "SequencePredictionResult",
     "SmurfResult",
@@ -797,3 +799,55 @@ class HijackResult:
     routes: tuple[tuple[int, int], ...]
     hijacked: tuple[int, ...]
     fraction: float
+
+
+@dataclass(frozen=True)
+class ScanOrder:
+    """A ZMap-style permutation of a prefix from a cyclic multiplicative group.
+
+    Attributes
+    ----------
+    prefix : str
+        The scanned prefix.
+    prime : int
+        The smallest prime above the prefix size; the group is the integers
+        ``1`` to ``prime - 1`` under multiplication modulo ``prime``.
+    generator : int
+        The primitive root each step multiplies by.
+    start : int
+        The group element the scan starts from; element ``x`` is address
+        ``x - 1`` of the prefix.
+    addresses : tuple of str
+        Every address of the prefix once, in scan order.
+    """
+
+    prefix: str
+    prime: int
+    generator: int
+    start: int
+    addresses: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class ScanEstimate:
+    """How long a single-packet-per-probe scan takes at a given packet rate.
+
+    Attributes
+    ----------
+    targets : int
+        Addresses probed.
+    ports : int
+        Ports probed per address.
+    rate : float
+        Probes sent per second.
+    probes : int
+        ``targets * ports``.
+    seconds : float
+        ``probes / rate``.
+    """
+
+    targets: int
+    ports: int
+    rate: float
+    probes: int
+    seconds: float

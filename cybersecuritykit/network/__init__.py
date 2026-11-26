@@ -29,6 +29,8 @@ from cybersecuritykit.network.core.base import (
     Route,
     RoutingTable,
     RuleAnomaly,
+    ScanEstimate,
+    ScanOrder,
     ScanResult,
     SequencePredictionResult,
     SmurfResult,
@@ -84,6 +86,12 @@ from cybersecuritykit.network.systems.traffic import (
     scan_traffic,
     syn_flood_traffic,
 )
+from cybersecuritykit.network.systems.zmap import (
+    GIGABIT_LINE_RATE,
+    cyclic_scan_order,
+    internet_scan_time,
+    scan_prime,
+)
 from cybersecuritykit.network.utils.addresses import (
     DOCUMENTATION_ASNS,
     documentation_mac,
@@ -124,6 +132,8 @@ __all__: list[str] = [
     "Route",
     "RoutingTable",
     "RuleAnomaly",
+    "ScanEstimate",
+    "ScanOrder",
     "ScanResult",
     "SequencePredictionResult",
     "SmurfResult",
@@ -160,6 +170,10 @@ __all__: list[str] = [
     "merge_traffic",
     "scan_traffic",
     "syn_flood_traffic",
+    "GIGABIT_LINE_RATE",
+    "cyclic_scan_order",
+    "internet_scan_time",
+    "scan_prime",
     "DOCUMENTATION_ASNS",
     "documentation_mac",
     "host_address",
