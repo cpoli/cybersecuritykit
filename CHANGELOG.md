@@ -34,3 +34,12 @@
   requirements, a kill switch, peer-to-peer takedowns, domain generation under
   `.test` and default-credential botnets, all as models with no executable
   payload; a 17-entry history page, 17 gallery examples and 17 exercises.
+- `risk`: fault trees with MOCUS cut sets, attack trees, attack graphs with
+  minimal critical sets, Bayesian attack graphs, FIPS 65 annualized loss
+  expectancy, FAIR Monte Carlo, windows of vulnerability, CVSS v3.1 base
+  scores, an EPSS-style logistic exploit predictor, the Gordon-Loeb model,
+  Kunreuther-Heal interdependent security, Varian's weakest link, total
+  effort and best shot, beta-binomial cyber-insurance, Stackelberg security
+  games, Herley's value of security advice, heavy-tailed breach-size fits and
+  the kill chain; a 17-entry history page, 17 gallery examples and 17
+  exercises.

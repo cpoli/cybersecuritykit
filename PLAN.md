@@ -365,6 +365,11 @@ that cannot be simulated faithfully.
   own gallery example and exercise; none needed a [check]. Conficker is dated
   2008 (first seen November 2008), with Conficker.C (April 2009) in the text.
   Storm's Kademlia overlay cross-links to blockchainkit's network history.
+- 2026-11-26: S13 `risk` done: 17 breakthroughs, each with its own gallery
+  example. Anderson's 2001 economics paper dropped as an entry, since it has
+  no mechanism of its own to implement, and quoted as the epigraph instead.
+  Fault-tree analysis is dated 1961 (Watson's Launch Control Safety Study)
+  and cyber-insurance 2005 (Böhme, WEIS), with Böhme-Schwartz (2010) cited.
 
 ## Verification
 
