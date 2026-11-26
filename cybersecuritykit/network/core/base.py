@@ -26,17 +26,21 @@ __all__: list[str] = [
     "PROTOCOLS",
     "RIP_INFINITY",
     "ROUTE_SOURCES",
+    "SCAN_KINDS",
+    "STACK_STYLES",
     "TCP_FLAGS",
     "ArpCache",
     "ArpPacket",
     "ArpPoisonResult",
     "FilterResult",
     "FirewallRule",
+    "HostStack",
     "Packet",
     "RipUpdate",
     "Route",
     "RoutingTable",
     "RuleAnomaly",
+    "ScanResult",
     "SequencePredictionResult",
     "SynFloodResult",
     "Traffic",
@@ -254,9 +258,9 @@ class RoutingTable:
         best_length = -1
         for route in self.routes:
             network = ipaddress.IPv4Network(route.prefix)
-            if route.metric < RIP_INFINITY and target in network:
-                if network.prefixlen > best_length:
-                    best, best_length = route, network.prefixlen
+            usable = route.metric < RIP_INFINITY and target in network
+            if usable and network.prefixlen > best_length:
+                best, best_length = route, network.prefixlen
         return best
 
 
@@ -519,3 +523,71 @@ class SynFloodResult:
     success_rate: float
     peak_backlog: int
     cookies_sent: int
+
+
+SCAN_KINDS = ("connect", "syn", "fin", "xmas", "null", "ack")
+"""Port-scan techniques of :func:`~cybersecuritykit.network.systems.scanning.port_scan`."""
+
+STACK_STYLES = ("rfc793", "windows")
+"""How a simulated stack answers a segment that carries none of SYN, RST and ACK."""
+
+
+@dataclass(frozen=True)
+class HostStack:
+    """A simulated TCP stack with a packet filter in front of it.
+
+    Attributes
+    ----------
+    address : str
+        The host, in an RFC 5737 documentation block.
+    open_ports : tuple of int
+        Ports with a listening service.
+    filtered_ports : tuple of int
+        Ports whose probes the filter drops silently.
+    style : str
+        ``"rfc793"`` drops a stray FIN, Xmas or null segment to an open port,
+        as RFC 793 requires; ``"windows"`` answers every one with RST.
+    """
+
+    address: str
+    open_ports: tuple[int, ...] = ()
+    filtered_ports: tuple[int, ...] = ()
+    style: str = "rfc793"
+
+    def __post_init__(self) -> None:
+        check_address(self.address, "address")
+        for name in ("open_ports", "filtered_ports"):
+            ports = tuple(getattr(self, name))
+            for port in ports:
+                check_port(port, name)
+            object.__setattr__(self, name, tuple(sorted(set(ports))))
+        if set(self.open_ports) & set(self.filtered_ports):
+            raise ValueError("a port cannot be both open and filtered")
+        if self.style not in STACK_STYLES:
+            raise ValueError(f"style must be one of {STACK_STYLES}, got {self.style!r}")
+
+
+@dataclass(frozen=True)
+class ScanResult:
+    """What a port scan concluded about each port.
+
+    Attributes
+    ----------
+    kind : str
+        The technique, one of :data:`SCAN_KINDS`.
+    states : tuple of (int, str)
+        Each probed port with its verdict: ``"open"``, ``"closed"``,
+        ``"filtered"``, ``"open|filtered"`` or ``"unfiltered"``. Sorted by port.
+    probes : int
+        Probe segments sent.
+    logged : int
+        Connections the target's applications saw, and so could log.
+    traffic : Traffic
+        The probes and answers, labelled ``"port_scan"``.
+    """
+
+    kind: str
+    states: tuple[tuple[int, str], ...]
+    probes: int
+    logged: int
+    traffic: Traffic

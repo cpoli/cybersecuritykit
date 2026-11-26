@@ -65,9 +65,7 @@ def rip_update(
     check_address(sender, "sender")
     routes = {route.prefix: route for route in table.routes}
     connected = [
-        ipaddress.IPv4Network(route.prefix)
-        for route in table.routes
-        if route.source == "connected"
+        ipaddress.IPv4Network(route.prefix) for route in table.routes if route.source == "connected"
     ]
     accepted: list[Route] = []
     rejected: list[Route] = []

@@ -62,7 +62,9 @@ def _fields(a: FirewallRule, b: FirewallRule) -> list[str]:
         relations.append(
             _relation(lo2 <= lo1 and hi1 <= hi2, lo1 <= lo2 and hi2 <= hi1, hi1 < lo2 or hi2 < lo1)
         )
-    relations.append(_relation(a.established or not b.established, b.established or not a.established, False))
+    relations.append(
+        _relation(a.established or not b.established, b.established or not a.established, False)
+    )
     return relations
 
 

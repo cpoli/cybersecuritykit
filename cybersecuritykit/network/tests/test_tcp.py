@@ -58,8 +58,7 @@ def test_morris_attack_succeeds_against_bsd_when_the_trusted_host_is_silenced():
 def test_morris_attack_success_grows_with_guesses():
     def wins(guesses):
         return sum(
-            network.sequence_prediction("bsd42", guesses=guesses, seed=s).success
-            for s in range(40)
+            network.sequence_prediction("bsd42", guesses=guesses, seed=s).success for s in range(40)
         )
 
     assert wins(1) < wins(12)

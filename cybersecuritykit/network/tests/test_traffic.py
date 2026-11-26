@@ -105,7 +105,7 @@ def test_syn_flood_traffic_spoofs_sources_and_draws_backscatter():
     assert flood.labels == ("syn_flood",)
     assert 300 < len(syns) < 500 and len(replies) == len(syns)
     assert all(p.dst == "203.0.113.10" and p.dport == 80 for p in syns)
-    assert all(5.0 <= p.time for p in flood.packets)
+    assert all(p.time >= 5.0 for p in flood.packets)
     assert len({p.src for p in syns}) > 100
     quiet = network.syn_flood_traffic("203.0.113.10", rate=50.0, responses=False, seed=1)
     assert all(p.flags == "S" for p in quiet.packets)

@@ -41,9 +41,7 @@ def _ephemeral(rng: random.Random) -> int:
     return rng.randrange(49152, 65536)
 
 
-def _web_session(
-    rng: random.Random, t: float, client: str, server: str
-) -> list[Packet]:
+def _web_session(rng: random.Random, t: float, client: str, server: str) -> list[Packet]:
     rtt = rng.uniform(0.01, 0.05)
     port = _ephemeral(rng)
     c, s = rng.getrandbits(32), rng.getrandbits(32)
@@ -53,12 +51,14 @@ def _web_session(
     response = b"HTTP/1.1 200 OK\r\nContent-Length: %d\r\n\r\n" % length + b"x" * length
 
     def up(dt: float, flags: str, seq: int, ack: int, payload: bytes = b"") -> Packet:
-        return Packet(t + dt, client, server, "tcp", port, 80, flags, seq % 2**32, ack % 2**32,
-                      payload)
+        return Packet(
+            t + dt, client, server, "tcp", port, 80, flags, seq % 2**32, ack % 2**32, payload
+        )
 
     def down(dt: float, flags: str, seq: int, ack: int, payload: bytes = b"") -> Packet:
-        return Packet(t + dt, server, client, "tcp", 80, port, flags, seq % 2**32, ack % 2**32,
-                      payload)
+        return Packet(
+            t + dt, server, client, "tcp", 80, port, flags, seq % 2**32, ack % 2**32, payload
+        )
 
     c1, s1 = c + 1, s + 1
     c2, s2 = c1 + len(request), s1 + len(response)
@@ -81,8 +81,15 @@ def _dns_lookup(rng: random.Random, t: float, client: str) -> list[Packet]:
     name = "www." + EXAMPLE_DOMAIN
     return [
         Packet(t, client, RESOLVER, "udp", port, 53, payload=dns_query(txid, name)),
-        Packet(t + rtt, RESOLVER, client, "udp", 53, port,
-               payload=dns_response(txid, name, ["203.0.113.10"])),
+        Packet(
+            t + rtt,
+            RESOLVER,
+            client,
+            "udp",
+            53,
+            port,
+            payload=dns_response(txid, name, ["203.0.113.10"]),
+        ),
     ]
 
 
@@ -221,11 +228,22 @@ def syn_flood_traffic(
     while t < end - delay:
         source = _spoofed(rng, victim)
         sport, seq = rng.randrange(1024, 65536), rng.getrandbits(32)
-        packets.append(Packet(t, source, victim, "tcp", sport, port, "S", seq,
-                              label="syn_flood"))
+        packets.append(Packet(t, source, victim, "tcp", sport, port, "S", seq, label="syn_flood"))
         if responses:
-            packets.append(Packet(t + delay, victim, source, "tcp", port, sport, "SA",
-                                  rng.getrandbits(32), (seq + 1) % 2**32, label="syn_flood"))
+            packets.append(
+                Packet(
+                    t + delay,
+                    victim,
+                    source,
+                    "tcp",
+                    port,
+                    sport,
+                    "SA",
+                    rng.getrandbits(32),
+                    (seq + 1) % 2**32,
+                    label="syn_flood",
+                )
+            )
         t += rng.expovariate(rate)
     packets.sort(key=lambda packet: packet.time)
     return Traffic(tuple(packets), start, end)
@@ -293,16 +311,50 @@ def scan_traffic(
     for i, (target, port) in enumerate(probes):
         t = start + i / rate
         sport, seq = rng.randrange(1024, 65536), rng.getrandbits(32)
-        packets.append(Packet(t, scanner, target, "tcp", sport, port, "S", seq,
-                              label="port_scan"))
+        packets.append(Packet(t, scanner, target, "tcp", sport, port, "S", seq, label="port_scan"))
         if port in opened:
-            packets.append(Packet(t + rtt, target, scanner, "tcp", port, sport, "SA",
-                                  rng.getrandbits(32), (seq + 1) % 2**32, label="port_scan"))
-            packets.append(Packet(t + 2 * rtt, scanner, target, "tcp", sport, port, "R",
-                                  (seq + 1) % 2**32, label="port_scan"))
+            packets.append(
+                Packet(
+                    t + rtt,
+                    target,
+                    scanner,
+                    "tcp",
+                    port,
+                    sport,
+                    "SA",
+                    rng.getrandbits(32),
+                    (seq + 1) % 2**32,
+                    label="port_scan",
+                )
+            )
+            packets.append(
+                Packet(
+                    t + 2 * rtt,
+                    scanner,
+                    target,
+                    "tcp",
+                    sport,
+                    port,
+                    "R",
+                    (seq + 1) % 2**32,
+                    label="port_scan",
+                )
+            )
         else:
-            packets.append(Packet(t + rtt, target, scanner, "tcp", port, sport, "RA", 0,
-                                  (seq + 1) % 2**32, label="port_scan"))
+            packets.append(
+                Packet(
+                    t + rtt,
+                    target,
+                    scanner,
+                    "tcp",
+                    port,
+                    sport,
+                    "RA",
+                    0,
+                    (seq + 1) % 2**32,
+                    label="port_scan",
+                )
+            )
     packets.sort(key=lambda packet: packet.time)
     return Traffic(tuple(packets), start, start + len(probes) / rate + 2 * rtt)
 

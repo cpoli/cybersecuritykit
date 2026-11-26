@@ -2,24 +2,28 @@
 
 from cybersecuritykit.network.systems.anomalies import rule_anomalies
 from cybersecuritykit.network.systems.arp import (
-    arp_poison,
-    arp_receive,
     ATTACKER_HOST,
     GATEWAY,
     VICTIM,
+    arp_poison,
+    arp_receive,
 )
 from cybersecuritykit.network.systems.firewall import filter_packets
 from cybersecuritykit.network.systems.routing import rip_update
+from cybersecuritykit.network.systems.scanning import (
+    SCANNER,
+    port_scan,
+)
 from cybersecuritykit.network.systems.synflood import (
-    check_syn_cookie,
-    syn_cookie,
     SYN_COOKIE_MSS,
     SYN_COOKIE_PERIOD,
+    check_syn_cookie,
+    syn_cookie,
     syn_flood,
 )
 from cybersecuritykit.network.systems.tcp import (
-    initial_sequence_number,
     ISN_SCHEMES,
+    initial_sequence_number,
     sequence_prediction,
 )
 from cybersecuritykit.network.systems.traffic import (
@@ -38,6 +42,8 @@ __all__: list[str] = [
     "arp_receive",
     "filter_packets",
     "rip_update",
+    "SCANNER",
+    "port_scan",
     "SYN_COOKIE_MSS",
     "SYN_COOKIE_PERIOD",
     "check_syn_cookie",
