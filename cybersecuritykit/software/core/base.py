@@ -6,6 +6,7 @@ from cybersecuritykit import _validation
 
 __all__: list[str] = [
     "ASLRResult",
+    "FuzzResult",
     "Gadget",
     "HeartbleedResult",
     "Instruction",
@@ -293,3 +294,31 @@ class HeartbleedResult:
     claimed_length: int
     response: bytes
     leaked: bytes
+
+
+@dataclass(frozen=True)
+class FuzzResult:
+    """A fuzzing campaign against one toy program.
+
+    Attributes
+    ----------
+    executions : int
+        Inputs run.
+    crashes : int
+        Runs that ended in an ``abort`` or a ``fault``.
+    first_crash : bytes or None
+        The first crashing input.
+    first_crash_at : int or None
+        Its 1-based execution number.
+    coverage_history : tuple of int
+        Distinct control-flow edges seen after each execution.
+    corpus : tuple of bytes
+        Seeds and inputs kept because they reached new edges; empty for random fuzzing.
+    """
+
+    executions: int
+    crashes: int
+    first_crash: bytes | None
+    first_crash_at: int | None
+    coverage_history: tuple[int, ...]
+    corpus: tuple[bytes, ...]

@@ -2,6 +2,7 @@
 
 from cybersecuritykit.software.core.base import (
     ASLRResult,
+    FuzzResult,
     Gadget,
     HeartbleedResult,
     Instruction,
@@ -15,6 +16,7 @@ from cybersecuritykit.software.core.base import (
 
 __all__: list[str] = [
     "ASLRResult",
+    "FuzzResult",
     "Gadget",
     "HeartbleedResult",
     "Instruction",

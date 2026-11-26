@@ -11,6 +11,11 @@ from cybersecuritykit.software.systems.format_string import (
     format_string_target,
     format_string_write,
 )
+from cybersecuritykit.software.systems.fuzzing import (
+    coverage_fuzz,
+    magic_target,
+    random_fuzz,
+)
 from cybersecuritykit.software.systems.heartbleed import (
     HEARTBLEED_MAX,
     RECORD_SIZE,
@@ -56,6 +61,7 @@ __all__: list[str] = [
     "aslr_brute_force",
     "assemble",
     "CANARY_SLOT",
+    "coverage_fuzz",
     "DATA_BASE",
     "disassemble",
     "expected_attempts",
@@ -74,10 +80,12 @@ __all__: list[str] = [
     "heartbleed_secret",
     "heartbleed_target",
     "LIBC_BASE",
+    "magic_target",
     "memory_map",
     "monitor_target",
     "NAME_BUFFER",
     "OPCODES",
+    "random_fuzz",
     "RECORD_SIZE",
     "return_into_libc",
     "rop_attack",
