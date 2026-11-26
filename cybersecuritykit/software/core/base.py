@@ -7,6 +7,7 @@ from cybersecuritykit import _validation
 __all__: list[str] = [
     "ASLRResult",
     "Gadget",
+    "HeartbleedResult",
     "Instruction",
     "Layout",
     "Mitigations",
@@ -270,3 +271,25 @@ class ASLRResult:
     attempts: int
     success: bool
     libc_base: int | None
+
+
+@dataclass(frozen=True)
+class HeartbleedResult:
+    """Outcome of :func:`~cybersecuritykit.software.heartbleed`.
+
+    Attributes
+    ----------
+    payload : bytes
+        Bytes the heartbeat request actually carried.
+    claimed_length : int
+        Length the request claimed.
+    response : bytes
+        What the server echoed back.
+    leaked : bytes
+        The part of the response beyond the payload: memory the client never sent.
+    """
+
+    payload: bytes
+    claimed_length: int
+    response: bytes
+    leaked: bytes

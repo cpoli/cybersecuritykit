@@ -11,6 +11,13 @@ from cybersecuritykit.software.systems.format_string import (
     format_string_target,
     format_string_write,
 )
+from cybersecuritykit.software.systems.heartbleed import (
+    HEARTBLEED_MAX,
+    RECORD_SIZE,
+    heartbleed,
+    heartbleed_secret,
+    heartbleed_target,
+)
 from cybersecuritykit.software.systems.overflow import (
     FINGERD_BUFFER,
     SMASH_BUFFER,
@@ -62,11 +69,16 @@ __all__: list[str] = [
     "format_string_write",
     "function_pointer_attack",
     "function_pointer_target",
+    "heartbleed",
+    "HEARTBLEED_MAX",
+    "heartbleed_secret",
+    "heartbleed_target",
     "LIBC_BASE",
     "memory_map",
     "monitor_target",
     "NAME_BUFFER",
     "OPCODES",
+    "RECORD_SIZE",
     "return_into_libc",
     "rop_attack",
     "rop_chain",
