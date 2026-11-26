@@ -38,6 +38,7 @@ __all__: list[str] = [
     "RoutingTable",
     "RuleAnomaly",
     "SequencePredictionResult",
+    "SynFloodResult",
     "Traffic",
 ]
 
@@ -492,3 +493,29 @@ class RuleAnomaly:
     kind: str
     first: int
     second: int
+
+
+@dataclass(frozen=True)
+class SynFloodResult:
+    """How a listening server fared under a SYN flood.
+
+    Attributes
+    ----------
+    syncookies : bool
+        Whether the server answered with SYN cookies once its backlog filled.
+    legit_attempts, legit_served : int
+        Genuine connection attempts and how many completed.
+    success_rate : float
+        ``legit_served / legit_attempts`` (1.0 when there were none).
+    peak_backlog : int
+        The most half-open connections held at once.
+    cookies_sent : int
+        SYN-ACKs that carried a cookie instead of creating state.
+    """
+
+    syncookies: bool
+    legit_attempts: int
+    legit_served: int
+    success_rate: float
+    peak_backlog: int
+    cookies_sent: int

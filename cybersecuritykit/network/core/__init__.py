@@ -20,6 +20,7 @@ from cybersecuritykit.network.core.base import (
     RoutingTable,
     RuleAnomaly,
     SequencePredictionResult,
+    SynFloodResult,
     TCP_FLAGS,
     Traffic,
 )
@@ -45,5 +46,6 @@ __all__: list[str] = [
     "RoutingTable",
     "RuleAnomaly",
     "SequencePredictionResult",
+    "SynFloodResult",
     "Traffic",
 ]
