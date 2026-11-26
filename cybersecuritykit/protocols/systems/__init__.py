@@ -11,6 +11,7 @@ from cybersecuritykit.protocols.systems.ban import (
     ban_said,
     ban_sees,
 )
+from cybersecuritykit.protocols.systems.bellare_rogaway import reflection_attack
 from cybersecuritykit.protocols.systems.diffie_hellman import (
     dh_group,
     dh_keypair,
@@ -88,6 +89,7 @@ __all__: list[str] = [
     "pkcs1_conforming",
     "pkcs1_decrypt",
     "pkcs1_encrypt",
+    "reflection_attack",
     "rsa_decrypt",
     "rsa_encrypt",
     "rsa_key",
