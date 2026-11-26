@@ -2,6 +2,7 @@
 
 from cybersecuritykit.software.core.base import (
     ASLRResult,
+    ConcolicResult,
     FuzzResult,
     Gadget,
     HeartbleedResult,
@@ -11,6 +12,7 @@ from cybersecuritykit.software.core.base import (
     Program,
     Region,
     SmashResult,
+    SymbolicPath,
     VMResult,
 )
 from cybersecuritykit.software.systems import (
@@ -29,7 +31,9 @@ from cybersecuritykit.software.systems import (
     anderson_overflow,
     aslr_brute_force,
     assemble,
+    concolic_test,
     coverage_fuzz,
+    dart_target,
     disassemble,
     expected_attempts,
     find_gadgets,
@@ -54,6 +58,7 @@ from cybersecuritykit.software.systems import (
     shellcode,
     smash_target,
     stack_smash,
+    symbolic_execute,
     toy_libc,
 )
 
@@ -63,7 +68,10 @@ __all__: list[str] = [
     "ASLRResult",
     "assemble",
     "CANARY_SLOT",
+    "concolic_test",
+    "ConcolicResult",
     "coverage_fuzz",
+    "dart_target",
     "DATA_BASE",
     "disassemble",
     "expected_attempts",
@@ -107,6 +115,8 @@ __all__: list[str] = [
     "SmashResult",
     "stack_smash",
     "STACK_TOP",
+    "symbolic_execute",
+    "SymbolicPath",
     "TEXT_BASE",
     "toy_libc",
     "VMResult",

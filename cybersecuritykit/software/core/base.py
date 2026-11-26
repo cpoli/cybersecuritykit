@@ -6,6 +6,7 @@ from cybersecuritykit import _validation
 
 __all__: list[str] = [
     "ASLRResult",
+    "ConcolicResult",
     "FuzzResult",
     "Gadget",
     "HeartbleedResult",
@@ -15,6 +16,7 @@ __all__: list[str] = [
     "Program",
     "Region",
     "SmashResult",
+    "SymbolicPath",
     "VMResult",
 ]
 
@@ -322,3 +324,42 @@ class FuzzResult:
     first_crash_at: int | None
     coverage_history: tuple[int, ...]
     corpus: tuple[bytes, ...]
+
+
+@dataclass(frozen=True)
+class SymbolicPath:
+    """One feasible path found by :func:`~cybersecuritykit.software.symbolic_execute`.
+
+    Attributes
+    ----------
+    constraints : tuple of str
+        The path condition, one branch decision per entry, over input bytes
+        ``in[0]``, ``in[1]``, ... (arithmetic is modulo 2**16).
+    outcome : str
+        ``"exit"``, ``"abort"`` or ``"timeout"``.
+    example : bytes
+        An input that satisfies the path condition.
+    """
+
+    constraints: tuple[str, ...]
+    outcome: str
+    example: bytes
+
+
+@dataclass(frozen=True)
+class ConcolicResult:
+    """A DART-style directed test run of :func:`~cybersecuritykit.software.concolic_test`.
+
+    Attributes
+    ----------
+    inputs : tuple of bytes
+        Every input executed, in order; the first is random.
+    paths : tuple of tuple of str
+        The path condition each input followed.
+    crash : bytes or None
+        The first input that reached ``ABORT``.
+    """
+
+    inputs: tuple[bytes, ...]
+    paths: tuple[tuple[str, ...], ...]
+    crash: bytes | None

@@ -2,6 +2,7 @@
 
 from cybersecuritykit.software.core.base import (
     ASLRResult,
+    ConcolicResult,
     FuzzResult,
     Gadget,
     HeartbleedResult,
@@ -11,11 +12,13 @@ from cybersecuritykit.software.core.base import (
     Program,
     Region,
     SmashResult,
+    SymbolicPath,
     VMResult,
 )
 
 __all__: list[str] = [
     "ASLRResult",
+    "ConcolicResult",
     "FuzzResult",
     "Gadget",
     "HeartbleedResult",
@@ -25,5 +28,6 @@ __all__: list[str] = [
     "Program",
     "Region",
     "SmashResult",
+    "SymbolicPath",
     "VMResult",
 ]

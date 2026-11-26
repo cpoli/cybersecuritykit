@@ -43,6 +43,11 @@ from cybersecuritykit.software.systems.reuse import (
     rop_attack,
     rop_chain,
 )
+from cybersecuritykit.software.systems.symbolic import (
+    concolic_test,
+    dart_target,
+    symbolic_execute,
+)
 from cybersecuritykit.software.systems.vm import (
     DATA_BASE,
     LIBC_BASE,
@@ -61,7 +66,9 @@ __all__: list[str] = [
     "aslr_brute_force",
     "assemble",
     "CANARY_SLOT",
+    "concolic_test",
     "coverage_fuzz",
+    "dart_target",
     "DATA_BASE",
     "disassemble",
     "expected_attempts",
@@ -96,6 +103,7 @@ __all__: list[str] = [
     "smash_target",
     "stack_smash",
     "STACK_TOP",
+    "symbolic_execute",
     "TEXT_BASE",
     "toy_libc",
 ]
