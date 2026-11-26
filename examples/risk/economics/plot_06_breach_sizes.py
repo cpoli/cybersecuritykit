@@ -52,8 +52,8 @@ plt.show()
 # %%
 # Exercise
 # --------
-# Draw only 50 lognormal breaches. Can the test still tell the two
-# distributions apart? How many breaches does it need before the p-value
-# drops below 0.01?
+# Draw only 20 lognormal breaches. Which distribution does the test prefer,
+# and is the preference significant? Try 30 and 40 breaches: when does the
+# p-value drop below 0.01?
 #
 # A worked solution is in :doc:`/exercises/risk`.
