@@ -38,7 +38,9 @@ privacy = csk.privacy
 answers = [i % 4 == 0 for i in range(2000)]
 survey = privacy.randomized_response(answers, 0.75, seed=1965)
 print(f"true share {survey.true_fraction:.3f}, observed yes {survey.yes_fraction:.3f}")
-print(f"estimate {survey.estimate:.3f} +- {survey.standard_error:.3f}, epsilon {survey.epsilon:.2f}")
+print(
+    f"estimate {survey.estimate:.3f} +- {survey.standard_error:.3f}, epsilon {survey.epsilon:.2f}"
+)
 assert abs(survey.estimate - 0.25) < 3 * survey.standard_error
 
 # %%

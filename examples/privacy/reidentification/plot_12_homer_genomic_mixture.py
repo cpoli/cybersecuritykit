@@ -51,7 +51,9 @@ others = [privacy.homer_test(g, mixture, reference).t_statistic for g in outside
 found = sum(t > 3 for t in members)
 false = sum(t > 3 for t in others)
 print(f"members detected: {found} of {len(pool)}; outsiders accused: {false} of {len(outsiders)}")
-print(f"mean T: members {sum(members) / len(members):.1f}, outsiders {sum(others) / len(others):.1f}")
+print(
+    f"mean T: members {sum(members) / len(members):.1f}, outsiders {sum(others) / len(others):.1f}"
+)
 assert found >= 45
 assert false <= 2
 

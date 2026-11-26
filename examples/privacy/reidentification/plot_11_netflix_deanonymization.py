@@ -59,7 +59,9 @@ assert match.eccentricity > match.phi
 for count in (2, 4, 6, 8):
     found = wrong = 0
     for user in range(40):
-        m = privacy.sparse_deanonymize(data, privacy.auxiliary_information(data, user, count, seed=user))
+        m = privacy.sparse_deanonymize(
+            data, privacy.auxiliary_information(data, user, count, seed=user)
+        )
         found += m.match == user
         wrong += m.match is not None and m.match != user
     print(f"{count} ratings: {found} of 40 found, {wrong} wrong")

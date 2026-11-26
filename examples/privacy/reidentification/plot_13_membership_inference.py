@@ -38,7 +38,8 @@ members = privacy.synthetic_records(200, seed=2017)
 outsiders = privacy.synthetic_records(200, seed=2018)
 model = privacy.train_histogram(members)
 attack = privacy.membership_inference(model, members, outsiders, seed=1)
-print(f"threshold {attack.threshold:.2f}: accuracy {attack.accuracy:.2f}, advantage {attack.advantage:.2f}")
+print(f"threshold {attack.threshold:.2f}: accuracy {attack.accuracy:.2f}")
+print(f"advantage {attack.advantage:.2f}")
 assert attack.advantage > 0.2
 
 # %%

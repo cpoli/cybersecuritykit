@@ -76,7 +76,9 @@ assert attack.answer == attack.truth
 
 recovered = []
 for person in people:
-    result = privacy.tracker_attack(people, lambda r, p=person: r.name == p.name, tracker, k, salary)
+    result = privacy.tracker_attack(
+        people, lambda r, p=person: r.name == p.name, tracker, k, salary
+    )
     recovered.append(result.answer)
     count = privacy.tracker_attack(people, lambda r, p=person: r.name == p.name, tracker, k)
     assert count.answer == 1
