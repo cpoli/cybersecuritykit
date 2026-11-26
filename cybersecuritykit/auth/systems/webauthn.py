@@ -94,7 +94,7 @@ def webauthn_get(
 
     Returns
     -------
-    Assertion or None
+    cybersecuritykit.auth.core.base.Assertion or None
         The signed assertion, or ``None`` when the browser or authenticator refuses.
 
     Examples
@@ -124,7 +124,7 @@ def webauthn_verify(
     ----------
     credential : WebAuthnCredential
         The stored public credential.
-    assertion : Assertion
+    assertion : cybersecuritykit.auth.core.base.Assertion
         The assertion received.
     challenge : bytes
         The challenge the server issued.
