@@ -374,6 +374,12 @@ that cannot be simulated faithfully.
   its own gallery example. The Orange Book entry keeps 1985 (DoD
   5200.28-STD) and cites the 1983 first issue; capability security and
   signatures cross-link blockchainkit.
+- 2026-11-26: S5 `auth` done: 17 breakthroughs, each with its own gallery
+  example. CTSS and the first password-file leak (1962) dropped, since its
+  only sources are later recollections and it has no mechanism to implement;
+  it is mentioned in the Wilkes entry instead. The other [check] date was
+  verified: Wilkes's one-way storage is in *Time-Sharing Computer Systems*
+  (1968).
 
 ## Verification
 
