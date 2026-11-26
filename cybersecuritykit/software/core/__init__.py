@@ -1,6 +1,7 @@
 """Result types for :mod:`cybersecuritykit.software`."""
 
 from cybersecuritykit.software.core.base import (
+    ASLRResult,
     Gadget,
     Instruction,
     Layout,
@@ -12,6 +13,7 @@ from cybersecuritykit.software.core.base import (
 )
 
 __all__: list[str] = [
+    "ASLRResult",
     "Gadget",
     "Instruction",
     "Layout",

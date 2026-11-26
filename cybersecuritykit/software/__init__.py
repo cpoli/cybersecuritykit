@@ -1,6 +1,7 @@
 """Software security: memory-safety bugs on a toy machine, defences, and bug finding."""
 
 from cybersecuritykit.software.core.base import (
+    ASLRResult,
     Gadget,
     Instruction,
     Layout,
@@ -20,8 +21,10 @@ from cybersecuritykit.software.systems import (
     STACK_TOP,
     TEXT_BASE,
     anderson_overflow,
+    aslr_brute_force,
     assemble,
     disassemble,
+    expected_attempts,
     find_gadgets,
     fingerd_attack,
     fingerd_target,
@@ -41,9 +44,12 @@ from cybersecuritykit.software.systems import (
 
 __all__: list[str] = [
     "anderson_overflow",
+    "aslr_brute_force",
+    "ASLRResult",
     "assemble",
     "DATA_BASE",
     "disassemble",
+    "expected_attempts",
     "find_gadgets",
     "fingerd_attack",
     "FINGERD_BUFFER",

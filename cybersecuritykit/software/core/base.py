@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from cybersecuritykit import _validation
 
 __all__: list[str] = [
+    "ASLRResult",
     "Gadget",
     "Instruction",
     "Layout",
@@ -244,3 +245,28 @@ class Gadget:
     address: int
     instructions: tuple[Instruction, ...]
     text: str
+
+
+@dataclass(frozen=True)
+class ASLRResult:
+    """Outcome of :func:`~cybersecuritykit.software.aslr_brute_force`.
+
+    Attributes
+    ----------
+    bits : int
+        Bits of libc randomization.
+    rerandomize : bool
+        Whether every attempt met a freshly randomized target.
+    attempts : int
+        Attacks sent, the successful one included.
+    success : bool
+        Whether one of them reached ``system("/bin/sh")``.
+    libc_base : int or None
+        The libc base that worked, or ``None``.
+    """
+
+    bits: int
+    rerandomize: bool
+    attempts: int
+    success: bool
+    libc_base: int | None

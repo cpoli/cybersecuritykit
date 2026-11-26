@@ -1,5 +1,9 @@
 """Models and algorithms for :mod:`cybersecuritykit.software`."""
 
+from cybersecuritykit.software.systems.aslr import (
+    aslr_brute_force,
+    expected_attempts,
+)
 from cybersecuritykit.software.systems.overflow import (
     FINGERD_BUFFER,
     SMASH_BUFFER,
@@ -35,9 +39,11 @@ from cybersecuritykit.software.systems.vm import (
 
 __all__: list[str] = [
     "anderson_overflow",
+    "aslr_brute_force",
     "assemble",
     "DATA_BASE",
     "disassemble",
+    "expected_attempts",
     "find_gadgets",
     "fingerd_attack",
     "FINGERD_BUFFER",
