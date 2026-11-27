@@ -361,6 +361,11 @@ that cannot be simulated faithfully.
   1990), oil and vinegar is Kipnis-Patarin-Goubin (EUROCRYPT 1999) with
   Patarin's balanced scheme (1997) in the text, and Fiat-Shamir with aborts
   is ASIACRYPT 2009, not 2012.
+- 2026-11-26: S12 `privacy` done: 17 breakthroughs, each with its own gallery
+  example. Dalenius's disclosure goal (1977) dropped, since it is a goal with
+  no mechanism to simulate; the page introduction tells it instead. Sweeney's
+  linkage is dated 1997 (the Massachusetts re-identification and her *J. Law
+  Med. Ethics* paper), with the 2000 uniqueness estimate in the text.
 
 ## Verification
 
