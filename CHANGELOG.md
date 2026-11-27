@@ -101,3 +101,21 @@
   normalization, Valdes-Skinner alert correlation, and McHugh's and Sommer
   and Paxson's evaluation pitfalls, all over `network`'s synthetic traffic;
   a 17-entry history page, 17 gallery examples and 17 exercises.
+- `software`: a toy 16-bit VM with an assembler, a toy libc and switchable
+  mitigations (canaries, W^X, ASLR, coarse CFI); the Anderson overflow, the
+  fingerd exploit, Aleph One's NOP sleds, return-into-libc, format-string
+  leaks and writes, ROP with gadget search, ASLR brute force and a
+  Heartbleed-style over-read; random and coverage-guided fuzzing, King's
+  symbolic execution and DART concolic testing; SQL injection on a toy query
+  language and reflected XSS on a toy template engine; a 17-entry history
+  page, 17 gallery examples and 17 exercises.
+- `protocols`: toy RSA with PKCS #1 v1.5 and Bleichenbacher's padding-oracle
+  attack, Diffie-Hellman with baby-step giant-step and the man in the middle,
+  Needham-Schroeder with Denning-Sacco replay, Kerberos tickets and
+  authenticators, Bellare-Rogaway reflection and matching conversations, a
+  Dolev-Yao closure, BAN logic, Lowe's attack with a breadth-first model
+  checker, EKE against offline dictionary attacks, SIGMA against identity
+  misbinding, SSL cipher-suite rollback, TLS renegotiation splicing, Logjam,
+  Signal's X3DH and double ratchet, KRACK key reinstallation and a TLS 1.3
+  handshake with its downgrade sentinel, all on simulated transcripts; a
+  17-entry history page, 18 gallery examples and 18 exercises.
