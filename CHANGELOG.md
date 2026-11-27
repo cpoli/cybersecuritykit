@@ -91,3 +91,11 @@
   and ECH on-path observer, and seeded synthetic traffic (`Traffic`,
   `Packet`) for `detection`; a 16-entry history page, 16 gallery examples
   and 16 exercises.
+- `software`: a toy 16-bit VM with an assembler, a toy libc and switchable
+  mitigations (canaries, W^X, ASLR, coarse CFI); the Anderson overflow, the
+  fingerd exploit, Aleph One's NOP sleds, return-into-libc, format-string
+  leaks and writes, ROP with gadget search, ASLR brute force and a
+  Heartbleed-style over-read; random and coverage-guided fuzzing, King's
+  symbolic execution and DART concolic testing; SQL injection on a toy query
+  language and reflected XSS on a toy template engine; a 17-entry history
+  page, 17 gallery examples and 17 exercises.

@@ -403,6 +403,12 @@ that cannot be simulated faithfully.
   unverified attack sizes. SYN cookies' HMAC and the BGP hijack's eclipse
   attacks cross-link blockchainkit. `systems.traffic` (`Traffic`, `Packet`,
   the benign and attack generators) is the stable interface for `detection`.
+- 2026-11-27: S7 `software` done: 17 breakthroughs, each with its own gallery
+  example. Ownership and borrowing (2015) dropped, since the toy VM has no
+  type system to check, so it would be prose without a mechanism. The dates
+  marked [check] were verified: cross-site scripting is CERT Advisory
+  CA-2000-02 (February 2000), not 2005, and W^X is OpenBSD 3.3 (May 2003),
+  not 2004.
 
 ## Verification
 
