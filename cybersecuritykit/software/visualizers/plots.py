@@ -46,7 +46,7 @@ def plot_memory_map(regions: Sequence[Region], ax: Axes | None = None) -> Axes:
     Parameters
     ----------
     regions : sequence of Region
-        From :func:`~cybersecuritykit.software.memory_map`.
+        From :func:`~cybersecuritykit.software.systems.vm.memory_map`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -72,7 +72,7 @@ def plot_smash_success(results: Sequence[SmashResult], ax: Axes | None = None) -
     Parameters
     ----------
     results : sequence of SmashResult
-        From :func:`~cybersecuritykit.software.stack_smash`, one per sled length.
+        From :func:`~cybersecuritykit.software.systems.overflow.stack_smash`, one per sled length.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -97,7 +97,7 @@ def plot_aslr_attempts(results: Sequence[ASLRResult], ax: Axes | None = None) ->
     Parameters
     ----------
     results : sequence of ASLRResult
-        From :func:`~cybersecuritykit.software.aslr_brute_force`.
+        From :func:`~cybersecuritykit.software.systems.aslr.aslr_brute_force`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -123,8 +123,8 @@ def plot_coverage(runs: Mapping[str, FuzzResult], ax: Axes | None = None) -> Axe
     ----------
     runs : mapping of str to FuzzResult
         Campaign name to result, from
-        :func:`~cybersecuritykit.software.random_fuzz` or
-        :func:`~cybersecuritykit.software.coverage_fuzz`.
+        :func:`~cybersecuritykit.software.systems.fuzzing.random_fuzz` or
+        :func:`~cybersecuritykit.software.systems.fuzzing.coverage_fuzz`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -148,7 +148,7 @@ def plot_leak(result: HeartbleedResult, ax: Axes | None = None) -> Axes:
     Parameters
     ----------
     result : HeartbleedResult
-        From :func:`~cybersecuritykit.software.heartbleed`.
+        From :func:`~cybersecuritykit.software.systems.heartbleed.heartbleed`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 

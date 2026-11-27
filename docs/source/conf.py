@@ -136,6 +136,22 @@ napoleon_type_aliases = {
     "XMSSPublicKey": "cybersecuritykit.pqc.core.base.XMSSPublicKey",
     "XMSSSignature": "cybersecuritykit.pqc.core.base.XMSSSignature",
     "XMSSSigned": "cybersecuritykit.pqc.core.base.XMSSSigned",
+    # software
+    "ASLRResult": "cybersecuritykit.software.core.base.ASLRResult",
+    "ConcolicResult": "cybersecuritykit.software.core.base.ConcolicResult",
+    "FuzzResult": "cybersecuritykit.software.core.base.FuzzResult",
+    "Gadget": "cybersecuritykit.software.core.base.Gadget",
+    "HeartbleedResult": "cybersecuritykit.software.core.base.HeartbleedResult",
+    "Instruction": "cybersecuritykit.software.core.base.Instruction",
+    "Layout": "cybersecuritykit.software.core.base.Layout",
+    "Mitigations": "cybersecuritykit.software.core.base.Mitigations",
+    "Program": "cybersecuritykit.software.core.base.Program",
+    "QueryResult": "cybersecuritykit.software.core.base.QueryResult",
+    "Region": "cybersecuritykit.software.core.base.Region",
+    "SmashResult": "cybersecuritykit.software.core.base.SmashResult",
+    "SymbolicPath": "cybersecuritykit.software.core.base.SymbolicPath",
+    "VMResult": "cybersecuritykit.software.core.base.VMResult",
+    "XSSResult": "cybersecuritykit.software.core.base.XSSResult",
 }
 
 autodoc_default_options = {

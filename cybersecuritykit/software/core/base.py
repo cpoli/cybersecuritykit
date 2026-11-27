@@ -96,7 +96,7 @@ class Program:
         Writable globals, loaded at ``data_base``.
     text_base, data_base : int
         Load addresses.
-    symbols : tuple of (str, int)
+    symbols : tuple of tuple
         Every label and its address, sorted by name.
     """
 
@@ -176,7 +176,7 @@ class VMResult:
         The string passed to ``SHELL``, when it ran.
     steps : int
         Instructions executed.
-    coverage : frozenset of (int, int)
+    coverage : frozenset of tuple
         Control-flow edges ``(from, to)`` taken by jumps, branches, calls and returns.
     layout : Layout
         The run's libc base, stack top and canary.
@@ -255,7 +255,7 @@ class Gadget:
 
 @dataclass(frozen=True)
 class ASLRResult:
-    """Outcome of :func:`~cybersecuritykit.software.aslr_brute_force`.
+    """Outcome of :func:`~cybersecuritykit.software.systems.aslr.aslr_brute_force`.
 
     Attributes
     ----------
@@ -280,7 +280,7 @@ class ASLRResult:
 
 @dataclass(frozen=True)
 class HeartbleedResult:
-    """Outcome of :func:`~cybersecuritykit.software.heartbleed`.
+    """Outcome of :func:`~cybersecuritykit.software.systems.heartbleed.heartbleed`.
 
     Attributes
     ----------
@@ -330,7 +330,9 @@ class FuzzResult:
 
 @dataclass(frozen=True)
 class SymbolicPath:
-    """One feasible path found by :func:`~cybersecuritykit.software.symbolic_execute`.
+    """One feasible path, found by symbolic execution.
+
+    From :func:`~cybersecuritykit.software.systems.symbolic.symbolic_execute`.
 
     Attributes
     ----------
@@ -350,7 +352,9 @@ class SymbolicPath:
 
 @dataclass(frozen=True)
 class ConcolicResult:
-    """A DART-style directed test run of :func:`~cybersecuritykit.software.concolic_test`.
+    """A DART-style directed test run.
+
+    From :func:`~cybersecuritykit.software.systems.symbolic.concolic_test`.
 
     Attributes
     ----------
@@ -369,7 +373,9 @@ class ConcolicResult:
 
 @dataclass(frozen=True)
 class QueryResult:
-    """A login attempt on the toy query language, from :func:`~cybersecuritykit.software.login`.
+    """A login attempt on the toy query language.
+
+    From :func:`~cybersecuritykit.software.systems.web.login`.
 
     Attributes
     ----------
@@ -388,7 +394,7 @@ class QueryResult:
 
 @dataclass(frozen=True)
 class XSSResult:
-    """A rendered page, from :func:`~cybersecuritykit.software.reflected_xss`.
+    """A rendered page, from :func:`~cybersecuritykit.software.systems.web.reflected_xss`.
 
     Attributes
     ----------

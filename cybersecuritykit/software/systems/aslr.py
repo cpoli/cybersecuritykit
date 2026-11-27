@@ -71,7 +71,10 @@ def aslr_brute_force(
     rerandomize: bool = False,
     max_attempts: int | None = None,
 ) -> ASLRResult:
-    """Repeat :func:`return_into_libc` against a W^X + ASLR fingerd until it works.
+    """Repeat return-into-libc against a W^X + ASLR fingerd until it works.
+
+    Each attempt runs
+    :func:`~cybersecuritykit.software.systems.reuse.return_into_libc`.
 
     Against a fork server (``rerandomize=False``) the layout is the same each
     time, so the attacker tries slides ``0, 1, 2, ...`` in turn. Against a

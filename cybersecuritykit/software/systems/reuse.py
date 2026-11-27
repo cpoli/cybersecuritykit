@@ -106,7 +106,7 @@ def find_gadgets(program: Program, max_instructions: int = 3) -> tuple[Gadget, .
     Parameters
     ----------
     program : Program
-        Code to scan, such as :func:`toy_libc`.
+        Code to scan, such as :func:`~cybersecuritykit.software.systems.vm.toy_libc`.
     max_instructions : int, optional
         Longest gadget, ``RET`` included.
 

@@ -361,6 +361,12 @@ that cannot be simulated faithfully.
   1990), oil and vinegar is Kipnis-Patarin-Goubin (EUROCRYPT 1999) with
   Patarin's balanced scheme (1997) in the text, and Fiat-Shamir with aborts
   is ASIACRYPT 2009, not 2012.
+- 2026-11-27: S7 `software` done: 17 breakthroughs, each with its own gallery
+  example. Ownership and borrowing (2015) dropped, since the toy VM has no
+  type system to check, so it would be prose without a mechanism. The dates
+  marked [check] were verified: cross-site scripting is CERT Advisory
+  CA-2000-02 (February 2000), not 2005, and W^X is OpenBSD 3.3 (May 2003),
+  not 2004.
 
 ## Verification
 
