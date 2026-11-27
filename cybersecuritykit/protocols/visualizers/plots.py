@@ -5,6 +5,7 @@ Not imported by the subpackage, so ``import cybersecuritykit`` stays stdlib-only
 
 from __future__ import annotations
 
+import textwrap
 from collections.abc import Sequence
 
 import matplotlib.pyplot as plt
@@ -33,6 +34,10 @@ _SAFE = "#16a34a"
 _ATTACKERS = frozenset({"M", "I", "E"})
 
 
+def _is_attacker(name: str) -> bool:
+    return name.split("(")[0] in _ATTACKERS
+
+
 def _axes(ax: Axes | None) -> Axes:
     if ax is None:
         _, ax = plt.subplots()
@@ -46,8 +51,10 @@ def plot_sequence_diagram(
 
     One vertical lifeline per participant, in order of first appearance;
     each message is an arrow labelled with its step and content. Messages
-    from an attacker (``M``, ``I`` or ``E``) are red; a participant's
+    from an attacker (``M``, ``I`` or ``E``, also ``M(B)`` for M posing as B)
+    are red; a participant's
     message to itself (an abort or a check) is a marker on its lifeline.
+    Long labels are wrapped.
 
     Parameters
     ----------
@@ -72,20 +79,21 @@ def plot_sequence_diagram(
     depth = len(transcript) + 1
     for name, x in column.items():
         ax.plot([x, x], [0.5, -depth], color=_NEUTRAL, lw=1)
-        colour = _ATTACKER if name in _ATTACKERS else _HONEST
+        colour = _ATTACKER if _is_attacker(name) else _HONEST
         ax.text(x, 0.8, name, ha="center", va="bottom", fontweight="bold", color=colour)
     for m in transcript:
         y = -m.step
-        colour = _ATTACKER if m.sender in _ATTACKERS else _HONEST
+        label = textwrap.fill(f"{m.step}. {m.label}", 48)
+        colour = _ATTACKER if _is_attacker(m.sender) else _HONEST
         x0, x1 = column[m.sender], column[m.receiver]
         if x0 == x1:
             ax.plot([x0], [y], marker="s", color=colour)
-            ax.text(x0 + 0.08, y, f"{m.step}. {m.label}", va="center", fontsize=7)
+            ax.text(x0 + 0.08, y, label, va="center", fontsize=7)
             continue
         ax.annotate(
             "", xy=(x1, y), xytext=(x0, y), arrowprops={"arrowstyle": "->", "color": colour}
         )
-        ax.text((x0 + x1) / 2, y + 0.12, f"{m.step}. {m.label}", ha="center", fontsize=7)
+        ax.text((x0 + x1) / 2, y + 0.08, label, ha="center", va="bottom", fontsize=7)
     ax.set_xlim(-0.6, max(len(names) - 0.4, 0.6))
     ax.set_ylim(-depth, 1.4)
     ax.set_axis_off()

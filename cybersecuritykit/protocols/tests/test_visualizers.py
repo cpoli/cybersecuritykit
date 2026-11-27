@@ -29,6 +29,15 @@ def test_sequence_diagram_draws_one_lifeline_per_participant():
     assert len(arrows) == len(result.transcript) - 1
 
 
+def test_sequence_diagram_colours_masquerading_attackers_and_wraps_long_labels():
+    ax = plot_sequence_diagram(protocols.reflection_attack().transcript)
+    heads = {t.get_text(): t.get_color() for t in ax.texts if t.get_fontweight() == "bold"}
+    assert heads["M(B)"] == "#dc2626" and heads["A"] == "#2563eb"
+    long = protocols.ssl_negotiate(version=2).transcript
+    labels = [t.get_text() for t in plot_sequence_diagram(long).texts if t.get_text()[:1].isdigit()]
+    assert "\n" in labels[0] and all(len(line) <= 48 for s in labels for line in s.split("\n"))
+
+
 def test_sequence_diagram_reuses_given_axes_and_handles_empty_transcripts():
     _, given = plt.subplots()
     assert plot_sequence_diagram((), ax=given) is given
