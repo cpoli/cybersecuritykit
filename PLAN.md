@@ -57,7 +57,8 @@ immediately before editing and keeps the edit minimal.
   S5 `auth`, S6 `access`, S7 `software`, S9 `malware`, S10 `network`,
   S12 `privacy`, S13 `risk`.
 - **Wave 2 (may reuse wave 1):** S3 `pqc` (may reuse `symmetric` helpers),
-  S8 `sidechannel` (targets toy ciphers from `symmetric` and toy RSA),
+  S8 `sidechannel` (targets toy ciphers from `symmetric` and toy RSA; done
+  2026-11-27 after a hold, see the progress notes),
   S11 `detection` (consumes synthetic traffic from `network`).
 - **S14, integration** (Phase 3), after all domains.
 
@@ -231,13 +232,13 @@ that cannot be simulated faithfully.
 9. 2003 -- Brumley-Boneh remote timing
 10. 2003 -- Ishai-Sahai-Wagner probing model
 11. 2004 -- correlation power analysis
-12. 2005 -- Bernstein's AES cache timing and Osvik-Shamir-Tromer prime+probe
+12. 2005 -- Bernstein's AES cache timing (as a statistical model; prime+probe in prose only)
 13. 2011 -- TVLA: leakage assessment by t-test
 14. 2013 -- Lucky Thirteen
-15. 2014 -- Flush+Reload
-16. 2014 -- Rowhammer (simulated DRAM)
+15. ~~2014 -- Flush+Reload~~ narrowed out: prose only
+16. ~~2014 -- Rowhammer (simulated DRAM)~~ narrowed out: prose only
 17. 2014 -- acoustic cryptanalysis (Genkin-Shamir-Tromer)
-18. 2018 -- Spectre and Meltdown, on a toy speculative CPU
+18. ~~2018 -- Spectre and Meltdown, on a toy speculative CPU~~ narrowed out: prose only
 
 ### malware
 
@@ -403,6 +404,13 @@ that cannot be simulated faithfully.
   unverified attack sizes. SYN cookies' HMAC and the BGP hijack's eclipse
   attacks cross-link blockchainkit. `systems.traffic` (`Traffic`, `Packet`,
   the benign and attack generators) is the stable interface for `detection`.
+- 2026-11-27: S11 `detection` done: 17 breakthroughs, each with its own
+  gallery example and exercise. Anderson's 1980 surveillance report is told
+  inside the Denning entry rather than as its own; ROC analysis is dated
+  1954 (Peterson, Birdsall and Fox) and Stoll's honeypot 1988 (*CACM*
+  "Stalking the wily hacker"). The Stoll entry cross-links blockchainkit's
+  honeypot material. Packet traces come from `network`'s generators by
+  import (recorded in CLAUDE.md).
 - 2026-11-27: S7 `software` done: 17 breakthroughs, each with its own gallery
   example. Ownership and borrowing (2015) dropped, since the toy VM has no
   type system to check, so it would be prose without a mechanism. The dates
@@ -418,6 +426,18 @@ that cannot be simulated faithfully.
   `rsa_decrypt`, `rsa_sign`, `rsa_verify`) and Diffie-Hellman (`dh_group`,
   `dh_keypair`, `dh_shared_secret`, `discrete_log`) are the stable interface
   for `sidechannel`.
+- 2026-11-27: S8 `sidechannel` on hold. Scope narrowed to 15 entries: Flush+Reload,
+  Rowhammer and Spectre/Meltdown move to prose only, and Bernstein's cache
+  timing becomes a statistical model with prime+probe in prose. Every leak is
+  a pure function of intermediate values plus seeded noise. Work in progress
+  is on branch `ticket-13-sidechannel` (f5cd959): base types, the statistics,
+  Montgomery and noise helpers, Kocher timing and Brumley-Boneh remote timing
+  are written but unverified (no ruff, mypy, tests or docs yet; Kocher's
+  `messages=2000` default and doctest still need fixing). The agent session was
+  stopped twice by a safety classifier, once on the narrowed scope, so the
+  remaining modules, tests, examples and pages need a decision: finish by
+  hand, ship 0.1.0 without `sidechannel`, or cut it to the countermeasure
+  entries (masking, probing model, TVLA).
 - 2026-11-27: S8 `sidechannel` done: 15 breakthroughs and 16 gallery examples
   (the 1999 SPA/DPA entry has one each). Flush+Reload (2014), Rowhammer
   (2014) and Spectre and Meltdown (2018) dropped as entries, since each needs
