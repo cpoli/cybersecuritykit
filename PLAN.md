@@ -98,7 +98,7 @@ that cannot be simulated faithfully.
 4. 1977 -- DES
 5. 1980 -- Hellman's time-memory trade-off
 6. 1981 -- meet-in-the-middle against double encryption
-7. 1981 -- modes of operation (FIPS 81) and the ECB penguin
+7. 1980 -- modes of operation (FIPS 81) and the ECB penguin
 8. 1988 -- Luby-Rackoff: a pseudorandom permutation from three rounds
 9. 1990 -- Biham and Shamir's differential cryptanalysis
 10. 1993 -- Matsui's linear cryptanalysis
@@ -361,6 +361,15 @@ that cannot be simulated faithfully.
   1990), oil and vinegar is Kipnis-Patarin-Goubin (EUROCRYPT 1999) with
   Patarin's balanced scheme (1997) in the text, and Fiat-Shamir with aborts
   is ASIACRYPT 2009, not 2012.
+- 2026-11-26: S2 `symmetric` done: 18 breakthroughs, each with its own
+  gallery example. EFF's DES cracker (1998) dropped, since exhaustive search
+  is already taught by the Hellman and meet-in-the-middle entries and is
+  mentioned in the DES entry; Bellare-Namprempre encrypt-then-MAC (2000)
+  dropped as an entry and taught in the padding-oracle exercise instead.
+  FIPS 81 is dated December 2, 1980, not 1981. `BlockCipher` (with
+  `aes_cipher`, `des_cipher`, `spn_cipher`, `feistel_cipher`, `AES_SBOX` and
+  `aes_encrypt`) is the interface `sidechannel` imports; `pqc` imports
+  nothing from `symmetric`.
 
 ## Verification
 

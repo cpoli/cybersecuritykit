@@ -30,10 +30,10 @@ class BlockCipher:
 
     This is the stable interface the modes of operation, the MAC and the
     attacks in this package consume, and the one other subpackages import.
-    Build one with :func:`~cybersecuritykit.symmetric.aes_cipher`,
-    :func:`~cybersecuritykit.symmetric.des_cipher`,
-    :func:`~cybersecuritykit.symmetric.spn_cipher` or
-    :func:`~cybersecuritykit.symmetric.feistel_cipher`.
+    Build one with :func:`~cybersecuritykit.symmetric.systems.aes.aes_cipher`,
+    :func:`~cybersecuritykit.symmetric.systems.des.des_cipher`,
+    :func:`~cybersecuritykit.symmetric.systems.spn.spn_cipher` or
+    :func:`~cybersecuritykit.symmetric.systems.feistel.feistel_cipher`.
 
     Attributes
     ----------
@@ -155,7 +155,7 @@ class HellmanTables:
         The fixed 16-bit chosen plaintext :math:`P_0`.
     chain_length : int
         Steps :math:`t` per chain.
-    tables : tuple of tuple of (int, int)
+    tables : tuple of tuple of tuple of int
         For each table, its ``(endpoint, start)`` pairs; only these are stored.
     coverage : float
         Fraction of the key space visited while building the chains.
@@ -193,7 +193,7 @@ class MeetInTheMiddleResult:
 
     Attributes
     ----------
-    keys : tuple of (int, int)
+    keys : tuple of tuple of int
         Every key pair :math:`(K_1, K_2)` consistent with all the given pairs.
     candidates : int
         Pairs that matched on the first plaintext, before the other checks.

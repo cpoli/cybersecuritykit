@@ -101,7 +101,10 @@ DES_SBOXES: tuple[tuple[tuple[int, ...], ...], ...] = (
         (2, 1, 14, 7, 4, 10, 8, 13, 15, 12, 9, 0, 3, 5, 6, 11),
     ),
 )
-"""The eight S-boxes: ``DES_SBOXES[i][row][column]``, the row from the outer two input bits."""
+"""The eight DES S-boxes, indexed ``DES_SBOXES[i][row][column]``.
+
+The row comes from the outer two input bits.
+"""
 
 
 def _permute(value: int, table: tuple[int, ...], width: int) -> int:
@@ -221,7 +224,9 @@ def des_decrypt(block: int, key: int, rounds: int = 16) -> int:
 
 
 def des_cipher(key: int, rounds: int = 16) -> BlockCipher:
-    """DES under one key as a :class:`BlockCipher` on 8-byte blocks.
+    """DES under one key as a block cipher on 8-byte blocks.
+
+    The result is a :class:`~cybersecuritykit.symmetric.core.base.BlockCipher`.
 
     Parameters
     ----------

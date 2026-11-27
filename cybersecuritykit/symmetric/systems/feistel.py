@@ -13,7 +13,7 @@ Each round is invertible whatever :math:`F` is, because
 network with the round keys reversed. DES is the best-known Feistel cipher.
 
 The round function here is a toy: XOR the key, push every nibble through
-:data:`~cybersecuritykit.symmetric.HEYS_SBOX`, and rotate left by three bits.
+:data:`~cybersecuritykit.symmetric.systems.spn.HEYS_SBOX`, and rotate left by three bits.
 It is a bijection of the half block for each key, which makes a round key
 recoverable from one input-output pair of :math:`F`
 (:func:`feistel_round_key`), the step the slide attack needs.
@@ -216,7 +216,9 @@ def feistel_round_keys(
 
 
 def feistel_cipher(round_keys: Sequence[int], half_bits: int = 16) -> BlockCipher:
-    """The toy Feistel cipher as a :class:`BlockCipher` on :math:`2h/8` bytes.
+    """The toy Feistel cipher as a block cipher on :math:`2h/8` bytes.
+
+    The result is a :class:`~cybersecuritykit.symmetric.core.base.BlockCipher`.
 
     Parameters
     ----------

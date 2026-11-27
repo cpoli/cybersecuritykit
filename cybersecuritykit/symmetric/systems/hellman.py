@@ -17,7 +17,7 @@ With :math:`r` tables, each using its own reduction to limit chain merges,
 and :math:`r = t = m = N^{1/3}` gives :math:`T = M = N^{2/3}`.
 
 Here the target is the 4-round Heys SPN under
-:func:`~cybersecuritykit.symmetric.spn_key_schedule`, with keys restricted to
+:func:`~cybersecuritykit.symmetric.systems.spn.spn_key_schedule`, with keys restricted to
 :math:`k \\le 16` bits so the whole trade-off fits in a second. Table
 :math:`i` reduces by :math:`R_i(C) = (C \\oplus i) \\bmod 2^k`.
 """

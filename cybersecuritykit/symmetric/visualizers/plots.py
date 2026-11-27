@@ -44,7 +44,7 @@ def plot_avalanche(result: AvalancheResult, ax: Axes | None = None) -> Axes:
     Parameters
     ----------
     result : AvalancheResult
-        From :func:`~cybersecuritykit.symmetric.avalanche`.
+        From :func:`~cybersecuritykit.symmetric.systems.spn.avalanche`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -69,8 +69,8 @@ def plot_sbox_table(
     Parameters
     ----------
     table : sequence of sequence of int
-        From :func:`~cybersecuritykit.symmetric.difference_distribution_table`
-        or :func:`~cybersecuritykit.symmetric.linear_approximation_table`.
+        From :func:`~cybersecuritykit.symmetric.systems.differential.difference_distribution_table`
+        or :func:`~cybersecuritykit.symmetric.systems.linear.linear_approximation_table`.
     title : str, optional
         Axes title.
     ax : matplotlib.axes.Axes, optional
@@ -101,8 +101,8 @@ def plot_key_scores(
     Parameters
     ----------
     result : KeyRecoveryResult
-        From :func:`~cybersecuritykit.symmetric.differential_attack` or
-        :func:`~cybersecuritykit.symmetric.linear_attack`.
+        From :func:`~cybersecuritykit.symmetric.systems.differential.differential_attack` or
+        :func:`~cybersecuritykit.symmetric.systems.linear.linear_attack`.
     true_key : int, optional
         The real ``round_keys[4] & 0x0F0F``, highlighted when given.
     ax : matplotlib.axes.Axes, optional
@@ -130,7 +130,7 @@ def plot_linear_complexity(result: LinearComplexityResult, ax: Axes | None = Non
     Parameters
     ----------
     result : LinearComplexityResult
-        From :func:`~cybersecuritykit.symmetric.berlekamp_massey`.
+        From :func:`~cybersecuritykit.symmetric.systems.lfsr.berlekamp_massey`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -157,7 +157,7 @@ def plot_distinguisher_advantage(
     Parameters
     ----------
     results : sequence of LubyRackoffResult
-        From :func:`~cybersecuritykit.symmetric.luby_rackoff_distinguisher`.
+        From :func:`~cybersecuritykit.symmetric.systems.luby_rackoff.luby_rackoff_distinguisher`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -179,7 +179,7 @@ def plot_collisions(results: Sequence[Sweet32Result], ax: Axes | None = None) ->
     Parameters
     ----------
     results : sequence of Sweet32Result
-        From :func:`~cybersecuritykit.symmetric.sweet32_attack` at several
+        From :func:`~cybersecuritykit.symmetric.systems.sweet32.sweet32_attack` at several
         traffic volumes.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.

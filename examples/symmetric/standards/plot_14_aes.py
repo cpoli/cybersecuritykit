@@ -80,6 +80,6 @@ plt.show()
 # --------
 # Show that the AES key schedule is invertible: from the last round key alone
 # rebuild the master key, and check your answer with
-# :func:`~cybersecuritykit.symmetric.aes_master_key`.
+# :func:`~cybersecuritykit.symmetric.systems.aes.aes_master_key`.
 #
 # A worked solution is in :doc:`/exercises/symmetric`.

@@ -50,7 +50,7 @@ assert len(image) < 256 and len(outputs) == 1 << 16
 # %%
 # The package's toy cipher
 # ------------------------
-# :func:`~cybersecuritykit.symmetric.feistel_encrypt` uses an S-box round
+# :func:`~cybersecuritykit.symmetric.systems.feistel.feistel_encrypt` uses an S-box round
 # function, a bijection, because the slide attack later needs to invert it.
 
 keys = sym.feistel_round_keys(8, 8, seed=2026)

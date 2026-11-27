@@ -13,8 +13,8 @@ equal ciphertext blocks. CBC chains each block into the next,
 
 and CFB, OFB and CTR turn the block cipher into a keystream generator, so
 they need no padding. None of these modes authenticates anything: see
-:func:`~cybersecuritykit.symmetric.cbc_mac` and
-:func:`~cybersecuritykit.symmetric.gcm_encrypt`. CFB is the full-block
+:func:`~cybersecuritykit.symmetric.systems.mac.cbc_mac` and
+:func:`~cybersecuritykit.symmetric.systems.gcm.gcm_encrypt`. CFB is the full-block
 variant (CFB-128 for AES, CFB-64 for DES).
 """
 
@@ -397,7 +397,7 @@ def pkcs7_unpad(padded: bytes, block_size: int) -> bytes:
     """Strip PKCS #7 padding, raising ``ValueError`` if it is malformed.
 
     That error is exactly the one bit a padding oracle leaks; see
-    :func:`~cybersecuritykit.symmetric.padding_oracle_attack`.
+    :func:`~cybersecuritykit.symmetric.systems.padding_oracle.padding_oracle_attack`.
 
     Parameters
     ----------

@@ -17,7 +17,7 @@ more pairs pin the key down. This is why Triple DES, not double DES,
 replaced DES.
 
 Here the cipher is the 4-round Heys SPN under
-:func:`~cybersecuritykit.symmetric.spn_key_schedule`, with both keys
+:func:`~cybersecuritykit.symmetric.systems.spn.spn_key_schedule`, with both keys
 restricted to :math:`k \\le 16` bits.
 """
 
@@ -66,7 +66,7 @@ def meet_in_the_middle(
 
     Parameters
     ----------
-    pairs : sequence of (int, int)
+    pairs : sequence of tuple of int
         Known ``(plaintext, ciphertext)`` pairs of :func:`double_encrypt`.
     key_bits : int, optional
         Both keys are below :math:`2^k`, 1 to 16.

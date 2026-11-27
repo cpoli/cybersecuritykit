@@ -45,7 +45,7 @@ def slide_attack(
     ----------
     encrypt : callable
         The victim: a :math:`2h`-bit Feistel cipher using
-        :func:`~cybersecuritykit.symmetric.feistel_round_function` with one
+        :func:`~cybersecuritykit.symmetric.systems.feistel.feistel_round_function` with one
         key in every round, and any number of rounds.
     half_bits : int, optional
         Half-block width :math:`h`.

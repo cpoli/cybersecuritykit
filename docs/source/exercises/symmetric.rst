@@ -86,7 +86,7 @@ reverse order recovers :math:`(L_0, R_0)` for any function :math:`F`.
       (18, 90)
 
    ``rounds`` ends with the half swap that makes encryption and decryption
-   the same function; :func:`~cybersecuritykit.symmetric.feistel_decrypt`
+   the same function; :func:`~cybersecuritykit.symmetric.systems.feistel.feistel_decrypt`
    does the same.
 
 4. DES: the complementation property
@@ -173,7 +173,7 @@ it.
 From :doc:`/api/gallery/symmetric/modes/plot_07_modes_ecb_penguin`. A bit
 error in one CBC ciphertext block garbles how many plaintext blocks on
 decryption, and which bits of them? Answer for CFB and OFB as well, and check
-with :func:`~cybersecuritykit.symmetric.cbc_decrypt`.
+with :func:`~cybersecuritykit.symmetric.systems.modes.cbc_decrypt`.
 
 .. dropdown:: Solution
 
@@ -391,7 +391,7 @@ pairs and the probability that a given pair slides.
 From :doc:`/api/gallery/symmetric/standards/plot_14_aes`. Show that the AES
 key schedule is invertible: from the last round key alone rebuild the master
 key, and check your answer with
-:func:`~cybersecuritykit.symmetric.aes_master_key`.
+:func:`~cybersecuritykit.symmetric.systems.aes.aes_master_key`.
 
 .. dropdown:: Solution
 

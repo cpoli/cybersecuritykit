@@ -44,7 +44,7 @@ __all__ = [
 ]
 
 HEYS_SBOX: tuple[int, ...] = (14, 4, 13, 1, 2, 15, 11, 8, 3, 10, 6, 12, 5, 9, 0, 7)
-"""Heys's 4-bit S-box: input :math:`x` maps to ``HEYS_SBOX[x]``."""
+"""The 4-bit S-box of Heys's tutorial, mapping input :math:`x` to ``HEYS_SBOX[x]``."""
 
 _HEYS_INVERSE = tuple(HEYS_SBOX.index(y) for y in range(16))
 _BITS = 16
@@ -233,7 +233,9 @@ def spn_key_schedule(key: int, rounds: int = 4) -> tuple[int, ...]:
 
 
 def spn_cipher(key: int, rounds: int = 4) -> BlockCipher:
-    """The SPN under :func:`spn_key_schedule`, as a :class:`BlockCipher` on 2-byte blocks.
+    """The SPN under :func:`spn_key_schedule`, as a block cipher on 2-byte blocks.
+
+    The result is a :class:`~cybersecuritykit.symmetric.core.base.BlockCipher`.
 
     Parameters
     ----------

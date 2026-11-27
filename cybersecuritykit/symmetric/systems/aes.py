@@ -61,7 +61,10 @@ def _sbox() -> tuple[int, ...]:
 
 
 AES_SBOX: tuple[int, ...] = _sbox()
-"""SubBytes: inversion in :math:`\\mathrm{GF}(2^8)` then the FIPS 197 affine map."""
+"""The SubBytes table.
+
+Inversion in :math:`\\mathrm{GF}(2^8)` followed by the FIPS 197 affine map.
+"""
 
 AES_INV_SBOX: tuple[int, ...] = tuple(AES_SBOX.index(y) for y in range(256))
 """The inverse of :data:`AES_SBOX`."""
@@ -264,7 +267,9 @@ def aes_decrypt(block: bytes, key: bytes, rounds: int | None = None) -> bytes:
 
 
 def aes_cipher(key: bytes, rounds: int | None = None) -> BlockCipher:
-    """AES under one key as a :class:`BlockCipher` on 16-byte blocks.
+    """AES under one key as a block cipher on 16-byte blocks.
+
+    The result is a :class:`~cybersecuritykit.symmetric.core.base.BlockCipher`.
 
     Parameters
     ----------

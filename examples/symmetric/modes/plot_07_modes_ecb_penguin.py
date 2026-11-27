@@ -71,6 +71,6 @@ plt.show()
 # --------
 # A bit error in one CBC ciphertext block garbles how many plaintext blocks
 # on decryption, and which bits of them? Answer for CFB and OFB as well, and
-# check with :func:`~cybersecuritykit.symmetric.cbc_decrypt`.
+# check with :func:`~cybersecuritykit.symmetric.systems.modes.cbc_decrypt`.
 #
 # A worked solution is in :doc:`/exercises/symmetric`.

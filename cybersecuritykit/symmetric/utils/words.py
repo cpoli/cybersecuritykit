@@ -1,4 +1,6 @@
-"""Fixed-width words and the adapter from integer block functions to :class:`BlockCipher`.
+"""Fixed-width words and the adapter from integer block functions to block ciphers.
+
+The adapter returns a :class:`~cybersecuritykit.symmetric.core.base.BlockCipher`.
 
 The toy ciphers work on Python ``int`` blocks, most significant bit first,
 because that is how the papers draw them. The modes of operation work on
@@ -47,7 +49,10 @@ def block_cipher(
     encrypt: Callable[[int], int],
     decrypt: Callable[[int], int],
 ) -> BlockCipher:
-    """Wrap integer block functions as a :class:`BlockCipher` on ``block_size`` bytes."""
+    """Wrap integer block functions as a block cipher on ``block_size`` bytes.
+
+    The result is a :class:`~cybersecuritykit.symmetric.core.base.BlockCipher`.
+    """
 
     def wrap(function: Callable[[int], int]) -> Callable[[bytes], bytes]:
         def apply(block: bytes) -> bytes:
