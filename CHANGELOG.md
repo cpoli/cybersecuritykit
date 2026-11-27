@@ -62,6 +62,23 @@
   iris codes with FAR/FRR, and WebAuthn origin binding against a simulated
   phishing relay; a 17-entry history page, 17 gallery examples and 17
   exercises.
+- `symmetric`: a Heys SP network, LFSRs with Berlekamp-Massey, Feistel
+  networks, DES and AES in full (FIPS vectors) with reduced rounds, RC4, the
+  FIPS 81 and SP 800-38A modes, CBC-MAC and AES-GCM behind a stable
+  `BlockCipher` interface, and the attacks on them: Hellman's time-memory
+  trade-off, meet-in-the-middle, the Luby-Rackoff distinguisher,
+  differential, linear, Square and slide cryptanalysis, the CBC-MAC forgery,
+  Fluhrer-Mantin-Shamir on simulated WEP, Vaudenay's padding oracle, Joux's
+  GCM nonce-reuse forgery and Sweet32; an 18-entry history page, 18 gallery
+  examples and 18 exercises.
+- `privacy`: Warner's randomized response, query-set-size control and the
+  tracker, Dinur-Nissim and census-block reconstruction, Sweeney linkage,
+  k-anonymity, l-diversity and t-closeness, Narayanan-Shmatikov sparse-data
+  de-anonymization, Homer's genomic-mixture test, membership inference with
+  shadow models, the Laplace and exponential mechanisms, advanced
+  composition, Rényi DP, RAPPOR and DP-SGD with a moments accountant, all on
+  synthetic, seeded data; a 17-entry history page, 17 gallery examples and
+  17 exercises.
 - `network`: RFC 826 ARP cache poisoning, Morris's 4.2BSD sequence-number
   prediction against RFC 1948 ISNs, Bellovin's forged RIP host routes,
   stateless and stateful first-match packet filters, SYN floods and SYN
