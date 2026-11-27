@@ -58,7 +58,8 @@ Shared across all subpackages:
 
 **Parallel sessions:** domains are built one per session (see `PLAN.md`). A domain session edits only its own directories and pages. Before editing any shared file (`conf.py` aliases, `constants.py`, `_validation.py`, `CHANGELOG.md`), re-read it immediately before the edit and keep the change minimal. Cross-domain imports go one way only (wave 2 may import wave 1); record each one here:
 
-- (none yet)
+- `detection` imports from `network` (wave 1): `Packet`, `Traffic` and `TCP_FLAGS` from `network.core.base`, and `check_address`, `check_port`, `check_prefix` from `network.utils.addresses`; its examples, doctests and tests build traffic with `network.benign_traffic`, `scan_traffic`, `syn_flood_traffic`, `merge_traffic` and `host_address`.
+- `sidechannel` imports from `symmetric` (wave 1): `AES_SBOX`, `AES_INV_SBOX`, `aes_cipher`, `aes_encrypt`, `aes_key_expansion` and `aes_master_key` from `symmetric.systems.aes`, and `cbc_encrypt` from `symmetric.systems.modes` (its tests also use `cbc_decrypt`); and from `protocols` (wave 1): `RSAPrivateKey` and `RSAPublicKey` from `protocols.core.base`; its tests, doctests and examples build keys with `protocols.rsa_key` and `rsa_keygen`.
 
 Determinism is a design requirement: randomness comes from explicit seeds (`random.Random(seed)`), never global state or `secrets`.
 

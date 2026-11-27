@@ -3,22 +3,19 @@
 from dataclasses import dataclass
 
 __all__: list[str] = [
+    "CacheTimingResult",
     "DFAResult",
-    "DRAMBank",
     "EmanationResult",
     "ExponentRecoveryResult",
     "FactorRecoveryResult",
     "FaultyEncryption",
-    "HammerResult",
     "KeyByteResult",
     "KeystrokeResult",
     "Lucky13Result",
     "PowerTraces",
-    "PrimeProbeResult",
     "ProbingResult",
     "TVLAResult",
     "Templates",
-    "TransientLeakResult",
 ]
 
 
@@ -38,7 +35,7 @@ class ExponentRecoveryResult:
     operations : str
         The square (``"S"``) and multiply (``"M"``) sequence read off the
         channel, empty for attacks that never see it.
-    margins : tuple[float, ...]
+    margins : tuple of float
         Per-bit decision statistic, in bit order from the top: positive
         values favoured a 1.
     """
@@ -62,7 +59,7 @@ class FactorRecoveryResult:
         Whether ``factor`` is a non-trivial divisor of the modulus.
     queries : int
         Device runs observed.
-    margins : tuple[float, ...]
+    margins : tuple of float
         Per-bit decision statistic, from the top bit down; positive values
         favoured a 1.
     """
@@ -84,9 +81,9 @@ class PowerTraces:
 
     Attributes
     ----------
-    plaintexts : tuple[bytes, ...]
+    plaintexts : tuple of bytes
         The 16-byte inputs.
-    traces : tuple[tuple[float, ...], ...]
+    traces : tuple of tuple of float
         One trace per plaintext.
     """
 
@@ -116,7 +113,7 @@ class KeyByteResult:
     ----------
     key_byte : int
         The best-scoring guess.
-    scores : tuple[float, ...]
+    scores : tuple of float
         Score of every guess, higher is better.
     traces : int
         Traces or measurements used.
@@ -139,11 +136,11 @@ class Templates:
     ----------
     byte : int
         Key-byte position the templates model.
-    points : tuple[int, ...]
+    points : tuple of int
         Sample indices of the points of interest.
-    means : tuple[tuple[float, ...], ...]
+    means : tuple of tuple of float
         Mean vector at ``points`` for each of the 256 intermediate values.
-    precision : tuple[tuple[float, ...], ...]
+    precision : tuple of tuple of float
         Inverse of the pooled covariance matrix.
     profiling_traces : int
         Traces spent building the templates.
@@ -173,7 +170,7 @@ class ProbingResult:
         for every secret input.
     probe_sets : int
         Probe sets examined.
-    leaking_set : tuple[str, ...]
+    leaking_set : tuple of str
         The first leaking probe set found, empty when secure.
     """
 
@@ -191,7 +188,7 @@ class TVLAResult:
 
     Attributes
     ----------
-    t : tuple[float, ...]
+    t : tuple of float
         Welch's t statistic at every sample.
     threshold : float
         The pass/fail bound, 4.5 by convention.
@@ -212,23 +209,26 @@ class TVLAResult:
 
 
 @dataclass(frozen=True)
-class PrimeProbeResult:
-    """High key nibbles recovered by Osvik-Shamir-Tromer prime+probe.
+class CacheTimingResult:
+    """An AES key recovered by Bernstein's cache-timing correlation.
 
     Attributes
     ----------
-    nibbles : tuple[int, ...]
-        Recovered high nibble of each of the 16 key bytes.
-    scores : tuple[tuple[float, ...], ...]
-        For each byte, how often each of the 16 candidate nibbles predicted a
-        cache set that was seen accessed.
+    key : bytes
+        The best guess for each of the 16 key bytes.
+    guesses : tuple of ~cybersecuritykit.sidechannel.core.base.KeyByteResult
+        The scores of all 256 guesses for each byte position.
     measurements : int
-        Encryptions observed.
+        Encryptions timed on each of the reference and target devices.
     """
 
-    nibbles: tuple[int, ...]
-    scores: tuple[tuple[float, ...], ...]
+    key: bytes
+    guesses: tuple[KeyByteResult, ...]
     measurements: int
+
+    def ranks(self, key: bytes) -> tuple[int, ...]:
+        """Rank of each true key byte among its guesses: all zeros means full recovery."""
+        return tuple(r.rank(k) for r, k in zip(self.guesses, key, strict=True))
 
 
 @dataclass(frozen=True)
@@ -254,7 +254,7 @@ class DFAResult:
     ----------
     key : bytes or None
         The AES-128 master key, or ``None`` while candidates remain.
-    candidates : tuple[tuple[int, ...], ...]
+    candidates : tuple of tuple of int
         The surviving guesses for each byte of the last round key.
     faults : int
         Faulty encryptions used.
@@ -287,9 +287,9 @@ class KeystrokeResult:
 
     Attributes
     ----------
-    candidates : tuple[str, ...]
+    candidates : tuple of str
         Dictionary words, most likely first.
-    log_likelihoods : tuple[float, ...]
+    log_likelihoods : tuple of float
         Log-likelihood of each, in the same order.
     """
 
@@ -309,72 +309,12 @@ class EmanationResult:
     ----------
     line_period : int
         Estimated samples per raster line, blanking included.
-    image : tuple[tuple[float, ...], ...]
+    image : tuple of tuple of float
         Rebuilt rows, averaged over every captured frame.
-    autocorrelation : tuple[float, ...]
+    autocorrelation : tuple of float
         Normalized autocorrelation of the signal at lags ``0..max_lag``.
     """
 
     line_period: int
     image: tuple[tuple[float, ...], ...]
     autocorrelation: tuple[float, ...]
-
-
-@dataclass(frozen=True)
-class DRAMBank:
-    """A simulated DRAM bank: rows of cells, each with a disturbance threshold.
-
-    Attributes
-    ----------
-    thresholds : tuple[tuple[float, ...], ...]
-        Neighbouring-row activations within one refresh window that flip
-        each cell; ``inf`` for cells that never flip.
-    """
-
-    thresholds: tuple[tuple[float, ...], ...]
-
-    @property
-    def rows(self) -> int:
-        """Number of rows."""
-        return len(self.thresholds)
-
-    @property
-    def columns(self) -> int:
-        """Cells per row."""
-        return len(self.thresholds[0])
-
-
-@dataclass(frozen=True)
-class HammerResult:
-    """Bit flips caused by hammering aggressor rows.
-
-    Attributes
-    ----------
-    aggressors : tuple[int, ...]
-        Rows that were activated.
-    activations : int
-        Activations of each aggressor.
-    flips : tuple[tuple[int, int], ...]
-        ``(row, column)`` of every flipped cell.
-    """
-
-    aggressors: tuple[int, ...]
-    activations: int
-    flips: tuple[tuple[int, int], ...]
-
-
-@dataclass(frozen=True)
-class TransientLeakResult:
-    """Bytes leaked through a toy CPU's transient execution and a cache covert channel.
-
-    Attributes
-    ----------
-    leaked : bytes
-        The recovered bytes.
-    probe : tuple[float, ...]
-        Simulated reload latency of each of the 256 probe lines for the first
-        leaked byte; the hit marks its value.
-    """
-
-    leaked: bytes
-    probe: tuple[float, ...]

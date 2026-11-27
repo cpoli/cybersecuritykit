@@ -109,3 +109,14 @@
   Signal's X3DH and double ratchet, KRACK key reinstallation and a TLS 1.3
   handshake with its downgrade sentinel, all on simulated transcripts; a
   17-entry history page, 18 gallery examples and 18 exercises.
+- `sidechannel`: Kocher's timing attack on Montgomery square-and-multiply,
+  Brumley-Boneh remote timing against RSA-CRT, Bernstein's AES cache-timing
+  attack, Lucky Thirteen on simulated TLS CBC records, simple, differential
+  and correlation power analysis on simulated traces, template attacks,
+  Boolean masking with second-order CPA, the ISW AND gadget with an
+  exhaustive probing check, TVLA fixed-versus-random t-tests,
+  Boneh-DeMillo-Lipton and Lenstra fault attacks on RSA-CRT, Giraud-style
+  AES differential fault analysis, van Eck raster reconstruction,
+  Song-Wagner-Tian keystroke timing and Genkin-Shamir-Tromer acoustic
+  cryptanalysis, all against toy devices; a 15-entry history page, 16
+  gallery examples and 16 exercises.

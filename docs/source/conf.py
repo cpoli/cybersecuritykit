@@ -375,6 +375,9 @@ napoleon_type_aliases = {
     "TLS13Result": "cybersecuritykit.protocols.core.base.TLS13Result",
     "Term": "cybersecuritykit.protocols.core.base.Term",
     "X3DHResult": "cybersecuritykit.protocols.core.base.X3DHResult",
+    # sidechannel
+    "ExponentRecoveryResult": "cybersecuritykit.sidechannel.core.base.ExponentRecoveryResult",
+    "FactorRecoveryResult": "cybersecuritykit.sidechannel.core.base.FactorRecoveryResult",
 }
 
 autodoc_default_options = {

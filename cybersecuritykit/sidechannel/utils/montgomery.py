@@ -33,7 +33,7 @@ def montgomery_product(a: int, b: int, n: int) -> tuple[int, bool]:
 
     Returns
     -------
-    tuple[int, bool]
+    tuple of int and bool
         The product and the extra-reduction flag.
 
     Examples
@@ -67,7 +67,7 @@ def montgomery_power(base: int, exponent: int, n: int) -> tuple[int, str, int]:
 
     Returns
     -------
-    tuple[int, str, int]
+    tuple of int, str and int
         The power in Montgomery form, the operation sequence (``"S"`` for a
         square, ``"M"`` for a multiply) and the number of extra reductions.
 

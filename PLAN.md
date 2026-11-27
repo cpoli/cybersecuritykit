@@ -418,6 +418,14 @@ that cannot be simulated faithfully.
   `rsa_decrypt`, `rsa_sign`, `rsa_verify`) and Diffie-Hellman (`dh_group`,
   `dh_keypair`, `dh_shared_secret`, `discrete_log`) are the stable interface
   for `sidechannel`.
+- 2026-11-27: S8 `sidechannel` done: 15 breakthroughs and 16 gallery examples
+  (the 1999 SPA/DPA entry has one each). Flush+Reload (2014), Rowhammer
+  (2014) and Spectre and Meltdown (2018) dropped as entries, since each needs
+  a toy micro-architecture (shared pages, DRAM rows, a speculative pipeline)
+  that the AES cache model does not have; they are told in the Bernstein
+  entry with prime+probe. ISW is cited with its original d = 2t + 1 bound and
+  Barthe et al. (2016) for d = t + 1. Lucky Thirteen's MAC cross-links
+  blockchainkit's HMAC, and the RSA attacks its RSA history.
 
 ## Verification
 

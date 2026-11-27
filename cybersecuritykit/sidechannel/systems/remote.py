@@ -50,7 +50,7 @@ def crt_timing_server(
     collections.abc.Callable
         Maps a ciphertext in :math:`[0, n)` to the simulated decryption time:
         one unit per Montgomery product in both half exponentiations plus
-        :data:`~cybersecuritykit.sidechannel.systems.timing.EXTRA_REDUCTION_COST`
+        ``EXTRA_REDUCTION_COST``
         per extra reduction.
 
     Examples

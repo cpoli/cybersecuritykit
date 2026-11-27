@@ -50,7 +50,7 @@ def modexp_timing_device(
     -------
     collections.abc.Callable
         Maps a message in :math:`[0, n)` to its simulated running time: one
-        unit per product plus :data:`EXTRA_REDUCTION_COST` per extra reduction.
+        unit per product plus ``EXTRA_REDUCTION_COST`` per extra reduction.
 
     Examples
     --------
@@ -106,7 +106,7 @@ def kocher_timing_attack(
     >>> from cybersecuritykit import protocols, sidechannel
     >>> keys = protocols.rsa_keygen(32, seed=3)
     >>> device = sidechannel.modexp_timing_device(keys.private, noise=0.5, seed=1)
-    >>> result = sidechannel.kocher_timing_attack(keys.public, device, messages=600)
+    >>> result = sidechannel.kocher_timing_attack(keys.public, device)
     >>> result.success, result.exponent == keys.private.d
     (True, True)
     """
@@ -126,7 +126,9 @@ def kocher_timing_attack(
 
     def gap(operands: list[int]) -> float:
         slow = [t for t, x in zip(times, operands, strict=True) if montgomery_product(x, x, n)[1]]
-        fast = [t for t, x in zip(times, operands, strict=True) if not montgomery_product(x, x, n)[1]]
+        fast = [
+            t for t, x in zip(times, operands, strict=True) if not montgomery_product(x, x, n)[1]
+        ]
         if not slow or not fast:
             return 0.0
         return mean(slow) - mean(fast)

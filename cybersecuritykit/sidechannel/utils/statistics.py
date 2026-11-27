@@ -3,7 +3,15 @@
 import math
 from collections.abc import Sequence
 
-__all__: list[str] = ["hamming_weight", "mean", "pearson", "variance", "welch_t"]
+__all__: list[str] = [
+    "centered",
+    "hamming_weight",
+    "inverse",
+    "mean",
+    "pearson",
+    "variance",
+    "welch_t",
+]
 
 
 def hamming_weight(value: int) -> int:
@@ -66,3 +74,42 @@ def welch_t(a: Sequence[float], b: Sequence[float]) -> float:
     if se == 0:
         return 0.0
     return (mean(a) - mean(b)) / se
+
+
+def centered(values: Sequence[float]) -> list[float]:
+    """``values`` minus their mean, the first step of every correlation."""
+    m = mean(values)
+    return [v - m for v in values]
+
+
+def inverse(matrix: Sequence[Sequence[float]]) -> list[list[float]]:
+    """Inverse of a square, non-singular matrix by Gauss-Jordan elimination with pivoting.
+
+    Raises
+    ------
+    ValueError
+        The matrix is singular.
+
+    Examples
+    --------
+    >>> from cybersecuritykit.sidechannel.utils.statistics import inverse
+    >>> inverse([[2.0, 0.0], [0.0, 4.0]])
+    [[0.5, 0.0], [0.0, 0.25]]
+    """
+    size = len(matrix)
+    rows = [
+        [float(v) for v in row] + [float(i == j) for j in range(size)]
+        for i, row in enumerate(matrix)
+    ]
+    for col in range(size):
+        pivot = max(range(col, size), key=lambda r: abs(rows[r][col]))
+        if abs(rows[pivot][col]) < 1e-12:
+            raise ValueError("matrix is singular")
+        rows[col], rows[pivot] = rows[pivot], rows[col]
+        head = rows[col][col]
+        rows[col] = [v / head for v in rows[col]]
+        for r in range(size):
+            if r != col and rows[r][col]:
+                factor = rows[r][col]
+                rows[r] = [a - factor * b for a, b in zip(rows[r], rows[col], strict=True)]
+    return [row[size:] for row in rows]
