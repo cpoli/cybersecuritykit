@@ -91,3 +91,13 @@
   and ECH on-path observer, and seeded synthetic traffic (`Traffic`,
   `Packet`) for `detection`; a 16-entry history page, 16 gallery examples
   and 16 exercises.
+- `detection`: Aho-Corasick and Boyer-Moore signature matching, Snort-like
+  rules over simulated traffic, Polygraph's token, conjunction and
+  subsequence signatures, Denning's statistical profiles on synthetic audit
+  trails, Forrest's system-call n-grams, isolation forests, ROC curves and
+  the binormal model, Axelsson's base-rate fallacy, Wang-Zhang-Shin SYN-FIN
+  CUSUM, Jung et al.'s threshold random walk, Bro-style connection events
+  and policies, honeypot decoys, Ptacek-Newsham overlap evasion with
+  normalization, Valdes-Skinner alert correlation, and McHugh's and Sommer
+  and Paxson's evaluation pitfalls, all over `network`'s synthetic traffic;
+  a 17-entry history page, 17 gallery examples and 17 exercises.
