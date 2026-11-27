@@ -403,6 +403,13 @@ that cannot be simulated faithfully.
   unverified attack sizes. SYN cookies' HMAC and the BGP hijack's eclipse
   attacks cross-link blockchainkit. `systems.traffic` (`Traffic`, `Packet`,
   the benign and attack generators) is the stable interface for `detection`.
+- 2026-11-27: S11 `detection` done: 17 breakthroughs, each with its own
+  gallery example and exercise. Anderson's 1980 surveillance report is told
+  inside the Denning entry rather than as its own; ROC analysis is dated
+  1954 (Peterson, Birdsall and Fox) and Stoll's honeypot 1988 (*CACM*
+  "Stalking the wily hacker"). The Stoll entry cross-links blockchainkit's
+  honeypot material. Packet traces come from `network`'s generators by
+  import (recorded in CLAUDE.md).
 - 2026-11-27: S7 `software` done: 17 breakthroughs, each with its own gallery
   example. Ownership and borrowing (2015) dropped, since the toy VM has no
   type system to check, so it would be prose without a mechanism. The dates
