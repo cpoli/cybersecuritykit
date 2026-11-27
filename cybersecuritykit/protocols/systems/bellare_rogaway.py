@@ -54,7 +54,7 @@ def reflection_attack(
 
     Returns
     -------
-    ReflectionResult
+    cybersecuritykit.protocols.core.base.ReflectionResult
         Whether A accepted, and whether a session of B matches A's.
 
     Examples

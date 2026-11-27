@@ -335,7 +335,8 @@ napoleon_type_aliases = {
     "SymbolicPath": "cybersecuritykit.software.core.base.SymbolicPath",
     "VMResult": "cybersecuritykit.software.core.base.VMResult",
     "XSSResult": "cybersecuritykit.software.core.base.XSSResult",
-    # protocols (RSAKeyPair is taken by auth; protocols docstrings use its full path)
+    # protocols (RSAKeyPair and ReflectionResult belong to auth and network; protocols
+    # docstrings use their full paths)
     "APRequest": "cybersecuritykit.protocols.core.base.APRequest",
     "AtomTerm": "cybersecuritykit.protocols.core.base.AtomTerm",
     "BANFormula": "cybersecuritykit.protocols.core.base.BANFormula",
@@ -368,7 +369,6 @@ napoleon_type_aliases = {
     "RatchetCompromise": "cybersecuritykit.protocols.core.base.RatchetCompromise",
     "RatchetMessage": "cybersecuritykit.protocols.core.base.RatchetMessage",
     "RatchetSession": "cybersecuritykit.protocols.core.base.RatchetSession",
-    "ReflectionResult": "cybersecuritykit.protocols.core.base.ReflectionResult",
     "RenegotiationResult": "cybersecuritykit.protocols.core.base.RenegotiationResult",
     "ReplayResult": "cybersecuritykit.protocols.core.base.ReplayResult",
     "SigmaResult": "cybersecuritykit.protocols.core.base.SigmaResult",
