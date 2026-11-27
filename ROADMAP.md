@@ -28,7 +28,7 @@ Zenodo hook.
 delivers systems modules, frozen results, plots, tests, a history page with at
 least 15 breakthroughs, one gallery example per breakthrough, and an exercise
 page.
-**Done:** S1 `classical` (2026-11-23), S2 `symmetric` (2026-11-26), S3 `pqc` (2026-11-24), S5 `auth` (2026-11-26), S6 `access` (2026-11-26), S7 `software` (2026-11-27), S9 `malware` (2026-11-26), S10 `network` (2026-11-27), S12 `privacy` (2026-11-26), S13 `risk` (2026-11-26).
+**Done:** S1 `classical` (2026-11-23), S2 `symmetric` (2026-11-26), S3 `pqc` (2026-11-24), S4 `protocols` (2026-11-27), S5 `auth` (2026-11-26), S6 `access` (2026-11-26), S7 `software` (2026-11-27), S9 `malware` (2026-11-26), S10 `network` (2026-11-27), S12 `privacy` (2026-11-26), S13 `risk` (2026-11-26).
 
 ## R3. Integration (S14)
 
