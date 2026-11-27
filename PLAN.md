@@ -361,6 +361,25 @@ that cannot be simulated faithfully.
   1990), oil and vinegar is Kipnis-Patarin-Goubin (EUROCRYPT 1999) with
   Patarin's balanced scheme (1997) in the text, and Fiat-Shamir with aborts
   is ASIACRYPT 2009, not 2012.
+- 2026-11-26: S9 `malware` done: all 17 candidate breakthroughs, each with its
+  own gallery example and exercise; none needed a [check]. Conficker is dated
+  2008 (first seen November 2008), with Conficker.C (April 2009) in the text.
+  Storm's Kademlia overlay cross-links to blockchainkit's network history.
+- 2026-11-26: S13 `risk` done: 17 breakthroughs, each with its own gallery
+  example. Anderson's 2001 economics paper dropped as an entry, since it has
+  no mechanism of its own to implement, and quoted as the epigraph instead.
+  Fault-tree analysis is dated 1961 (Watson's Launch Control Safety Study)
+  and cyber-insurance 2005 (Böhme, WEIS), with Böhme-Schwartz (2010) cited.
+- 2026-11-26: S6 `access` done: all 17 candidate breakthroughs kept, each with
+  its own gallery example. The Orange Book entry keeps 1985 (DoD
+  5200.28-STD) and cites the 1983 first issue; capability security and
+  signatures cross-link blockchainkit.
+- 2026-11-26: S5 `auth` done: 17 breakthroughs, each with its own gallery
+  example. CTSS and the first password-file leak (1962) dropped, since its
+  only sources are later recollections and it has no mechanism to implement;
+  it is mentioned in the Wilkes entry instead. The other [check] date was
+  verified: Wilkes's one-way storage is in *Time-Sharing Computer Systems*
+  (1968).
 - 2026-11-26: S12 `privacy` done: 17 breakthroughs, each with its own gallery
   example. Dalenius's disclosure goal (1977) dropped, since it is a goal with
   no mechanism to simulate; the page introduction tells it instead. Sweeney's
