@@ -57,8 +57,8 @@ immediately before editing and keeps the edit minimal.
   S5 `auth`, S6 `access`, S7 `software`, S9 `malware`, S10 `network`,
   S12 `privacy`, S13 `risk`.
 - **Wave 2 (may reuse wave 1):** S3 `pqc` (may reuse `symmetric` helpers),
-  S8 `sidechannel` (targets toy ciphers from `symmetric` and toy RSA; on
-  hold, see the 2026-11-27 progress note),
+  S8 `sidechannel` (targets toy ciphers from `symmetric` and toy RSA; done
+  2026-11-27 after a hold, see the progress notes),
   S11 `detection` (consumes synthetic traffic from `network`).
 - **S14, integration** (Phase 3), after all domains.
 
@@ -426,7 +426,6 @@ that cannot be simulated faithfully.
   `rsa_decrypt`, `rsa_sign`, `rsa_verify`) and Diffie-Hellman (`dh_group`,
   `dh_keypair`, `dh_shared_secret`, `discrete_log`) are the stable interface
   for `sidechannel`.
-
 - 2026-11-27: S8 `sidechannel` on hold. Scope narrowed to 15 entries: Flush+Reload,
   Rowhammer and Spectre/Meltdown move to prose only, and Bernstein's cache
   timing becomes a statistical model with prime+probe in prose. Every leak is
@@ -439,6 +438,14 @@ that cannot be simulated faithfully.
   remaining modules, tests, examples and pages need a decision: finish by
   hand, ship 0.1.0 without `sidechannel`, or cut it to the countermeasure
   entries (masking, probing model, TVLA).
+- 2026-11-27: S8 `sidechannel` done: 15 breakthroughs and 16 gallery examples
+  (the 1999 SPA/DPA entry has one each). Flush+Reload (2014), Rowhammer
+  (2014) and Spectre and Meltdown (2018) dropped as entries, since each needs
+  a toy micro-architecture (shared pages, DRAM rows, a speculative pipeline)
+  that the AES cache model does not have; they are told in the Bernstein
+  entry with prime+probe. ISW is cited with its original d = 2t + 1 bound and
+  Barthe et al. (2016) for d = t + 1. Lucky Thirteen's MAC cross-links
+  blockchainkit's HMAC, and the RSA attacks its RSA history.
 
 ## Verification
 
