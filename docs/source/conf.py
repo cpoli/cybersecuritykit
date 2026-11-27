@@ -242,6 +242,24 @@ napoleon_type_aliases = {
     "TradeoffCost": "cybersecuritykit.auth.core.base.TradeoffCost",
     "WebAuthnCredential": "cybersecuritykit.auth.core.base.WebAuthnCredential",
     "ZipfFit": "cybersecuritykit.auth.core.base.ZipfFit",
+    # symmetric
+    "AvalancheResult": "cybersecuritykit.symmetric.core.base.AvalancheResult",
+    "BlockCipher": "cybersecuritykit.symmetric.core.base.BlockCipher",
+    "CBCMACForgery": "cybersecuritykit.symmetric.core.base.CBCMACForgery",
+    "FMSResult": "cybersecuritykit.symmetric.core.base.FMSResult",
+    "GCMCiphertext": "cybersecuritykit.symmetric.core.base.GCMCiphertext",
+    "GCMForgery": "cybersecuritykit.symmetric.core.base.GCMForgery",
+    "HellmanResult": "cybersecuritykit.symmetric.core.base.HellmanResult",
+    "HellmanTables": "cybersecuritykit.symmetric.core.base.HellmanTables",
+    "KeyRecoveryResult": "cybersecuritykit.symmetric.core.base.KeyRecoveryResult",
+    "LinearComplexityResult": "cybersecuritykit.symmetric.core.base.LinearComplexityResult",
+    "LubyRackoffResult": "cybersecuritykit.symmetric.core.base.LubyRackoffResult",
+    "MeetInTheMiddleResult": "cybersecuritykit.symmetric.core.base.MeetInTheMiddleResult",
+    "PaddingOracleResult": "cybersecuritykit.symmetric.core.base.PaddingOracleResult",
+    "SlideAttackResult": "cybersecuritykit.symmetric.core.base.SlideAttackResult",
+    "SquareAttackResult": "cybersecuritykit.symmetric.core.base.SquareAttackResult",
+    "Sweet32Result": "cybersecuritykit.symmetric.core.base.Sweet32Result",
+    "WEPPacket": "cybersecuritykit.symmetric.core.base.WEPPacket",
 }
 
 autodoc_default_options = {
