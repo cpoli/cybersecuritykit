@@ -58,7 +58,7 @@ def plot_sequence_diagram(
 
     Parameters
     ----------
-    transcript : Sequence[ProtocolMessage]
+    transcript : sequence of ProtocolMessage
         The ``transcript`` field of any protocol result.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
@@ -107,7 +107,7 @@ def plot_interval_narrowing(result: BleichenbacherResult, ax: Axes | None = None
     Parameters
     ----------
     result : BleichenbacherResult
-        The output of :func:`~cybersecuritykit.protocols.bleichenbacher_attack`.
+        The output of :func:`~cybersecuritykit.protocols.systems.rsa.bleichenbacher_attack`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -130,7 +130,7 @@ def plot_knowledge_growth(result: DolevYaoResult, ax: Axes | None = None) -> Axe
     Parameters
     ----------
     result : DolevYaoResult
-        The output of :func:`~cybersecuritykit.protocols.dolev_yao`.
+        The output of :func:`~cybersecuritykit.protocols.systems.dolev_yao.dolev_yao`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -154,7 +154,7 @@ def plot_ratchet_compromise(result: RatchetCompromise, ax: Axes | None = None) -
     Parameters
     ----------
     result : RatchetCompromise
-        The output of :func:`~cybersecuritykit.protocols.ratchet_compromise`.
+        The output of :func:`~cybersecuritykit.protocols.systems.signal.ratchet_compromise`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 
@@ -179,7 +179,7 @@ def plot_nonce_reuse(result: KRACKResult, ax: Axes | None = None) -> Axes:
     Parameters
     ----------
     result : KRACKResult
-        The output of :func:`~cybersecuritykit.protocols.krack_attack`.
+        The output of :func:`~cybersecuritykit.protocols.systems.krack.krack_attack`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.
 

@@ -82,6 +82,6 @@ plt.show()
 # --------
 # With the toy group ``DHGroup(23, 11, 5)``, Alice picks 6 and Bob picks 15.
 # Compute the shared secret by hand and check it with
-# :func:`~cybersecuritykit.protocols.dh_shared_secret`.
+# :func:`~cybersecuritykit.protocols.systems.diffie_hellman.dh_shared_secret`.
 #
 # A worked solution is in :doc:`/exercises/protocols`.

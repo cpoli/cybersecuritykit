@@ -11,16 +11,17 @@ argument, all modelled here:
   either has sent;
 * **CertificateVerify**, the server's signature over the transcript hash,
   so a man in the middle who swaps the key share is caught (the attack
-  of :func:`dh_mitm`);
+  of :func:`~cybersecuritykit.protocols.systems.diffie_hellman.dh_mitm`);
 * a **downgrade sentinel**: a TLS 1.3 server that is pushed to negotiate
   TLS 1.2 writes ``DOWNGRD\\x01`` into the last eight bytes of its random,
   which TLS 1.2 signs, and a TLS 1.3 client that sees it aborts (the
-  attacks of :func:`ssl_negotiate` and :func:`logjam_attack`).
+  attacks of :func:`~cybersecuritykit.protocols.systems.negotiation.ssl_negotiate`
+  and :func:`~cybersecuritykit.protocols.systems.negotiation.logjam_attack`).
 
 The design was co-developed with formal analysis (Tamarin, ProVerif and
 computational proofs) before standardisation. Here the group is the toy
-:func:`dh_group`, the certificate key is toy RSA, the record layer is
-not modelled, and the key schedule keeps only the handshake and
+:func:`~cybersecuritykit.protocols.systems.diffie_hellman.dh_group`, the certificate key is
+toy RSA, the record layer is not modelled, and the key schedule keeps only the handshake and
 application secrets.
 """
 

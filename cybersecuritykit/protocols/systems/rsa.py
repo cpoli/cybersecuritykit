@@ -55,7 +55,7 @@ def rsa_key(p: int, q: int, *, e: int = 65537) -> RSAKeyPair:
 
     Returns
     -------
-    RSAKeyPair
+    ~cybersecuritykit.protocols.core.base.RSAKeyPair
         With :math:`d = e^{-1} \\bmod (p - 1)(q - 1)` and the CRT values.
 
     Raises

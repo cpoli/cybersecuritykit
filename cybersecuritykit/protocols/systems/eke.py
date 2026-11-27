@@ -114,7 +114,7 @@ def dictionary_attack(
 
     Parameters
     ----------
-    dictionary : Iterable[str]
+    dictionary : iterable of str
         The attacker's guesses.
     password : str
         The user's real password.
@@ -122,7 +122,8 @@ def dictionary_attack(
         ``"challenge-response"`` records :math:`(c, \\mathrm{HMAC}_{pw}(c))`;
         ``"eke"`` records the two masked public values.
     group : DHGroup, optional
-        The EKE group; defaults to :func:`dh_group`.
+        The EKE group; defaults to
+        :func:`~cybersecuritykit.protocols.systems.diffie_hellman.dh_group`.
     seed : int
         Seeds the recorded login.
 

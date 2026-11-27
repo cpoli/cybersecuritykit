@@ -61,7 +61,7 @@ def krack_attack(
 
     Parameters
     ----------
-    frames : Sequence[bytes]
+    frames : sequence of bytes
         The client's data-frame plaintexts.
     patched : bool, default False
         The client ignores a message 3 for a key it already installed.

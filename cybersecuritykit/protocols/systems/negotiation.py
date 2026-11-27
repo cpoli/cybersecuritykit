@@ -67,7 +67,7 @@ def ssl_negotiate(
 
     Parameters
     ----------
-    client_suites, server_suites : Sequence[str], optional
+    client_suites, server_suites : sequence of str, optional
         Each side's suites in order of preference; default
         :data:`CIPHER_SUITES`.
     version : {2, 3}, default 3

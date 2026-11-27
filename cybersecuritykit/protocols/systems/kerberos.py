@@ -64,9 +64,9 @@ def kerberos_realm(
 
     Parameters
     ----------
-    users : Mapping[str, str]
+    users : mapping of str to str
         User names and their passwords.
-    services : Iterable[str]
+    services : iterable of str
         Service names.
     lifetime : int, default 3600
         Ticket lifetime in seconds.

@@ -62,3 +62,13 @@
   iris codes with FAR/FRR, and WebAuthn origin binding against a simulated
   phishing relay; a 17-entry history page, 17 gallery examples and 17
   exercises.
+- `protocols`: toy RSA with PKCS #1 v1.5 and Bleichenbacher's padding-oracle
+  attack, Diffie-Hellman with baby-step giant-step and the man in the middle,
+  Needham-Schroeder with Denning-Sacco replay, Kerberos tickets and
+  authenticators, Bellare-Rogaway reflection and matching conversations, a
+  Dolev-Yao closure, BAN logic, Lowe's attack with a breadth-first model
+  checker, EKE against offline dictionary attacks, SIGMA against identity
+  misbinding, SSL cipher-suite rollback, TLS renegotiation splicing, Logjam,
+  Signal's X3DH and double ratchet, KRACK key reinstallation and a TLS 1.3
+  handshake with its downgrade sentinel, all on simulated transcripts; a
+  17-entry history page, 18 gallery examples and 18 exercises.

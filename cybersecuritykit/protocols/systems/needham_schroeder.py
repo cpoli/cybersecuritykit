@@ -12,7 +12,7 @@ shares a long-term key with every principal:
 Bob has no way to tell whether the ticket of message 3 is fresh, so anyone
 who once learns an old :math:`K_{ab}` can replay its ticket forever. Denning
 and Sacco's fix puts a timestamp in the ticket. Encryption is the
-authenticated toy box from :mod:`cybersecuritykit.protocols.utils`.
+authenticated toy box from :mod:`cybersecuritykit.protocols.utils.symmetric`.
 """
 
 import random

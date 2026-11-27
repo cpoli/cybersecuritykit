@@ -1,8 +1,8 @@
 """Identity misbinding in signed Diffie-Hellman and the SIGMA fix (Krawczyk, 2003).
 
 Signing the Diffie-Hellman values stops the man in the middle of
-:func:`dh_mitm`, but signatures alone do not say *who the key is shared
-with*. In the plain signed exchange
+:func:`~cybersecuritykit.protocols.systems.diffie_hellman.dh_mitm`,
+but signatures alone do not say *who the key is shared with*. In the plain signed exchange
 
 1. :math:`A \\to B: g^x`
 2. :math:`B \\to A: g^y, B, \\mathrm{sig}_B(g^x, g^y)`

@@ -380,6 +380,15 @@ that cannot be simulated faithfully.
   it is mentioned in the Wilkes entry instead. The other [check] date was
   verified: Wilkes's one-way storage is in *Time-Sharing Computer Systems*
   (1968).
+- 2026-11-27: S4 `protocols` done: 17 breakthroughs and 18 gallery examples
+  (Signal's 2016 entry has one each for X3DH and the double ratchet).
+  Blanchet's ProVerif (2001) dropped, since a toy search would repeat the
+  Lowe entry's model checker; ProVerif and Tamarin are mentioned there and in
+  TLS 1.3 instead. The [check] date was verified: SIGMA is CRYPTO 2003
+  (LNCS 2729). Toy RSA (`rsa_key`, `rsa_keygen`, `rsa_encrypt`,
+  `rsa_decrypt`, `rsa_sign`, `rsa_verify`) and Diffie-Hellman (`dh_group`,
+  `dh_keypair`, `dh_shared_secret`, `discrete_log`) are the stable interface
+  for `sidechannel`.
 
 ## Verification
 

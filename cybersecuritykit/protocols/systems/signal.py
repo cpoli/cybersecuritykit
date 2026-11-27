@@ -250,7 +250,7 @@ def double_ratchet(
     ----------
     senders : str, default "AABBBAB"
         Who sends each message, ``"A"`` or ``"B"``; Alice sends first.
-    plaintexts : Sequence[bytes], optional
+    plaintexts : sequence of bytes, optional
         One plaintext per message; default ``b"message i from X"``.
     seed : int
         Seeds the group, the initial secret and every ratchet key.
