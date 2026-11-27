@@ -33,7 +33,7 @@ from cybersecuritykit.network.utils.addresses import check_address, check_port, 
 __all__ = ["ISN_SCHEMES", "initial_sequence_number", "sequence_prediction"]
 
 ISN_SCHEMES = ("bsd42", "rfc1948")
-"""ISN generators: 4.2BSD's counter and RFC 1948's clock plus keyed hash."""
+"""ISN generators, 4.2BSD's counter and RFC 1948's clock plus keyed hash."""
 
 BSD_TICK = 128
 """4.2BSD's per-second ISN increment; each new connection adds half of it."""
@@ -75,7 +75,7 @@ def initial_sequence_number(
         Seconds since boot.
     connections : int, optional
         Connections opened so far (``"bsd42"`` only).
-    four_tuple : tuple of (str, int, str, int), optional
+    four_tuple : tuple of tuple, optional
         Source address and port, destination address and port (``"rfc1948"``).
     secret : bytes, optional
         The host's secret key (``"rfc1948"``).

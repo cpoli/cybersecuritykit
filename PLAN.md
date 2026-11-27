@@ -380,6 +380,15 @@ that cannot be simulated faithfully.
   it is mentioned in the Wilkes entry instead. The other [check] date was
   verified: Wilkes's one-way storage is in *Time-Sharing Computer Systems*
   (1968).
+- 2026-11-27: S10 `network` done: all 16 candidate breakthroughs, each with
+  its own gallery example and exercise. The [check] dates were corrected
+  against their primary sources: ARP cache poisoning is dated 1982 (RFC 826's
+  merge rule, with Bellovin 1989 in the text), and DNS over HTTPS 2018
+  (RFC 8484, October 2018), with browser rollout in 2019-2020 in the text.
+  The Dyn entry keeps the capacity model generic rather than quoting
+  unverified attack sizes. SYN cookies' HMAC and the BGP hijack's eclipse
+  attacks cross-link blockchainkit. `systems.traffic` (`Traffic`, `Packet`,
+  the benign and attack generators) is the stable interface for `detection`.
 
 ## Verification
 

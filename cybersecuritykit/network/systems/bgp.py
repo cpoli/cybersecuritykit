@@ -65,7 +65,8 @@ def random_as_graph(n: int = 16, *, extra_links: int = 8, seed: int = DEFAULT_SE
 
     Examples
     --------
-    >>> len(random_as_graph(5, extra_links=2, seed=1).links)
+    >>> from cybersecuritykit import network
+    >>> len(network.random_as_graph(5, extra_links=2, seed=1).links)
     6
     """
     _validation.integer(n, "n", 2)
@@ -144,9 +145,10 @@ def bgp_hijack(
 
     Examples
     --------
-    >>> a, b, c = DOCUMENTATION_ASNS[:3]
-    >>> graph = AsGraph((a, b, c), ((a, b), (b, c)))
-    >>> bgp_hijack(graph, victim=a, attacker=c, more_specific=True).hijacked
+    >>> from cybersecuritykit import network
+    >>> a, b, c = network.DOCUMENTATION_ASNS[:3]
+    >>> graph = network.AsGraph((a, b, c), ((a, b), (b, c)))
+    >>> network.bgp_hijack(graph, victim=a, attacker=c, more_specific=True).hijacked
     (64497,)
     """
     for name, asn in (("victim", victim), ("attacker", attacker)):

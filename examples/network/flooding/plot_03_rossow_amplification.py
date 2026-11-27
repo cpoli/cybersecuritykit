@@ -55,7 +55,7 @@ plt.show()
 # Exercise
 # --------
 # How many records must the DNS response carry for its BAF to pass that of
-# CharGen? Use :func:`~cybersecuritykit.network.dns_amplification` and check
+# CharGen? Use :func:`~cybersecuritykit.network.systems.amplification.dns_amplification` and check
 # the answer against the 512-byte limit of classic DNS over UDP.
 #
 # A worked solution is in :doc:`/exercises/network`.

@@ -65,7 +65,7 @@ PROTOCOLS = ("tcp", "udp", "icmp")
 """Transport protocols a simulated :class:`Packet` may carry."""
 
 TCP_FLAGS = "FSRPAUEC"
-"""TCP flag letters: FIN, SYN, RST, PSH, ACK, URG, ECE, CWR."""
+"""TCP flag letters, in order FIN, SYN, RST, PSH, ACK, URG, ECE and CWR."""
 
 ICMP_TYPES = ("echo", "echo-reply", "unreachable", "redirect")
 """ICMP message types the simulations use, carried in :attr:`Packet.flags`."""
@@ -139,7 +139,7 @@ class Packet:
 
     @property
     def size(self) -> int:
-        """Bytes on the wire: a 20-byte IPv4 header, the transport header, the payload."""
+        """Bytes on the wire, a 20-byte IPv4 header plus the transport header and payload."""
         return 20 + _HEADER[self.protocol] + len(self.payload)
 
 
@@ -345,7 +345,7 @@ class ArpCache:
     ----------
     owner : str
         The host's own IP address.
-    entries : tuple of (str, str)
+    entries : tuple of tuple of str
         ``(ip, mac)`` pairs, at most one per IP.
     policy : str
         ``"rfc826"`` merges every packet as RFC 826 prescribes; ``"static"``
@@ -590,7 +590,7 @@ class ScanResult:
     ----------
     kind : str
         The technique, one of :data:`SCAN_KINDS`.
-    states : tuple of (int, str)
+    states : tuple of tuple
         Each probed port with its verdict: ``"open"``, ``"closed"``,
         ``"filtered"``, ``"open|filtered"`` or ``"unfiltered"``. Sorted by port.
     probes : int
@@ -751,7 +751,7 @@ class AsGraph:
     ----------
     asns : tuple of int
         The AS numbers, from the RFC 5398 documentation ranges, sorted.
-    links : tuple of (int, int)
+    links : tuple of tuple
         Peering links, each with the lower ASN first, sorted.
     """
 
@@ -790,7 +790,7 @@ class HijackResult:
         The legitimate and the hijacking origin AS.
     announced : str
         The prefix the attacker announced.
-    routes : tuple of (int, int)
+    routes : tuple of tuple
         Each AS with the origin its traffic reaches, sorted by AS.
     hijacked : tuple of int
         ASes other than the two origins whose traffic reaches the attacker.
@@ -944,7 +944,7 @@ class DdosResult:
 
 
 DOH_TRANSPORTS = ("udp53", "doh")
-"""DNS transports an on-path observer can face: plain UDP port 53 or DNS over HTTPS."""
+"""DNS transports an on-path observer can face, plain UDP port 53 or DNS over HTTPS."""
 
 
 @dataclass(frozen=True)

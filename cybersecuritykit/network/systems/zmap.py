@@ -61,7 +61,8 @@ def scan_prime(n: int) -> int:
 
     Examples
     --------
-    >>> scan_prime(2**32) - 2**32
+    >>> from cybersecuritykit import network
+    >>> network.scan_prime(2**32) - 2**32
     15
     """
     _validation.integer(n, "n", 1)
@@ -88,7 +89,8 @@ def cyclic_scan_order(prefix: str = "198.51.100.0/24", *, seed: int = DEFAULT_SE
 
     Examples
     --------
-    >>> order = cyclic_scan_order("192.0.2.0/30", seed=1)
+    >>> from cybersecuritykit import network
+    >>> order = network.cyclic_scan_order("192.0.2.0/30", seed=1)
     >>> order.prime, sorted(order.addresses)
     (5, ['192.0.2.0', '192.0.2.1', '192.0.2.2', '192.0.2.3'])
     """
@@ -132,7 +134,8 @@ def internet_scan_time(
 
     Examples
     --------
-    >>> round(internet_scan_time().seconds / 60)
+    >>> from cybersecuritykit import network
+    >>> round(network.internet_scan_time().seconds / 60)
     48
     """
     _validation.integer(targets, "targets", 1)

@@ -68,7 +68,8 @@ def backscatter(
 
     Examples
     --------
-    >>> backscatter(attack_rate=10.0, duration=6.0, telescope_bits=0).estimated_rate
+    >>> from cybersecuritykit import network
+    >>> network.backscatter(attack_rate=10.0, duration=6.0, telescope_bits=0).estimated_rate
     10.0
     """
     _validation.positive(attack_rate, "attack_rate")

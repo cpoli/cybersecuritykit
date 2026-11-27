@@ -81,7 +81,8 @@ def dns_cache_poisoning(
 
     Examples
     --------
-    >>> dns_cache_poisoning(spoofs=256).expected_races
+    >>> from cybersecuritykit import network
+    >>> network.dns_cache_poisoning(spoofs=256).expected_races
     256.0
     """
     if method not in DNS_POISON_METHODS:

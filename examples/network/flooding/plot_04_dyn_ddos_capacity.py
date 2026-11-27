@@ -57,6 +57,6 @@ plt.show()
 # --------
 # With retries switched off, the fraction answered has a closed form. Derive
 # it and check it against
-# :func:`~cybersecuritykit.network.ddos_capacity` for the default loads.
+# :func:`~cybersecuritykit.network.systems.ddos.ddos_capacity` for the default loads.
 #
 # A worked solution is in :doc:`/exercises/network`.

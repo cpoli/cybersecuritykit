@@ -75,9 +75,12 @@ def doh_observer(
 
     Examples
     --------
+    >>> from cybersecuritykit import network
     >>> names = ["news.example.test", "bank.example.test"]
-    >>> doh_observer(names).fraction, doh_observer(names, ech=True, hosts_per_address=2).fraction
-    (1.0, 0.0)
+    >>> network.doh_observer(names).fraction
+    1.0
+    >>> network.doh_observer(names, ech=True, hosts_per_address=2).fraction
+    0.0
     """
     if transport not in DOH_TRANSPORTS:
         raise ValueError(f"transport must be one of {DOH_TRANSPORTS}")

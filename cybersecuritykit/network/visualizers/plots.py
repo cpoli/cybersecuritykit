@@ -91,7 +91,7 @@ def plot_scan_result(result: ScanResult, ax: Axes | None = None) -> Axes:
 
     Parameters
     ----------
-    result : ScanResult
+    result : cybersecuritykit.network.core.base.ScanResult
         From :func:`~cybersecuritykit.network.systems.scanning.port_scan`.
     ax : matplotlib.axes.Axes, optional
         Axes to draw on; a new figure is created if omitted.

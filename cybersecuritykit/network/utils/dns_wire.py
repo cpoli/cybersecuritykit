@@ -2,7 +2,7 @@
 
 Only what the simulations need: a query with one question, and a response
 that repeats the question and carries A records. Names must lie under
-:data:`~cybersecuritykit.constants.EXAMPLE_DOMAIN`.
+``cybersecuritykit.constants.EXAMPLE_DOMAIN``.
 """
 
 import ipaddress

@@ -101,7 +101,7 @@ def arp_poison(
     duration, frame_rate, refresh_interval, poison_interval : float, optional
         Seconds, frames per second, and the two reply periods.
     policy : str, optional
-        The victim's :data:`ARP_POLICIES` entry.
+        The victim's :data:`~cybersecuritykit.network.core.base.ARP_POLICIES` entry.
     seed : int, optional
         Seeds the frame times and the attacker's phase.
 

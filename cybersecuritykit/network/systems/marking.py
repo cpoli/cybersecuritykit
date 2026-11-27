@@ -64,7 +64,8 @@ def marking_bound(d: int, p: float) -> float:
 
     Examples
     --------
-    >>> round(marking_bound(10, 0.1), 1)
+    >>> from cybersecuritykit import network
+    >>> round(network.marking_bound(10, 0.1), 1)
     59.4
     """
     _validation.integer(d, "d", 1)
@@ -105,7 +106,8 @@ def packet_marking(
 
     Examples
     --------
-    >>> packet_marking(path_length=3, p=0.3, seed=1).path
+    >>> from cybersecuritykit import network
+    >>> network.packet_marking(path_length=3, p=0.3, seed=1).path
     ('198.51.100.3', '198.51.100.2', '198.51.100.1')
     """
     _validation.integer(path_length, "path_length", 1)

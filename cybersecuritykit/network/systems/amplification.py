@@ -88,7 +88,8 @@ def bandwidth_amplification(
 
     Examples
     --------
-    >>> bandwidth_amplification("qotd", 1, 140).factor
+    >>> from cybersecuritykit import network
+    >>> network.bandwidth_amplification("qotd", 1, 140).factor
     140.0
     """
     _validation.integer(request_bytes, "request_bytes", 1)
@@ -119,7 +120,8 @@ def dns_amplification(name: str = "big.example.test", *, records: int = 60) -> A
 
     Examples
     --------
-    >>> round(dns_amplification(records=60).factor, 1)
+    >>> from cybersecuritykit import network
+    >>> round(network.dns_amplification(records=60).factor, 1)
     29.2
     """
     _validation.integer(records, "records", 1)
@@ -153,7 +155,8 @@ def reflection_attack(
 
     Examples
     --------
-    >>> reflection_attack("ntp", uplink=1e6).victim_bandwidth / 1e6
+    >>> from cybersecuritykit import network
+    >>> network.reflection_attack("ntp", uplink=1e6).victim_bandwidth / 1e6
     556.9
     """
     if isinstance(protocol, AmplificationResult):

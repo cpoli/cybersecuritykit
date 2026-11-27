@@ -39,7 +39,7 @@ def rip_update(
     ----------
     table : RoutingTable
         The receiving router's table.
-    adverts : sequence of (str, int)
+    adverts : sequence of tuple
         ``(prefix, metric)`` pairs, metric 0 to 16.
     sender : str
         The neighbour that sent the response; it becomes the next hop.

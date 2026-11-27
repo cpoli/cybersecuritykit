@@ -63,7 +63,7 @@ plt.show()
 # Exercise
 # --------
 # The timestamp field is 5 bits of 64-second periods. How old can an ACK be
-# before :func:`~cybersecuritykit.network.check_syn_cookie` must reject it,
+# before :func:`~cybersecuritykit.network.systems.synflood.check_syn_cookie` must reject it,
 # and what does the wrap-around at 32 periods let an attacker do?
 #
 # A worked solution is in :doc:`/exercises/network`.

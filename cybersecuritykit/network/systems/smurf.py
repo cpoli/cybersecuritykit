@@ -78,7 +78,8 @@ def smurf_attack(
 
     Examples
     --------
-    >>> smurf_attack(hosts=30, requests=4, respond=1.0, seed=1).amplification
+    >>> from cybersecuritykit import network
+    >>> network.smurf_attack(hosts=30, requests=4, respond=1.0, seed=1).amplification
     30.0
     """
     _validation.integer(hosts, "hosts", 1)

@@ -1,8 +1,8 @@
 """Reserved identifiers for simulated hosts, and the checks that keep them reserved.
 
 Every simulated host lives in one of the RFC 5737 documentation blocks
-(:data:`cybersecuritykit.constants.DOCUMENTATION_NETWORKS`), is named under
-:data:`cybersecuritykit.constants.EXAMPLE_DOMAIN` (``.test``, RFC 2606), has a
+(``cybersecuritykit.constants.DOCUMENTATION_NETWORKS``), is named under
+``cybersecuritykit.constants.EXAMPLE_DOMAIN`` (``.test``, RFC 2606), has a
 MAC address from the RFC 7042 documentation range ``00:00:5e:00:53:00`` to
 ``00:00:5e:00:53:ff``, and, for BGP, an AS number from the RFC 5398
 documentation ranges. None of them can name a real machine.
@@ -77,7 +77,7 @@ def check_port(value: int, name: str = "port") -> None:
 
 
 def check_name(value: str, name: str = "name") -> None:
-    """Validate a host name under :data:`~cybersecuritykit.constants.EXAMPLE_DOMAIN`."""
+    """Validate a host name under ``cybersecuritykit.constants.EXAMPLE_DOMAIN``."""
     if not isinstance(value, str):
         raise TypeError(f"{name} must be a string")
     if value != EXAMPLE_DOMAIN and not value.endswith("." + EXAMPLE_DOMAIN):

@@ -74,7 +74,7 @@ def syn_cookie(
     ----------
     secret : bytes
         The server's key.
-    four_tuple : tuple of (str, int, str, int)
+    four_tuple : tuple of tuple
         Client address and port, server address and port.
     mss : int
         The client's requested maximum segment size; the cookie stores the

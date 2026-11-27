@@ -68,6 +68,6 @@ plt.show()
 # --------
 # Reorder the rules so that no shadowing remains while every packet still
 # gets the decision the administrator meant. Check with
-# :func:`~cybersecuritykit.network.rule_anomalies`.
+# :func:`~cybersecuritykit.network.systems.anomalies.rule_anomalies`.
 #
 # A worked solution is in :doc:`/exercises/network`.

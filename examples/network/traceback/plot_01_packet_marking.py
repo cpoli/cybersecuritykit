@@ -63,7 +63,7 @@ plt.show()
 # Exercise
 # --------
 # For a 25-hop path, find the :math:`p` that minimizes
-# :func:`~cybersecuritykit.network.marking_bound`, and compare it with
+# :func:`~cybersecuritykit.network.systems.marking.marking_bound`, and compare it with
 # :math:`1/d`.
 #
 # A worked solution is in :doc:`/exercises/network`.

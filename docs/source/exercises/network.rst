@@ -177,7 +177,7 @@ it, which rule decides, and why does "established" not help?
 From :doc:`/api/gallery/network/firewalls/plot_02_rule_anomalies`. Reorder
 the rules so that no shadowing remains while every packet still gets the
 decision the administrator meant. Check with
-:func:`~cybersecuritykit.network.rule_anomalies`.
+:func:`~cybersecuritykit.network.systems.anomalies.rule_anomalies`.
 
 .. dropdown:: Solution
 
@@ -213,7 +213,7 @@ decision the administrator meant. Check with
 
 From :doc:`/api/gallery/network/flooding/plot_01_syn_cookies`. The timestamp
 field is 5 bits of 64-second periods. How old can an ACK be before
-:func:`~cybersecuritykit.network.check_syn_cookie` must reject it, and what
+:func:`~cybersecuritykit.network.systems.synflood.check_syn_cookie` must reject it, and what
 does the wrap-around at 32 periods let an attacker do?
 
 .. dropdown:: Solution
@@ -271,7 +271,7 @@ such networks.
 
 From :doc:`/api/gallery/network/flooding/plot_03_rossow_amplification`. How
 many records must the DNS response carry for its BAF to pass that of
-CharGen? Use :func:`~cybersecuritykit.network.dns_amplification` and check
+CharGen? Use :func:`~cybersecuritykit.network.systems.amplification.dns_amplification` and check
 the answer against the 512-byte limit of classic DNS over UDP.
 
 .. dropdown:: Solution
@@ -302,7 +302,7 @@ the answer against the 512-byte limit of classic DNS over UDP.
 
 From :doc:`/api/gallery/network/flooding/plot_04_dyn_ddos_capacity`. With
 retries switched off, the fraction answered has a closed form. Derive it and
-check it against :func:`~cybersecuritykit.network.ddos_capacity` for the
+check it against :func:`~cybersecuritykit.network.systems.ddos.ddos_capacity` for the
 default loads.
 
 .. dropdown:: Solution
@@ -381,7 +381,7 @@ primitive root mod 257 and count the primitive roots a seed can choose from.
 
 From :doc:`/api/gallery/network/traceback/plot_01_packet_marking`. For a
 25-hop path, find the :math:`p` that minimizes
-:func:`~cybersecuritykit.network.marking_bound`, and compare it with
+:func:`~cybersecuritykit.network.systems.marking.marking_bound`, and compare it with
 :math:`1/d`.
 
 .. dropdown:: Solution

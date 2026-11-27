@@ -107,13 +107,14 @@ def port_scan(
 
     Returns
     -------
-    ScanResult
+    cybersecuritykit.network.core.base.ScanResult
         The verdict on every port and the trace of the scan.
 
     Examples
     --------
-    >>> target = HostStack("203.0.113.10", open_ports=(22,), filtered_ports=(25,))
-    >>> port_scan(target, (22, 25, 80), kind="fin", seed=1).states
+    >>> from cybersecuritykit import network
+    >>> target = network.HostStack("203.0.113.10", open_ports=(22,), filtered_ports=(25,))
+    >>> network.port_scan(target, (22, 25, 80), kind="fin", seed=1).states
     ((22, 'open|filtered'), (25, 'open|filtered'), (80, 'closed'))
     """
     if not isinstance(host, HostStack):

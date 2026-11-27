@@ -71,7 +71,8 @@ def ddos_capacity(
 
     Examples
     --------
-    >>> result = ddos_capacity()
+    >>> from cybersecuritykit import network
+    >>> result = network.ddos_capacity()
     >>> round(result.resolved, 2), result.sites_needed
     (0.88, 11)
     """
