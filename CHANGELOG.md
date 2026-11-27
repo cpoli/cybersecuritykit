@@ -79,3 +79,15 @@
   composition, Rényi DP, RAPPOR and DP-SGD with a moments accountant, all on
   synthetic, seeded data; a 17-entry history page, 17 gallery examples and
   17 exercises.
+- `network`: RFC 826 ARP cache poisoning, Morris's 4.2BSD sequence-number
+  prediction against RFC 1948 ISNs, Bellovin's forged RIP host routes,
+  stateless and stateful first-match packet filters, SYN floods and SYN
+  cookies, Nmap's six scan types on simulated host stacks, Smurf
+  amplification, probabilistic packet marking, backscatter telescopes,
+  Al-Shaer-Hamed rule anomalies, classic and Kaminsky DNS cache poisoning
+  over a DNS wire encoder, BGP prefix hijacks with origin validation on
+  documentation-ASN graphs, ZMap's cyclic scan order and scan times, Rossow
+  amplification factors, a Dyn-style DDoS capacity model with retries, a DoH
+  and ECH on-path observer, and seeded synthetic traffic (`Traffic`,
+  `Packet`) for `detection`; a 16-entry history page, 16 gallery examples
+  and 16 exercises.
