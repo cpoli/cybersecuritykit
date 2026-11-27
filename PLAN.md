@@ -389,6 +389,11 @@ that cannot be simulated faithfully.
   `aes_cipher`, `des_cipher`, `spn_cipher`, `feistel_cipher`, `AES_SBOX` and
   `aes_encrypt`) is the interface `sidechannel` imports; `pqc` imports
   nothing from `symmetric`.
+- 2026-11-26: S12 `privacy` done: 17 breakthroughs, each with its own gallery
+  example. Dalenius's disclosure goal (1977) dropped, since it is a goal with
+  no mechanism to simulate; the page introduction tells it instead. Sweeney's
+  linkage is dated 1997 (the Massachusetts re-identification and her *J. Law
+  Med. Ethics* paper), with the 2000 uniqueness estimate in the text.
 
 ## Verification
 

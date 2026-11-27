@@ -71,3 +71,11 @@
   Fluhrer-Mantin-Shamir on simulated WEP, Vaudenay's padding oracle, Joux's
   GCM nonce-reuse forgery and Sweet32; an 18-entry history page, 18 gallery
   examples and 18 exercises.
+- `privacy`: Warner's randomized response, query-set-size control and the
+  tracker, Dinur-Nissim and census-block reconstruction, Sweeney linkage,
+  k-anonymity, l-diversity and t-closeness, Narayanan-Shmatikov sparse-data
+  de-anonymization, Homer's genomic-mixture test, membership inference with
+  shadow models, the Laplace and exponential mechanisms, advanced
+  composition, Rényi DP, RAPPOR and DP-SGD with a moments accountant, all on
+  synthetic, seeded data; a 17-entry history page, 17 gallery examples and
+  17 exercises.
