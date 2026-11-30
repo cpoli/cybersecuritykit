@@ -211,7 +211,16 @@ def plot_shor_distribution(result: ShorResult, ax: Axes | None = None) -> Axes:
     ax = _axes(ax)
     seen = set(result.measurements)
     colors = [_HIGHLIGHT if y in seen else _OBSERVED for y in range(len(result.distribution))]
-    ax.bar(range(len(result.distribution)), result.distribution, width=1.0, color=colors)
+    # An edge in the bar's own colour keeps one-unit bars visible when
+    # hundreds of outcomes share the axis.
+    ax.bar(
+        range(len(result.distribution)),
+        result.distribution,
+        width=1.0,
+        color=colors,
+        edgecolor=colors,
+        linewidth=1.0,
+    )
     ax.set_xlabel("measured $y$")
     ax.set_ylabel("probability")
     period = "missed" if result.period is None else str(result.period)
