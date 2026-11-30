@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-25T06:40:15.024450Z",
+      "created": "2026-11-30T12:59:12.980864Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-25T06:40:12.010969Z",
+      "last_modified": "2026-11-30T12:59:09.967669Z",
       "mimetype": null,
       "name": "plot_08_fiat_shamir_aborts.ipynb",
       "path": "jupyterlite_contents/api/gallery/pqc/lattice_signatures/plot_08_fiat_shamir_aborts.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-25T06:40:15.024450Z",
+  "created": "2026-11-30T12:59:12.980864Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-25T06:40:15.024450Z",
+  "last_modified": "2026-11-30T12:59:12.980864Z",
   "mimetype": null,
   "name": "lattice_signatures",
   "path": "jupyterlite_contents/api/gallery/pqc/lattice_signatures",

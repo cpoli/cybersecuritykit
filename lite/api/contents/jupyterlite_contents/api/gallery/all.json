@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-25T06:40:15.028030Z",
+      "created": "2026-11-30T12:59:12.983335Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-25T06:40:15.028030Z",
+      "last_modified": "2026-11-30T12:59:12.983335Z",
       "mimetype": null,
       "name": "pqc",
       "path": "jupyterlite_contents/api/gallery/pqc",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-11-25T06:40:15.021097Z",
+      "created": "2026-11-30T12:59:12.978539Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-25T06:40:15.021097Z",
+      "last_modified": "2026-11-30T12:59:12.978539Z",
       "mimetype": null,
       "name": "classical",
       "path": "jupyterlite_contents/api/gallery/classical",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-25T06:40:15.021950Z",
+  "created": "2026-11-30T12:59:12.979068Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-25T06:40:15.021950Z",
+  "last_modified": "2026-11-30T12:59:12.979068Z",
   "mimetype": null,
   "name": "gallery",
   "path": "jupyterlite_contents/api/gallery",

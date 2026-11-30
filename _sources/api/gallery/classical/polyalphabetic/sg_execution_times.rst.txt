@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.223** total execution time for 2 files **from api/gallery/classical/polyalphabetic**:
+**00:00.469** total execution time for 2 files **from api/gallery/classical/polyalphabetic**:
 
 .. container::
 
@@ -32,9 +32,9 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_classical_polyalphabetic_plot_01_alberti_disk.py` (``plot_01_alberti_disk.py``)
-     - 00:00.113
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_classical_polyalphabetic_plot_02_vigenere.py` (``plot_02_vigenere.py``)
-     - 00:00.110
+     - 00:00.235
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_polyalphabetic_plot_01_alberti_disk.py` (``plot_01_alberti_disk.py``)
+     - 00:00.234
      - 0.0

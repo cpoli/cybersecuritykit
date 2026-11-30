@@ -104,7 +104,7 @@ examination still prefers 5, and what happens with the keyword ``"LEMONS"``.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.021 seconds)
+   **Total running time of the script:** (0 minutes 0.048 seconds)
 
 
 .. _sphx_glr_download_api_gallery_classical_vigenere_cryptanalysis_plot_01_kasiski.py:

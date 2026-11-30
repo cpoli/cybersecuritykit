@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.637** total execution time for 2 files **from api/gallery/classical/digraphic**:
+**00:02.913** total execution time for 2 files **from api/gallery/classical/digraphic**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_classical_digraphic_plot_01_playfair.py` (``plot_01_playfair.py``)
-     - 00:01.586
+     - 00:02.696
      - 0.0
    * - :ref:`sphx_glr_api_gallery_classical_digraphic_plot_02_hill.py` (``plot_02_hill.py``)
-     - 00:00.051
+     - 00:00.217
      - 0.0

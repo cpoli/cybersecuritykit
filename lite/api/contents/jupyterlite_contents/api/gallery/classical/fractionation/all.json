@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-24T06:22:47.990798Z",
+      "created": "2026-11-30T12:59:12.976085Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-24T06:22:47.990798Z",
+      "last_modified": "2026-11-30T12:59:09.964538Z",
       "mimetype": null,
       "name": "plot_01_adfgvx.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/fractionation/plot_01_adfgvx.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-24T06:22:49.496653Z",
+  "created": "2026-11-30T12:59:12.976085Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-24T06:22:49.496709Z",
+  "last_modified": "2026-11-30T12:59:12.976085Z",
   "mimetype": null,
   "name": "fractionation",
   "path": "jupyterlite_contents/api/gallery/classical/fractionation",
