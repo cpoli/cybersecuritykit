@@ -10,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/pqc.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.pqc, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.pqc, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.pqc &#8212; cybersecuritykit</title>
   
@@ -59,6 +59,7 @@
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
     <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/pqc';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -514,11 +515,597 @@
                   
   <section id="exercises-cybersecuritykit-pqc">
 <h1>Exercises: cybersecuritykit.pqc<a class="headerlink" href="#exercises-cybersecuritykit-pqc" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/pqc.html#module-cybersecuritykit.pqc" title="cybersecuritykit.pqc"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.pqc</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work. The problems
+follow the order of <a class="reference internal" href="../history/pqc_breakthroughs.html"><span class="doc">the history page</span></a>.</p>
+<section id="prange-the-cost-of-guessing-an-information-set">
+<h2>1. Prange: the cost of guessing an information set<a class="headerlink" href="#prange-the-cost-of-guessing-an-information-set" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/codes/plot_30_prange_isd.html"><span class="doc">Prange’s information-set decoding (Prange, 1962)</span></a>. Show that the
+expected work grows like <span class="math notranslate nohighlight">\((n / (n - k))^t\)</span> for small <span class="math notranslate nohighlight">\(t\)</span>, and
+estimate how many guesses a code with <span class="math notranslate nohighlight">\(n = 1024\)</span>, <span class="math notranslate nohighlight">\(k = 524\)</span> and
+<span class="math notranslate nohighlight">\(t = 50\)</span> (McEliece’s 1978 parameters) needs.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">prange_success_probability</span><span class="p">(</span><span class="mi">1024</span><span class="p">,</span> <span class="mi">524</span><span class="p">,</span> <span class="mi">50</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">p</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span>
+<span class="go">53.6</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="mi">50</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="mi">1024</span> <span class="o">/</span> <span class="mi">500</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span>
+<span class="go">51.7</span>
+</pre></div>
 </div>
+<p class="sd-card-text">With <span class="math notranslate nohighlight">\(r = n - k\)</span>, the probability is
+<span class="math notranslate nohighlight">\(\binom{n - t}{r - t} / \binom{n}{r} = \prod_{i=0}^{t-1} (r - i)/(n - i)\)</span>.
+Each factor is close to <span class="math notranslate nohighlight">\(r/n\)</span> when <span class="math notranslate nohighlight">\(t\)</span> is small, so
+<span class="math notranslate nohighlight">\(p \approx (r/n)^t\)</span> and the expected number of guesses is about
+<span class="math notranslate nohighlight">\((n / (n - k))^t\)</span>. For McEliece’s parameters that estimate gives
+<span class="math notranslate nohighlight">\(2^{51.7}\)</span> and the exact product <span class="math notranslate nohighlight">\(2^{53.6}\)</span>, because the
+factors shrink as <span class="math notranslate nohighlight">\(i\)</span> grows. Each guess costs a Gaussian elimination,
+so plain Prange needs roughly <span class="math notranslate nohighlight">\(2^{80}\)</span> bit operations; Stern’s and
+later decoders lower that, and McEliece’s parameters were retired only
+because computers caught up.</p>
+</div>
+</details></section>
+<section id="mceliece-the-size-of-the-public-key">
+<h2>2. McEliece: the size of the public key<a class="headerlink" href="#mceliece-the-size-of-the-public-key" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/codes/plot_31_mceliece.html"><span class="doc">McEliece encryption with Goppa codes (McEliece, 1978)</span></a>. The public key has
+<span class="math notranslate nohighlight">\(k \times n\)</span> bits. Compute its size for the Classic McEliece parameters
+<span class="math notranslate nohighlight">\(n = 3488, k = 2720\)</span>, and explain why the systematic form
+<span class="math notranslate nohighlight">\((I_k \mid A)\)</span> lets you store only <span class="math notranslate nohighlight">\(A\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">n</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="mi">3488</span><span class="p">,</span> <span class="mi">2720</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">k</span> <span class="o">*</span> <span class="n">n</span> <span class="o">//</span> <span class="mi">8</span>
+<span class="go">1185920</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">k</span> <span class="o">*</span> <span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="n">k</span><span class="p">)</span> <span class="o">//</span> <span class="mi">8</span>
+<span class="go">261120</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The full generator matrix takes about 1.19 MB. Gaussian elimination brings
+any generator of the same code to the form <span class="math notranslate nohighlight">\((I_k \mid A)\)</span> with
+<span class="math notranslate nohighlight">\(A\)</span> of size <span class="math notranslate nohighlight">\(k \times (n - k)\)</span>, and the identity block is
+known to everyone, so only <span class="math notranslate nohighlight">\(A\)</span> is published: 261,120 bytes, the
+public-key size of the <code class="docutils literal notranslate"><span class="pre">mceliece348864</span></code> parameter set. The systematic
+form copies the message into the first <span class="math notranslate nohighlight">\(k\)</span> bits of the codeword,
+which is why it is used with Niederreiter’s syndrome form or with a
+transform that randomizes the message.</p>
+</div>
+</details></section>
+<section id="winternitz-why-the-checksum-stops-a-forger">
+<h2>3. Winternitz: why the checksum stops a forger<a class="headerlink" href="#winternitz-why-the-checksum-stops-a-forger" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/hash_signatures/plot_60_winternitz_signatures.html"><span class="doc">Winternitz one-time signatures (Winternitz, 1979)</span></a>.
+With one observed signature the forger fails. Explain how the checksum stops
+it, and why two signatures with different digits can be enough.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">winternitz_keygen</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">seen</span> <span class="o">=</span> <span class="p">[(</span><span class="n">m</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">winternitz_sign</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">m</span><span class="p">))</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="p">(</span><span class="sa">b</span><span class="s2">"a"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"b"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"c"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"d"</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">winternitz_forge</span><span class="p">(</span><span class="n">key</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">seen</span><span class="p">[:</span><span class="mi">1</span><span class="p">],</span> <span class="n">max_tries</span><span class="o">=</span><span class="mi">1000</span><span class="p">)</span><span class="o">.</span><span class="n">message</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">forgery</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">winternitz_forge</span><span class="p">(</span><span class="n">key</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">seen</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">forgery</span><span class="o">.</span><span class="n">message</span><span class="p">,</span> <span class="n">forgery</span><span class="o">.</span><span class="n">tested</span>
+<span class="go">(b'forgery 434', 435)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">winternitz_verify</span><span class="p">(</span><span class="n">key</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">forgery</span><span class="o">.</span><span class="n">message</span><span class="p">,</span> <span class="n">forgery</span><span class="o">.</span><span class="n">signature</span><span class="p">)</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">From one signature the forger can only hash forward, which raises digits.
+A message whose digits are all at least as large as the signed ones has a
+checksum <span class="math notranslate nohighlight">\(C = \sum (w - 1 - d_i)\)</span> that is smaller, and a smaller
+checksum digit would need a value <em>earlier</em> on its chain, which means
+inverting the hash. Every message therefore has some digit, message or
+checksum, below the revealed one. With several signatures the forger knows,
+on each chain, the lowest value revealed by any of them, so a message wins
+as soon as each of its digits, checksum included, is at least that minimum.
+Four signatures here make such a message easy to find.</p>
+</div>
+</details></section>
+<section id="lll-the-price-of-a-stronger-lovasz-condition">
+<h2>4. LLL: the price of a stronger Lovász condition<a class="headerlink" href="#lll-the-price-of-a-stronger-lovasz-condition" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/lattices/plot_01_lll_reduction.html"><span class="doc">LLL lattice reduction (Lenstra, Lenstra and Lovász, 1982)</span></a>. Reduce the same
+scrambled basis with <code class="docutils literal notranslate"><span class="pre">delta=0.5</span></code> and <code class="docutils literal notranslate"><span class="pre">delta=0.99</span></code>. Compare the swap
+counts and explain why a larger <span class="math notranslate nohighlight">\(\delta\)</span> costs more swaps.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">basis</span> <span class="o">=</span> <span class="p">[[</span><span class="nb">int</span><span class="p">(</span><span class="n">i</span> <span class="o">==</span> <span class="n">j</span><span class="p">)</span> <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">)]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">12</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">i</span><span class="p">,</span> <span class="n">j</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">factor</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">choice</span><span class="p">([</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
+<span class="gp">... </span>    <span class="n">basis</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="n">x</span> <span class="o">+</span> <span class="n">factor</span> <span class="o">*</span> <span class="n">y</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">basis</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">basis</span><span class="p">[</span><span class="n">j</span><span class="p">])]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">loose</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lll_reduce</span><span class="p">(</span><span class="n">basis</span><span class="p">,</span> <span class="n">delta</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">tight</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lll_reduce</span><span class="p">(</span><span class="n">basis</span><span class="p">,</span> <span class="n">delta</span><span class="o">=</span><span class="mf">0.99</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">loose</span><span class="o">.</span><span class="n">swaps</span><span class="p">,</span> <span class="n">tight</span><span class="o">.</span><span class="n">swaps</span>
+<span class="go">(8, 10)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">row</span><span class="p">)</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">loose</span><span class="o">.</span><span class="n">basis</span><span class="p">)</span>
+<span class="go">[1, 1, 1, 2]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">row</span><span class="p">)</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">tight</span><span class="o">.</span><span class="n">basis</span><span class="p">)</span>
+<span class="go">[1, 1, 1, 1]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The algorithm swaps two vectors whenever
+<span class="math notranslate nohighlight">\(\|b_i^*\|^2 &lt; (\delta - \mu_{i,i-1}^2)\|b_{i-1}^*\|^2\)</span>. A larger
+<span class="math notranslate nohighlight">\(\delta\)</span> makes that condition fire more often, so more swaps happen
+before the basis is accepted. With <span class="math notranslate nohighlight">\(\delta = 0.5\)</span> the algorithm stops
+early and leaves a vector of squared length 2; with <span class="math notranslate nohighlight">\(\delta = 0.99\)</span>
+it recovers the four unit vectors. Each swap shrinks a potential by at
+least a factor <span class="math notranslate nohighlight">\(\delta\)</span>, so the bound on the number of swaps grows
+like <span class="math notranslate nohighlight">\(1/\log(1/\delta)\)</span> as <span class="math notranslate nohighlight">\(\delta \to 1\)</span>, which is why
+<span class="math notranslate nohighlight">\(\delta = 1\)</span> itself is excluded.</p>
+</div>
+</details></section>
+<section id="niederreiter-how-much-a-syndrome-can-carry">
+<h2>5. Niederreiter: how much a syndrome can carry<a class="headerlink" href="#niederreiter-how-much-a-syndrome-can-carry" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/codes/plot_32_niederreiter.html"><span class="doc">Niederreiter encryption with syndromes (Niederreiter, 1986)</span></a>. Count the messages
+a Niederreiter ciphertext can carry, <span class="math notranslate nohighlight">\(\log_2 \binom{n}{t}\)</span> bits, for
+<span class="math notranslate nohighlight">\(n = 32, t = 3\)</span> and for <span class="math notranslate nohighlight">\(n = 3488, t = 64\)</span>, and compare with the
+ciphertext length.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">math</span><span class="o">.</span><span class="n">comb</span><span class="p">(</span><span class="mi">32</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">comb</span><span class="p">(</span><span class="mi">32</span><span class="p">,</span> <span class="mi">3</span><span class="p">)),</span> <span class="mi">1</span><span class="p">)</span>
+<span class="go">(4960, 12.3)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">comb</span><span class="p">(</span><span class="mi">3488</span><span class="p">,</span> <span class="mi">64</span><span class="p">)),</span> <span class="mi">1</span><span class="p">)</span>
+<span class="go">456.3</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The toy carries 12.3 bits in a 15-bit syndrome, and the Classic McEliece
+parameters carry 456 bits in <span class="math notranslate nohighlight">\(n - k = 768\)</span> bits. The ciphertext is
+longer than the message because not every syndrome is the syndrome of a
+weight-<span class="math notranslate nohighlight">\(t\)</span> error: the decodable ones are a small fraction. Even so,
+a Niederreiter ciphertext is far shorter than a McEliece one, which has
+<span class="math notranslate nohighlight">\(n\)</span> bits.</p>
+</div>
+</details></section>
+<section id="patarin-the-bilinear-relation">
+<h2>6. Patarin: the bilinear relation<a class="headerlink" href="#patarin-the-bilinear-relation" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/multivariate/plot_33_matsumoto_imai_patarin.html"><span class="doc">Matsumoto-Imai and Patarin’s linearization (Matsumoto-Imai, 1988)</span></a>.
+Derive <span class="math notranslate nohighlight">\(X^{2^{2\theta}} Y = X Y^{2^\theta}\)</span> from
+<span class="math notranslate nohighlight">\(Y = X^{2^\theta + 1}\)</span>, and explain why the Frobenius powers make it
+bilinear over <span class="math notranslate nohighlight">\(\mathrm{GF}(2)\)</span>. How many unknown coefficients does it
+have for <span class="math notranslate nohighlight">\(n = 5\)</span>?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">matsumoto_imai_keygen</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">plaintext</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">patarin_linearization</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">plaintext</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">(</span><span class="mi">5</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">plaintext</span> <span class="o">==</span> <span class="n">plaintext</span>
+<span class="go">(36, True)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Raise <span class="math notranslate nohighlight">\(Y = X^{2^\theta + 1}\)</span> to the power <span class="math notranslate nohighlight">\(2^\theta\)</span>:
+<span class="math notranslate nohighlight">\(Y^{2^\theta} = X^{2^{2\theta} + 2^\theta}\)</span>. Multiplying by
+<span class="math notranslate nohighlight">\(X\)</span> gives <span class="math notranslate nohighlight">\(X Y^{2^\theta} = X^{2^{2\theta}} X^{2^\theta + 1}
+= X^{2^{2\theta}} Y\)</span>. Squaring is linear over <span class="math notranslate nohighlight">\(\mathrm{GF}(2)\)</span>
+because <span class="math notranslate nohighlight">\((a + b)^2 = a^2 + b^2\)</span> in characteristic 2, so
+<span class="math notranslate nohighlight">\(X^{2^{2\theta}}\)</span> and <span class="math notranslate nohighlight">\(Y^{2^\theta}\)</span> are linear in the bits of
+<span class="math notranslate nohighlight">\(X\)</span> and <span class="math notranslate nohighlight">\(Y\)</span>. Each side is a product of something linear in
+<span class="math notranslate nohighlight">\(X\)</span> and something linear in <span class="math notranslate nohighlight">\(Y\)</span>: bilinear. The secret affine
+maps keep the degree, so the relations between plaintext <span class="math notranslate nohighlight">\(u\)</span> and
+ciphertext <span class="math notranslate nohighlight">\(v\)</span> have <span class="math notranslate nohighlight">\(n^2\)</span> coefficients
+<span class="math notranslate nohighlight">\(\gamma_{ij}\)</span>, <span class="math notranslate nohighlight">\(n\)</span> each of <span class="math notranslate nohighlight">\(\alpha_i\)</span> and
+<span class="math notranslate nohighlight">\(\beta_j\)</span>, and one <span class="math notranslate nohighlight">\(\delta\)</span>: <span class="math notranslate nohighlight">\((n + 1)^2 = 36\)</span> unknowns
+for <span class="math notranslate nohighlight">\(n = 5\)</span>, found from a few dozen pairs.</p>
+</div>
+</details></section>
+<section id="shor-when-the-period-is-not-enough">
+<h2>7. Shor: when the period is not enough<a class="headerlink" href="#shor-when-the-period-is-not-enough" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/quantum/plot_02_shor_period_finding.html"><span class="doc">Shor’s period finding (Shor, 1994)</span></a>. Run
+<code class="docutils literal notranslate"><span class="pre">shor_factor(15,</span> <span class="pre">base=14)</span></code>: it finds period 2 but returns no factors.
+Explain why from <span class="math notranslate nohighlight">\(14 \equiv -1 \pmod{15}\)</span>, and count the bases modulo
+15 for which the classical post-processing succeeds.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">shor_factor</span><span class="p">(</span><span class="mi">15</span><span class="p">,</span> <span class="n">base</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">period</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">factors</span>
+<span class="go">(2, None)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">a</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">15</span><span class="p">)</span> <span class="k">if</span> <span class="n">math</span><span class="o">.</span><span class="n">gcd</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mi">15</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>
+<span class="gp">... </span> <span class="ow">and</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">shor_factor</span><span class="p">(</span><span class="mi">15</span><span class="p">,</span> <span class="n">base</span><span class="o">=</span><span class="n">a</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">factors</span><span class="p">]</span>
+<span class="go">[2, 4, 7, 8, 11, 13]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The period is even, but <span class="math notranslate nohighlight">\(14^{r/2} = 14 \equiv -1\)</span>, so
+<span class="math notranslate nohighlight">\(\gcd(14 - 1, 15) = 1\)</span> and <span class="math notranslate nohighlight">\(\gcd(14 + 1, 15) = 15\)</span> are the
+trivial divisors. Of the eight bases coprime to 15, the base 1 has odd
+period 1 and the base 14 has <span class="math notranslate nohighlight">\(a^{r/2} \equiv -1\)</span>; the other six
+succeed. For a product of two odd primes at least half the bases work, so
+a few random tries suffice.</p>
+</div>
+</details></section>
+<section id="grover-overshooting-the-target">
+<h2>8. Grover: overshooting the target<a class="headerlink" href="#grover-overshooting-the-target" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/quantum/plot_03_grover_search.html"><span class="doc">Grover’s search (Grover, 1996)</span></a>. Run
+<code class="docutils literal notranslate"><span class="pre">grover_search(8,</span> <span class="pre">[42],</span> <span class="pre">iterations=24)</span></code>. Explain from the rotation picture
+why running too long lowers the success probability again.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">best</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">grover_search</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="p">[</span><span class="mi">42</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">best</span><span class="o">.</span><span class="n">iterations</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">best</span><span class="o">.</span><span class="n">success</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">(12, 0.99995)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">grover_search</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="p">[</span><span class="mi">42</span><span class="p">],</span> <span class="n">iterations</span><span class="o">=</span><span class="mi">24</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">success</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="mi">4</span><span class="p">)</span>
+<span class="go">0.0059</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The state stays in the plane spanned by the marked state and the uniform
+superposition of the others. It starts at angle <span class="math notranslate nohighlight">\(\theta\)</span> from the
+unmarked direction, with <span class="math notranslate nohighlight">\(\sin\theta = 1/16\)</span> for <span class="math notranslate nohighlight">\(N = 256\)</span>,
+and each iteration rotates it by <span class="math notranslate nohighlight">\(2\theta\)</span>, so the success
+probability after <span class="math notranslate nohighlight">\(k\)</span> iterations is <span class="math notranslate nohighlight">\(\sin^2((2k + 1)\theta)\)</span>.
+Twelve iterations bring the angle to <span class="math notranslate nohighlight">\(25\theta \approx \pi/2\)</span>.
+Twenty-four bring it to <span class="math notranslate nohighlight">\(49\theta \approx 3.06\)</span>, close to
+<span class="math notranslate nohighlight">\(\pi\)</span>, where the state points away from the target again. The
+probability is periodic in <span class="math notranslate nohighlight">\(k\)</span>, so the number of iterations has to
+be chosen, not run until success.</p>
+</div>
+</details></section>
+<section id="ajtai-why-the-hash-must-compress">
+<h2>9. Ajtai: why the hash must compress<a class="headerlink" href="#ajtai-why-the-hash-must-compress" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/lattices/plot_04_ajtai_sis.html"><span class="doc">Ajtai’s short-integer-solution hash (Ajtai, 1996)</span></a>.
+<code class="docutils literal notranslate"><span class="pre">ajtai_keygen(2,</span> <span class="pre">8,</span> <span class="pre">31)</span></code> raises an error. Compute <span class="math notranslate nohighlight">\(n \log_2 q\)</span>,
+explain why the key generator insists on compression, and find the smallest
+<span class="math notranslate nohighlight">\(m\)</span> it accepts for <span class="math notranslate nohighlight">\(q = 31\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">ajtai_keygen</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">31</span><span class="p">)</span>
+<span class="gt">Traceback (most recent call last):</span>
+<span class="c">...</span>
+<span class="gr">ValueError</span>: <span class="n">m must exceed n log2 q, or the hash does not compress</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="mi">31</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">9.91</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">ajtai_keygen</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">ajtai_collision</span><span class="p">(</span><span class="n">key</span><span class="p">)</span><span class="o">.</span><span class="n">difference</span>
+<span class="go">(1, 0, -1, 1, 0, -1, 0, 0, 0, 0)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The hash maps <span class="math notranslate nohighlight">\(2^m\)</span> inputs to <span class="math notranslate nohighlight">\(q^n = 961\)</span> values. With
+<span class="math notranslate nohighlight">\(m = 8\)</span> there are only 256 inputs, so the map can be injective and
+collisions need not exist. Ajtai’s security argument is that a collision
+gives a short vector <span class="math notranslate nohighlight">\(z \in \{-1, 0, 1\}^m\)</span> with <span class="math notranslate nohighlight">\(Az = 0\)</span>, a
+SIS solution; that only makes sense when collisions are guaranteed, which
+the pigeonhole principle gives once <span class="math notranslate nohighlight">\(2^m &gt; q^n\)</span>, that is
+<span class="math notranslate nohighlight">\(m &gt; n \log_2 q \approx 9.91\)</span>. The smallest accepted <span class="math notranslate nohighlight">\(m\)</span> is
+10, and a collision there is found after a short search.</p>
+</div>
+</details></section>
+<section id="ntru-choosing-q-so-decryption-never-fails">
+<h2>10. NTRU: choosing q so decryption never fails<a class="headerlink" href="#ntru-choosing-q-so-decryption-never-fails" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/lattices/plot_05_ntru.html"><span class="doc">NTRU (Hoffstein, Pipher and Silverman, 1998)</span></a>. Bound the largest
+coefficient of <span class="math notranslate nohighlight">\(p r g + f m\)</span> for the parameters above, and find the
+smallest <span class="math notranslate nohighlight">\(q\)</span> for which failure is impossible.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">ntru_keygen</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">53</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="n">x</span> <span class="o">!=</span> <span class="mi">0</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">keys</span><span class="o">.</span><span class="n">f</span><span class="p">),</span> <span class="nb">sum</span><span class="p">(</span><span class="n">x</span> <span class="o">!=</span> <span class="mi">0</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">keys</span><span class="o">.</span><span class="n">g</span><span class="p">)</span>
+<span class="go">(7, 6)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="mi">3</span> <span class="o">*</span> <span class="mi">6</span> <span class="o">+</span> <span class="mi">7</span>
+<span class="go">25</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">messages</span> <span class="o">=</span> <span class="p">[</span><span class="nb">tuple</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">choice</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">11</span><span class="p">))</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">200</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">ntru_decrypt</span><span class="p">(</span><span class="n">keys</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">ntru_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">))</span> <span class="o">!=</span> <span class="n">m</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">s</span><span class="p">,</span> <span class="n">m</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">messages</span><span class="p">)</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="go">0</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With <span class="math notranslate nohighlight">\(N = 11\)</span> and <span class="math notranslate nohighlight">\(d = 3\)</span>, the blinding polynomial <span class="math notranslate nohighlight">\(r\)</span>
+and <span class="math notranslate nohighlight">\(g\)</span> each have six nonzero coefficients <span class="math notranslate nohighlight">\(\pm 1\)</span>, so a
+coefficient of <span class="math notranslate nohighlight">\(r g\)</span> is a sum of at most six terms <span class="math notranslate nohighlight">\(\pm 1\)</span>
+and <span class="math notranslate nohighlight">\(|p\,r g| \le 18\)</span>. The key <span class="math notranslate nohighlight">\(f\)</span> has seven nonzero
+coefficients and the message is ternary, so <span class="math notranslate nohighlight">\(|f m| \le 7\)</span>. Every
+coefficient of <span class="math notranslate nohighlight">\(p r g + f m\)</span> is at most 25 in absolute value, and
+the centered lift recovers it exactly when <span class="math notranslate nohighlight">\(q &gt; 50\)</span>. The smallest
+such modulus is 51; the toy key generator accepts only prime powers, so
+the smallest it accepts is 53, and no decryption fails there. Real NTRU
+chooses <span class="math notranslate nohighlight">\(q\)</span> smaller than this worst case and accepts a tiny failure
+rate.</p>
+</div>
+</details></section>
+<section id="oil-and-vinegar-the-signer-s-linear-system">
+<h2>11. Oil and vinegar: the signer’s linear system<a class="headerlink" href="#oil-and-vinegar-the-signer-s-linear-system" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/multivariate/plot_34_oil_and_vinegar.html"><span class="doc">Unbalanced Oil and Vinegar signatures (Kipnis-Patarin-Goubin, 1999)</span></a>. Count the
+equations and unknowns the signer solves once the vinegars are fixed, and
+estimate how often that system is singular over <span class="math notranslate nohighlight">\(\mathrm{GF}(q)\)</span> for
+<span class="math notranslate nohighlight">\(o = 3\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">uov_keygen</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="n">vinegar</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">oil</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="o">.</span><span class="n">n_vars</span><span class="p">,</span> <span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="o">.</span><span class="n">n_polys</span>
+<span class="go">(9, 3)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">math</span><span class="o">.</span><span class="n">prod</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="mi">7</span><span class="o">**-</span><span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">)),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">0.163</span>
+</pre></div>
+</div>
+<p class="sd-card-text">There is one equation per polynomial and one unknown per oil variable:
+three equations in three unknowns. No term multiplies two oils, so once
+the six vinegars are fixed each equation is linear in the oils. A random
+<span class="math notranslate nohighlight">\(o \times o\)</span> matrix over <span class="math notranslate nohighlight">\(\mathrm{GF}(q)\)</span> is invertible with
+probability <span class="math notranslate nohighlight">\(\prod_{i=1}^{o} (1 - q^{-i})\)</span>, so it is singular about
+16% of the time for <span class="math notranslate nohighlight">\(q = 7\)</span>. The signer then draws new vinegars and
+tries again, which is why signing is randomized.</p>
+</div>
+</details></section>
+<section id="regev-how-much-noise-decryption-tolerates">
+<h2>12. Regev: how much noise decryption tolerates<a class="headerlink" href="#regev-how-much-noise-decryption-tolerates" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/lwe/plot_06_regev_lwe.html"><span class="doc">Learning with errors (Regev, 2005)</span></a>. A ciphertext sums about
+<span class="math notranslate nohighlight">\(m/2\)</span> errors. Estimate the largest <span class="math notranslate nohighlight">\(\eta\)</span> for which that sum
+stays below <span class="math notranslate nohighlight">\(q/4\)</span> with high probability, and compare with the failure
+curve.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">((</span><span class="mi">97</span> <span class="o">/</span> <span class="mi">4</span> <span class="o">/</span> <span class="mi">3</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">/</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="go">8.2</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">failure_rate</span><span class="p">(</span><span class="n">eta</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">wrong</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
+<span class="gp">... </span>        <span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lwe_keygen</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">32</span><span class="p">,</span> <span class="mi">97</span><span class="p">,</span> <span class="n">eta</span><span class="o">=</span><span class="n">eta</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">k</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="n">wrong</span> <span class="o">+=</span> <span class="nb">sum</span><span class="p">(</span>
+<span class="gp">... </span>            <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lwe_decrypt</span><span class="p">(</span><span class="n">keys</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lwe_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">s</span> <span class="o">%</span> <span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">))</span>
+<span class="gp">... </span>            <span class="o">!=</span> <span class="n">s</span> <span class="o">%</span> <span class="mi">2</span>
+<span class="gp">... </span>            <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">40</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">wrong</span> <span class="o">/</span> <span class="mi">400</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">failure_rate</span><span class="p">(</span><span class="n">eta</span><span class="p">)</span> <span class="k">for</span> <span class="n">eta</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">24</span><span class="p">)]</span>
+<span class="go">[0.0, 0.025, 0.21]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">A centered binomial error with parameter <span class="math notranslate nohighlight">\(\eta\)</span> has variance
+<span class="math notranslate nohighlight">\(\eta/2\)</span>, so the sum of <span class="math notranslate nohighlight">\(m/2 = 16\)</span> errors has standard
+deviation <span class="math notranslate nohighlight">\(\sqrt{8\eta}\)</span>. Decryption is correct while the sum stays
+below <span class="math notranslate nohighlight">\(q/4 \approx 24\)</span>. Asking for three standard deviations gives
+<span class="math notranslate nohighlight">\(\sqrt{8\eta} \le 8.1\)</span>, so <span class="math notranslate nohighlight">\(\eta \lesssim 8\)</span>. The measured
+curve agrees: no failures at <span class="math notranslate nohighlight">\(\eta = 4\)</span>, the first failures at
+<span class="math notranslate nohighlight">\(\eta = 8\)</span>, a little more often than the three-sigma tail because
+the random subset sometimes sums more than 16 errors, and one ciphertext
+in five fails at <span class="math notranslate nohighlight">\(\eta = 24\)</span>.</p>
+</div>
+</details></section>
+<section id="the-primal-attack-how-short-the-hidden-vector-is">
+<h2>13. The primal attack: how short the hidden vector is<a class="headerlink" href="#the-primal-attack-how-short-the-hidden-vector-is" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/lwe/plot_10_lwe_lattice_attack.html"><span class="doc">The primal lattice attack on learning with errors (Regev, 2005)</span></a>. Compute the
+length <span class="math notranslate nohighlight">\(\|(e, 1)\|\)</span> of the vector the attack looks for at
+<span class="math notranslate nohighlight">\(\eta = 4\)</span>, and compare it with the Gaussian heuristic
+<span class="math notranslate nohighlight">\(\sqrt{d / (2 \pi e)} \, \det(L)^{1/d}\)</span> for the shortest vector of a
+random lattice of the same dimension <span class="math notranslate nohighlight">\(d = m + 1\)</span> and determinant
+<span class="math notranslate nohighlight">\(q^{m - n}\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lwe_keygen</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">24</span><span class="p">,</span> <span class="mi">97</span><span class="p">,</span> <span class="n">eta</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lwe_lattice_attack</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span><span class="o">.</span><span class="n">secret</span> <span class="o">==</span> <span class="n">keys</span><span class="o">.</span><span class="n">secret</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">attack</span><span class="o">.</span><span class="n">error</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">6.56</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">d</span> <span class="o">=</span> <span class="mi">25</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">d</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">e</span><span class="p">))</span> <span class="o">*</span> <span class="mi">97</span> <span class="o">**</span> <span class="p">((</span><span class="mi">24</span> <span class="o">-</span> <span class="mi">8</span><span class="p">)</span> <span class="o">/</span> <span class="n">d</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">22.61</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">round</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">eta</span> <span class="o">/</span> <span class="mi">2</span> <span class="o">*</span> <span class="mi">24</span> <span class="o">+</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span> <span class="k">for</span> <span class="n">eta</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">32</span><span class="p">)]</span>
+<span class="go">[7.0, 13.9, 19.6]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The embedded lattice has the <span class="math notranslate nohighlight">\(n\)</span> rows <span class="math notranslate nohighlight">\((e_i, C_i, 0)\)</span>, the
+<span class="math notranslate nohighlight">\(m - n\)</span> rows <span class="math notranslate nohighlight">\(q e_j\)</span> and the row <span class="math notranslate nohighlight">\((b, 1)\)</span>, so its
+determinant is <span class="math notranslate nohighlight">\(q^{m - n}\)</span>. A random lattice of that dimension and
+volume has shortest vectors of length about 22.6, while
+<span class="math notranslate nohighlight">\(\|(e, 1)\| \approx 6.6\)</span>, about <span class="math notranslate nohighlight">\(\sqrt{m \eta / 2 + 1} = 7\)</span>
+from the variance <span class="math notranslate nohighlight">\(\eta / 2\)</span> of each error. The hidden vector is
+more than three times shorter than anything else, a gap LLL’s
+approximation factor easily resolves in dimension 25. At
+<span class="math notranslate nohighlight">\(\eta = 32\)</span> the expected length is 19.6, close to the heuristic, so
+the gap vanishes and the gallery’s success count drops. Real parameters
+keep the gap small and the dimension in the hundreds, where only BKZ with
+large blocks could close it.</p>
+</div>
+</details></section>
+<section id="fiat-shamir-with-aborts-the-expected-number-of-attempts">
+<h2>14. Fiat-Shamir with aborts: the expected number of attempts<a class="headerlink" href="#fiat-shamir-with-aborts-the-expected-number-of-attempts" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/lattice_signatures/plot_08_fiat_shamir_aborts.html"><span class="doc">Fiat-Shamir with aborts (Lyubashevsky, 2009)</span></a>.
+The expected number of attempts depends on how much of the box
+<span class="math notranslate nohighlight">\([-B, B]\)</span> survives the cut at <span class="math notranslate nohighlight">\(B - \kappa\)</span>. Derive it for one
+coefficient, raise it to the number of coefficients, and compare with the
+measured average.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lyubashevsky_keygen</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="o">.</span><span class="n">bound</span><span class="p">,</span> <span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="o">.</span><span class="n">kappa</span>
+<span class="go">(128, 4)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">((</span><span class="mi">257</span> <span class="o">/</span> <span class="mi">249</span><span class="p">)</span> <span class="o">**</span> <span class="mi">32</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">2.75</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attempts</span> <span class="o">=</span> <span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">lyubashevsky_sign</span><span class="p">(</span><span class="n">keys</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"m"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">)</span><span class="o">.</span><span class="n">attempts</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">200</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="n">attempts</span><span class="p">)</span> <span class="o">/</span> <span class="mi">200</span>
+<span class="go">2.69</span>
+</pre></div>
+</div>
+<p class="sd-card-text">A coefficient of <span class="math notranslate nohighlight">\(y\)</span> is uniform on the <span class="math notranslate nohighlight">\(2B + 1 = 257\)</span> integers
+of <span class="math notranslate nohighlight">\([-B, B]\)</span>, and <span class="math notranslate nohighlight">\(z = y + c s\)</span> shifts it by at most
+<span class="math notranslate nohighlight">\(\kappa = 4\)</span>. Whatever the shift, exactly <span class="math notranslate nohighlight">\(2(B - \kappa) + 1 =
+249\)</span> values of <span class="math notranslate nohighlight">\(y\)</span> land in <span class="math notranslate nohighlight">\([-(B - \kappa), B - \kappa]\)</span>, so a
+coefficient survives with probability <span class="math notranslate nohighlight">\(249/257\)</span>. The signature has
+<span class="math notranslate nohighlight">\(2n = 32\)</span> coefficients in <span class="math notranslate nohighlight">\(z_1\)</span> and <span class="math notranslate nohighlight">\(z_2\)</span>, so an attempt
+survives with probability <span class="math notranslate nohighlight">\((249/257)^{32}\)</span>, and the number of
+attempts is geometric with mean <span class="math notranslate nohighlight">\((257/249)^{32} \approx 2.75\)</span>. The
+200 measured signatures average 2.69.</p>
+</div>
+</details></section>
+<section id="ring-lwe-the-negacyclic-matrix">
+<h2>15. Ring-LWE: the negacyclic matrix<a class="headerlink" href="#ring-lwe-the-negacyclic-matrix" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/lwe/plot_07_ring_lwe.html"><span class="doc">Ring learning with errors (Lyubashevsky, Peikert and Regev, 2010)</span></a>. Write <span class="math notranslate nohighlight">\(a\)</span> as an
+<span class="math notranslate nohighlight">\(n \times n\)</span> matrix whose product with the coefficient vector of
+<span class="math notranslate nohighlight">\(s\)</span> equals <span class="math notranslate nohighlight">\(a s\)</span> in <span class="math notranslate nohighlight">\(R_q\)</span>. Which entries carry a minus
+sign, and why?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.pqc.utils.rings</span><span class="w"> </span><span class="kn">import</span> <span class="n">multiply</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">q</span><span class="p">,</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">257</span><span class="p">,</span> <span class="mi">4</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span><span class="p">,</span> <span class="n">s</span> <span class="o">=</span> <span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">13</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">matrix</span> <span class="o">=</span> <span class="p">[[</span><span class="n">a</span><span class="p">[</span><span class="n">i</span> <span class="o">-</span> <span class="n">j</span><span class="p">]</span> <span class="k">if</span> <span class="n">i</span> <span class="o">&gt;=</span> <span class="n">j</span> <span class="k">else</span> <span class="o">-</span><span class="n">a</span><span class="p">[</span><span class="n">n</span> <span class="o">+</span> <span class="n">i</span> <span class="o">-</span> <span class="n">j</span><span class="p">]</span> <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">matrix</span>
+<span class="go">[[5, -13, -11, -7], [7, 5, -13, -11], [11, 7, 5, -13], [13, 11, 7, 5]]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">tuple</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="n">y</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">row</span><span class="p">,</span> <span class="n">s</span><span class="p">))</span> <span class="o">%</span> <span class="n">q</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">matrix</span><span class="p">)</span> <span class="o">==</span> <span class="n">multiply</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">s</span><span class="p">,</span> <span class="n">q</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Column <span class="math notranslate nohighlight">\(j\)</span> holds the coefficients of <span class="math notranslate nohighlight">\(x^j a\)</span>. Multiplying by
+<span class="math notranslate nohighlight">\(x\)</span> shifts the coefficients up by one, and the top coefficient
+wraps around to the constant term with a minus sign because
+<span class="math notranslate nohighlight">\(x^n = -1\)</span> in <span class="math notranslate nohighlight">\(R_q\)</span>. So entry <span class="math notranslate nohighlight">\((i, j)\)</span> is
+<span class="math notranslate nohighlight">\(a_{i-j}\)</span> on and below the diagonal and <span class="math notranslate nohighlight">\(-a_{n+i-j}\)</span> above it:
+the entries above the diagonal carry the minus sign. The matrix is
+fixed by its first column, <span class="math notranslate nohighlight">\(n\)</span> numbers instead of the <span class="math notranslate nohighlight">\(n^2\)</span>
+of plain LWE, which is the whole saving of the ring version.</p>
+</div>
+</details></section>
+<section id="xmss-authentication-paths-and-leaf-reuse">
+<h2>16. XMSS: authentication paths and leaf reuse<a class="headerlink" href="#xmss-authentication-paths-and-leaf-reuse" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/hash_signatures/plot_61_xmss_merkle_signatures.html"><span class="doc">XMSS Merkle signatures and state rollback (Buchmann, Dahmen and Hülsing, 2011)</span></a>.
+How many hashes does a verifier compute for the authentication path of a
+height-<span class="math notranslate nohighlight">\(h\)</span> tree, and how many one-time keys does the key hold? Why does
+the forger need several signatures on the <em>same</em> leaf rather than one
+signature on each of several leaves?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">xmss_keygen</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">first</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">xmss_sign</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"a"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">first</span><span class="o">.</span><span class="n">signature</span><span class="o">.</span><span class="n">auth_path</span><span class="p">),</span> <span class="n">first</span><span class="o">.</span><span class="n">key</span><span class="o">.</span><span class="n">next_index</span><span class="p">,</span> <span class="mi">2</span><span class="o">**</span><span class="mi">3</span>
+<span class="go">(3, 1, 8)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The verifier first recovers the leaf from the Winternitz signature, then
+hashes it with one sibling per level: <span class="math notranslate nohighlight">\(h\)</span> node hashes for a tree of
+height <span class="math notranslate nohighlight">\(h\)</span>, three here. The tree has <span class="math notranslate nohighlight">\(2^h = 8\)</span> leaves, each a
+separate Winternitz key, so the key signs eight messages and its state
+moves to the next leaf after each one. Signatures on different leaves
+reveal chain values of different keys, and each key is still used once,
+which is safe. A forgery needs several signatures under one Winternitz
+key, as in the previous exercise, and that happens only when the state is
+reused, for example after restoring a backup of the key.</p>
+</div>
+</details></section>
+<section id="sphincs-few-time-keys-at-full-size">
+<h2>17. SPHINCS: few-time keys at full size<a class="headerlink" href="#sphincs-few-time-keys-at-full-size" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/hash_signatures/plot_62_sphincs_stateless.html"><span class="doc">SPHINCS stateless hash-based signatures (Bernstein et al., 2015)</span></a>. Real
+SPHINCS uses <span class="math notranslate nohighlight">\(k = 32\)</span>, <span class="math notranslate nohighlight">\(a = 16\)</span> and a hypertree of 12 layers and
+total height 60, so <span class="math notranslate nohighlight">\(2^{60}\)</span> leaves. Use <code class="docutils literal notranslate"><span class="pre">few_time_security</span></code> to
+explain why a few-time key there can sign several times without harm.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">round</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">few_time_security</span><span class="p">(</span><span class="mi">32</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="n">r</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">64</span><span class="p">)]</span>
+<span class="go">[352.0, 288.0, 224.2, 160.7]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Each signature reveals <span class="math notranslate nohighlight">\(k = 32\)</span> of the <span class="math notranslate nohighlight">\(2^{16}\)</span> secrets in
+each of the HORST trees, and a forger must find a message whose 32
+indices are all among the revealed ones. After 64 signatures under one
+key that still costs about <span class="math notranslate nohighlight">\(2^{160}\)</span> hashes, far above the
+<span class="math notranslate nohighlight">\(2^{128}\)</span> target. Leaves are chosen from the message hash among
+<span class="math notranslate nohighlight">\(2^{60}\)</span>, so even after <span class="math notranslate nohighlight">\(2^{50}\)</span> signatures a given leaf is
+used more than a handful of times with negligible probability. The few-time
+scheme absorbs the collisions that a stateless random choice produces,
+which is what removes the need for state.</p>
+</div>
+</details></section>
+<section id="kyber-why-decapsulation-never-reports-failure">
+<h2>18. Kyber: why decapsulation never reports failure<a class="headerlink" href="#kyber-why-decapsulation-never-reports-failure" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/lwe/plot_09_kyber_kem.html"><span class="doc">CRYSTALS-Kyber key encapsulation (Bos et al., 2018)</span></a>. Suppose decapsulation
+raised an error on a failed re-encryption check instead of returning a
+pseudorandom key. Explain how an attacker who can submit ciphertexts could
+use that signal.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">kyber_keygen</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sent</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">kyber_encapsulate</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">v</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">sent</span><span class="o">.</span><span class="n">ciphertext</span><span class="o">.</span><span class="n">v</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">v</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">v</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="mi">16</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">forged</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">KyberCiphertext</span><span class="p">(</span><span class="n">sent</span><span class="o">.</span><span class="n">ciphertext</span><span class="o">.</span><span class="n">u</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">v</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rejected</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">kyber_decapsulate</span><span class="p">(</span><span class="n">keys</span><span class="p">,</span> <span class="n">forged</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rejected</span> <span class="o">==</span> <span class="n">sent</span><span class="o">.</span><span class="n">shared_key</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">rejected</span><span class="p">)</span>
+<span class="go">(False, 32)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Decryption of a lattice ciphertext succeeds while its noise stays below a
+threshold, and that noise depends on the secret key. An attacker who
+perturbs a valid ciphertext by a chosen amount and learns whether
+decryption still gives the same message learns one inequality on the
+secret coefficients. A few thousand such queries pin the key down, as in
+the key-mismatch and plaintext-checking attacks on IND-CPA lattice
+schemes. Kyber’s Fujisaki-Okamoto transform re-encrypts the decrypted
+message, and on a mismatch it returns a key derived from a secret and the
+ciphertext, “implicit rejection”. The forged ciphertext above gets a
+32-byte key that looks like any other, so the attacker cannot tell a
+rejection from a success and the oracle disappears. An explicit error, or
+a timing difference, would bring it back.</p>
+</div>
+</details></section>
+<section id="beullens-the-polar-form-and-the-oil-space">
+<h2>19. Beullens: the polar form and the oil space<a class="headerlink" href="#beullens-the-polar-form-and-the-oil-space" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/pqc/multivariate/plot_35_beullens_rainbow.html"><span class="doc">Breaking Rainbow in a weekend (Beullens, 2022)</span></a>. Show that
+<span class="math notranslate nohighlight">\(D(x, y)\)</span> is bilinear and that <span class="math notranslate nohighlight">\(D(y, y) = 2 P_h(y)\)</span>. Then argue
+why a random <span class="math notranslate nohighlight">\(x\)</span> gives a kernel <span class="math notranslate nohighlight">\(\ker D_x\)</span> that meets
+<span class="math notranslate nohighlight">\(O_2\)</span> with probability about <span class="math notranslate nohighlight">\(1/q\)</span> in this toy.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">q</span> <span class="o">=</span> <span class="mi">7</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">rainbow_keygen</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">P</span> <span class="o">=</span> <span class="n">keys</span><span class="o">.</span><span class="n">public</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">zero</span> <span class="o">=</span> <span class="p">(</span><span class="mi">0</span><span class="p">,)</span> <span class="o">*</span> <span class="n">P</span><span class="o">.</span><span class="n">n_vars</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">polar</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">xy</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">((</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">)</span> <span class="o">%</span> <span class="n">q</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">))</span>
+<span class="gp">... </span>    <span class="n">parts</span> <span class="o">=</span> <span class="nb">zip</span><span class="p">(</span><span class="n">P</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">xy</span><span class="p">),</span> <span class="n">P</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">P</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">y</span><span class="p">),</span> <span class="n">P</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">zero</span><span class="p">))</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">tuple</span><span class="p">((</span><span class="n">s</span> <span class="o">-</span> <span class="n">a</span> <span class="o">-</span> <span class="n">b</span> <span class="o">+</span> <span class="n">c</span><span class="p">)</span> <span class="o">%</span> <span class="n">q</span> <span class="k">for</span> <span class="n">s</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">parts</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">y</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">minus</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="o">-</span><span class="n">v</span> <span class="o">%</span> <span class="n">q</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">y</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">twice_quadratic</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">c</span><span class="p">)</span> <span class="o">%</span> <span class="n">q</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">P</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">y</span><span class="p">),</span> <span class="n">P</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">minus</span><span class="p">),</span> <span class="n">P</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">zero</span><span class="p">))</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">polar</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span> <span class="o">==</span> <span class="n">twice_quadratic</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">guesses</span> <span class="o">=</span> <span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">pqc</span><span class="o">.</span><span class="n">beullens_rainbow_attack</span><span class="p">(</span><span class="n">P</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">)</span><span class="o">.</span><span class="n">guesses</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="n">guesses</span><span class="p">)</span> <span class="o">/</span> <span class="mi">20</span>
+<span class="go">4.85</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Write <span class="math notranslate nohighlight">\(P(x) = Q(x) + L(x) + c\)</span> with <span class="math notranslate nohighlight">\(Q\)</span> homogeneous quadratic
+and <span class="math notranslate nohighlight">\(L\)</span> linear. The constant cancels in
+<span class="math notranslate nohighlight">\(P(x + y) - P(x) - P(y) + P(0)\)</span>, the linear part cancels because
+<span class="math notranslate nohighlight">\(L(x + y) = L(x) + L(y)\)</span>, and <span class="math notranslate nohighlight">\(Q(x + y) - Q(x) - Q(y)\)</span> is the
+bilinear form of <span class="math notranslate nohighlight">\(Q\)</span>. So <span class="math notranslate nohighlight">\(D\)</span> is bilinear, and
+<span class="math notranslate nohighlight">\(D(y, y) = Q(2y) - 2Q(y) = 2Q(y) = 2P_h(y)\)</span>; the code checks it
+with <span class="math notranslate nohighlight">\(2Q(y) = P(y) + P(-y) - 2P(0)\)</span>. The map <span class="math notranslate nohighlight">\(D_x\)</span> sends
+<span class="math notranslate nohighlight">\(O_2\)</span> into <span class="math notranslate nohighlight">\(W\)</span>, both of dimension <span class="math notranslate nohighlight">\(o_2 = 2\)</span>, so on
+<span class="math notranslate nohighlight">\(O_2\)</span> it is a random <span class="math notranslate nohighlight">\(2 \times 2\)</span> matrix over
+<span class="math notranslate nohighlight">\(\mathrm{GF}(q)\)</span>. It is singular, and its kernel meets <span class="math notranslate nohighlight">\(O_2\)</span>,
+with probability about <span class="math notranslate nohighlight">\(1/q\)</span>, so the attack needs a handful of
+guesses on average, the same order as <span class="math notranslate nohighlight">\(q = 7\)</span>.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -559,6 +1146,36 @@
                 <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prange-the-cost-of-guessing-an-information-set">1. Prange: the cost of guessing an information set</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mceliece-the-size-of-the-public-key">2. McEliece: the size of the public key</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#winternitz-why-the-checksum-stops-a-forger">3. Winternitz: why the checksum stops a forger</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lll-the-price-of-a-stronger-lovasz-condition">4. LLL: the price of a stronger Lovász condition</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#niederreiter-how-much-a-syndrome-can-carry">5. Niederreiter: how much a syndrome can carry</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#patarin-the-bilinear-relation">6. Patarin: the bilinear relation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shor-when-the-period-is-not-enough">7. Shor: when the period is not enough</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#grover-overshooting-the-target">8. Grover: overshooting the target</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ajtai-why-the-hash-must-compress">9. Ajtai: why the hash must compress</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ntru-choosing-q-so-decryption-never-fails">10. NTRU: choosing q so decryption never fails</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#oil-and-vinegar-the-signer-s-linear-system">11. Oil and vinegar: the signer’s linear system</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#regev-how-much-noise-decryption-tolerates">12. Regev: how much noise decryption tolerates</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-primal-attack-how-short-the-hidden-vector-is">13. The primal attack: how short the hidden vector is</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fiat-shamir-with-aborts-the-expected-number-of-attempts">14. Fiat-Shamir with aborts: the expected number of attempts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ring-lwe-the-negacyclic-matrix">15. Ring-LWE: the negacyclic matrix</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#xmss-authentication-paths-and-leaf-reuse">16. XMSS: authentication paths and leaf reuse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sphincs-few-time-keys-at-full-size">17. SPHINCS: few-time keys at full size</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kyber-why-decapsulation-never-reports-failure">18. Kyber: why decapsulation never reports failure</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#beullens-the-polar-form-and-the-oil-space">19. Beullens: the polar form and the oil space</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 

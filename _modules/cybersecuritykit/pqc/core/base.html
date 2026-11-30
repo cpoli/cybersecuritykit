@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.pqc.core.base &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/pqc/core/base';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/pqc/core/base.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.pqc.core.base</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.pqc.core.base</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Frozen result dataclasses for :mod:`cybersecuritykit.pqc`."""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Sequence</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"AjtaiKey"</span><span class="p">,</span>
+    <span class="s2">"GoppaCode"</span><span class="p">,</span>
+    <span class="s2">"GroverResult"</span><span class="p">,</span>
+    <span class="s2">"HORSTForgery"</span><span class="p">,</span>
+    <span class="s2">"HORSTKey"</span><span class="p">,</span>
+    <span class="s2">"HORSTPublicKey"</span><span class="p">,</span>
+    <span class="s2">"HORSTSignature"</span><span class="p">,</span>
+    <span class="s2">"ISDResult"</span><span class="p">,</span>
+    <span class="s2">"KyberCiphertext"</span><span class="p">,</span>
+    <span class="s2">"KyberEncapsulation"</span><span class="p">,</span>
+    <span class="s2">"KyberFailureRate"</span><span class="p">,</span>
+    <span class="s2">"KyberKeyPair"</span><span class="p">,</span>
+    <span class="s2">"KyberPublicKey"</span><span class="p">,</span>
+    <span class="s2">"LLLResult"</span><span class="p">,</span>
+    <span class="s2">"LWEAttackResult"</span><span class="p">,</span>
+    <span class="s2">"LWECiphertext"</span><span class="p">,</span>
+    <span class="s2">"LWEKeyPair"</span><span class="p">,</span>
+    <span class="s2">"LWELatticeAttackResult"</span><span class="p">,</span>
+    <span class="s2">"LWEPublicKey"</span><span class="p">,</span>
+    <span class="s2">"LinearizationResult"</span><span class="p">,</span>
+    <span class="s2">"LyubashevskyKeyPair"</span><span class="p">,</span>
+    <span class="s2">"LyubashevskyPublicKey"</span><span class="p">,</span>
+    <span class="s2">"LyubashevskySignature"</span><span class="p">,</span>
+    <span class="s2">"MatsumotoImaiKeyPair"</span><span class="p">,</span>
+    <span class="s2">"MatsumotoImaiPrivateKey"</span><span class="p">,</span>
+    <span class="s2">"McElieceBreakResult"</span><span class="p">,</span>
+    <span class="s2">"McElieceKeyPair"</span><span class="p">,</span>
+    <span class="s2">"McEliecePrivateKey"</span><span class="p">,</span>
+    <span class="s2">"McEliecePublicKey"</span><span class="p">,</span>
+    <span class="s2">"NTRUAttackResult"</span><span class="p">,</span>
+    <span class="s2">"NTRUKeyPair"</span><span class="p">,</span>
+    <span class="s2">"NTRUPublicKey"</span><span class="p">,</span>
+    <span class="s2">"NiederreiterKeyPair"</span><span class="p">,</span>
+    <span class="s2">"NiederreiterPrivateKey"</span><span class="p">,</span>
+    <span class="s2">"NiederreiterPublicKey"</span><span class="p">,</span>
+    <span class="s2">"OilVinegarKeyPair"</span><span class="p">,</span>
+    <span class="s2">"OilVinegarPrivateKey"</span><span class="p">,</span>
+    <span class="s2">"QuadraticMap"</span><span class="p">,</span>
+    <span class="s2">"RainbowBreakResult"</span><span class="p">,</span>
+    <span class="s2">"RingLWECiphertext"</span><span class="p">,</span>
+    <span class="s2">"RingLWEKeyPair"</span><span class="p">,</span>
+    <span class="s2">"RingLWEPublicKey"</span><span class="p">,</span>
+    <span class="s2">"SISCollision"</span><span class="p">,</span>
+    <span class="s2">"SPHINCSKey"</span><span class="p">,</span>
+    <span class="s2">"SPHINCSPublicKey"</span><span class="p">,</span>
+    <span class="s2">"SPHINCSSignature"</span><span class="p">,</span>
+    <span class="s2">"ShorResult"</span><span class="p">,</span>
+    <span class="s2">"SignatureLeakage"</span><span class="p">,</span>
+    <span class="s2">"WinternitzCost"</span><span class="p">,</span>
+    <span class="s2">"WinternitzForgery"</span><span class="p">,</span>
+    <span class="s2">"WinternitzKey"</span><span class="p">,</span>
+    <span class="s2">"WinternitzPublicKey"</span><span class="p">,</span>
+    <span class="s2">"WinternitzSignature"</span><span class="p">,</span>
+    <span class="s2">"XMSSForgery"</span><span class="p">,</span>
+    <span class="s2">"XMSSKey"</span><span class="p">,</span>
+    <span class="s2">"XMSSPublicKey"</span><span class="p">,</span>
+    <span class="s2">"XMSSSignature"</span><span class="p">,</span>
+    <span class="s2">"XMSSSigned"</span><span class="p">,</span>
+<span class="p">]</span>
+
+
+<span class="n">Bits</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+<span class="n">BitMatrix</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Bits</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+
+
+<div class="viewcode-block" id="ISDResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.ISDResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ISDResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An error vector found by information-set decoding.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    error : tuple of int</span>
+<span class="sd">        The error, ``n`` bits, of weight at most ``t``.</span>
+<span class="sd">    iterations : int</span>
+<span class="sd">        Column sets tried, the successful one included.</span>
+<span class="sd">    columns : tuple of int</span>
+<span class="sd">        The ``n - k`` positions, sorted, that held every error.</span>
+<span class="sd">    """</span>
+
+    <span class="n">error</span><span class="p">:</span> <span class="n">Bits</span>
+    <span class="n">iterations</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">columns</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="GoppaCode">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.GoppaCode">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">GoppaCode</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A binary Goppa code ``Gamma(L, g)`` with its generator and parity-check matrices.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    m : int</span>
+<span class="sd">        The code lives over GF(2) but its support is in GF(2^m).</span>
+<span class="sd">    t : int</span>
+<span class="sd">        Degree of the Goppa polynomial and number of errors the code corrects.</span>
+<span class="sd">    field_modulus : int</span>
+<span class="sd">        The primitive polynomial that defines GF(2^m), bit ``i`` the coefficient of ``x^i``.</span>
+<span class="sd">    support : tuple of int</span>
+<span class="sd">        The ``n`` distinct field elements ``alpha_i`` that index the coordinates.</span>
+<span class="sd">    polynomial : tuple of int</span>
+<span class="sd">        The monic Goppa polynomial ``g``, constant term first; squarefree, no root in ``support``.</span>
+<span class="sd">    generator : tuple of tuple of int</span>
+<span class="sd">        A ``k x n`` generator matrix in reduced row echelon form.</span>
+<span class="sd">    parity_check : tuple of tuple of int</span>
+<span class="sd">        An ``(n - k) x n`` parity-check matrix of full rank, in reduced row echelon form.</span>
+<span class="sd">    """</span>
+
+    <span class="n">m</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">t</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">field_modulus</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">support</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">polynomial</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">generator</span><span class="p">:</span> <span class="n">BitMatrix</span>
+    <span class="n">parity_check</span><span class="p">:</span> <span class="n">BitMatrix</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">n</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Code length."""</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">support</span><span class="p">)</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">k</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Code dimension."""</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">generator</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="McEliecePublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.McEliecePublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">McEliecePublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A McEliece public key: a scrambled, permuted Goppa generator matrix.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    generator : tuple of tuple of int</span>
+<span class="sd">        ``G' = S G P``, a ``k x n`` binary matrix.</span>
+<span class="sd">    t : int</span>
+<span class="sd">        Number of errors added to each ciphertext.</span>
+<span class="sd">    """</span>
+
+    <span class="n">generator</span><span class="p">:</span> <span class="n">BitMatrix</span>
+    <span class="n">t</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="McEliecePrivateKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.McEliecePrivateKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">McEliecePrivateKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A McEliece private key: the Goppa code and the two matrices that hide it.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    code : GoppaCode</span>
+<span class="sd">        The secret code, whose decoder corrects ``t`` errors.</span>
+<span class="sd">    scrambler : tuple of tuple of int</span>
+<span class="sd">        The invertible ``k x k`` matrix ``S``.</span>
+<span class="sd">    permutation : tuple of int</span>
+<span class="sd">        ``P`` as a list: column ``j`` of ``G'`` is column ``permutation[j]`` of ``S G``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">code</span><span class="p">:</span> <span class="n">GoppaCode</span>
+    <span class="n">scrambler</span><span class="p">:</span> <span class="n">BitMatrix</span>
+    <span class="n">permutation</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="McElieceKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.McElieceKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">McElieceKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A McEliece public and private key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : McEliecePublicKey</span>
+<span class="sd">    private : McEliecePrivateKey</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">McEliecePublicKey</span>
+    <span class="n">private</span><span class="p">:</span> <span class="n">McEliecePrivateKey</span></div>
+
+
+
+<div class="viewcode-block" id="NiederreiterPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.NiederreiterPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NiederreiterPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Niederreiter public key: a scrambled, permuted Goppa parity-check matrix.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    parity_check : tuple of tuple of int</span>
+<span class="sd">        ``H' = S H P``, an ``(n - k) x n`` binary matrix.</span>
+<span class="sd">    t : int</span>
+<span class="sd">        The largest weight of a plaintext error vector.</span>
+<span class="sd">    """</span>
+
+    <span class="n">parity_check</span><span class="p">:</span> <span class="n">BitMatrix</span>
+    <span class="n">t</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="NiederreiterPrivateKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.NiederreiterPrivateKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NiederreiterPrivateKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Niederreiter private key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    code : GoppaCode</span>
+<span class="sd">        The secret code.</span>
+<span class="sd">    scrambler : tuple of tuple of int</span>
+<span class="sd">        The invertible ``(n - k) x (n - k)`` matrix ``S``.</span>
+<span class="sd">    permutation : tuple of int</span>
+<span class="sd">        Column ``j`` of ``H'`` is column ``permutation[j]`` of ``S H``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">code</span><span class="p">:</span> <span class="n">GoppaCode</span>
+    <span class="n">scrambler</span><span class="p">:</span> <span class="n">BitMatrix</span>
+    <span class="n">permutation</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="NiederreiterKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.NiederreiterKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NiederreiterKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Niederreiter public and private key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : NiederreiterPublicKey</span>
+<span class="sd">    private : NiederreiterPrivateKey</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">NiederreiterPublicKey</span>
+    <span class="n">private</span><span class="p">:</span> <span class="n">NiederreiterPrivateKey</span></div>
+
+
+
+<div class="viewcode-block" id="McElieceBreakResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.McElieceBreakResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">McElieceBreakResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A McEliece plaintext recovered from the public key alone.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    message : tuple of int</span>
+<span class="sd">        The recovered ``k``-bit message.</span>
+<span class="sd">    error : tuple of int</span>
+<span class="sd">        The weight-``t`` error that information-set decoding removed.</span>
+<span class="sd">    iterations : int</span>
+<span class="sd">        Prange iterations used.</span>
+<span class="sd">    """</span>
+
+    <span class="n">message</span><span class="p">:</span> <span class="n">Bits</span>
+    <span class="n">error</span><span class="p">:</span> <span class="n">Bits</span>
+    <span class="n">iterations</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="WinternitzPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.WinternitzPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">WinternitzPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The public half of a Winternitz one-time key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    chains : tuple of bytes</span>
+<span class="sd">        The end of each hash chain, one per message and checksum digit.</span>
+<span class="sd">    public_seed : bytes</span>
+<span class="sd">        Seed of the tweakable hash; its length is the hash length :math:`n`.</span>
+<span class="sd">    address : bytes</span>
+<span class="sd">        Where the key sits in a larger scheme (a leaf of a tree); empty for a lone key.</span>
+<span class="sd">    w : int</span>
+<span class="sd">        The Winternitz parameter: each chain has :math:`w - 1` steps.</span>
+<span class="sd">    """</span>
+
+    <span class="n">chains</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">public_seed</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">address</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">w</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="WinternitzKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.WinternitzKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">WinternitzKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Winternitz one-time key pair: sign one message with it, never two.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    secret : tuple of bytes</span>
+<span class="sd">        The start of each hash chain.</span>
+<span class="sd">    public : WinternitzPublicKey</span>
+<span class="sd">        The chain ends, published.</span>
+<span class="sd">    """</span>
+
+    <span class="n">secret</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">public</span><span class="p">:</span> <span class="n">WinternitzPublicKey</span></div>
+
+
+
+<div class="viewcode-block" id="WinternitzSignature">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.WinternitzSignature">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">WinternitzSignature</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Winternitz signature: for each digit :math:`d`, the value :math:`d` steps along.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    chains : tuple of bytes</span>
+<span class="sd">        One intermediate chain value per message and checksum digit.</span>
+<span class="sd">    """</span>
+
+    <span class="n">chains</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="WinternitzForgery">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.WinternitzForgery">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">WinternitzForgery</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of a forger who has seen several signatures from one Winternitz key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    message : bytes or None</span>
+<span class="sd">        A new message the forger can sign, or ``None`` if the search failed.</span>
+<span class="sd">    signature : WinternitzSignature or None</span>
+<span class="sd">        A valid signature on ``message``, built only from the signatures seen.</span>
+<span class="sd">    tested : int</span>
+<span class="sd">        Candidate messages tested.</span>
+<span class="sd">    """</span>
+
+    <span class="n">message</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">signature</span><span class="p">:</span> <span class="n">WinternitzSignature</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">tested</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="WinternitzCost">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.WinternitzCost">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">WinternitzCost</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Size and work of a Winternitz key for one choice of :math:`w`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    w : int</span>
+<span class="sd">        The Winternitz parameter.</span>
+<span class="sd">    chains : int</span>
+<span class="sd">        Message digits plus checksum digits.</span>
+<span class="sd">    signature_bytes : int</span>
+<span class="sd">        Bytes in a signature: one :math:`n`-byte value per chain.</span>
+<span class="sd">    keygen_hashes : int</span>
+<span class="sd">        Hash calls to make the public key, :math:`(w - 1)` per chain; signing and</span>
+<span class="sd">        verifying together cost the same.</span>
+<span class="sd">    """</span>
+
+    <span class="n">w</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">chains</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">signature_bytes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">keygen_hashes</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="LLLResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LLLResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LLLResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A lattice basis after LLL reduction.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    basis : tuple of tuple of int</span>
+<span class="sd">        The reduced basis, one row per vector; it spans the same lattice as the input.</span>
+<span class="sd">    swaps : int</span>
+<span class="sd">        Neighbour swaps made, each one a failure of the Lovász condition.</span>
+<span class="sd">    norms_before : tuple of float</span>
+<span class="sd">        Lengths of the Gram-Schmidt vectors of the input basis.</span>
+<span class="sd">    norms_after : tuple of float</span>
+<span class="sd">        Lengths of the Gram-Schmidt vectors of the reduced basis; their product,</span>
+<span class="sd">        the lattice volume, is unchanged.</span>
+<span class="sd">    """</span>
+
+    <span class="n">basis</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">swaps</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">norms_before</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">norms_after</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="QuadraticMap">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.QuadraticMap">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">QuadraticMap</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A system of quadratic polynomials over a prime field GF(q).</span>
+
+<span class="sd">    Polynomial ``k`` is ``sum_{i &lt;= j} Q_k[i][j] x_i x_j + sum_i L_k[i] x_i + c_k``.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    q : int</span>
+<span class="sd">        The field size, a prime.</span>
+<span class="sd">    quadratic : tuple of tuple of tuple of int</span>
+<span class="sd">        One upper-triangular ``n x n`` matrix ``Q_k`` per polynomial (zero below the</span>
+<span class="sd">        diagonal; over GF(2) the diagonal is zero too, since ``x^2 = x``).</span>
+<span class="sd">    linear : tuple of tuple of int</span>
+<span class="sd">        One coefficient vector ``L_k`` per polynomial.</span>
+<span class="sd">    constant : tuple of int</span>
+<span class="sd">        The constant terms ``c_k``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">quadratic</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">linear</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">constant</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">n_vars</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Number of variables."""</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">linear</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">n_polys</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Number of polynomials."""</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">constant</span><span class="p">)</span>
+
+<div class="viewcode-block" id="QuadraticMap.evaluate">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.QuadraticMap.evaluate">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">evaluate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Evaluate every polynomial at ``x``, a vector of ``n_vars`` field elements.</span>
+
+<span class="sd">        Examples</span>
+<span class="sd">        --------</span>
+<span class="sd">        &gt;&gt;&gt; from cybersecuritykit import pqc</span>
+<span class="sd">        &gt;&gt;&gt; f = pqc.QuadraticMap(5, (((1, 2), (0, 0)),), ((0, 1),), (3,))</span>
+<span class="sd">        &gt;&gt;&gt; f.evaluate((1, 1))  # 1 + 2 + 1 + 3</span>
+<span class="sd">        (2,)</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">n_vars</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"x must have length </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">n_vars</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">q</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">q</span>
+        <span class="n">out</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">quad</span><span class="p">,</span> <span class="n">lin</span><span class="p">,</span> <span class="n">c</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">quadratic</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">linear</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">constant</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+            <span class="n">total</span> <span class="o">=</span> <span class="n">c</span> <span class="o">+</span> <span class="nb">sum</span><span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">xi</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">xi</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">lin</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">quad</span><span class="p">):</span>
+                <span class="n">total</span> <span class="o">+=</span> <span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">*</span> <span class="nb">sum</span><span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">xj</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">xj</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">row</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
+            <span class="n">out</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">total</span> <span class="o">%</span> <span class="n">q</span><span class="p">)</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">out</span><span class="p">)</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="MatsumotoImaiPrivateKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.MatsumotoImaiPrivateKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MatsumotoImaiPrivateKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The secret affine maps and exponent of a Matsumoto-Imai key.</span>
+
+<span class="sd">    The public map is ``P = T o F o S`` with ``F(X) = X^(2^theta + 1)`` on GF(2^n).</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    n : int</span>
+<span class="sd">        Number of variables, and degree of the extension field.</span>
+<span class="sd">    theta : int</span>
+<span class="sd">        The exponent parameter, with ``gcd(2^theta + 1, 2^n - 1) = 1``.</span>
+<span class="sd">    s_matrix, t_matrix : tuple of tuple of int</span>
+<span class="sd">        Invertible ``n x n`` matrices over GF(2).</span>
+<span class="sd">    s_offset, t_offset : tuple of int</span>
+<span class="sd">        Translation vectors: ``S(x) = A x + a`` and ``T(y) = B y + b``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">theta</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">s_matrix</span><span class="p">:</span> <span class="n">BitMatrix</span>
+    <span class="n">s_offset</span><span class="p">:</span> <span class="n">Bits</span>
+    <span class="n">t_matrix</span><span class="p">:</span> <span class="n">BitMatrix</span>
+    <span class="n">t_offset</span><span class="p">:</span> <span class="n">Bits</span></div>
+
+
+
+<div class="viewcode-block" id="MatsumotoImaiKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.MatsumotoImaiKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MatsumotoImaiKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Matsumoto-Imai public quadratic map and its private key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : QuadraticMap</span>
+<span class="sd">    private : MatsumotoImaiPrivateKey</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">QuadraticMap</span>
+    <span class="n">private</span><span class="p">:</span> <span class="n">MatsumotoImaiPrivateKey</span></div>
+
+
+
+<div class="viewcode-block" id="LinearizationResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LinearizationResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LinearizationResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Matsumoto-Imai plaintext recovered by Patarin's linearization equations.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    plaintext : tuple of int</span>
+<span class="sd">        The recovered plaintext bits.</span>
+<span class="sd">    relations : int</span>
+<span class="sd">        Dimension of the space of bilinear relations found from the pairs.</span>
+<span class="sd">    candidates : int</span>
+<span class="sd">        Plaintexts left after substituting the ciphertext into the relations.</span>
+<span class="sd">    pairs_used : int</span>
+<span class="sd">        Plaintext and ciphertext pairs computed with the public key.</span>
+<span class="sd">    """</span>
+
+    <span class="n">plaintext</span><span class="p">:</span> <span class="n">Bits</span>
+    <span class="n">relations</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">candidates</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">pairs_used</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="ShorResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.ShorResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ShorResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One run of Shor's algorithm on a simulated state vector.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    n : int</span>
+<span class="sd">        The number to factor.</span>
+<span class="sd">    base : int</span>
+<span class="sd">        The base :math:`a`, coprime to :math:`n`.</span>
+<span class="sd">    qubits : int</span>
+<span class="sd">        Qubits of the first register, :math:`Q = 2^{\\text{qubits}}` outcomes.</span>
+<span class="sd">    period : int or None</span>
+<span class="sd">        The order :math:`r` of :math:`a` mod :math:`n`, or None if the shots missed it.</span>
+<span class="sd">    factors : tuple of int or None</span>
+<span class="sd">        :math:`(p, q)` with :math:`p q = n`, or None when :math:`r` is odd,</span>
+<span class="sd">        :math:`a^{r/2} \\equiv -1`, or the period was missed.</span>
+<span class="sd">    measurements : tuple of int</span>
+<span class="sd">        Outcomes :math:`y` read from the first register.</span>
+<span class="sd">    distribution : tuple of float</span>
+<span class="sd">        Probability of each outcome.</span>
+<span class="sd">    """</span>
+
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">base</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">qubits</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">period</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">factors</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">measurements</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">distribution</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="GroverResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.GroverResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">GroverResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One run of Grover's search on a simulated state vector.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    qubits : int</span>
+<span class="sd">        Register size: the search space has :math:`2^{\\text{qubits}}` items.</span>
+<span class="sd">    marked : tuple of int</span>
+<span class="sd">        The items the oracle flags.</span>
+<span class="sd">    iterations : int</span>
+<span class="sd">        Grover iterations applied.</span>
+<span class="sd">    success : tuple of float</span>
+<span class="sd">        Probability of measuring a marked item after 0, 1, ..., ``iterations`` steps.</span>
+<span class="sd">    measured : int</span>
+<span class="sd">        The item finally measured.</span>
+<span class="sd">    found : bool</span>
+<span class="sd">        Whether it is marked.</span>
+<span class="sd">    """</span>
+
+    <span class="n">qubits</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">marked</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">iterations</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">success</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">measured</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">found</span><span class="p">:</span> <span class="nb">bool</span></div>
+
+
+
+<div class="viewcode-block" id="AjtaiKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.AjtaiKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">AjtaiKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""The public matrix of Ajtai's hash function.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    matrix : tuple of tuple of int</span>
+<span class="sd">        :math:`n` rows of :math:`m` entries in :math:`[0, q)`.</span>
+<span class="sd">    q : int</span>
+<span class="sd">        The modulus.</span>
+<span class="sd">    """</span>
+
+    <span class="n">matrix</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="SISCollision">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.SISCollision">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SISCollision</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Two bit vectors with the same Ajtai hash.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    x, y : tuple of int</span>
+<span class="sd">        The colliding inputs, bits in counting order.</span>
+<span class="sd">    difference : tuple of int</span>
+<span class="sd">        ``x - y``, entries in {-1, 0, 1}: a short nonzero vector the matrix sends to zero.</span>
+<span class="sd">    tested : int</span>
+<span class="sd">        Inputs hashed until the collision appeared.</span>
+<span class="sd">    """</span>
+
+    <span class="n">x</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">y</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">difference</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">tested</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="NTRUPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.NTRUPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NTRUPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""An NTRU public key in :math:`\mathbb{Z}_q[x]/(x^N - 1)`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    n : int</span>
+<span class="sd">        The ring degree :math:`N`.</span>
+<span class="sd">    p, q : int</span>
+<span class="sd">        The small and large moduli.</span>
+<span class="sd">    h : tuple of int</span>
+<span class="sd">        :math:`h = f_q \star g \bmod q`, constant term first.</span>
+<span class="sd">    """</span>
+
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">p</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">h</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="NTRUKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.NTRUKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NTRUKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An NTRU private key with its public key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : NTRUPublicKey</span>
+<span class="sd">        The public key.</span>
+<span class="sd">    f, g : tuple of int</span>
+<span class="sd">        The small private polynomials.</span>
+<span class="sd">    f_p : tuple of int</span>
+<span class="sd">        The inverse of ``f`` mod ``p``, used to finish decryption.</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">NTRUPublicKey</span>
+    <span class="n">f</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">g</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">f_p</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="NTRUAttackResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.NTRUAttackResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NTRUAttackResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A private key recovered from an NTRU public key by lattice reduction.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    keypair : NTRUKeyPair</span>
+<span class="sd">        A key that decrypts, usually a rotation of :math:`\\pm f`.</span>
+<span class="sd">    dimension : int</span>
+<span class="sd">        Dimension :math:`2N` of the reduced lattice.</span>
+<span class="sd">    swaps : int</span>
+<span class="sd">        LLL swaps made.</span>
+<span class="sd">    """</span>
+
+    <span class="n">keypair</span><span class="p">:</span> <span class="n">NTRUKeyPair</span>
+    <span class="n">dimension</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">swaps</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="OilVinegarPrivateKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.OilVinegarPrivateKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">OilVinegarPrivateKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The secret layered central map and linear maps of a UOV or Rainbow key.</span>
+
+<span class="sd">    The public map is ``P = T o F o S``; UOV has one layer and ``T`` the identity.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    q : int</span>
+<span class="sd">        The field size, an odd prime.</span>
+<span class="sd">    layers : tuple of tuple of int</span>
+<span class="sd">        ``(v_l, o_l)`` per layer: layer ``l`` has ``o_l`` polynomials in the first</span>
+<span class="sd">        ``v_l + o_l`` variables, with no product of two of its own oil variables.</span>
+<span class="sd">    central : QuadraticMap</span>
+<span class="sd">        The central map ``F``.</span>
+<span class="sd">    s_matrix, t_matrix : tuple of tuple of int</span>
+<span class="sd">        Invertible matrices over GF(q) of size ``n`` and ``m``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">layers</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">central</span><span class="p">:</span> <span class="n">QuadraticMap</span>
+    <span class="n">s_matrix</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">t_matrix</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="OilVinegarKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.OilVinegarKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">OilVinegarKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A UOV or Rainbow public quadratic map and its private key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : QuadraticMap</span>
+<span class="sd">    private : OilVinegarPrivateKey</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">QuadraticMap</span>
+    <span class="n">private</span><span class="p">:</span> <span class="n">OilVinegarPrivateKey</span></div>
+
+
+
+<div class="viewcode-block" id="RainbowBreakResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.RainbowBreakResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RainbowBreakResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The secret oil subspace of a Rainbow key recovered from the public key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    oil_vector : tuple of int</span>
+<span class="sd">        A non-zero vector of the last-layer oil space ``O2``.</span>
+<span class="sd">    oil_subspace : tuple of tuple of int</span>
+<span class="sd">        A basis of ``O2``.</span>
+<span class="sd">    w_subspace : tuple of tuple of int</span>
+<span class="sd">        A basis of ``W``, the space that the polar form maps ``O2`` into.</span>
+<span class="sd">    guesses : int</span>
+<span class="sd">        Random points ``x`` tried before ``ker D_x`` met ``O2``.</span>
+<span class="sd">    evaluations : int</span>
+<span class="sd">        Kernel vectors tested, over all guesses.</span>
+<span class="sd">    """</span>
+
+    <span class="n">oil_vector</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">oil_subspace</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">w_subspace</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">guesses</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">evaluations</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="LWEPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LWEPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LWEPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Regev LWE samples :math:`(a_i, b_i = \langle a_i, s \rangle + e_i \bmod q)`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    n : int</span>
+<span class="sd">        Dimension of the secret.</span>
+<span class="sd">    q : int</span>
+<span class="sd">        The modulus.</span>
+<span class="sd">    a : tuple of tuple of int</span>
+<span class="sd">        One row :math:`a_i` per sample.</span>
+<span class="sd">    b : tuple of int</span>
+<span class="sd">        One noisy inner product per sample.</span>
+<span class="sd">    """</span>
+
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">a</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">b</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="LWEKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LWEKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LWEKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An LWE secret with its public samples.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : LWEPublicKey</span>
+<span class="sd">        The samples.</span>
+<span class="sd">    secret : tuple of int</span>
+<span class="sd">        The vector :math:`s`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">LWEPublicKey</span>
+    <span class="n">secret</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="LWECiphertext">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LWECiphertext">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LWECiphertext</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One bit encrypted under Regev's scheme.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    u : tuple of int</span>
+<span class="sd">        Sum of the chosen rows :math:`a_i`.</span>
+<span class="sd">    v : int</span>
+<span class="sd">        Sum of the chosen :math:`b_i`, plus :math:`\\lfloor q/2 \\rfloor` for a 1.</span>
+<span class="sd">    """</span>
+
+    <span class="n">u</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">v</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="LWEAttackResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LWEAttackResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LWEAttackResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The secret read off LWE samples by Gaussian elimination.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    secret : tuple of int</span>
+<span class="sd">        The solution of the first :math:`n` independent samples.</span>
+<span class="sd">    consistent : int</span>
+<span class="sd">        Samples it satisfies exactly: all of them only when there is no error.</span>
+<span class="sd">    """</span>
+
+    <span class="n">secret</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">consistent</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="LWELatticeAttackResult">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LWELatticeAttackResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LWELatticeAttackResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The secret and errors of LWE samples recovered by the primal lattice attack.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    secret : tuple of int or None</span>
+<span class="sd">        The secret :math:`s`, or ``None`` if no reduced row gave one.</span>
+<span class="sd">    error : tuple of int or None</span>
+<span class="sd">        The errors :math:`e_i`, centered, or ``None`` with ``secret``.</span>
+<span class="sd">    dimension : int</span>
+<span class="sd">        Dimension :math:`m + 1` of the embedded lattice.</span>
+<span class="sd">    swaps : int</span>
+<span class="sd">        LLL swaps made.</span>
+<span class="sd">    """</span>
+
+    <span class="n">secret</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">error</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">dimension</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">swaps</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="LyubashevskyPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LyubashevskyPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LyubashevskyPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Public key :math:`(a, t = a s_1 + s_2)` of the Fiat-Shamir with aborts signature.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    n : int</span>
+<span class="sd">        Ring degree of :math:`\mathbb{Z}_q[x]/(x^n + 1)`.</span>
+<span class="sd">    q : int</span>
+<span class="sd">        The modulus.</span>
+<span class="sd">    kappa : int</span>
+<span class="sd">        Number of :math:`\pm 1` coefficients in a challenge.</span>
+<span class="sd">    bound : int</span>
+<span class="sd">        Masking coefficients are uniform in :math:`[-B, B]`.</span>
+<span class="sd">    a : tuple of int</span>
+<span class="sd">        The uniform polynomial.</span>
+<span class="sd">    t : tuple of int</span>
+<span class="sd">        :math:`a s_1 + s_2 \bmod q`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">kappa</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">bound</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">a</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">t</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="LyubashevskyKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LyubashevskyKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LyubashevskyKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Ternary secrets :math:`(s_1, s_2)` with their public key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : LyubashevskyPublicKey</span>
+<span class="sd">        The public key.</span>
+<span class="sd">    s1 : tuple of int</span>
+<span class="sd">        Secret polynomial multiplied by :math:`a`.</span>
+<span class="sd">    s2 : tuple of int</span>
+<span class="sd">        Secret polynomial added as error.</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">LyubashevskyPublicKey</span>
+    <span class="n">s1</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">s2</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="LyubashevskySignature">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.LyubashevskySignature">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LyubashevskySignature</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A signature :math:`(z_1, z_2, c)` and how many tries it took.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    z1 : tuple of int</span>
+<span class="sd">        :math:`y_1 + c s_1`, centered.</span>
+<span class="sd">    z2 : tuple of int</span>
+<span class="sd">        :math:`y_2 + c s_2`, centered.</span>
+<span class="sd">    c : tuple of int</span>
+<span class="sd">        The challenge polynomial.</span>
+<span class="sd">    attempts : int</span>
+<span class="sd">        Masks drawn before one passed the rejection step.</span>
+<span class="sd">    """</span>
+
+    <span class="n">z1</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">z2</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">c</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">attempts</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="SignatureLeakage">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.SignatureLeakage">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SignatureLeakage</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An estimate of :math:`s_1` averaged from signatures.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    estimate : tuple of float</span>
+<span class="sd">        Mean of :math:`c^* z_1 / \\kappa` over the signatures.</span>
+<span class="sd">    secret_guess : tuple of int</span>
+<span class="sd">        The estimate rounded to :math:`\\{-1, 0, 1\\}`.</span>
+<span class="sd">    signatures : int</span>
+<span class="sd">        How many signatures were averaged.</span>
+<span class="sd">    """</span>
+
+    <span class="n">estimate</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">secret_guess</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">signatures</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="RingLWEPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.RingLWEPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RingLWEPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""A Ring-LWE sample :math:`(a, b = a s + e)` in :math:`\mathbb{Z}_q[x]/(x^n + 1)`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    n : int</span>
+<span class="sd">        Ring degree, a power of two.</span>
+<span class="sd">    q : int</span>
+<span class="sd">        The modulus.</span>
+<span class="sd">    a : tuple of int</span>
+<span class="sd">        The uniform polynomial, constant term first.</span>
+<span class="sd">    b : tuple of int</span>
+<span class="sd">        :math:`a s + e \bmod q`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">a</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">b</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="RingLWEKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.RingLWEKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RingLWEKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A small secret polynomial with its Ring-LWE public key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : RingLWEPublicKey</span>
+<span class="sd">        The public sample.</span>
+<span class="sd">    secret : tuple of int</span>
+<span class="sd">        The small polynomial :math:`s`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">RingLWEPublicKey</span>
+    <span class="n">secret</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="RingLWECiphertext">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.RingLWECiphertext">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RingLWECiphertext</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""An LPR ciphertext of :math:`n` bits.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    u : tuple of int</span>
+<span class="sd">        :math:`a r + e_1`.</span>
+<span class="sd">    v : tuple of int</span>
+<span class="sd">        :math:`b r + e_2 + \lfloor q/2 \rfloor m`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">u</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">v</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="XMSSPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.XMSSPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">XMSSPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The public key of a Merkle tree of Winternitz keys: its root.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    root : bytes</span>
+<span class="sd">        Root of the tree over the :math:`2^h` one-time public keys.</span>
+<span class="sd">    public_seed : bytes</span>
+<span class="sd">        Seed of the tweakable hash; its length is the hash length :math:`n`.</span>
+<span class="sd">    height : int</span>
+<span class="sd">        Tree height :math:`h`.</span>
+<span class="sd">    w : int</span>
+<span class="sd">        The Winternitz parameter of the leaves.</span>
+<span class="sd">    """</span>
+
+    <span class="n">root</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">public_seed</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">height</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">w</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="XMSSKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.XMSSKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">XMSSKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A stateful XMSS key: the secret seed and the index of the next unused leaf.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    secret_seed : bytes</span>
+<span class="sd">        Every one-time secret is derived from it and a leaf address.</span>
+<span class="sd">    public : XMSSPublicKey</span>
+<span class="sd">        The published key.</span>
+<span class="sd">    next_index : int</span>
+<span class="sd">        The leaf the next signature uses; after :math:`2^h` signatures the key is spent.</span>
+<span class="sd">    """</span>
+
+    <span class="n">secret_seed</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">public</span><span class="p">:</span> <span class="n">XMSSPublicKey</span>
+    <span class="n">next_index</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="XMSSSignature">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.XMSSSignature">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">XMSSSignature</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One leaf's Winternitz signature and the path that ties its key to the root.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    index : int</span>
+<span class="sd">        The leaf that signed.</span>
+<span class="sd">    wots : WinternitzSignature</span>
+<span class="sd">        The one-time signature.</span>
+<span class="sd">    auth_path : tuple of bytes</span>
+<span class="sd">        The sibling of each node from the leaf to the root, bottom first.</span>
+<span class="sd">    """</span>
+
+    <span class="n">index</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">wots</span><span class="p">:</span> <span class="n">WinternitzSignature</span>
+    <span class="n">auth_path</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="XMSSSigned">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.XMSSSigned">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">XMSSSigned</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A signature and the updated key, which the signer must keep in place of the old one.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    signature : XMSSSignature</span>
+<span class="sd">        The signature.</span>
+<span class="sd">    key : XMSSKey</span>
+<span class="sd">        The key with ``next_index`` advanced by one.</span>
+<span class="sd">    """</span>
+
+    <span class="n">signature</span><span class="p">:</span> <span class="n">XMSSSignature</span>
+    <span class="n">key</span><span class="p">:</span> <span class="n">XMSSKey</span></div>
+
+
+
+<div class="viewcode-block" id="XMSSForgery">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.XMSSForgery">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">XMSSForgery</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of a forger who has seen XMSS signatures, some reusing a leaf.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    message : bytes or None</span>
+<span class="sd">        A new message the forger can sign, or ``None`` if the search failed.</span>
+<span class="sd">    signature : XMSSSignature or None</span>
+<span class="sd">        A signature on ``message`` that verifies under the victim's public key.</span>
+<span class="sd">    tested : int</span>
+<span class="sd">        Candidate messages tested.</span>
+<span class="sd">    """</span>
+
+    <span class="n">message</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">signature</span><span class="p">:</span> <span class="n">XMSSSignature</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">tested</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="HORSTPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.HORSTPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HORSTPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The public key of a HORST few-time key: a Merkle root over :math:`t = 2^a` secrets.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    root : bytes</span>
+<span class="sd">        Root of the tree over the hashed secrets.</span>
+<span class="sd">    public_seed : bytes</span>
+<span class="sd">        Seed of the tweakable hash; its length is the hash length :math:`n`.</span>
+<span class="sd">    address : bytes</span>
+<span class="sd">        Where the key sits in a hypertree; empty for a lone key.</span>
+<span class="sd">    k : int</span>
+<span class="sd">        Secrets revealed per signature.</span>
+<span class="sd">    a : int</span>
+<span class="sd">        Bits per index, so the tree has :math:`2^a` leaves.</span>
+<span class="sd">    """</span>
+
+    <span class="n">root</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">public_seed</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">address</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">k</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">a</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="HORSTKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.HORSTKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HORSTKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A HORST few-time key pair.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    secret_seed : bytes</span>
+<span class="sd">        Every secret is derived from it and its leaf index.</span>
+<span class="sd">    public : HORSTPublicKey</span>
+<span class="sd">        The published key.</span>
+<span class="sd">    """</span>
+
+    <span class="n">secret_seed</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">public</span><span class="p">:</span> <span class="n">HORSTPublicKey</span></div>
+
+
+
+<div class="viewcode-block" id="HORSTSignature">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.HORSTSignature">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HORSTSignature</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A HORST signature: :math:`k` revealed secrets with their authentication paths.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    secrets : tuple of bytes</span>
+<span class="sd">        The secret at each index the message selects, in the order selected.</span>
+<span class="sd">    auth_paths : tuple of tuple of bytes</span>
+<span class="sd">        For each secret, the siblings from its leaf to the root.</span>
+<span class="sd">    """</span>
+
+    <span class="n">secrets</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">auth_paths</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="HORSTForgery">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.HORSTForgery">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HORSTForgery</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of a forger who has seen several signatures from one HORST key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    message : bytes or None</span>
+<span class="sd">        A new message whose indices are all among the revealed ones, or ``None``.</span>
+<span class="sd">    signature : HORSTSignature or None</span>
+<span class="sd">        A valid signature on ``message``.</span>
+<span class="sd">    tested : int</span>
+<span class="sd">        Candidate messages tested.</span>
+<span class="sd">    """</span>
+
+    <span class="n">message</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">signature</span><span class="p">:</span> <span class="n">HORSTSignature</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">tested</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="SPHINCSPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.SPHINCSPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SPHINCSPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The public key of a SPHINCS-style hypertree: the root of its top tree.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    root : bytes</span>
+<span class="sd">        Root of the single tree on the top layer.</span>
+<span class="sd">    public_seed : bytes</span>
+<span class="sd">        Seed of the tweakable hash; its length is the hash length :math:`n`.</span>
+<span class="sd">    layers : int</span>
+<span class="sd">        Layers :math:`d` of Merkle trees.</span>
+<span class="sd">    height : int</span>
+<span class="sd">        Height of each tree, so the hypertree has :math:`2^{d h}` HORST keys at the bottom.</span>
+<span class="sd">    w : int</span>
+<span class="sd">        The Winternitz parameter of the tree leaves.</span>
+<span class="sd">    k, a : int</span>
+<span class="sd">        Parameters of the HORST keys at the bottom.</span>
+<span class="sd">    """</span>
+
+    <span class="n">root</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">public_seed</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">layers</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">height</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">w</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">k</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">a</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="SPHINCSKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.SPHINCSKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SPHINCSKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A stateless SPHINCS-style key: two secret seeds and nothing that changes.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    secret_seed : bytes</span>
+<span class="sd">        Every one-time and few-time secret is derived from it and an address.</span>
+<span class="sd">    prf_key : bytes</span>
+<span class="sd">        Derives the per-message randomizer, and through it the HORST key used.</span>
+<span class="sd">    public : SPHINCSPublicKey</span>
+<span class="sd">        The published key.</span>
+<span class="sd">    """</span>
+
+    <span class="n">secret_seed</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">prf_key</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">public</span><span class="p">:</span> <span class="n">SPHINCSPublicKey</span></div>
+
+
+
+<div class="viewcode-block" id="SPHINCSSignature">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.SPHINCSSignature">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SPHINCSSignature</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A HORST signature on the message and a chain of tree signatures up to the root.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    randomizer : bytes</span>
+<span class="sd">        Mixed into the message hash; it fixes which HORST key signs.</span>
+<span class="sd">    index : int</span>
+<span class="sd">        The HORST key used, numbered across the whole bottom layer.</span>
+<span class="sd">    horst : HORSTSignature</span>
+<span class="sd">        The few-time signature on the message.</span>
+<span class="sd">    layers : tuple of XMSSSignature</span>
+<span class="sd">        For each layer from the bottom, a leaf's signature on the root below it.</span>
+<span class="sd">    """</span>
+
+    <span class="n">randomizer</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">index</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">horst</span><span class="p">:</span> <span class="n">HORSTSignature</span>
+    <span class="n">layers</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">XMSSSignature</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="KyberPublicKey">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.KyberPublicKey">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">KyberPublicKey</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""A Kyber-like encapsulation key :math:`(t = A s + e, \rho)`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    k : int</span>
+<span class="sd">        Module rank: :math:`A` is :math:`k \times k` over :math:`R_q`.</span>
+<span class="sd">    n : int</span>
+<span class="sd">        Ring degree, a power of two (256 in FIPS 203).</span>
+<span class="sd">    t : tuple of tuple of int</span>
+<span class="sd">        The :math:`k` polynomials of :math:`t`.</span>
+<span class="sd">    rho : bytes</span>
+<span class="sd">        The 32-byte seed from which :math:`A` is expanded.</span>
+<span class="sd">    """</span>
+
+    <span class="n">k</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">t</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">rho</span><span class="p">:</span> <span class="nb">bytes</span></div>
+
+
+
+<div class="viewcode-block" id="KyberKeyPair">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.KyberKeyPair">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">KyberKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Kyber-like decapsulation key.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : KyberPublicKey</span>
+<span class="sd">        The encapsulation key.</span>
+<span class="sd">    s : tuple of tuple of int</span>
+<span class="sd">        The small secret vector.</span>
+<span class="sd">    z : bytes</span>
+<span class="sd">        32 secret bytes for implicit rejection.</span>
+<span class="sd">    """</span>
+
+    <span class="n">public</span><span class="p">:</span> <span class="n">KyberPublicKey</span>
+    <span class="n">s</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">z</span><span class="p">:</span> <span class="nb">bytes</span></div>
+
+
+
+<div class="viewcode-block" id="KyberCiphertext">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.KyberCiphertext">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">KyberCiphertext</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""A compressed Kyber-like ciphertext.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    u : tuple of tuple of int</span>
+<span class="sd">        :math:`\mathrm{Compress}_{d_u}(A^T r + e_1)`, :math:`k` polynomials.</span>
+<span class="sd">    v : tuple of int</span>
+<span class="sd">        :math:`\mathrm{Compress}_{d_v}(t^T r + e_2 + \lceil q/2 \rfloor m)`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">u</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">v</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="KyberEncapsulation">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.KyberEncapsulation">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">KyberEncapsulation</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What the sender of a Kyber-like KEM gets.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    ciphertext : KyberCiphertext</span>
+<span class="sd">        Sent to the key holder.</span>
+<span class="sd">    shared_key : bytes</span>
+<span class="sd">        The 32-byte shared secret.</span>
+<span class="sd">    """</span>
+
+    <span class="n">ciphertext</span><span class="p">:</span> <span class="n">KyberCiphertext</span>
+    <span class="n">shared_key</span><span class="p">:</span> <span class="nb">bytes</span></div>
+
+
+
+<div class="viewcode-block" id="KyberFailureRate">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.core.base.KyberFailureRate">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">KyberFailureRate</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""How often the Kyber-like encryption decrypted to the wrong message.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    k, n : int</span>
+<span class="sd">        Module rank and ring degree.</span>
+<span class="sd">    eta1, eta2 : int</span>
+<span class="sd">        The noise parameters used.</span>
+<span class="sd">    du, dv : int</span>
+<span class="sd">        The ciphertext compression bits.</span>
+<span class="sd">    trials : int</span>
+<span class="sd">        Key pairs and messages tried, one message of :math:`n` bits each.</span>
+<span class="sd">    failures : int</span>
+<span class="sd">        Messages with at least one wrong bit.</span>
+<span class="sd">    bit_errors : int</span>
+<span class="sd">        Wrong bits over all trials.</span>
+<span class="sd">    rate : float</span>
+<span class="sd">        ``failures / trials``.</span>
+<span class="sd">    bit_rate : float</span>
+<span class="sd">        ``bit_errors / (trials * n)``.</span>
+<span class="sd">    largest_noise : int</span>
+<span class="sd">        The largest :math:`|d_i|` seen; a bit can flip once it passes :math:`q/4`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">k</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">eta1</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">eta2</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">du</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">dv</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">trials</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">failures</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">bit_errors</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">bit_rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">largest_noise</span><span class="p">:</span> <span class="nb">int</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

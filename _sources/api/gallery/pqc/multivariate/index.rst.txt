@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_api_gallery_pqc_multivariate:
+
+Multivariate cryptography
+-------------------------
+
+Matsumoto-Imai and Patarin's linearization, oil and vinegar, and Beullens's break of
+Rainbow on toy quadratic maps.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Tsutomu Matsumoto and Hideki Imai hid the power map X \mapsto X^{2^\theta + 1} on \mathrm{GF}(2^n) between two secret affine maps. Written over \mathrm{GF}(2) it becomes n quadratic polynomials in n variables, the public key. Jacques Patarin (1995) saw that Y = X^{2^\theta + 1} implies X^{2^{2\theta}} Y = X Y^{2^\theta}, a relation that is bilinear in the plaintext u and the ciphertext v:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/multivariate/images/thumb/sphx_glr_plot_33_matsumoto_imai_patarin_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/multivariate/plot_33_matsumoto_imai_patarin`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Matsumoto-Imai and Patarin's linearization (Matsumoto-Imai, 1988)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In an oil-and-vinegar central map no term multiplies two oil variables:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/multivariate/images/thumb/sphx_glr_plot_34_oil_and_vinegar_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/multivariate/plot_34_oil_and_vinegar`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Unbalanced Oil and Vinegar signatures (Kipnis-Patarin-Goubin, 1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Rainbow (Ding-Schmidt, 2005) stacks oil-and-vinegar layers. The quadratic part of every public polynomial vanishes on the second layer&#x27;s oil space O_2. Ward Beullens used the polar form">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/multivariate/images/thumb/sphx_glr_plot_35_beullens_rainbow_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/multivariate/plot_35_beullens_rainbow`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Breaking Rainbow in a weekend (Beullens, 2022)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/pqc/multivariate/plot_33_matsumoto_imai_patarin
+   /api/gallery/pqc/multivariate/plot_34_oil_and_vinegar
+   /api/gallery/pqc/multivariate/plot_35_beullens_rainbow
+

@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.pqc.systems.oil_vinegar &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/pqc/systems/oil_vinegar';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/pqc/systems/oil_vinegar.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.pqc.systems.oil_vinegar</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.pqc.systems.oil_vinegar</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Oil and vinegar signatures (1997-1999), Rainbow (2005) and Beullens's break (2022).</span>
+
+<span class="sd">J. Patarin, "The oil and vinegar signature scheme", Dagstuhl workshop on cryptography,</span>
+<span class="sd">1997, proposed a central map in which no polynomial multiplies two *oil* variables:</span>
+<span class="sd">fix the *vinegar* variables at random and the equations become linear in the oils.</span>
+<span class="sd">A. Kipnis and A. Shamir, "Cryptanalysis of the oil and vinegar signature scheme",</span>
+<span class="sd">*CRYPTO 1998*, broke the balanced case (as many vinegar as oil variables); A. Kipnis,</span>
+<span class="sd">J. Patarin and L. Goubin, "Unbalanced oil and vinegar signature schemes", *EUROCRYPT</span>
+<span class="sd">1999*, repaired it with more vinegar than oil (UOV). The public key is ``P = F o S``.</span>
+
+<span class="sd">J. Ding and D. Schmidt, "Rainbow, a new multivariable polynomial signature scheme",</span>
+<span class="sd">*ACNS 2005*, stacked oil and vinegar layers: the oils of one layer are vinegars of the</span>
+<span class="sd">next, and an output map ``T`` mixes the layers, ``P = T o F o S``.</span>
+
+<span class="sd">W. Beullens, "Breaking Rainbow takes a weekend on a laptop", *CRYPTO 2022*. Let</span>
+<span class="sd">``O2 = S^-1(span of the last-layer oils)``. The polar form</span>
+<span class="sd">``D(x, y) = P(x + y) - P(x) - P(y) + P(0)`` maps ``O2`` into a space ``W`` of dimension</span>
+<span class="sd">``o2``, for every ``x``, and ``P`` vanishes on ``O2``'s quadratic part. For a random</span>
+<span class="sd">``x`` the kernel of ``D_x`` meets ``O2`` with probability about ``1/q``; a vector there</span>
+<span class="sd">satisfies ``P_h(y) = 0`` and ``rank D_y &lt;= o2``. Beullens solved that system with a</span>
+<span class="sd">Groebner basis; on toy sizes this module enumerates the kernel. One oil vector reveals</span>
+<span class="sd">``W = image(D_y)`` and then all of ``O2`` by linear algebra.</span>
+<span class="sd">"""</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">itertools</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Sequence</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">_validation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">DEFAULT_SEED</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.pqc.core.base</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">OilVinegarKeyPair</span><span class="p">,</span>
+    <span class="n">OilVinegarPrivateKey</span><span class="p">,</span>
+    <span class="n">QuadraticMap</span><span class="p">,</span>
+    <span class="n">RainbowBreakResult</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.pqc.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">prime_field</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.pqc.utils.quadratic</span><span class="w"> </span><span class="kn">import</span> <span class="n">interpolate</span><span class="p">,</span> <span class="n">polar_matrix</span><span class="p">,</span> <span class="n">symmetric_forms</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"beullens_rainbow_attack"</span><span class="p">,</span>
+    <span class="s2">"oil_vinegar_sign"</span><span class="p">,</span>
+    <span class="s2">"oil_vinegar_verify"</span><span class="p">,</span>
+    <span class="s2">"rainbow_keygen"</span><span class="p">,</span>
+    <span class="s2">"uov_keygen"</span><span class="p">,</span>
+<span class="p">]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_central_map</span><span class="p">(</span>
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">layers</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]],</span> <span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">rng</span><span class="p">:</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">QuadraticMap</span><span class="p">:</span>
+    <span class="n">quadratic</span><span class="p">,</span> <span class="n">linear</span><span class="p">,</span> <span class="n">constant</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[],</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">v</span><span class="p">,</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">o</span><span class="p">):</span>
+            <span class="n">quad</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">n</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">v</span><span class="p">):</span>
+                <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">v</span> <span class="o">+</span> <span class="n">o</span><span class="p">):</span>
+                    <span class="n">quad</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="n">q</span><span class="p">)</span>
+            <span class="n">lin</span> <span class="o">=</span> <span class="p">[</span><span class="n">rng</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="n">q</span><span class="p">)</span> <span class="k">if</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="n">v</span> <span class="o">+</span> <span class="n">o</span> <span class="k">else</span> <span class="mi">0</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span>
+            <span class="n">quadratic</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">row</span><span class="p">)</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">quad</span><span class="p">))</span>
+            <span class="n">linear</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">lin</span><span class="p">))</span>
+            <span class="n">constant</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="n">q</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">QuadraticMap</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">quadratic</span><span class="p">),</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">linear</span><span class="p">),</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">constant</span><span class="p">))</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_keygen</span><span class="p">(</span><span class="n">q</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">layers</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]],</span> <span class="n">mix</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">OilVinegarKeyPair</span><span class="p">:</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">layers</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">layers</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">o</span> <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">)</span>
+    <span class="n">central</span> <span class="o">=</span> <span class="n">_central_map</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="n">layers</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">random_invertible</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">q</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">random_invertible</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">q</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span> <span class="k">if</span> <span class="n">mix</span> <span class="k">else</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">identity</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">public</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]:</span>
+        <span class="k">return</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">mat_vec</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="n">central</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">prime_field</span><span class="o">.</span><span class="n">mat_vec</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">q</span><span class="p">))),</span> <span class="n">q</span><span class="p">)</span>
+
+    <span class="n">private</span> <span class="o">=</span> <span class="n">OilVinegarPrivateKey</span><span class="p">(</span>
+        <span class="n">q</span><span class="p">,</span>
+        <span class="nb">tuple</span><span class="p">(</span><span class="n">layers</span><span class="p">),</span>
+        <span class="n">central</span><span class="p">,</span>
+        <span class="nb">tuple</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">row</span><span class="p">)</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">s</span><span class="p">),</span>
+        <span class="nb">tuple</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">row</span><span class="p">)</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">t</span><span class="p">),</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">OilVinegarKeyPair</span><span class="p">(</span><span class="n">interpolate</span><span class="p">(</span><span class="n">public</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">q</span><span class="p">),</span> <span class="n">private</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="uov_keygen">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.uov_keygen">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">uov_keygen</span><span class="p">(</span><span class="n">q</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">vinegar</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">oil</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">OilVinegarKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Generate a toy unbalanced oil and vinegar key over GF(q).</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    q : int</span>
+<span class="sd">        An odd prime.</span>
+<span class="sd">    vinegar, oil : int</span>
+<span class="sd">        Numbers of vinegar and oil variables; the key has ``oil`` polynomials in</span>
+<span class="sd">        ``vinegar + oil`` variables (Kipnis, Patarin and Goubin recommend</span>
+<span class="sd">        ``vinegar &gt;= 2 oil``).</span>
+<span class="sd">    seed : int, optional</span>
+<span class="sd">        Seed for the central map and ``S``.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import pqc</span>
+<span class="sd">    &gt;&gt;&gt; keys = pqc.uov_keygen(7, vinegar=6, oil=3, seed=2026)</span>
+<span class="sd">    &gt;&gt;&gt; signature = pqc.oil_vinegar_sign(keys.private, b"hello", seed=1)</span>
+<span class="sd">    &gt;&gt;&gt; pqc.oil_vinegar_verify(keys.public, b"hello", signature)</span>
+<span class="sd">    True</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="s2">"q"</span><span class="p">)</span>
+    <span class="n">prime_field</span><span class="o">.</span><span class="n">check_prime</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="s2">"q"</span><span class="p">,</span> <span class="n">odd</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">vinegar</span><span class="p">,</span> <span class="s2">"vinegar"</span><span class="p">,</span> <span class="n">minimum</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">oil</span><span class="p">,</span> <span class="s2">"oil"</span><span class="p">,</span> <span class="n">minimum</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">_keygen</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="p">[(</span><span class="n">vinegar</span><span class="p">,</span> <span class="n">oil</span><span class="p">)],</span> <span class="kc">False</span><span class="p">,</span> <span class="n">seed</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="rainbow_keygen">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.rainbow_keygen">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">rainbow_keygen</span><span class="p">(</span>
+    <span class="n">q</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">v1</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">o1</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">o2</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">OilVinegarKeyPair</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Generate a toy two-layer Rainbow key over GF(q).</span>
+
+<span class="sd">    Layer 1 has ``o1`` polynomials in the first ``v1 + o1`` variables; layer 2 has</span>
+<span class="sd">    ``o2`` polynomials in all ``n = v1 + o1 + o2`` variables, with the first</span>
+<span class="sd">    ``v1 + o1`` as vinegars.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import pqc</span>
+<span class="sd">    &gt;&gt;&gt; keys = pqc.rainbow_keygen(7, 3, 2, 2, seed=2026)</span>
+<span class="sd">    &gt;&gt;&gt; signature = pqc.oil_vinegar_sign(keys.private, b"hello", seed=1)</span>
+<span class="sd">    &gt;&gt;&gt; pqc.oil_vinegar_verify(keys.public, b"hello", signature)</span>
+<span class="sd">    True</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="s2">"q"</span><span class="p">)</span>
+    <span class="n">prime_field</span><span class="o">.</span><span class="n">check_prime</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="s2">"q"</span><span class="p">,</span> <span class="n">odd</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">v1</span><span class="p">,</span> <span class="s2">"v1"</span><span class="p">,</span> <span class="n">minimum</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">o1</span><span class="p">,</span> <span class="s2">"o1"</span><span class="p">,</span> <span class="n">minimum</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">o2</span><span class="p">,</span> <span class="s2">"o2"</span><span class="p">,</span> <span class="n">minimum</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">_keygen</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="p">[(</span><span class="n">v1</span><span class="p">,</span> <span class="n">o1</span><span class="p">),</span> <span class="p">(</span><span class="n">v1</span> <span class="o">+</span> <span class="n">o1</span><span class="p">,</span> <span class="n">o2</span><span class="p">)],</span> <span class="kc">True</span><span class="p">,</span> <span class="n">seed</span><span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_digest</span><span class="p">(</span><span class="n">message</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">m</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">q</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Hash to GF(q)^m with SHAKE-256 (two bytes per element; the bias is a toy's)."""</span>
+    <span class="n">data</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">shake_256</span><span class="p">(</span><span class="n">message</span><span class="p">)</span><span class="o">.</span><span class="n">digest</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">m</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">[</span><span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="mi">2</span> <span class="o">*</span> <span class="n">i</span> <span class="p">:</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">i</span> <span class="o">+</span> <span class="mi">2</span><span class="p">],</span> <span class="s2">"big"</span><span class="p">)</span> <span class="o">%</span> <span class="n">q</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">m</span><span class="p">)]</span>
+
+
+<div class="viewcode-block" id="oil_vinegar_sign">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.oil_vinegar_sign">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">oil_vinegar_sign</span><span class="p">(</span>
+    <span class="n">private</span><span class="p">:</span> <span class="n">OilVinegarPrivateKey</span><span class="p">,</span> <span class="n">message</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Sign by inverting the central map one layer at a time.</span>
+
+<span class="sd">    Random vinegar values turn each layer into a linear system in its oils; when that</span>
+<span class="sd">    system has no solution, signing starts again with new vinegars.</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">message</span><span class="p">,</span> <span class="s2">"message"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">q</span><span class="p">,</span> <span class="n">central</span> <span class="o">=</span> <span class="n">private</span><span class="o">.</span><span class="n">q</span><span class="p">,</span> <span class="n">private</span><span class="o">.</span><span class="n">central</span>
+    <span class="n">n</span><span class="p">,</span> <span class="n">m</span> <span class="o">=</span> <span class="n">central</span><span class="o">.</span><span class="n">n_vars</span><span class="p">,</span> <span class="n">central</span><span class="o">.</span><span class="n">n_polys</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">t_inverse</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">inverse</span><span class="p">(</span><span class="n">private</span><span class="o">.</span><span class="n">t_matrix</span><span class="p">,</span> <span class="n">q</span><span class="p">)</span>
+    <span class="n">s_inverse</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">inverse</span><span class="p">(</span><span class="n">private</span><span class="o">.</span><span class="n">s_matrix</span><span class="p">,</span> <span class="n">q</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">t_inverse</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">s_inverse</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>  <span class="c1"># invertible by construction</span>
+    <span class="n">target</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">mat_vec</span><span class="p">(</span><span class="n">t_inverse</span><span class="p">,</span> <span class="n">_digest</span><span class="p">(</span><span class="n">message</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="n">q</span><span class="p">),</span> <span class="n">q</span><span class="p">)</span>
+    <span class="n">v1</span> <span class="o">=</span> <span class="n">private</span><span class="o">.</span><span class="n">layers</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
+    <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+        <span class="n">z</span> <span class="o">=</span> <span class="p">[</span><span class="n">rng</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="n">q</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">v1</span><span class="p">)]</span> <span class="o">+</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="n">v1</span><span class="p">)</span>
+        <span class="n">first</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="k">for</span> <span class="n">v</span><span class="p">,</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">private</span><span class="o">.</span><span class="n">layers</span><span class="p">:</span>
+            <span class="n">rows</span> <span class="o">=</span> <span class="nb">range</span><span class="p">(</span><span class="n">first</span><span class="p">,</span> <span class="n">first</span> <span class="o">+</span> <span class="n">o</span><span class="p">)</span>
+            <span class="c1"># With the oils of this layer at zero, the layer is linear in them.</span>
+            <span class="n">base</span> <span class="o">=</span> <span class="n">central</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">z</span><span class="p">)</span>
+            <span class="n">a</span> <span class="o">=</span> <span class="p">[</span>
+                <span class="p">[</span>
+                    <span class="p">(</span>
+                        <span class="n">central</span><span class="o">.</span><span class="n">linear</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">j</span><span class="p">]</span>
+                        <span class="o">+</span> <span class="nb">sum</span><span class="p">(</span><span class="n">central</span><span class="o">.</span><span class="n">quadratic</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">*</span> <span class="n">z</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">v</span><span class="p">))</span>
+                    <span class="p">)</span>
+                    <span class="o">%</span> <span class="n">q</span>
+                    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">v</span> <span class="o">+</span> <span class="n">o</span><span class="p">)</span>
+                <span class="p">]</span>
+                <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">rows</span>
+            <span class="p">]</span>
+            <span class="n">oils</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="p">[(</span><span class="n">target</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">-</span> <span class="n">base</span><span class="p">[</span><span class="n">k</span><span class="p">])</span> <span class="o">%</span> <span class="n">q</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">],</span> <span class="n">o</span><span class="p">,</span> <span class="n">q</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">oils</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="k">break</span>
+            <span class="n">z</span><span class="p">[</span><span class="n">v</span> <span class="p">:</span> <span class="n">v</span> <span class="o">+</span> <span class="n">o</span><span class="p">]</span> <span class="o">=</span> <span class="n">oils</span>
+            <span class="n">first</span> <span class="o">+=</span> <span class="n">o</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">prime_field</span><span class="o">.</span><span class="n">mat_vec</span><span class="p">(</span><span class="n">s_inverse</span><span class="p">,</span> <span class="n">z</span><span class="p">,</span> <span class="n">q</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="oil_vinegar_verify">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.oil_vinegar_verify">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">oil_vinegar_verify</span><span class="p">(</span><span class="n">public</span><span class="p">:</span> <span class="n">QuadraticMap</span><span class="p">,</span> <span class="n">message</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">signature</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Check ``P(signature) == H(message)``."""</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">message</span><span class="p">,</span> <span class="s2">"message"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">signature</span><span class="p">)</span> <span class="o">!=</span> <span class="n">public</span><span class="o">.</span><span class="n">n_vars</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"signature must have length </span><span class="si">{</span><span class="n">public</span><span class="o">.</span><span class="n">n_vars</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">list</span><span class="p">(</span><span class="n">public</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">signature</span><span class="p">))</span> <span class="o">==</span> <span class="n">_digest</span><span class="p">(</span><span class="n">message</span><span class="p">,</span> <span class="n">public</span><span class="o">.</span><span class="n">n_polys</span><span class="p">,</span> <span class="n">public</span><span class="o">.</span><span class="n">q</span><span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_row_space</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Sequence</span><span class="p">[</span><span class="nb">int</span><span class="p">]],</span> <span class="n">q</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]]:</span>
+    <span class="n">reduced</span><span class="p">,</span> <span class="n">pivots</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">rref</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">q</span><span class="p">,</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">])))</span>
+    <span class="k">return</span> <span class="n">reduced</span><span class="p">[:</span> <span class="nb">len</span><span class="p">(</span><span class="n">pivots</span><span class="p">)]</span>
+
+
+<div class="viewcode-block" id="beullens_rainbow_attack">
+<a class="viewcode-back" href="../../../../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.beullens_rainbow_attack">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">beullens_rainbow_attack</span><span class="p">(</span>
+    <span class="n">public</span><span class="p">:</span> <span class="n">QuadraticMap</span><span class="p">,</span> <span class="n">o2</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span><span class="p">,</span> <span class="n">max_guesses</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1000</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">RainbowBreakResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Recover the last-layer oil space ``O2`` of a toy Rainbow public key.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : QuadraticMap</span>
+<span class="sd">        A Rainbow public key over an odd prime field.</span>
+<span class="sd">    o2 : int</span>
+<span class="sd">        Size of the last layer.</span>
+<span class="sd">    seed : int, optional</span>
+<span class="sd">        Seed for the random points ``x``.</span>
+<span class="sd">    max_guesses : int, optional</span>
+<span class="sd">        How many points ``x`` to try.</span>
+
+<span class="sd">    Raises</span>
+<span class="sd">    ------</span>
+<span class="sd">    RuntimeError</span>
+<span class="sd">        No kernel ``ker D_x`` met ``O2`` within ``max_guesses`` points.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import pqc</span>
+<span class="sd">    &gt;&gt;&gt; keys = pqc.rainbow_keygen(7, 3, 2, 2, seed=2026)</span>
+<span class="sd">    &gt;&gt;&gt; len(pqc.beullens_rainbow_attack(keys.public, 2, seed=1).oil_subspace)</span>
+<span class="sd">    2</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">o2</span><span class="p">,</span> <span class="s2">"o2"</span><span class="p">,</span> <span class="n">minimum</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">max_guesses</span><span class="p">,</span> <span class="s2">"max_guesses"</span><span class="p">,</span> <span class="n">minimum</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">q</span><span class="p">,</span> <span class="n">n</span> <span class="o">=</span> <span class="n">public</span><span class="o">.</span><span class="n">q</span><span class="p">,</span> <span class="n">public</span><span class="o">.</span><span class="n">n_vars</span>
+    <span class="n">forms</span> <span class="o">=</span> <span class="n">symmetric_forms</span><span class="p">(</span><span class="n">public</span><span class="p">)</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">evaluations</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">guess</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">max_guesses</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="n">x</span> <span class="o">=</span> <span class="p">[</span><span class="n">rng</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="n">q</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span>
+        <span class="n">kernel</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">nullspace</span><span class="p">(</span><span class="n">polar_matrix</span><span class="p">(</span><span class="n">forms</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">q</span><span class="p">),</span> <span class="n">n</span><span class="p">,</span> <span class="n">q</span><span class="p">)</span>
+        <span class="c1"># Skip the all-zero combination, which itertools.product yields first.</span>
+        <span class="k">for</span> <span class="n">coeffs</span> <span class="ow">in</span> <span class="n">itertools</span><span class="o">.</span><span class="n">islice</span><span class="p">(</span><span class="n">itertools</span><span class="o">.</span><span class="n">product</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="n">q</span><span class="p">),</span> <span class="n">repeat</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">kernel</span><span class="p">)),</span> <span class="mi">1</span><span class="p">,</span> <span class="kc">None</span><span class="p">):</span>
+            <span class="n">y</span> <span class="o">=</span> <span class="p">[</span><span class="nb">sum</span><span class="p">(</span><span class="n">c</span> <span class="o">*</span> <span class="n">k</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">c</span><span class="p">,</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">coeffs</span><span class="p">,</span> <span class="n">kernel</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span> <span class="o">%</span> <span class="n">q</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span>
+            <span class="n">evaluations</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="n">d_y</span> <span class="o">=</span> <span class="n">polar_matrix</span><span class="p">(</span><span class="n">forms</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">q</span><span class="p">)</span>
+            <span class="c1"># y^T M_k y = 2 P_h(y): the quadratic part of P vanishes on O2.</span>
+            <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">prime_field</span><span class="o">.</span><span class="n">mat_vec</span><span class="p">(</span><span class="n">d_y</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">q</span><span class="p">))</span> <span class="ow">or</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="n">d_y</span><span class="p">,</span> <span class="n">q</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">o2</span><span class="p">:</span>
+                <span class="k">continue</span>
+            <span class="n">w</span> <span class="o">=</span> <span class="n">_row_space</span><span class="p">([</span><span class="nb">list</span><span class="p">(</span><span class="n">col</span><span class="p">)</span> <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="o">*</span><span class="n">d_y</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">)],</span> <span class="n">q</span><span class="p">)</span>
+            <span class="c1"># O2 = {z : D(e_i, z) in W for all i}: test D(e_i, z) against a basis of W-perp.</span>
+            <span class="n">w_perp</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">nullspace</span><span class="p">(</span><span class="n">w</span><span class="p">,</span> <span class="n">public</span><span class="o">.</span><span class="n">n_polys</span><span class="p">,</span> <span class="n">q</span><span class="p">)</span>
+            <span class="n">equations</span> <span class="o">=</span> <span class="p">[</span>
+                <span class="p">[</span>
+                    <span class="nb">sum</span><span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">form</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">form</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">dual</span><span class="p">,</span> <span class="n">forms</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span> <span class="o">%</span> <span class="n">q</span>
+                    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+                <span class="p">]</span>
+                <span class="k">for</span> <span class="n">dual</span> <span class="ow">in</span> <span class="n">w_perp</span>
+                <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+            <span class="p">]</span>
+            <span class="n">oil</span> <span class="o">=</span> <span class="n">prime_field</span><span class="o">.</span><span class="n">nullspace</span><span class="p">(</span><span class="n">equations</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">q</span><span class="p">)</span>
+            <span class="k">return</span> <span class="n">RainbowBreakResult</span><span class="p">(</span>
+                <span class="nb">tuple</span><span class="p">(</span><span class="n">y</span><span class="p">),</span>
+                <span class="nb">tuple</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">row</span><span class="p">)</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">oil</span><span class="p">),</span>
+                <span class="nb">tuple</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">row</span><span class="p">)</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">w</span><span class="p">),</span>
+                <span class="n">guess</span><span class="p">,</span>
+                <span class="n">evaluations</span><span class="p">,</span>
+            <span class="p">)</span>
+    <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"no oil vector found in </span><span class="si">{</span><span class="n">max_guesses</span><span class="si">}</span><span class="s2"> guesses"</span><span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

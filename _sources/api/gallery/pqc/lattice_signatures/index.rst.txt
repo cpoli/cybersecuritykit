@@ -1,0 +1,50 @@
+
+
+.. _sphx_glr_api_gallery_pqc_lattice_signatures:
+
+Lattice signatures
+------------------
+
+Lyubashevsky's Fiat-Shamir with aborts, the idea behind Dilithium (ML-DSA).
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Fiat-Shamir heuristic turns an identification protocol into a signature by hashing the commitment. Over lattices the response z = y + c s is a problem: its distribution is shifted by the secret, so averaging signatures reveals s. Vadim Lyubashevsky&#x27;s fix is to abort and retry unless z lies in a box that every secret can reach:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/lattice_signatures/images/thumb/sphx_glr_plot_08_fiat_shamir_aborts_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/lattice_signatures/plot_08_fiat_shamir_aborts`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Fiat-Shamir with aborts (Lyubashevsky, 2009)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/pqc/lattice_signatures/plot_08_fiat_shamir_aborts
+

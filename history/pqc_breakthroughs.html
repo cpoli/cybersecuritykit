@@ -10,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/history/pqc_breakthroughs.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="cybersecuritykit.pqc hub · History · Examples · API reference Post-quantum cryptography: the quantum threat and lattice, code and hash schemes. This page walks through the field’s breakthroughs in ..." />
+<meta property="og:description" content="cybersecuritykit.pqc hub · History · Examples · API reference “A digital computer is generally believed to be an efficient universal computing device; that is, it is believed able to simulate any p..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="cybersecuritykit.pqc hub · History · Examples · API reference Post-quantum cryptography: the quantum threat and lattice, code and hash schemes. This page walks through the field’s breakthroughs in ..." />
+<meta name="description" content="cybersecuritykit.pqc hub · History · Examples · API reference “A digital computer is generally believed to be an efficient universal computing device; that is, it is believed able to simulate any p..." />
 
     <title>Post-quantum cryptography: breakthroughs &#8212; cybersecuritykit</title>
   
@@ -59,6 +59,7 @@
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
     <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'history/pqc_breakthroughs';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -517,12 +518,658 @@
 <div class="subpkg-nav docutils container">
 <p><a class="reference internal" href="../_generated/subpackages/pqc.html"><span class="doc">cybersecuritykit.pqc hub</span></a> · <a class="reference internal" href="#"><span class="doc">History</span></a> · <a class="reference internal" href="../api/gallery/pqc/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="../api/pqc.html"><span class="doc">API reference</span></a></p>
 </div>
-<p>Post-quantum cryptography: the quantum threat and lattice, code and hash schemes. This page walks through the field’s breakthroughs in historical order;
-each entry links to the code and the gallery example that reproduce it.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>This page is being written. See <code class="docutils literal notranslate"><span class="pre">PLAN.md</span></code> for the planned breakthroughs.</p>
-</div>
+<blockquote class="epigraph">
+<div><p>“A digital computer is generally believed to be an efficient universal
+computing device; that is, it is believed able to simulate any physical
+computing device with an increase in computation time by at most a
+polynomial factor. This may not be true when quantum mechanics is taken
+into consideration.”
+– Peter Shor, <em>Polynomial-Time Algorithms for Prime Factorization and
+Discrete Logarithms on a Quantum Computer</em>, 1997</p>
+</div></blockquote>
+<p>Public-key cryptography rests on problems believed to be hard: factoring and
+discrete logarithms for RSA, Diffie-Hellman and elliptic curves. Shor’s 1994
+algorithm solves both on a quantum computer, and Grover’s search halves the
+security of every symmetric key and hash. Post-quantum cryptography looks for
+problems that resist both: short vectors in lattices, decoding random linear
+codes, solving systems of quadratic equations, and inverting hash functions.
+Most of those ideas are older than the threat, and several schemes on this
+page fell to classical attacks long before a quantum computer could matter.</p>
+<p>This chronology traces the ideas behind <a class="reference internal" href="../api/pqc.html#module-cybersecuritykit.pqc" title="cybersecuritykit.pqc"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.pqc</span></code></a>, from
+Prange’s information-set decoding of 1962 to the standards NIST published in
+2024 and Beullens’s break of Rainbow. Vectors and matrices have integer
+entries modulo <span class="math notranslate nohighlight">\(q\)</span>, written <span class="math notranslate nohighlight">\(\mathbb{Z}_q\)</span>, with
+<span class="math notranslate nohighlight">\(a \bmod q\)</span> as <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">%</span> <span class="pre">q</span></code>; <span class="math notranslate nohighlight">\(R_q = \mathbb{Z}_q[x]/(x^n + 1)\)</span> is
+the ring of the ring-based schemes, and <span class="math notranslate nohighlight">\(\mathrm{GF}(2)\)</span> is the field of
+bits. Each entry states the problem, gives the mechanism and its key
+equation, and links the code and a gallery example that reproduce it. The
+quantum algorithms run on a small state-vector simulator, and the keys,
+codes and fields are small and the searches bounded, so every example runs
+in seconds. Topics shared with blockchainkit, <a class="reference external" href="https://cpoli.github.io/blockchainkit/history/crypto_breakthroughs.html#lamport-s-one-time-signatures-from-a-hash">Lamport signatures</a>
+and <a class="reference external" href="https://cpoli.github.io/blockchainkit/history/structures_breakthroughs.html#merkle-trees-and-compact-authentication">Merkle trees</a>,
+are taught there in full and only summarized here. Isogeny-based schemes are
+left out: the 2022 break of SIKE is mentioned in the Rainbow entry, but a
+faithful toy of it would need more machinery than the rest of the page.</p>
+<nav class="contents local" id="timeline">
+<p class="topic-title">Timeline</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#prange-s-information-set-decoding" id="id1">1962 – Prange’s information-set decoding</a></p></li>
+<li><p><a class="reference internal" href="#mceliece-s-code-based-cryptosystem" id="id2">1978 – McEliece’s code-based cryptosystem</a></p></li>
+<li><p><a class="reference internal" href="#winternitz-one-time-signatures" id="id3">1979 – Winternitz one-time signatures</a></p></li>
+<li><p><a class="reference internal" href="#the-lll-lattice-reduction-algorithm" id="id4">1982 – The LLL lattice-reduction algorithm</a></p></li>
+<li><p><a class="reference internal" href="#niederreiter-s-syndrome-cryptosystem" id="id5">1986 – Niederreiter’s syndrome cryptosystem</a></p></li>
+<li><p><a class="reference internal" href="#matsumoto-imai-s-c-and-patarin-s-linearization-1995" id="id6">1988 – Matsumoto-Imai’s C* and Patarin’s linearization (1995)</a></p></li>
+<li><p><a class="reference internal" href="#shor-s-period-finding" id="id7">1994 – Shor’s period finding</a></p></li>
+<li><p><a class="reference internal" href="#grover-s-search" id="id8">1996 – Grover’s search</a></p></li>
+<li><p><a class="reference internal" href="#ajtai-s-worst-case-to-average-case-lattices" id="id9">1996 – Ajtai’s worst-case to average-case lattices</a></p></li>
+<li><p><a class="reference internal" href="#ntru" id="id10">1998 – NTRU</a></p></li>
+<li><p><a class="reference internal" href="#unbalanced-oil-and-vinegar" id="id11">1999 – Unbalanced oil and vinegar</a></p></li>
+<li><p><a class="reference internal" href="#regev-s-learning-with-errors" id="id12">2005 – Regev’s learning with errors</a></p></li>
+<li><p><a class="reference internal" href="#fiat-shamir-with-aborts" id="id13">2009 – Fiat-Shamir with aborts</a></p></li>
+<li><p><a class="reference internal" href="#ring-learning-with-errors" id="id14">2010 – Ring learning with errors</a></p></li>
+<li><p><a class="reference internal" href="#xmss-and-stateful-merkle-signatures" id="id15">2011 – XMSS and stateful Merkle signatures</a></p></li>
+<li><p><a class="reference internal" href="#sphincs-and-stateless-hash-based-signatures" id="id16">2015 – SPHINCS and stateless hash-based signatures</a></p></li>
+<li><p><a class="reference internal" href="#crystals-kyber-fips-203-2024" id="id17">2018 – CRYSTALS-Kyber (FIPS 203, 2024)</a></p></li>
+<li><p><a class="reference internal" href="#beullens-breaks-rainbow" id="id18">2022 – Beullens breaks Rainbow</a></p></li>
+</ul>
+</nav>
+<section id="prange-s-information-set-decoding">
+<h2><a class="toc-backref" href="#id1" role="doc-backlink">1962 – Prange’s information-set decoding</a><a class="headerlink" href="#prange-s-information-set-decoding" title="Link to this heading">#</a></h2>
+<p>Every code-based cryptosystem rests on one hard problem: given a parity-check
+matrix <span class="math notranslate nohighlight">\(H\)</span> of size <span class="math notranslate nohighlight">\(r \times n\)</span> with <span class="math notranslate nohighlight">\(r = n - k\)</span>, and a
+syndrome <span class="math notranslate nohighlight">\(s\)</span>, find an error <span class="math notranslate nohighlight">\(e\)</span> of weight at most <span class="math notranslate nohighlight">\(t\)</span> with
+<span class="math notranslate nohighlight">\(He = s\)</span>. Eugene Prange, working on cyclic codes at the Air Force
+Cambridge Research Laboratories, proposed guessing. Choose <span class="math notranslate nohighlight">\(r\)</span> columns
+at random. If the whole error lies in them and they are invertible, one
+Gaussian elimination recovers <span class="math notranslate nohighlight">\(e\)</span>. A guess holds the error with
+probability</p>
+<div class="math notranslate nohighlight">
+\[p = \binom{n - t}{r - t} \Big/ \binom{n}{r} = \binom{n - t}{k} \Big/ \binom{n}{k},\]</div>
+<p>so the number of guesses is geometric with mean about <span class="math notranslate nohighlight">\(1/p\)</span>. Stern
+(1988) and every later information-set decoder refine this loop, and every
+McEliece parameter set is sized against its cost.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.isd.prange_isd" title="cybersecuritykit.pqc.systems.isd.prange_isd"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.isd.prange_isd()</span></code></a> runs the
+loop on bitmask rows over GF(2), and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.isd.prange_success_probability" title="cybersecuritykit.pqc.systems.isd.prange_success_probability"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.isd.prange_success_probability()</span></code></a> gives
+<span class="math notranslate nohighlight">\(p\)</span>. The toy codes have <span class="math notranslate nohighlight">\(n \le 32\)</span>. Singular column sets count as
+failed guesses, so the observed mean is about <span class="math notranslate nohighlight">\(1/(0.29\,p)\)</span> rather than
+<span class="math notranslate nohighlight">\(1/p\)</span>.</p>
+<p><em>References:</em> E. Prange, “The use of information sets in decoding cyclic
+codes”, <em>IRE Transactions on Information Theory</em> 8(5), S5–S9 (1962).
+<a class="reference external" href="https://doi.org/10.1109/TIT.1962.1057777">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Decoding a random linear code is hard: given a parity-check matrix H (r \times n) and a syndrome s, find an error e of weight at most t with He = s. Eugene Prange&#x27;s method guesses r columns that hold the whole error. If those columns are invertible, one linear solve gives a candidate, and the guess is right with probability"><img alt="" src="../_images/sphx_glr_plot_30_prange_isd_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/codes/plot_30_prange_isd.html"><span class="doc">Prange’s information-set decoding (Prange, 1962)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Prange's information-set decoding (Prange, 1962)</div>
+</div></div></section>
+<section id="mceliece-s-code-based-cryptosystem">
+<h2><a class="toc-backref" href="#id2" role="doc-backlink">1978 – McEliece’s code-based cryptosystem</a><a class="headerlink" href="#mceliece-s-code-based-cryptosystem" title="Link to this heading">#</a></h2>
+<p>Robert McEliece of the Jet Propulsion Laboratory built a public-key system
+from error-correcting codes the year after RSA. The private key is a binary
+Goppa code with generator <span class="math notranslate nohighlight">\(G\)</span>, which its owner can decode quickly. The
+public key hides it behind a random invertible <span class="math notranslate nohighlight">\(S\)</span> and a permutation
+<span class="math notranslate nohighlight">\(P\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[G' = S\,G\,P, \qquad c = m\,G' + e, \quad \operatorname{wt}(e) = t.\]</div>
+<p>The owner undoes <span class="math notranslate nohighlight">\(P\)</span>, removes the <span class="math notranslate nohighlight">\(t\)</span> errors with the Goppa
+decoder and undoes <span class="math notranslate nohighlight">\(S\)</span>. An attacker sees what looks like a random code
+and must run information-set decoding. The original parameters
+(<span class="math notranslate nohighlight">\(n = 1024\)</span>, <span class="math notranslate nohighlight">\(k = 524\)</span>, <span class="math notranslate nohighlight">\(t = 50\)</span>) have never been broken
+structurally. Their cost is the key size, which is why Classic McEliece, the
+direct descendant, has public keys of hundreds of kilobytes.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.goppa_code" title="cybersecuritykit.pqc.systems.mceliece.goppa_code"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.goppa_code()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.mceliece_keygen" title="cybersecuritykit.pqc.systems.mceliece.mceliece_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.mceliece_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.mceliece_encrypt" title="cybersecuritykit.pqc.systems.mceliece.mceliece_encrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.mceliece_encrypt()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.mceliece_decrypt" title="cybersecuritykit.pqc.systems.mceliece.mceliece_decrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.mceliece_decrypt()</span></code></a> implement the
+scheme, and <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.break_mceliece" title="cybersecuritykit.pqc.systems.mceliece.break_mceliece"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.break_mceliece()</span></code></a>
+breaks it with Prange’s decoder. The codes live over <span class="math notranslate nohighlight">\(\mathrm{GF}(2^m)\)</span>
+with <span class="math notranslate nohighlight">\(m \le 12\)</span>. Decoding solves the key equation with the extended
+Euclidean algorithm on <span class="math notranslate nohighlight">\(g^2\)</span> (Sugiyama et al.) instead of Patterson’s
+algorithm.</p>
+<p><em>References:</em> R. J. McEliece, “A public-key cryptosystem based on algebraic
+coding theory”, <em>DSN Progress Report</em> 42-44, 114–116 (1978).
+<a class="reference external" href="https://ipnpr.jpl.nasa.gov/progress_report2/42-44/44N.PDF">PDF</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Robert McEliece hid a binary Goppa code, which its owner can decode quickly, behind a random-looking generator matrix"><img alt="" src="../_images/sphx_glr_plot_31_mceliece_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/codes/plot_31_mceliece.html"><span class="doc">McEliece encryption with Goppa codes (McEliece, 1978)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">McEliece encryption with Goppa codes (McEliece, 1978)</div>
+</div></div></section>
+<section id="winternitz-one-time-signatures">
+<h2><a class="toc-backref" href="#id3" role="doc-backlink">1979 – Winternitz one-time signatures</a><a class="headerlink" href="#winternitz-one-time-signatures" title="Link to this heading">#</a></h2>
+<p>Lamport’s one-time signature, taught in <a class="reference external" href="https://cpoli.github.io/blockchainkit/history/crypto_breakthroughs.html#lamport-s-one-time-signatures-from-a-hash">blockchainkit’s Lamport entry</a>,
+publishes two hashes per message bit and reveals one secret per bit, so a
+256-bit digest costs 256 revealed secrets. Robert Winternitz suggested to
+Ralph Merkle a way to sign several bits with one secret. This entry goes
+beyond the Lamport entry. Write the digest in base <span class="math notranslate nohighlight">\(w\)</span> as digits
+<span class="math notranslate nohighlight">\(d_1, \dots, d_\ell\)</span>. For each digit, hash a secret <span class="math notranslate nohighlight">\(s_i\)</span> along a
+<a class="reference external" href="https://cpoli.github.io/blockchainkit/history/structures_breakthroughs.html#lamport-s-hash-chains-and-one-time-passwords">hash chain</a>
+of length <span class="math notranslate nohighlight">\(w - 1\)</span> whose end <span class="math notranslate nohighlight">\(p_i\)</span> is public, and reveal the value
+<span class="math notranslate nohighlight">\(d_i\)</span> steps along it:</p>
+<div class="math notranslate nohighlight">
+\[\sigma_i = H^{d_i}(s_i), \qquad H^{\,w-1-d_i}(\sigma_i) = p_i,
+\qquad C = \sum_{i=1}^{\ell} (w - 1 - d_i).\]</div>
+<p>Anyone can hash a revealed value further, which would raise a digit, so the
+checksum <span class="math notranslate nohighlight">\(C\)</span> is signed too. Raising a message digit lowers <span class="math notranslate nohighlight">\(C\)</span>,
+which would mean walking a checksum chain backwards. A larger <span class="math notranslate nohighlight">\(w\)</span> gives
+fewer chains and a shorter signature but more hashing, and the key is still
+one-time: two signatures reveal the lower of two values on every chain.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.winternitz.winternitz_sign" title="cybersecuritykit.pqc.systems.winternitz.winternitz_sign"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.winternitz.winternitz_sign()</span></code></a>
+and <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.winternitz.winternitz_verify" title="cybersecuritykit.pqc.systems.winternitz.winternitz_verify"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.winternitz.winternitz_verify()</span></code></a> follow
+the WOTS+ chain of RFC 8391, with hashes keyed by a public seed and a chain
+address, over 2- to 32-byte truncated SHA-256 rather than full-width hashes;
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.winternitz.winternitz_cost" title="cybersecuritykit.pqc.systems.winternitz.winternitz_cost"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.winternitz.winternitz_cost()</span></code></a> gives the
+size-against-work trade-off, and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.winternitz.winternitz_forge" title="cybersecuritykit.pqc.systems.winternitz.winternitz_forge"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.winternitz.winternitz_forge()</span></code></a> turns several
+signatures under one key into a forgery.</p>
+<p><em>References:</em> R. C. Merkle, “A certified digital signature”, <em>Advances in
+Cryptology – CRYPTO ‘89</em>, LNCS 435, 218–238 (1990).
+<a class="reference external" href="https://doi.org/10.1007/0-387-34805-0_21">DOI</a>. A. Hülsing, “W-OTS+ –
+shorter signatures for hash-based signature schemes”, <em>AFRICACRYPT 2013</em>, LNCS
+7918, 173–188 (2013). <a class="reference external" href="https://doi.org/10.1007/978-3-642-38553-7_10">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Lamport&#x27;s one-time signature reveals one of two secrets per message bit, as taught in blockchainkit&#x27;s Lamport example. Robert Winternitz&#x27;s idea, published by Merkle, signs \log_2 w bits at once: each base-w digit d_i of the digest is signed by hashing a secret d_i times along a chain whose end is public,"><img alt="" src="../_images/sphx_glr_plot_60_winternitz_signatures_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/hash_signatures/plot_60_winternitz_signatures.html"><span class="doc">Winternitz one-time signatures (Winternitz, 1979)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Winternitz one-time signatures (Winternitz, 1979)</div>
+</div></div></section>
+<section id="the-lll-lattice-reduction-algorithm">
+<h2><a class="toc-backref" href="#id4" role="doc-backlink">1982 – The LLL lattice-reduction algorithm</a><a class="headerlink" href="#the-lll-lattice-reduction-algorithm" title="Link to this heading">#</a></h2>
+<p>Arjen Lenstra, Hendrik Lenstra and László Lovász needed short vectors in
+integer lattices to factor polynomials with rational coefficients. A lattice
+has infinitely many bases, and a random one is long and nearly parallel.
+Their algorithm alternates two steps: size-reduce each vector by subtracting
+integer multiples of the earlier ones, and swap two neighbours whenever the
+Gram-Schmidt length drops too fast, as measured by the Lovász condition:</p>
+<div class="math notranslate nohighlight">
+\[\|b_k^*\|^2 \ge \left(\delta - \mu_{k,k-1}^2\right) \|b_{k-1}^*\|^2,
+\qquad \delta = \tfrac{3}{4}, \qquad
+\|b_1\| \le 2^{(n-1)/2} \lambda_1(L).\]</div>
+<p>It runs in polynomial time and returns a first vector within an exponential
+factor of the shortest. That factor is useless against cryptographic
+dimensions but decisive in small ones, and LLL with its block descendants is
+the yardstick against which every lattice scheme sets its parameters; the
+primal attack on learning with errors (2005, below) runs it directly.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.lattice.lll_reduce" title="cybersecuritykit.pqc.systems.lattice.lll_reduce"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.lattice.lll_reduce()</span></code></a>
+keeps the Gram-Schmidt data as exact fractions and updates it on each swap
+(Cohen’s Algorithm 2.6.3), so it is exact but slow beyond a few dozen
+dimensions; production reducers use floating point and BKZ.</p>
+<p><em>References:</em> A. K. Lenstra, H. W. Lenstra Jr. and L. Lovász, “Factoring
+polynomials with rational coefficients”, <em>Mathematische Annalen</em> 261,
+515–534 (1982). <a class="reference external" href="https://doi.org/10.1007/BF01457454">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="A lattice has many bases, and most of them are long and nearly parallel. The LLL algorithm turns any basis into a reduced one in polynomial time by size-reducing each vector against the earlier ones and swapping neighbours whenever the Lovász condition fails:"><img alt="" src="../_images/sphx_glr_plot_01_lll_reduction_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/lattices/plot_01_lll_reduction.html"><span class="doc">LLL lattice reduction (Lenstra, Lenstra and Lovász, 1982)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">LLL lattice reduction (Lenstra, Lenstra and Lovász, 1982)</div>
+</div></div></section>
+<section id="niederreiter-s-syndrome-cryptosystem">
+<h2><a class="toc-backref" href="#id5" role="doc-backlink">1986 – Niederreiter’s syndrome cryptosystem</a><a class="headerlink" href="#niederreiter-s-syndrome-cryptosystem" title="Link to this heading">#</a></h2>
+<p>Harald Niederreiter swapped the roles of message and noise. The plaintext is
+encoded as an error vector <span class="math notranslate nohighlight">\(e\)</span> of weight <span class="math notranslate nohighlight">\(t\)</span>, and the ciphertext
+is its syndrome under a scrambled parity-check matrix:</p>
+<div class="math notranslate nohighlight">
+\[H' = S\,H\,P, \qquad c = H' e^{\mathsf T}.\]</div>
+<p>The ciphertext has only <span class="math notranslate nohighlight">\(n - k\)</span> bits, and the public key can be given
+in systematic form. Niederreiter proposed generalized Reed-Solomon codes,
+whose structure Sidelnikov and Shestakov recovered in 1992. With Goppa codes
+the scheme is exactly as hard as McEliece (Li, Deng and Wang, 1994), and
+Classic McEliece today is in fact its Niederreiter form.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.niederreiter_keygen" title="cybersecuritykit.pqc.systems.mceliece.niederreiter_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.niederreiter_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.niederreiter_encrypt" title="cybersecuritykit.pqc.systems.mceliece.niederreiter_encrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.niederreiter_encrypt()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.niederreiter_decrypt" title="cybersecuritykit.pqc.systems.mceliece.niederreiter_decrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.niederreiter_decrypt()</span></code></a> reuse the
+toy Goppa codes, and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.mceliece.break_niederreiter" title="cybersecuritykit.pqc.systems.mceliece.break_niederreiter"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.mceliece.break_niederreiter()</span></code></a> recovers the
+error with Prange’s decoder. Encoding arbitrary messages into weight-<span class="math notranslate nohighlight">\(t\)</span>
+vectors is left out; the plaintext is the error vector itself.</p>
+<p><em>References:</em> H. Niederreiter, “Knapsack-type cryptosystems and algebraic
+coding theory”, <em>Problems of Control and Information Theory</em> 15(2) (1986).</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Harald Niederreiter turned McEliece around: the message is the error. It is encoded as a vector e of weight t, and the ciphertext is its syndrome under a hidden parity-check matrix,"><img alt="" src="../_images/sphx_glr_plot_32_niederreiter_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/codes/plot_32_niederreiter.html"><span class="doc">Niederreiter encryption with syndromes (Niederreiter, 1986)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Niederreiter encryption with syndromes (Niederreiter, 1986)</div>
+</div></div></section>
+<section id="matsumoto-imai-s-c-and-patarin-s-linearization-1995">
+<h2><a class="toc-backref" href="#id6" role="doc-backlink">1988 – Matsumoto-Imai’s C* and Patarin’s linearization (1995)</a><a class="headerlink" href="#matsumoto-imai-s-c-and-patarin-s-linearization-1995" title="Link to this heading">#</a></h2>
+<p>Tsutomu Matsumoto and Hideki Imai proposed the first multivariate public-key
+scheme. Identify <span class="math notranslate nohighlight">\(\mathrm{GF}(2)^n\)</span> with <span class="math notranslate nohighlight">\(\mathrm{GF}(2^n)\)</span> and
+take the power map <span class="math notranslate nohighlight">\(F(X) = X^{2^\theta + 1}\)</span>. As a product of two
+Frobenius powers its coordinates are quadratic over <span class="math notranslate nohighlight">\(\mathrm{GF}(2)\)</span>,
+and it is a bijection when <span class="math notranslate nohighlight">\(\gcd(2^\theta + 1, 2^n - 1) = 1\)</span>. Hidden
+between secret affine maps, <span class="math notranslate nohighlight">\(P = T \circ F \circ S\)</span> is <span class="math notranslate nohighlight">\(n\)</span>
+quadratic polynomials in <span class="math notranslate nohighlight">\(n\)</span> bits. Jacques Patarin broke it in 1995.
+From <span class="math notranslate nohighlight">\(Y = X^{2^\theta + 1}\)</span>,</p>
+<div class="math notranslate nohighlight">
+\[X \, Y^{2^\theta} = X^{2^{2\theta}} \, Y,\]</div>
+<p>and both sides are bilinear in the bits of <span class="math notranslate nohighlight">\(X\)</span> and <span class="math notranslate nohighlight">\(Y\)</span>. Through
+<span class="math notranslate nohighlight">\(S\)</span> and <span class="math notranslate nohighlight">\(T\)</span> this gives relations
+<span class="math notranslate nohighlight">\(\sum \gamma_{ij} u_i v_j + \sum \alpha_i u_i + \sum \beta_j v_j + \delta = 0\)</span>
+between every plaintext <span class="math notranslate nohighlight">\(u\)</span> and its ciphertext <span class="math notranslate nohighlight">\(v\)</span>. Pairs computed
+with the public key reveal the relations. A target ciphertext then turns them
+into a linear system for its plaintext.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_keygen" title="cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_encrypt" title="cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_encrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_encrypt()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_decrypt" title="cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_decrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.multivariate.matsumoto_imai_decrypt()</span></code></a> build
+the scheme for <span class="math notranslate nohighlight">\(n \le 12\)</span> bits, and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.multivariate.patarin_linearization" title="cybersecuritykit.pqc.systems.multivariate.patarin_linearization"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.multivariate.patarin_linearization()</span></code></a> runs
+the attack from about <span class="math notranslate nohighlight">\(2(n+1)^2\)</span> pairs. The final candidates are checked
+by brute force over the small solution space.</p>
+<p><em>References:</em> T. Matsumoto and H. Imai, “Public quadratic polynomial-tuples for
+efficient signature-verification and message-encryption”, <em>EUROCRYPT ‘88</em>,
+LNCS 330, 419–453 (1988). <a class="reference external" href="https://doi.org/10.1007/3-540-45961-8_39">DOI</a>.
+J. Patarin, “Cryptanalysis of the Matsumoto and Imai public key scheme of
+Eurocrypt’88”, <em>CRYPTO ‘95</em>, LNCS 963, 248–261 (1995).
+<a class="reference external" href="https://doi.org/10.1007/3-540-44750-4_20">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Tsutomu Matsumoto and Hideki Imai hid the power map X \mapsto X^{2^\theta + 1} on \mathrm{GF}(2^n) between two secret affine maps. Written over \mathrm{GF}(2) it becomes n quadratic polynomials in n variables, the public key. Jacques Patarin (1995) saw that Y = X^{2^\theta + 1} implies X^{2^{2\theta}} Y = X Y^{2^\theta}, a relation that is bilinear in the plaintext u and the ciphertext v:"><img alt="" src="../_images/sphx_glr_plot_33_matsumoto_imai_patarin_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/multivariate/plot_33_matsumoto_imai_patarin.html"><span class="doc">Matsumoto-Imai and Patarin’s linearization (Matsumoto-Imai, 1988)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Matsumoto-Imai and Patarin's linearization (Matsumoto-Imai, 1988)</div>
+</div></div></section>
+<section id="shor-s-period-finding">
+<h2><a class="toc-backref" href="#id7" role="doc-backlink">1994 – Shor’s period finding</a><a class="headerlink" href="#shor-s-period-finding" title="Link to this heading">#</a></h2>
+<p>Factoring <span class="math notranslate nohighlight">\(N\)</span> reduces to finding the order <span class="math notranslate nohighlight">\(r\)</span> of a random base
+<span class="math notranslate nohighlight">\(a\)</span> modulo <span class="math notranslate nohighlight">\(N\)</span>: if <span class="math notranslate nohighlight">\(r\)</span> is even and
+<span class="math notranslate nohighlight">\(a^{r/2} \not\equiv -1\)</span>, the gcds of <span class="math notranslate nohighlight">\(a^{r/2} \pm 1\)</span> with
+<span class="math notranslate nohighlight">\(N\)</span> are factors. Peter Shor showed a quantum computer finds <span class="math notranslate nohighlight">\(r\)</span>
+in polynomial time. It puts a register of <span class="math notranslate nohighlight">\(Q = 2^q \ge N^2\)</span> values in
+superposition, computes <span class="math notranslate nohighlight">\(a^x \bmod N\)</span> into a second register, and
+applies the quantum Fourier transform to the first, whose measurement lands
+near a multiple of <span class="math notranslate nohighlight">\(Q / r\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\Pr[y] = \frac{1}{Q^2} \sum_{c} \Bigl| \sum_{x : a^x \equiv c}
+e^{2 \pi i x y / Q} \Bigr|^2, \qquad \Bigl| \frac{y}{Q} - \frac{k}{r} \Bigr|
+\le \frac{1}{2Q}.\]</div>
+<p>Continued fractions recover <span class="math notranslate nohighlight">\(k / r\)</span>. The same method solves discrete
+logarithms in any group, so RSA, Diffie-Hellman and elliptic-curve
+cryptography all fall to a large quantum computer, which is the reason
+post-quantum cryptography exists.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.shor.shor_factor" title="cybersecuritykit.pqc.systems.shor.shor_factor"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.shor.shor_factor()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.shor.shor_distribution" title="cybersecuritykit.pqc.systems.shor.shor_distribution"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.shor.shor_distribution()</span></code></a> compute the exact
+outcome distribution classically with one FFT per value of <span class="math notranslate nohighlight">\(a^x\)</span>,
+which takes time exponential in the qubit count, so <span class="math notranslate nohighlight">\(N\)</span> stays below 64
+and the register at 14 qubits; no circuit or noise is modelled.</p>
+<p><em>References:</em> P. W. Shor, “Algorithms for quantum computation: discrete
+logarithms and factoring”, <em>Proceedings of the 35th Annual Symposium on
+Foundations of Computer Science</em>, 124–134 (1994).
+<a class="reference external" href="https://doi.org/10.1109/SFCS.1994.365700">DOI</a>. Journal version: <em>SIAM J.
+Comput.</em> 26(5), 1484–1509 (1997).
+<a class="reference external" href="https://doi.org/10.1137/S0097539795293172">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Factoring N reduces to finding the order r of a random base a modulo N: if r is even and a^{r/2} \not\equiv -1, then \gcd(a^{r/2} \pm 1, N) are factors. Peter Shor&#x27;s quantum step puts a register of Q = 2^q values in superposition, computes a^x \bmod N, and applies the quantum Fourier transform. Measurement then lands near a multiple of Q / r:"><img alt="" src="../_images/sphx_glr_plot_02_shor_period_finding_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/quantum/plot_02_shor_period_finding.html"><span class="doc">Shor’s period finding (Shor, 1994)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Shor's period finding (Shor, 1994)</div>
+</div></div></section>
+<section id="grover-s-search">
+<h2><a class="toc-backref" href="#id8" role="doc-backlink">1996 – Grover’s search</a><a class="headerlink" href="#grover-s-search" title="Link to this heading">#</a></h2>
+<p>Lov Grover found a quantum algorithm that finds one of <span class="math notranslate nohighlight">\(M\)</span> marked
+items among <span class="math notranslate nohighlight">\(N\)</span> with about <span class="math notranslate nohighlight">\(\sqrt{N/M}\)</span> oracle calls instead of
+<span class="math notranslate nohighlight">\(N/M\)</span>. Start from the uniform superposition and repeat two
+reflections: the oracle flips the sign of the marked items, and the
+diffusion operator reflects every amplitude about the mean. Together they
+rotate the state by <span class="math notranslate nohighlight">\(2\theta\)</span> towards the marked items:</p>
+<div class="math notranslate nohighlight">
+\[\Pr[\text{success after } k] = \sin^2\bigl((2k + 1)\theta\bigr),
+\qquad \sin \theta = \sqrt{M / N}, \qquad
+k^\ast \approx \frac{\pi}{4} \sqrt{N / M}.\]</div>
+<p>Bennett, Bernstein, Brassard and Vazirani proved the square root optimal. A
+<span class="math notranslate nohighlight">\(b\)</span>-bit key search, or a preimage search on a <a class="reference external" href="https://cpoli.github.io/blockchainkit/history/crypto_breakthroughs.html#sha-256-as-a-standardized-hash-primitive">hash</a>,
+therefore keeps <span class="math notranslate nohighlight">\(b/2\)</span> bits of security, which is why symmetric
+cryptography only doubles its key sizes against quantum attackers.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.grover.grover_search" title="cybersecuritykit.pqc.systems.grover.grover_search"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.grover.grover_search()</span></code></a>
+simulates the real-amplitude state vector for up to <span class="math notranslate nohighlight">\(2^{16}\)</span> items and
+records the success probability after every iteration;
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.grover.grover_iterations" title="cybersecuritykit.pqc.systems.grover.grover_iterations"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.grover.grover_iterations()</span></code></a> gives the
+optimal count. The oracle is a list of marked indices, not a circuit.</p>
+<p><em>References:</em> L. K. Grover, “A fast quantum mechanical algorithm for
+database search”, <em>Proceedings of the 28th Annual ACM Symposium on Theory of
+Computing</em>, 212–219 (1996).
+<a class="reference external" href="https://doi.org/10.1145/237814.237866">DOI</a>. C. H. Bennett, E. Bernstein,
+G. Brassard and U. Vazirani, “Strengths and weaknesses of quantum
+computing”, <em>SIAM J. Comput.</em> 26(5), 1510–1523 (1997).
+<a class="reference external" href="https://doi.org/10.1137/S0097539796300933">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Lov Grover found a quantum search over N items that needs only about \sqrt{N} oracle calls. Each iteration flips the sign of the marked items and then reflects every amplitude about the mean, which rotates the state by 2\theta towards the marked items:"><img alt="" src="../_images/sphx_glr_plot_03_grover_search_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/quantum/plot_03_grover_search.html"><span class="doc">Grover’s search (Grover, 1996)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Grover's search (Grover, 1996)</div>
+</div></div></section>
+<section id="ajtai-s-worst-case-to-average-case-lattices">
+<h2><a class="toc-backref" href="#id9" role="doc-backlink">1996 – Ajtai’s worst-case to average-case lattices</a><a class="headerlink" href="#ajtai-s-worst-case-to-average-case-lattices" title="Link to this heading">#</a></h2>
+<p>Cryptography needs problems that are hard on random instances, while
+complexity theory usually proves hardness only for the worst case. Miklós
+Ajtai closed that gap for lattices. He showed that finding a short nonzero
+solution of a random linear system modulo <span class="math notranslate nohighlight">\(q\)</span>, the short integer
+solution (SIS) problem, is as hard as approximating short vectors in every
+lattice of dimension <span class="math notranslate nohighlight">\(n\)</span>. The problem gives a hash function at once:</p>
+<div class="math notranslate nohighlight">
+\[f_A(x) = A x \bmod q, \qquad A \in \mathbb{Z}_q^{n \times m}, \quad
+x \in \{0, 1\}^m, \qquad f_A(x) = f_A(y) \Rightarrow A (x - y) \equiv 0.\]</div>
+<p>For <span class="math notranslate nohighlight">\(m &gt; n \log_2 q\)</span> the hash compresses, so collisions exist, and
+every collision is a vector with entries in <span class="math notranslate nohighlight">\(\{-1, 0, 1\}\)</span> in the
+lattice <span class="math notranslate nohighlight">\(\Lambda^\perp(A)\)</span>. This was the first cryptographic
+primitive with a worst-case security proof, and SIS is the problem under
+Dilithium’s signatures.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ajtai.ajtai_keygen" title="cybersecuritykit.pqc.systems.ajtai.ajtai_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ajtai.ajtai_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ajtai.ajtai_hash" title="cybersecuritykit.pqc.systems.ajtai.ajtai_hash"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ajtai.ajtai_hash()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ajtai.ajtai_collision" title="cybersecuritykit.pqc.systems.ajtai.ajtai_collision"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ajtai.ajtai_collision()</span></code></a> use matrices
+small enough (<span class="math notranslate nohighlight">\(n = 2\)</span>, <span class="math notranslate nohighlight">\(m = 8\)</span>) that a brute-force search finds
+a collision in a few dozen inputs; the worst-case reduction itself is not
+modelled.</p>
+<p><em>References:</em> M. Ajtai, “Generating hard instances of lattice problems”,
+<em>Proceedings of the 28th Annual ACM Symposium on Theory of Computing</em>,
+99–108 (1996). <a class="reference external" href="https://doi.org/10.1145/237814.237838">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Miklós Ajtai showed that a random instance of a lattice problem can be as hard as the worst case. His hash multiplies a bit vector by a public random matrix modulo q:"><img alt="" src="../_images/sphx_glr_plot_04_ajtai_sis_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/lattices/plot_04_ajtai_sis.html"><span class="doc">Ajtai’s short-integer-solution hash (Ajtai, 1996)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Ajtai's short-integer-solution hash (Ajtai, 1996)</div>
+</div></div></section>
+<section id="ntru">
+<h2><a class="toc-backref" href="#id10" role="doc-backlink">1998 – NTRU</a><a class="headerlink" href="#ntru" title="Link to this heading">#</a></h2>
+<p>Jeffrey Hoffstein, Jill Pipher and Joseph Silverman designed a public-key
+system in the ring <span class="math notranslate nohighlight">\(\mathbb{Z}[x]/(x^N - 1)\)</span> whose operations cost
+<span class="math notranslate nohighlight">\(O(N^2)\)</span> instead of RSA’s cubic exponentiations. The private key is a
+small polynomial <span class="math notranslate nohighlight">\(f\)</span>, invertible modulo <span class="math notranslate nohighlight">\(p\)</span> and <span class="math notranslate nohighlight">\(q\)</span>, and
+the public key hides a second small polynomial <span class="math notranslate nohighlight">\(g\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[h = f_q\, g \bmod q, \qquad e = p\, r h + m \bmod q, \qquad
+f e \equiv p\, r g + f m \pmod q.\]</div>
+<p>The right-hand side is small, so as long as no coefficient leaves
+<span class="math notranslate nohighlight">\((-q/2, q/2)\)</span> the decryptor recovers <span class="math notranslate nohighlight">\(f m\)</span> exactly and strips
+<span class="math notranslate nohighlight">\(f\)</span> with <span class="math notranslate nohighlight">\(f_p\)</span>; a wrapped coefficient is a decryption failure.
+Coppersmith and Shamir noticed that <span class="math notranslate nohighlight">\((f, g)\)</span> is an unusually short
+vector in a <span class="math notranslate nohighlight">\(2N\)</span>-dimensional lattice built from <span class="math notranslate nohighlight">\(h\)</span>, so NTRU’s
+security rests on lattice reduction failing at large <span class="math notranslate nohighlight">\(N\)</span>. NTRU was
+the first practical lattice cryptosystem and a NIST round-three finalist.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ntru.ntru_keygen" title="cybersecuritykit.pqc.systems.ntru.ntru_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ntru.ntru_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ntru.ntru_encrypt" title="cybersecuritykit.pqc.systems.ntru.ntru_encrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ntru.ntru_encrypt()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ntru.ntru_decrypt" title="cybersecuritykit.pqc.systems.ntru.ntru_decrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ntru.ntru_decrypt()</span></code></a> use toy degrees
+around <span class="math notranslate nohighlight">\(N = 11\)</span> with ternary messages and no padding scheme;
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ntru.ntru_lattice_attack" title="cybersecuritykit.pqc.systems.ntru.ntru_lattice_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ntru.ntru_lattice_attack()</span></code></a> runs exact
+LLL on the 14-dimensional lattice for <span class="math notranslate nohighlight">\(N = 7\)</span> and rebuilds a working
+key pair with <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ntru.ntru_keypair" title="cybersecuritykit.pqc.systems.ntru.ntru_keypair"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ntru.ntru_keypair()</span></code></a>.</p>
+<p><em>References:</em> J. Hoffstein, J. Pipher and J. H. Silverman, “NTRU: a
+ring-based public key cryptosystem”, <em>Algorithmic Number Theory
+(ANTS-III)</em>, LNCS 1423, 267–288 (1998).
+<a class="reference external" href="https://doi.org/10.1007/BFb0054868">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="NTRU works in the ring \mathbb{Z}[x]/(x^N - 1). The private key is a small polynomial f, invertible modulo p and q; the public key hides a second small polynomial g:"><img alt="" src="../_images/sphx_glr_plot_05_ntru_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/lattices/plot_05_ntru.html"><span class="doc">NTRU (Hoffstein, Pipher and Silverman, 1998)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">NTRU (Hoffstein, Pipher and Silverman, 1998)</div>
+</div></div></section>
+<section id="unbalanced-oil-and-vinegar">
+<h2><a class="toc-backref" href="#id11" role="doc-backlink">1999 – Unbalanced oil and vinegar</a><a class="headerlink" href="#unbalanced-oil-and-vinegar" title="Link to this heading">#</a></h2>
+<p>Patarin answered his own attack with a trapdoor that needs no extension
+field. In his oil-and-vinegar scheme of 1997, no central polynomial
+multiplies two <em>oil</em> variables:</p>
+<div class="math notranslate nohighlight">
+\[f_k(x) = \sum_{i \in V,\, j \in V \cup O} \alpha^{(k)}_{ij} x_i x_j
++ \sum_i \beta^{(k)}_i x_i + \gamma_k .\]</div>
+<p>Fixing the <em>vinegar</em> variables at random makes every <span class="math notranslate nohighlight">\(f_k\)</span> linear in
+the oils, so the signer solves a linear system. The public key
+<span class="math notranslate nohighlight">\(P = F \circ S\)</span> hides the split behind a secret change of variables.
+Aviad Kipnis and Adi Shamir broke the balanced case, with as many vinegars as
+oils, in 1998: the oil space is an invariant subspace of
+<span class="math notranslate nohighlight">\(M_i^{-1} M_j\)</span> for the public quadratic forms. Kipnis, Patarin and
+Louis Goubin repaired it the next year by taking more vinegars than oils.
+UOV is still unbroken and is in NIST’s additional signature round.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.uov_keygen" title="cybersecuritykit.pqc.systems.oil_vinegar.uov_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.oil_vinegar.uov_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.oil_vinegar_sign" title="cybersecuritykit.pqc.systems.oil_vinegar.oil_vinegar_sign"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.oil_vinegar.oil_vinegar_sign()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.oil_vinegar_verify" title="cybersecuritykit.pqc.systems.oil_vinegar.oil_vinegar_verify"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.oil_vinegar.oil_vinegar_verify()</span></code></a> work over
+a small prime field such as <span class="math notranslate nohighlight">\(\mathrm{GF}(7)\)</span> with a few oils. The
+message digest is SHAKE-256 reduced modulo <span class="math notranslate nohighlight">\(q\)</span>, which is slightly
+biased, and the Kipnis-Shamir attack is described but not implemented.</p>
+<p><em>References:</em> A. Kipnis, J. Patarin and L. Goubin, “Unbalanced Oil and Vinegar
+signature schemes”, <em>EUROCRYPT ‘99</em>, LNCS 1592, 206–222 (1999).
+<a class="reference external" href="https://doi.org/10.1007/3-540-48910-X_15">DOI</a>. A. Kipnis and A. Shamir,
+“Cryptanalysis of the oil and vinegar signature scheme”, <em>CRYPTO ‘98</em>, LNCS
+1462, 257–266 (1998). <a class="reference external" href="https://doi.org/10.1007/BFb0055733">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="In an oil-and-vinegar central map no term multiplies two oil variables:"><img alt="" src="../_images/sphx_glr_plot_34_oil_and_vinegar_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/multivariate/plot_34_oil_and_vinegar.html"><span class="doc">Unbalanced Oil and Vinegar signatures (Kipnis-Patarin-Goubin, 1999)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Unbalanced Oil and Vinegar signatures (Kipnis-Patarin-Goubin, 1999)</div>
+</div></div></section>
+<section id="regev-s-learning-with-errors">
+<h2><a class="toc-backref" href="#id12" role="doc-backlink">2005 – Regev’s learning with errors</a><a class="headerlink" href="#regev-s-learning-with-errors" title="Link to this heading">#</a></h2>
+<p>Oded Regev asked for a secret <span class="math notranslate nohighlight">\(s \in \mathbb{Z}_q^n\)</span> given many noisy
+inner products with random vectors. Without the noise, Gaussian elimination
+solves it; with small noise, Regev proved it as hard, for a quantum
+algorithm, as approximating short vectors in every lattice. The samples
+make a public key, and a bit is encrypted by summing a random subset
+<span class="math notranslate nohighlight">\(S\)</span> of them:</p>
+<div class="math notranslate nohighlight">
+\[b_i = \langle a_i, s \rangle + e_i, \qquad
+u = \sum_{i \in S} a_i, \qquad
+v = \sum_{i \in S} b_i + \Bigl\lfloor \frac{q}{2} \Bigr\rfloor \cdot \mathrm{bit}.\]</div>
+<p>Decryption computes <span class="math notranslate nohighlight">\(v - \langle u, s \rangle\)</span>, the bit times
+<span class="math notranslate nohighlight">\(\lfloor q/2 \rfloor\)</span> plus the summed errors, and rounds; it is correct
+while the summed errors stay below <span class="math notranslate nohighlight">\(q/4\)</span>. Learning with errors became
+the most flexible hardness assumption in cryptography, under encryption,
+key exchange and fully homomorphic encryption alike. Its parameters are set
+against the primal lattice attack: <span class="math notranslate nohighlight">\(b\)</span> lies a short step <span class="math notranslate nohighlight">\(e\)</span> from
+the lattice <span class="math notranslate nohighlight">\(\{A x \bmod q\}\)</span>, and Kannan’s embedding turns that
+closest-vector problem into a search for the short vector <span class="math notranslate nohighlight">\((e, 1)\)</span>.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.lwe.lwe_keygen" title="cybersecuritykit.pqc.systems.lwe.lwe_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.lwe.lwe_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.lwe.lwe_encrypt" title="cybersecuritykit.pqc.systems.lwe.lwe_encrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.lwe.lwe_encrypt()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.lwe.lwe_decrypt" title="cybersecuritykit.pqc.systems.lwe.lwe_decrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.lwe.lwe_decrypt()</span></code></a> draw errors from
+Kyber’s centered binomial distribution instead of a discrete Gaussian, with
+dimensions around 8; <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.lwe.lwe_gaussian_attack" title="cybersecuritykit.pqc.systems.lwe.lwe_gaussian_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.lwe.lwe_gaussian_attack()</span></code></a>
+shows elimination recovering the secret only when the noise is zero, and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.lwe.lwe_lattice_attack" title="cybersecuritykit.pqc.systems.lwe.lwe_lattice_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.lwe.lwe_lattice_attack()</span></code></a> runs the primal
+attack, Kannan’s embedding reduced by LLL, which recovers a noisy secret in
+dimension about 25 but not at the hundreds of dimensions real schemes use.</p>
+<p><em>References:</em> O. Regev, “On lattices, learning with errors, random linear
+codes, and cryptography”, <em>Proceedings of the 37th Annual ACM Symposium on
+Theory of Computing</em>, 84–93 (2005).
+<a class="reference external" href="https://doi.org/10.1145/1060590.1060603">DOI</a>. Journal version: <em>J. ACM</em>
+56(6), 34 (2009). <a class="reference external" href="https://doi.org/10.1145/1568318.1568324">DOI</a>. R.
+Kannan, “Minkowski’s convex body theorem and integer programming”,
+<em>Mathematics of Operations Research</em> 12(3), 415–440 (1987).
+<a class="reference external" href="https://doi.org/10.1287/moor.12.3.415">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Oded Regev&#x27;s problem hides a secret s \in \mathbb{Z}_q^n behind noisy inner products. Without the noise, Gaussian elimination recovers s at once; with it, the problem is as hard as worst-case lattice problems for a quantum computer. To encrypt a bit, sum a random subset S of the public samples:"><img alt="" src="../_images/sphx_glr_plot_06_regev_lwe_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/lwe/plot_06_regev_lwe.html"><span class="doc">Learning with errors (Regev, 2005)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Learning with errors (Regev, 2005)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Regev&#x27;s samples b = A s + e \bmod q hide s behind a small error, but b still lies close to the lattice L(A) = \{A x \bmod q\}. Kannan&#x27;s embedding appends b to a basis of L(A) with an extra coordinate 1, so that"><img alt="" src="../_images/sphx_glr_plot_10_lwe_lattice_attack_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/lwe/plot_10_lwe_lattice_attack.html"><span class="doc">The primal lattice attack on learning with errors (Regev, 2005)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">The primal lattice attack on learning with errors (Regev, 2005)</div>
+</div></div></section>
+<section id="fiat-shamir-with-aborts">
+<h2><a class="toc-backref" href="#id13" role="doc-backlink">2009 – Fiat-Shamir with aborts</a><a class="headerlink" href="#fiat-shamir-with-aborts" title="Link to this heading">#</a></h2>
+<p>The <a class="reference external" href="https://cpoli.github.io/blockchainkit/history/crypto_breakthroughs.html#the-fiat-shamir-heuristic-from-interaction-to-signatures">Fiat-Shamir heuristic</a>
+turns an identification protocol into a signature by hashing the
+commitment into the challenge. Over lattices it leaks: the response
+<span class="math notranslate nohighlight">\(z = y + c s\)</span> is the mask shifted by the secret, so averaging many
+signatures reveals <span class="math notranslate nohighlight">\(s\)</span>. Vadim Lyubashevsky’s fix is rejection
+sampling. The signer aborts and starts again unless <span class="math notranslate nohighlight">\(z\)</span> lies in a box
+that every possible <span class="math notranslate nohighlight">\(c s\)</span> can reach:</p>
+<div class="math notranslate nohighlight">
+\[w = a y_1 + y_2, \quad c = H(w, \mu), \quad z = y + c s, \quad
+\text{output } z \text{ only if } \|z\|_\infty \le B - \kappa.\]</div>
+<p>Accepted responses are then exactly uniform on the box, whatever the
+secret, at the cost of a few attempts per signature. His 2012 paper
+“Lattice signatures without trapdoors” gave the ring form, which led to
+CRYSTALS-Dilithium, standardized as ML-DSA in FIPS 204 (2024).</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.aborts.lyubashevsky_keygen" title="cybersecuritykit.pqc.systems.aborts.lyubashevsky_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.aborts.lyubashevsky_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.aborts.lyubashevsky_sign" title="cybersecuritykit.pqc.systems.aborts.lyubashevsky_sign"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.aborts.lyubashevsky_sign()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.aborts.lyubashevsky_verify" title="cybersecuritykit.pqc.systems.aborts.lyubashevsky_verify"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.aborts.lyubashevsky_verify()</span></code></a> follow the
+2012 ring scheme with one ring element instead of Dilithium’s module, no
+rounding or hints, and a challenge derived from SHAKE-256;
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.aborts.lyubashevsky_leakage" title="cybersecuritykit.pqc.systems.aborts.lyubashevsky_leakage"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.aborts.lyubashevsky_leakage()</span></code></a> averages
+signatures to show the secret leaking when aborts are switched off.</p>
+<p><em>References:</em> V. Lyubashevsky, “Fiat-Shamir with aborts: applications to
+lattice and factoring-based signatures”, <em>ASIACRYPT 2009</em>, LNCS 5912,
+598–616 (2009). <a class="reference external" href="https://doi.org/10.1007/978-3-642-10366-7_35">DOI</a>.
+V. Lyubashevsky, “Lattice signatures without trapdoors”, <em>EUROCRYPT 2012</em>,
+LNCS 7237, 738–755 (2012).
+<a class="reference external" href="https://doi.org/10.1007/978-3-642-29011-4_43">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="The Fiat-Shamir heuristic turns an identification protocol into a signature by hashing the commitment. Over lattices the response z = y + c s is a problem: its distribution is shifted by the secret, so averaging signatures reveals s. Vadim Lyubashevsky&#x27;s fix is to abort and retry unless z lies in a box that every secret can reach:"><img alt="" src="../_images/sphx_glr_plot_08_fiat_shamir_aborts_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/lattice_signatures/plot_08_fiat_shamir_aborts.html"><span class="doc">Fiat-Shamir with aborts (Lyubashevsky, 2009)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Fiat-Shamir with aborts (Lyubashevsky, 2009)</div>
+</div></div></section>
+<section id="ring-learning-with-errors">
+<h2><a class="toc-backref" href="#id14" role="doc-backlink">2010 – Ring learning with errors</a><a class="headerlink" href="#ring-learning-with-errors" title="Link to this heading">#</a></h2>
+<p>Regev’s public key is an <span class="math notranslate nohighlight">\(m \times n\)</span> matrix, quadratic in the
+dimension. Vadim Lyubashevsky, Chris Peikert and Oded Regev replaced the
+matrix by multiplication with one polynomial in
+<span class="math notranslate nohighlight">\(R_q = \mathbb{Z}_q[x]/(x^n + 1)\)</span>, <span class="math notranslate nohighlight">\(n\)</span> a power of two, and
+proved the ring problem as hard as worst-case problems on ideal lattices.
+Keys shrink to <span class="math notranslate nohighlight">\(n\)</span> numbers, products cost <span class="math notranslate nohighlight">\(O(n \log n)\)</span> with the
+number-theoretic transform, and one ciphertext carries <span class="math notranslate nohighlight">\(n\)</span> bits:</p>
+<div class="math notranslate nohighlight">
+\[b = a s + e, \qquad u = a r + e_1, \qquad
+v = b r + e_2 + \Bigl\lfloor \frac{q}{2} \Bigr\rceil m, \qquad
+v - u s = e r - e_1 s + e_2 + \Bigl\lfloor \frac{q}{2} \Bigr\rceil m.\]</div>
+<p>The modulus <span class="math notranslate nohighlight">\(x^n + 1\)</span> makes multiplication negacyclic: the
+coefficient that wraps past <span class="math notranslate nohighlight">\(x^{n-1}\)</span> comes back negated. Kyber,
+Dilithium and most lattice schemes in use today work over this ring or a
+module over it.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_keygen" title="cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_encrypt" title="cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_encrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_encrypt()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_decrypt" title="cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_decrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.ring_lwe.ring_lwe_decrypt()</span></code></a> implement
+the paper’s encryption with schoolbook multiplication instead of the NTT and
+degrees around 16.</p>
+<p><em>References:</em> V. Lyubashevsky, C. Peikert and O. Regev, “On ideal lattices
+and learning with errors over rings”, <em>EUROCRYPT 2010</em>, LNCS 6110, 1–23
+(2010). <a class="reference external" href="https://doi.org/10.1007/978-3-642-13190-5_1">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Plain LWE needs a whole matrix in the public key. Vadim Lyubashevsky, Chris Peikert and Oded Regev replaced the matrix by one polynomial in R_q = \mathbb{Z}_q[x]/(x^n + 1), whose multiplication acts like a structured matrix, and proved the ring version is still hard. Their encryption scheme (LPR) carries n bits at once:"><img alt="" src="../_images/sphx_glr_plot_07_ring_lwe_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/lwe/plot_07_ring_lwe.html"><span class="doc">Ring learning with errors (Lyubashevsky, Peikert and Regev, 2010)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Ring learning with errors (Lyubashevsky, Peikert and Regev, 2010)</div>
+</div></div></section>
+<section id="xmss-and-stateful-merkle-signatures">
+<h2><a class="toc-backref" href="#id15" role="doc-backlink">2011 – XMSS and stateful Merkle signatures</a><a class="headerlink" href="#xmss-and-stateful-merkle-signatures" title="Link to this heading">#</a></h2>
+<p>A one-time key is no use for a server that signs every day. Merkle’s answer,
+taught in <a class="reference external" href="https://cpoli.github.io/blockchainkit/history/structures_breakthroughs.html#merkle-trees-and-compact-authentication">blockchainkit’s Merkle tree entry</a>,
+hashes <span class="math notranslate nohighlight">\(2^h\)</span> one-time public keys into a binary tree and publishes only
+the root. This entry goes beyond the Lamport and Merkle entries there. Johannes
+Buchmann, Erik Dahmen and Andreas Hülsing’s XMSS uses Winternitz keys as the
+leaves and needs only a second-preimage-resistant hash. A signature carries
+the leaf index <span class="math notranslate nohighlight">\(i\)</span>, the one-time signature, and the <span class="math notranslate nohighlight">\(h\)</span> sibling
+hashes that lead to the root:</p>
+<div class="math notranslate nohighlight">
+\[v_0 = \operatorname{leaf}_i, \qquad
+v_{\ell+1} = H\bigl(v_\ell \,\|\, \operatorname{sibling}_\ell\bigr)
+\text{ (in left-right order)}, \qquad v_h \overset{?}{=} \text{root}.\]</div>
+<p>The scheme is <em>stateful</em>: the signer must keep the index of the next unused
+leaf and never sign twice with one leaf. A key restored from a backup or a
+virtual-machine snapshot, or copied to two servers, signs again from an old
+index, and the reused Winternitz leaf can then be forged like any reused
+one-time key. RFC 8391 (2018) standardized XMSS, and NIST SP 800-208 (2020)
+allows it only where the state can be managed in hardware.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.xmss.xmss_keygen" title="cybersecuritykit.pqc.systems.xmss.xmss_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.xmss.xmss_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.xmss.xmss_sign" title="cybersecuritykit.pqc.systems.xmss.xmss_sign"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.xmss.xmss_sign()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.xmss.xmss_verify" title="cybersecuritykit.pqc.systems.xmss.xmss_verify"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.xmss.xmss_verify()</span></code></a> build trees of height at
+most 10 with Winternitz leaves; signing returns a new key with the next index
+instead of updating storage, and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.xmss.xmss_forge" title="cybersecuritykit.pqc.systems.xmss.xmss_forge"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.xmss.xmss_forge()</span></code></a> attacks signatures made
+from a rolled-back key. The bitmasks and L-trees of the full scheme are
+replaced by keyed hashing of the concatenated chain ends.</p>
+<p><em>References:</em> J. Buchmann, E. Dahmen and A. Hülsing, “XMSS – a practical
+forward secure signature scheme based on minimal security assumptions”,
+<em>Post-Quantum Cryptography (PQCrypto 2011)</em>, LNCS 7071, 117–129 (2011).
+<a class="reference external" href="https://doi.org/10.1007/978-3-642-25405-5_8">DOI</a>. A. Hülsing, D. Butin,
+S. Gazdag, J. Rijneveld and A. Mohaisen, “XMSS: eXtended Merkle Signature
+Scheme”, RFC 8391 (2018). <a class="reference external" href="https://doi.org/10.17487/RFC8391">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="A one-time key signs one message. Merkle&#x27;s answer, taught in blockchainkit&#x27;s Merkle tree entry, is to hash 2^h one-time public keys into a tree and publish only the root. XMSS uses Winternitz keys as leaves; a signature carries the leaf index i, the one-time signature and the h sibling hashes that lead from leaf to root,"><img alt="" src="../_images/sphx_glr_plot_61_xmss_merkle_signatures_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/hash_signatures/plot_61_xmss_merkle_signatures.html"><span class="doc">XMSS Merkle signatures and state rollback (Buchmann, Dahmen and Hülsing, 2011)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">XMSS Merkle signatures and state rollback (Buchmann, Dahmen and Hülsing, 2011)</div>
+</div></div></section>
+<section id="sphincs-and-stateless-hash-based-signatures">
+<h2><a class="toc-backref" href="#id16" role="doc-backlink">2015 – SPHINCS and stateless hash-based signatures</a><a class="headerlink" href="#sphincs-and-stateless-hash-based-signatures" title="Link to this heading">#</a></h2>
+<p>SPHINCS, by Daniel J. Bernstein and eight co-authors, removes the state that
+makes XMSS fragile. This entry goes beyond blockchainkit’s Lamport entry. A
+secret randomizer and the message choose one of <span class="math notranslate nohighlight">\(2^{dh}\)</span> leaves of a
+<em>hypertree</em> of <span class="math notranslate nohighlight">\(d\)</span> layers of XMSS-style trees of height <span class="math notranslate nohighlight">\(h\)</span>; each
+tree signs the root of the one below, and the bottom leaf holds a HORST
+<em>few-time</em> key. HORST (after Reyzin and Reyzin’s HORS, 2002) splits a message
+hash into <span class="math notranslate nohighlight">\(k\)</span> indices of <span class="math notranslate nohighlight">\(a\)</span> bits and reveals those <span class="math notranslate nohighlight">\(k\)</span> of
+its <span class="math notranslate nohighlight">\(t = 2^a\)</span> secrets, each with a Merkle path to the HORST root. With
+<span class="math notranslate nohighlight">\(2^{60}\)</span> leaves picked at random a key is rarely used twice, and HORST
+survives a few reuses. After <span class="math notranslate nohighlight">\(r\)</span> signatures with one HORST key, a forger
+needs every index of a new message to be already revealed:</p>
+<div class="math notranslate nohighlight">
+\[\Pr[\text{forgery}] = \bigl(1 - (1 - 2^{-a})^{rk}\bigr)^{k}.\]</div>
+<p>The price is size: a SPHINCS-256 signature is about 41 kB, against about
+2.5 kB for XMSS. Its descendant SPHINCS+ became SLH-DSA, standardized in FIPS
+205 (2024).</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.sphincs.sphincs_sign" title="cybersecuritykit.pqc.systems.sphincs.sphincs_sign"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.sphincs.sphincs_sign()</span></code></a>
+and <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.sphincs.sphincs_verify" title="cybersecuritykit.pqc.systems.sphincs.sphincs_verify"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.sphincs.sphincs_verify()</span></code></a> use at most 4
+layers and HORST keys of at most <span class="math notranslate nohighlight">\(2^{12}\)</span> secrets, against 12 layers,
+total height 60 and <span class="math notranslate nohighlight">\(2^{16}\)</span> secrets in SPHINCS-256;
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.sphincs.few_time_security" title="cybersecuritykit.pqc.systems.sphincs.few_time_security"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.sphincs.few_time_security()</span></code></a> evaluates the
+formula above and <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.sphincs.horst_forge" title="cybersecuritykit.pqc.systems.sphincs.horst_forge"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.sphincs.horst_forge()</span></code></a>
+forges against an over-used HORST key. The ChaCha-based hash and the
+HORST tree-top truncation of the real scheme are left out.</p>
+<p><em>References:</em> D. J. Bernstein, D. Hopwood, A. Hülsing, T. Lange, R.
+Niederhagen, L. Papachristodoulou, M. Schneider, P. Schwabe and Z.
+Wilcox-O’Hearn, “SPHINCS: practical stateless hash-based signatures”,
+<em>Advances in Cryptology – EUROCRYPT 2015</em>, LNCS 9056, 368–397 (2015).
+<a class="reference external" href="https://doi.org/10.1007/978-3-662-46800-5_15">DOI</a>. L. Reyzin and N.
+Reyzin, “Better than BiBa: short one-time signatures with fast signing and
+verifying”, <em>ACISP 2002</em>, LNCS 2384, 144–153 (2002).
+<a class="reference external" href="https://doi.org/10.1007/3-540-45450-0_11">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="XMSS breaks if its state is lost. SPHINCS removes the state: the message itself, hashed with a secret randomizer, picks one of 2^{dh} leaves of a hypertree of d layers of height h. That leaf holds a HORST few-time key, which reveals k of its t = 2^a secrets per message. Leaves are picked at random, so a few-time key will sometimes sign twice; HORST is built so that this costs only a little security. After r signatures on one key, a forger needs every index of a new message to be already revealed,"><img alt="" src="../_images/sphx_glr_plot_62_sphincs_stateless_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/hash_signatures/plot_62_sphincs_stateless.html"><span class="doc">SPHINCS stateless hash-based signatures (Bernstein et al., 2015)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">SPHINCS stateless hash-based signatures (Bernstein et al., 2015)</div>
+</div></div></section>
+<section id="crystals-kyber-fips-203-2024">
+<h2><a class="toc-backref" href="#id17" role="doc-backlink">2018 – CRYSTALS-Kyber (FIPS 203, 2024)</a><a class="headerlink" href="#crystals-kyber-fips-203-2024" title="Link to this heading">#</a></h2>
+<p>Kyber works with module learning with errors: a <span class="math notranslate nohighlight">\(k \times k\)</span> matrix of
+polynomials in <span class="math notranslate nohighlight">\(\mathbb{Z}_{3329}[x]/(x^{256} + 1)\)</span>, between plain and
+ring LWE, so one ring serves every security level. Keys and ciphertexts are
+compressed by dropping low bits. The Fujisaki-Okamoto transform turns the
+passively secure encryption into a key-encapsulation mechanism secure
+against chosen ciphertexts:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}(K, r) = G\bigl(m \,\|\, H(\mathrm{ek})\bigr), \qquad
+c = \mathrm{Enc}(\mathrm{ek}, m; r), \qquad
+\mathrm{Decaps}(c) = \begin{cases} K &amp; \mathrm{Enc}(\mathrm{ek}, m'; r') = c \\
+J(z \,\|\, c) &amp; \text{otherwise.} \end{cases}\end{split}\]</div>
+<p>The decapsulator re-encrypts what it decrypted and, on any mismatch,
+returns a pseudorandom key from a secret <span class="math notranslate nohighlight">\(z\)</span> instead of an error
+(implicit rejection), so a tampered ciphertext gives the attacker nothing to
+learn from. NIST selected Kyber in 2022 and published it as ML-KEM in FIPS
+203 (2024).</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.kyber.kyber_keygen" title="cybersecuritykit.pqc.systems.kyber.kyber_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.kyber.kyber_keygen()</span></code></a>,
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.kyber.kyber_encapsulate" title="cybersecuritykit.pqc.systems.kyber.kyber_encapsulate"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.kyber.kyber_encapsulate()</span></code></a> and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.kyber.kyber_decapsulate" title="cybersecuritykit.pqc.systems.kyber.kyber_decapsulate"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.kyber.kyber_decapsulate()</span></code></a> follow FIPS
+203’s structure and hash functions (SHA3-512, SHA3-256, SHAKE-128 and
+SHAKE-256 from <a class="reference external" href="https://docs.python.org/3/library/hashlib.html#module-hashlib" title="(in Python v3.15)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">hashlib</span></code></a>) with <span class="math notranslate nohighlight">\(q = 3329\)</span>, but default to degree
+16, multiply schoolbook instead of in the NTT domain and serialize
+differently, so outputs are not FIPS 203 known answers.
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.kyber.kyber_failure_rate" title="cybersecuritykit.pqc.systems.kyber.kyber_failure_rate"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.kyber.kyber_failure_rate()</span></code></a> measures the
+decryption-failure rate over seeded trials: none with Kyber’s own noise,
+whose real rate is about <span class="math notranslate nohighlight">\(2^{-139}\)</span>, and a measurable rate once the
+noise is widened.</p>
+<p><em>References:</em> J. Bos, L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, J. M.
+Schanck, P. Schwabe, G. Seiler and D. Stehlé, “CRYSTALS – Kyber: a
+CCA-secure module-lattice-based KEM”, <em>IEEE European Symposium on Security
+and Privacy (EuroS&amp;P 2018)</em>, 353–367 (2018).
+<a class="reference external" href="https://doi.org/10.1109/EuroSP.2018.00032">DOI</a>. NIST, <em>FIPS 203:
+Module-Lattice-Based Key-Encapsulation Mechanism Standard</em> (2024).
+<a class="reference external" href="https://doi.org/10.6028/NIST.FIPS.203">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Kyber, standardized as ML-KEM in FIPS 203 (2024), is ring LWE over a small module: vectors of k polynomials in \mathbb{Z}_{3329}[x]/(x^n + 1). Ciphertexts are compressed by dropping low bits, and the Fujisaki-Okamoto transform turns the passively secure encryption into a chosen-ciphertext-secure KEM:"><img alt="" src="../_images/sphx_glr_plot_09_kyber_kem_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/lwe/plot_09_kyber_kem.html"><span class="doc">CRYSTALS-Kyber key encapsulation (Bos et al., 2018)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">CRYSTALS-Kyber key encapsulation (Bos et al., 2018)</div>
+</div></div></section>
+<section id="beullens-breaks-rainbow">
+<h2><a class="toc-backref" href="#id18" role="doc-backlink">2022 – Beullens breaks Rainbow</a><a class="headerlink" href="#beullens-breaks-rainbow" title="Link to this heading">#</a></h2>
+<p>Jintai Ding and Dieter Schmidt’s Rainbow (2005) stacks oil-and-vinegar
+layers: the oils of one layer are vinegars of the next, and an output map
+<span class="math notranslate nohighlight">\(T\)</span> mixes the layers. It reached the NIST final round. Ward Beullens
+used the polar form</p>
+<div class="math notranslate nohighlight">
+\[D(x, y) = P(x + y) - P(x) - P(y) + P(0).\]</div>
+<p>For every <span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(D_x = D(x, \cdot)\)</span> maps the last layer’s oil space
+<span class="math notranslate nohighlight">\(O_2\)</span> into a fixed space <span class="math notranslate nohighlight">\(W\)</span> of dimension <span class="math notranslate nohighlight">\(o_2\)</span>. For a random
+<span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(\ker D_x\)</span> meets <span class="math notranslate nohighlight">\(O_2\)</span> with probability about
+<span class="math notranslate nohighlight">\(1/q\)</span>. A vector <span class="math notranslate nohighlight">\(y\)</span> there satisfies <span class="math notranslate nohighlight">\(P_h(y) = 0\)</span> and
+<span class="math notranslate nohighlight">\(\operatorname{rank} D_y \le o_2\)</span>, a small system that Beullens solved
+with a Gröbner basis. One such <span class="math notranslate nohighlight">\(y\)</span> gives <span class="math notranslate nohighlight">\(W = \operatorname{image}
+D_y\)</span>, and then all of <span class="math notranslate nohighlight">\(O_2\)</span> by linear algebra. The SL1 parameters fell
+in about 53 hours on a laptop. It was the year two NIST candidates fell: SIKE
+was broken months later by Castryck and Decru.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.rainbow_keygen" title="cybersecuritykit.pqc.systems.oil_vinegar.rainbow_keygen"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.oil_vinegar.rainbow_keygen()</span></code></a>
+builds a two-layer key over a small prime field, and
+<a class="reference internal" href="../api/pqc.html#cybersecuritykit.pqc.systems.oil_vinegar.beullens_rainbow_attack" title="cybersecuritykit.pqc.systems.oil_vinegar.beullens_rainbow_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.pqc.systems.oil_vinegar.beullens_rainbow_attack()</span></code></a>
+recovers <span class="math notranslate nohighlight">\(O_2\)</span> from the public key. The toy enumerates
+<span class="math notranslate nohighlight">\(\ker D_x\)</span> instead of solving the system with a Gröbner basis, and it
+implements the simple attack, not the rectangular MinRank attack.</p>
+<p><em>References:</em> W. Beullens, “Breaking Rainbow takes a weekend on a laptop”,
+<em>CRYPTO 2022</em>, LNCS 13508, 464–479 (2022).
+<a class="reference external" href="https://doi.org/10.1007/978-3-031-15979-4_16">DOI</a>. J. Ding and D. Schmidt,
+“Rainbow, a new multivariable polynomial signature scheme”, <em>ACNS 2005</em>, LNCS
+3531, 164–175 (2005). <a class="reference external" href="https://doi.org/10.1007/11496137_12">DOI</a>.
+W. Castryck and T. Decru, “An efficient key recovery attack on SIDH”,
+<em>EUROCRYPT 2023</em>, LNCS 14008, 423–447 (2023).
+<a class="reference external" href="https://doi.org/10.1007/978-3-031-30589-4_15">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Rainbow (Ding-Schmidt, 2005) stacks oil-and-vinegar layers. The quadratic part of every public polynomial vanishes on the second layer&#x27;s oil space O_2. Ward Beullens used the polar form"><img alt="" src="../_images/sphx_glr_plot_35_beullens_rainbow_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/pqc/multivariate/plot_35_beullens_rainbow.html"><span class="doc">Breaking Rainbow in a weekend (Beullens, 2022)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Breaking Rainbow in a weekend (Beullens, 2022)</div>
+</div></div></section>
 </section>
 
 
@@ -563,6 +1210,35 @@ each entry links to the code and the gallery example that reproduce it.</p>
                 <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prange-s-information-set-decoding">1962 – Prange’s information-set decoding</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mceliece-s-code-based-cryptosystem">1978 – McEliece’s code-based cryptosystem</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#winternitz-one-time-signatures">1979 – Winternitz one-time signatures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-lll-lattice-reduction-algorithm">1982 – The LLL lattice-reduction algorithm</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#niederreiter-s-syndrome-cryptosystem">1986 – Niederreiter’s syndrome cryptosystem</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#matsumoto-imai-s-c-and-patarin-s-linearization-1995">1988 – Matsumoto-Imai’s C* and Patarin’s linearization (1995)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shor-s-period-finding">1994 – Shor’s period finding</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#grover-s-search">1996 – Grover’s search</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ajtai-s-worst-case-to-average-case-lattices">1996 – Ajtai’s worst-case to average-case lattices</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ntru">1998 – NTRU</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#unbalanced-oil-and-vinegar">1999 – Unbalanced oil and vinegar</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#regev-s-learning-with-errors">2005 – Regev’s learning with errors</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fiat-shamir-with-aborts">2009 – Fiat-Shamir with aborts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ring-learning-with-errors">2010 – Ring learning with errors</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#xmss-and-stateful-merkle-signatures">2011 – XMSS and stateful Merkle signatures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sphincs-and-stateless-hash-based-signatures">2015 – SPHINCS and stateless hash-based signatures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#crystals-kyber-fips-203-2024">2018 – CRYSTALS-Kyber (FIPS 203, 2024)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#beullens-breaks-rainbow">2022 – Beullens breaks Rainbow</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 

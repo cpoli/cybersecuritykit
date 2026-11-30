@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_pqc_lattices:
+
+Lattices
+--------
+
+Lattice reduction, the short-integer-solution hash and the NTRU cryptosystem.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A lattice has many bases, and most of them are long and nearly parallel. The LLL algorithm turns any basis into a reduced one in polynomial time by size-reducing each vector against the earlier ones and swapping neighbours whenever the Lovász condition fails:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/lattices/images/thumb/sphx_glr_plot_01_lll_reduction_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/lattices/plot_01_lll_reduction`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">LLL lattice reduction (Lenstra, Lenstra and Lovász, 1982)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Miklós Ajtai showed that a random instance of a lattice problem can be as hard as the worst case. His hash multiplies a bit vector by a public random matrix modulo q:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/lattices/images/thumb/sphx_glr_plot_04_ajtai_sis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/lattices/plot_04_ajtai_sis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Ajtai's short-integer-solution hash (Ajtai, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="NTRU works in the ring \mathbb{Z}[x]/(x^N - 1). The private key is a small polynomial f, invertible modulo p and q; the public key hides a second small polynomial g:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/lattices/images/thumb/sphx_glr_plot_05_ntru_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/lattices/plot_05_ntru`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">NTRU (Hoffstein, Pipher and Silverman, 1998)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/pqc/lattices/plot_01_lll_reduction
+   /api/gallery/pqc/lattices/plot_04_ajtai_sis
+   /api/gallery/pqc/lattices/plot_05_ntru
+

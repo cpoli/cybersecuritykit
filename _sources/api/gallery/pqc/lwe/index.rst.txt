@@ -1,0 +1,105 @@
+
+
+.. _sphx_glr_api_gallery_pqc_lwe:
+
+Learning with errors
+--------------------
+
+Regev's LWE and the primal lattice attack on it, its ring version, and a
+Kyber-like key-encapsulation mechanism.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Oded Regev&#x27;s problem hides a secret s \in \mathbb{Z}_q^n behind noisy inner products. Without the noise, Gaussian elimination recovers s at once; with it, the problem is as hard as worst-case lattice problems for a quantum computer. To encrypt a bit, sum a random subset S of the public samples:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/lwe/images/thumb/sphx_glr_plot_06_regev_lwe_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/lwe/plot_06_regev_lwe`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Learning with errors (Regev, 2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Plain LWE needs a whole matrix in the public key. Vadim Lyubashevsky, Chris Peikert and Oded Regev replaced the matrix by one polynomial in R_q = \mathbb{Z}_q[x]/(x^n + 1), whose multiplication acts like a structured matrix, and proved the ring version is still hard. Their encryption scheme (LPR) carries n bits at once:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/lwe/images/thumb/sphx_glr_plot_07_ring_lwe_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/lwe/plot_07_ring_lwe`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Ring learning with errors (Lyubashevsky, Peikert and Regev, 2010)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Kyber, standardized as ML-KEM in FIPS 203 (2024), is ring LWE over a small module: vectors of k polynomials in \mathbb{Z}_{3329}[x]/(x^n + 1). Ciphertexts are compressed by dropping low bits, and the Fujisaki-Okamoto transform turns the passively secure encryption into a chosen-ciphertext-secure KEM:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/lwe/images/thumb/sphx_glr_plot_09_kyber_kem_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/lwe/plot_09_kyber_kem`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">CRYSTALS-Kyber key encapsulation (Bos et al., 2018)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Regev&#x27;s samples b = A s + e \bmod q hide s behind a small error, but b still lies close to the lattice L(A) = \{A x \bmod q\}. Kannan&#x27;s embedding appends b to a basis of L(A) with an extra coordinate 1, so that">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/lwe/images/thumb/sphx_glr_plot_10_lwe_lattice_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/lwe/plot_10_lwe_lattice_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The primal lattice attack on learning with errors (Regev, 2005)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/pqc/lwe/plot_06_regev_lwe
+   /api/gallery/pqc/lwe/plot_07_ring_lwe
+   /api/gallery/pqc/lwe/plot_09_kyber_kem
+   /api/gallery/pqc/lwe/plot_10_lwe_lattice_attack
+

@@ -144,7 +144,7 @@ passage? Explain why more homophones need more ciphertext.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 4.199 seconds)
+   **Total running time of the script:** (0 minutes 10.168 seconds)
 
 
 .. _sphx_glr_download_api_gallery_classical_substitution_solvers_plot_02_zodiac_homophonic.py:

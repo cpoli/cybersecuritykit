@@ -10,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/api/gallery/pqc/index.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Gallery examples for cybersecuritykit.pqc. Each one reproduces a breakthrough from the history page, on toy keys, simulated systems or synthetic data. Each script is self-contained: download it as ..." />
+<meta property="og:description" content="Gallery examples for cybersecuritykit.pqc. Each one reproduces a breakthrough from the history page, on toy keys, simulated systems or synthetic data. The examples are grouped by family, in this or..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Gallery examples for cybersecuritykit.pqc. Each one reproduces a breakthrough from the history page, on toy keys, simulated systems or synthetic data. Each script is self-contained: download it as ..." />
+<meta name="description" content="Gallery examples for cybersecuritykit.pqc. Each one reproduces a breakthrough from the history page, on toy keys, simulated systems or synthetic data. The examples are grouped by family, in this or..." />
 
     <title>cybersecuritykit.pqc &#8212; cybersecuritykit</title>
   
@@ -65,7 +65,7 @@
     <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/api/gallery/pqc/index.html" />
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
-    <link rel="next" title="cybersecuritykit.protocols" href="../protocols/index.html" />
+    <link rel="next" title="Code-based cryptography" href="codes/index.html" />
     <link rel="prev" title="cybersecuritykit.symmetric" href="../symmetric/index.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
@@ -453,7 +453,16 @@
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="../symmetric/index.html">cybersecuritykit.symmetric</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">cybersecuritykit.pqc</a></li>
+<li class="toctree-l1 current active has-children"><a aria-current="page" class="current reference internal" href="#">cybersecuritykit.pqc</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="codes/index.html">Code-based cryptography</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hash_signatures/index.html">Hash-based signatures</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lattice_signatures/index.html">Lattice signatures</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lattices/index.html">Lattices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lwe/index.html">Learning with errors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="multivariate/index.html">Multivariate cryptography</a></li>
+<li class="toctree-l2"><a class="reference internal" href="quantum/index.html">Quantum algorithms</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1"><a class="reference internal" href="../protocols/index.html">cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../auth/index.html">cybersecuritykit.auth</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../access/index.html">cybersecuritykit.access</a></li>
@@ -529,14 +538,119 @@
 <p>Gallery examples for <a class="reference internal" href="../../pqc.html#module-cybersecuritykit.pqc" title="cybersecuritykit.pqc"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.pqc</span></code></a>. Each one reproduces a breakthrough from
 <a class="reference internal" href="../../../history/pqc_breakthroughs.html"><span class="doc">the history page</span></a>, on toy keys, simulated
 systems or synthetic data.</p>
+<p>The examples are grouped by family, in this order:</p>
+<ul class="simple">
+<li><p><em>Code-based cryptography</em> (30-32): Prange’s decoding, McEliece and Niederreiter.</p></li>
+<li><p><em>Hash-based signatures</em> (60-62): Winternitz, XMSS and SPHINCS.</p></li>
+<li><p><em>Lattice signatures</em> (08): Fiat-Shamir with aborts.</p></li>
+<li><p><em>Lattices</em> (01, 04, 05): LLL reduction, Ajtai’s SIS hash and NTRU.</p></li>
+<li><p><em>Learning with errors</em> (06, 07, 09): Regev’s LWE, Ring-LWE and Kyber.</p></li>
+<li><p><em>Multivariate cryptography</em> (33-35): Matsumoto-Imai and Patarin, oil and
+vinegar, and Beullens’s break of Rainbow.</p></li>
+<li><p><em>Quantum algorithms</em> (02, 03): Shor’s period finding and Grover’s search.</p></li>
+</ul>
+<p>To read them as the history unfolds, start with the quantum algorithms, which
+set the threat, and follow the dates on the history page.</p>
 <p>Each script is self-contained: download it as a Python file or a notebook, or run
 it in the browser with JupyterLite.</p>
-<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"></div><div class="sphx-glr-footer sphx-glr-footer-gallery docutils container">
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"></div><section id="code-based-cryptography">
+<h2>Code-based cryptography<a class="headerlink" href="#code-based-cryptography" title="Link to this heading">#</a></h2>
+<p>Prange’s information-set decoding, McEliece and Niederreiter on toy Goppa codes.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Decoding a random linear code is hard: given a parity-check matrix H (r \times n) and a syndrome s, find an error e of weight at most t with He = s. Eugene Prange&#x27;s method guesses r columns that hold the whole error. If those columns are invertible, one linear solve gives a candidate, and the guess is right with probability"><img alt="" src="../../../_images/sphx_glr_plot_30_prange_isd_thumb.png" />
+<p><a class="reference internal" href="codes/plot_30_prange_isd.html"><span class="doc">Prange’s information-set decoding (Prange, 1962)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Prange's information-set decoding (Prange, 1962)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Robert McEliece hid a binary Goppa code, which its owner can decode quickly, behind a random-looking generator matrix"><img alt="" src="../../../_images/sphx_glr_plot_31_mceliece_thumb.png" />
+<p><a class="reference internal" href="codes/plot_31_mceliece.html"><span class="doc">McEliece encryption with Goppa codes (McEliece, 1978)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">McEliece encryption with Goppa codes (McEliece, 1978)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Harald Niederreiter turned McEliece around: the message is the error. It is encoded as a vector e of weight t, and the ciphertext is its syndrome under a hidden parity-check matrix,"><img alt="" src="../../../_images/sphx_glr_plot_32_niederreiter_thumb.png" />
+<p><a class="reference internal" href="codes/plot_32_niederreiter.html"><span class="doc">Niederreiter encryption with syndromes (Niederreiter, 1986)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Niederreiter encryption with syndromes (Niederreiter, 1986)</div>
+</div></div></section>
+<section id="hash-based-signatures">
+<h2>Hash-based signatures<a class="headerlink" href="#hash-based-signatures" title="Link to this heading">#</a></h2>
+<p>Winternitz chains, XMSS Merkle trees and SPHINCS-style stateless signatures.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Lamport&#x27;s one-time signature reveals one of two secrets per message bit, as taught in blockchainkit&#x27;s Lamport example. Robert Winternitz&#x27;s idea, published by Merkle, signs \log_2 w bits at once: each base-w digit d_i of the digest is signed by hashing a secret d_i times along a chain whose end is public,"><img alt="" src="../../../_images/sphx_glr_plot_60_winternitz_signatures_thumb.png" />
+<p><a class="reference internal" href="hash_signatures/plot_60_winternitz_signatures.html"><span class="doc">Winternitz one-time signatures (Winternitz, 1979)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Winternitz one-time signatures (Winternitz, 1979)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="A one-time key signs one message. Merkle&#x27;s answer, taught in blockchainkit&#x27;s Merkle tree entry, is to hash 2^h one-time public keys into a tree and publish only the root. XMSS uses Winternitz keys as leaves; a signature carries the leaf index i, the one-time signature and the h sibling hashes that lead from leaf to root,"><img alt="" src="../../../_images/sphx_glr_plot_61_xmss_merkle_signatures_thumb.png" />
+<p><a class="reference internal" href="hash_signatures/plot_61_xmss_merkle_signatures.html"><span class="doc">XMSS Merkle signatures and state rollback (Buchmann, Dahmen and Hülsing, 2011)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">XMSS Merkle signatures and state rollback (Buchmann, Dahmen and Hülsing, 2011)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="XMSS breaks if its state is lost. SPHINCS removes the state: the message itself, hashed with a secret randomizer, picks one of 2^{dh} leaves of a hypertree of d layers of height h. That leaf holds a HORST few-time key, which reveals k of its t = 2^a secrets per message. Leaves are picked at random, so a few-time key will sometimes sign twice; HORST is built so that this costs only a little security. After r signatures on one key, a forger needs every index of a new message to be already revealed,"><img alt="" src="../../../_images/sphx_glr_plot_62_sphincs_stateless_thumb.png" />
+<p><a class="reference internal" href="hash_signatures/plot_62_sphincs_stateless.html"><span class="doc">SPHINCS stateless hash-based signatures (Bernstein et al., 2015)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">SPHINCS stateless hash-based signatures (Bernstein et al., 2015)</div>
+</div></div></section>
+<section id="lattice-signatures">
+<h2>Lattice signatures<a class="headerlink" href="#lattice-signatures" title="Link to this heading">#</a></h2>
+<p>Lyubashevsky’s Fiat-Shamir with aborts, the idea behind Dilithium (ML-DSA).</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="The Fiat-Shamir heuristic turns an identification protocol into a signature by hashing the commitment. Over lattices the response z = y + c s is a problem: its distribution is shifted by the secret, so averaging signatures reveals s. Vadim Lyubashevsky&#x27;s fix is to abort and retry unless z lies in a box that every secret can reach:"><img alt="" src="../../../_images/sphx_glr_plot_08_fiat_shamir_aborts_thumb.png" />
+<p><a class="reference internal" href="lattice_signatures/plot_08_fiat_shamir_aborts.html"><span class="doc">Fiat-Shamir with aborts (Lyubashevsky, 2009)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Fiat-Shamir with aborts (Lyubashevsky, 2009)</div>
+</div></div></section>
+<section id="lattices">
+<h2>Lattices<a class="headerlink" href="#lattices" title="Link to this heading">#</a></h2>
+<p>Lattice reduction, the short-integer-solution hash and the NTRU cryptosystem.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="A lattice has many bases, and most of them are long and nearly parallel. The LLL algorithm turns any basis into a reduced one in polynomial time by size-reducing each vector against the earlier ones and swapping neighbours whenever the Lovász condition fails:"><img alt="" src="../../../_images/sphx_glr_plot_01_lll_reduction_thumb.png" />
+<p><a class="reference internal" href="lattices/plot_01_lll_reduction.html"><span class="doc">LLL lattice reduction (Lenstra, Lenstra and Lovász, 1982)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">LLL lattice reduction (Lenstra, Lenstra and Lovász, 1982)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Miklós Ajtai showed that a random instance of a lattice problem can be as hard as the worst case. His hash multiplies a bit vector by a public random matrix modulo q:"><img alt="" src="../../../_images/sphx_glr_plot_04_ajtai_sis_thumb.png" />
+<p><a class="reference internal" href="lattices/plot_04_ajtai_sis.html"><span class="doc">Ajtai’s short-integer-solution hash (Ajtai, 1996)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Ajtai's short-integer-solution hash (Ajtai, 1996)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="NTRU works in the ring \mathbb{Z}[x]/(x^N - 1). The private key is a small polynomial f, invertible modulo p and q; the public key hides a second small polynomial g:"><img alt="" src="../../../_images/sphx_glr_plot_05_ntru_thumb.png" />
+<p><a class="reference internal" href="lattices/plot_05_ntru.html"><span class="doc">NTRU (Hoffstein, Pipher and Silverman, 1998)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">NTRU (Hoffstein, Pipher and Silverman, 1998)</div>
+</div></div></section>
+<section id="learning-with-errors">
+<h2>Learning with errors<a class="headerlink" href="#learning-with-errors" title="Link to this heading">#</a></h2>
+<p>Regev’s LWE and the primal lattice attack on it, its ring version, and a
+Kyber-like key-encapsulation mechanism.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Oded Regev&#x27;s problem hides a secret s \in \mathbb{Z}_q^n behind noisy inner products. Without the noise, Gaussian elimination recovers s at once; with it, the problem is as hard as worst-case lattice problems for a quantum computer. To encrypt a bit, sum a random subset S of the public samples:"><img alt="" src="../../../_images/sphx_glr_plot_06_regev_lwe_thumb.png" />
+<p><a class="reference internal" href="lwe/plot_06_regev_lwe.html"><span class="doc">Learning with errors (Regev, 2005)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Learning with errors (Regev, 2005)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Plain LWE needs a whole matrix in the public key. Vadim Lyubashevsky, Chris Peikert and Oded Regev replaced the matrix by one polynomial in R_q = \mathbb{Z}_q[x]/(x^n + 1), whose multiplication acts like a structured matrix, and proved the ring version is still hard. Their encryption scheme (LPR) carries n bits at once:"><img alt="" src="../../../_images/sphx_glr_plot_07_ring_lwe_thumb.png" />
+<p><a class="reference internal" href="lwe/plot_07_ring_lwe.html"><span class="doc">Ring learning with errors (Lyubashevsky, Peikert and Regev, 2010)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Ring learning with errors (Lyubashevsky, Peikert and Regev, 2010)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Kyber, standardized as ML-KEM in FIPS 203 (2024), is ring LWE over a small module: vectors of k polynomials in \mathbb{Z}_{3329}[x]/(x^n + 1). Ciphertexts are compressed by dropping low bits, and the Fujisaki-Okamoto transform turns the passively secure encryption into a chosen-ciphertext-secure KEM:"><img alt="" src="../../../_images/sphx_glr_plot_09_kyber_kem_thumb.png" />
+<p><a class="reference internal" href="lwe/plot_09_kyber_kem.html"><span class="doc">CRYSTALS-Kyber key encapsulation (Bos et al., 2018)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">CRYSTALS-Kyber key encapsulation (Bos et al., 2018)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Regev&#x27;s samples b = A s + e \bmod q hide s behind a small error, but b still lies close to the lattice L(A) = \{A x \bmod q\}. Kannan&#x27;s embedding appends b to a basis of L(A) with an extra coordinate 1, so that"><img alt="" src="../../../_images/sphx_glr_plot_10_lwe_lattice_attack_thumb.png" />
+<p><a class="reference internal" href="lwe/plot_10_lwe_lattice_attack.html"><span class="doc">The primal lattice attack on learning with errors (Regev, 2005)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">The primal lattice attack on learning with errors (Regev, 2005)</div>
+</div></div></section>
+<section id="multivariate-cryptography">
+<h2>Multivariate cryptography<a class="headerlink" href="#multivariate-cryptography" title="Link to this heading">#</a></h2>
+<p>Matsumoto-Imai and Patarin’s linearization, oil and vinegar, and Beullens’s break of
+Rainbow on toy quadratic maps.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Tsutomu Matsumoto and Hideki Imai hid the power map X \mapsto X^{2^\theta + 1} on \mathrm{GF}(2^n) between two secret affine maps. Written over \mathrm{GF}(2) it becomes n quadratic polynomials in n variables, the public key. Jacques Patarin (1995) saw that Y = X^{2^\theta + 1} implies X^{2^{2\theta}} Y = X Y^{2^\theta}, a relation that is bilinear in the plaintext u and the ciphertext v:"><img alt="" src="../../../_images/sphx_glr_plot_33_matsumoto_imai_patarin_thumb.png" />
+<p><a class="reference internal" href="multivariate/plot_33_matsumoto_imai_patarin.html"><span class="doc">Matsumoto-Imai and Patarin’s linearization (Matsumoto-Imai, 1988)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Matsumoto-Imai and Patarin's linearization (Matsumoto-Imai, 1988)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="In an oil-and-vinegar central map no term multiplies two oil variables:"><img alt="" src="../../../_images/sphx_glr_plot_34_oil_and_vinegar_thumb.png" />
+<p><a class="reference internal" href="multivariate/plot_34_oil_and_vinegar.html"><span class="doc">Unbalanced Oil and Vinegar signatures (Kipnis-Patarin-Goubin, 1999)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Unbalanced Oil and Vinegar signatures (Kipnis-Patarin-Goubin, 1999)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Rainbow (Ding-Schmidt, 2005) stacks oil-and-vinegar layers. The quadratic part of every public polynomial vanishes on the second layer&#x27;s oil space O_2. Ward Beullens used the polar form"><img alt="" src="../../../_images/sphx_glr_plot_35_beullens_rainbow_thumb.png" />
+<p><a class="reference internal" href="multivariate/plot_35_beullens_rainbow.html"><span class="doc">Breaking Rainbow in a weekend (Beullens, 2022)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Breaking Rainbow in a weekend (Beullens, 2022)</div>
+</div></div></section>
+<section id="quantum-algorithms">
+<h2>Quantum algorithms<a class="headerlink" href="#quantum-algorithms" title="Link to this heading">#</a></h2>
+<p>State-vector simulations of Shor’s period finding and Grover’s search, the two threats behind post-quantum cryptography.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Factoring N reduces to finding the order r of a random base a modulo N: if r is even and a^{r/2} \not\equiv -1, then \gcd(a^{r/2} \pm 1, N) are factors. Peter Shor&#x27;s quantum step puts a register of Q = 2^q values in superposition, computes a^x \bmod N, and applies the quantum Fourier transform. Measurement then lands near a multiple of Q / r:"><img alt="" src="../../../_images/sphx_glr_plot_02_shor_period_finding_thumb.png" />
+<p><a class="reference internal" href="quantum/plot_02_shor_period_finding.html"><span class="doc">Shor’s period finding (Shor, 1994)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Shor's period finding (Shor, 1994)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Lov Grover found a quantum search over N items that needs only about \sqrt{N} oracle calls. Each iteration flips the sign of the marked items and then reflects every amplitude about the mean, which rotates the state by 2\theta towards the marked items:"><img alt="" src="../../../_images/sphx_glr_plot_03_grover_search_thumb.png" />
+<p><a class="reference internal" href="quantum/plot_03_grover_search.html"><span class="doc">Grover’s search (Grover, 1996)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Grover's search (Grover, 1996)</div>
+</div></div><div class="toctree-wrapper compound">
+</div>
+<div class="sphx-glr-footer sphx-glr-footer-gallery docutils container">
 <div class="sphx-glr-download sphx-glr-download-python docutils container">
 <p><a class="reference download internal" download="" href="../../../_downloads/c69c4ef2085720307bfad3f923cbeab9/pqc_python.zip"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">all</span> <span class="pre">examples</span> <span class="pre">in</span> <span class="pre">Python</span> <span class="pre">source</span> <span class="pre">code:</span> <span class="pre">pqc_python.zip</span></code></a></p>
 </div>
+<div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
+<p><a class="reference download internal" download="" href="../../../_downloads/9eba88e8e63922ac5811a8a7eaad3905/pqc_jupyter.zip"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">all</span> <span class="pre">examples</span> <span class="pre">in</span> <span class="pre">Jupyter</span> <span class="pre">notebooks:</span> <span class="pre">pqc_jupyter.zip</span></code></a></p>
+</div>
 </div>
 <p class="sphx-glr-signature"><a class="reference external" href="https://sphinx-gallery.github.io">Gallery generated by Sphinx-Gallery</a></p>
+</section>
 </section>
 
 
@@ -559,11 +673,11 @@ it in the browser with JupyterLite.</p>
       </div>
     </a>
     <a class="right-next"
-       href="../protocols/index.html"
+       href="codes/index.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">cybersecuritykit.protocols</p>
+        <p class="prev-next-title">Code-based cryptography</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -577,6 +691,24 @@ it in the browser with JupyterLite.</p>
                 <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#code-based-cryptography">Code-based cryptography</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hash-based-signatures">Hash-based signatures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lattice-signatures">Lattice signatures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lattices">Lattices</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-with-errors">Learning with errors</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#multivariate-cryptography">Multivariate cryptography</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quantum-algorithms">Quantum algorithms</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 

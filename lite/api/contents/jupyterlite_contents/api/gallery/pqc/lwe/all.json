@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.026579Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.012888Z",
+      "mimetype": null,
+      "name": "plot_09_kyber_kem.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/lwe/plot_09_kyber_kem.ipynb",
+      "size": 5948,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.026934Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.012918Z",
+      "mimetype": null,
+      "name": "plot_10_lwe_lattice_attack.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/lwe/plot_10_lwe_lattice_attack.ipynb",
+      "size": 4361,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.025931Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.012273Z",
+      "mimetype": null,
+      "name": "plot_06_regev_lwe.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/lwe/plot_06_regev_lwe.ipynb",
+      "size": 4723,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.026280Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.012586Z",
+      "mimetype": null,
+      "name": "plot_07_ring_lwe.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/lwe/plot_07_ring_lwe.ipynb",
+      "size": 5124,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-11-25T06:40:15.026579Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-11-25T06:40:15.026579Z",
+  "mimetype": null,
+  "name": "lwe",
+  "path": "jupyterlite_contents/api/gallery/pqc/lwe",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

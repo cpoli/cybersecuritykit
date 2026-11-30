@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.024878Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.011375Z",
+      "mimetype": null,
+      "name": "plot_01_lll_reduction.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/lattices/plot_01_lll_reduction.ipynb",
+      "size": 4424,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.025533Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.011965Z",
+      "mimetype": null,
+      "name": "plot_05_ntru.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/lattices/plot_05_ntru.ipynb",
+      "size": 4585,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.025232Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.011656Z",
+      "mimetype": null,
+      "name": "plot_04_ajtai_sis.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/lattices/plot_04_ajtai_sis.ipynb",
+      "size": 4249,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-11-25T06:40:15.025232Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-11-25T06:40:15.025232Z",
+  "mimetype": null,
+  "name": "lattices",
+  "path": "jupyterlite_contents/api/gallery/pqc/lattices",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

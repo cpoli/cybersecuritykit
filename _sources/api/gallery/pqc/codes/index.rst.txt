@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_pqc_codes:
+
+Code-based cryptography
+-----------------------
+
+Prange's information-set decoding, McEliece and Niederreiter on toy Goppa codes.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Decoding a random linear code is hard: given a parity-check matrix H (r \times n) and a syndrome s, find an error e of weight at most t with He = s. Eugene Prange&#x27;s method guesses r columns that hold the whole error. If those columns are invertible, one linear solve gives a candidate, and the guess is right with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/codes/images/thumb/sphx_glr_plot_30_prange_isd_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/codes/plot_30_prange_isd`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Prange's information-set decoding (Prange, 1962)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Robert McEliece hid a binary Goppa code, which its owner can decode quickly, behind a random-looking generator matrix">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/codes/images/thumb/sphx_glr_plot_31_mceliece_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/codes/plot_31_mceliece`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">McEliece encryption with Goppa codes (McEliece, 1978)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Harald Niederreiter turned McEliece around: the message is the error. It is encoded as a vector e of weight t, and the ciphertext is its syndrome under a hidden parity-check matrix,">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/codes/images/thumb/sphx_glr_plot_32_niederreiter_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/codes/plot_32_niederreiter`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Niederreiter encryption with syndromes (Niederreiter, 1986)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/pqc/codes/plot_30_prange_isd
+   /api/gallery/pqc/codes/plot_31_mceliece
+   /api/gallery/pqc/codes/plot_32_niederreiter
+

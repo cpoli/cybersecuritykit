@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.022332Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.008918Z",
+      "mimetype": null,
+      "name": "plot_30_prange_isd.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/codes/plot_30_prange_isd.ipynb",
+      "size": 4858,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.022639Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.009519Z",
+      "mimetype": null,
+      "name": "plot_31_mceliece.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/codes/plot_31_mceliece.ipynb",
+      "size": 4475,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.022945Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.009812Z",
+      "mimetype": null,
+      "name": "plot_32_niederreiter.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/codes/plot_32_niederreiter.ipynb",
+      "size": 4454,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-11-25T06:40:15.022945Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-11-25T06:40:15.022945Z",
+  "mimetype": null,
+  "name": "codes",
+  "path": "jupyterlite_contents/api/gallery/pqc/codes",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

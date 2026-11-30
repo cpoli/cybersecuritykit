@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.023692Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.010402Z",
+      "mimetype": null,
+      "name": "plot_61_xmss_merkle_signatures.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/hash_signatures/plot_61_xmss_merkle_signatures.ipynb",
+      "size": 4307,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.024001Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.010695Z",
+      "mimetype": null,
+      "name": "plot_62_sphincs_stateless.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/hash_signatures/plot_62_sphincs_stateless.ipynb",
+      "size": 4707,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.023385Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.010104Z",
+      "mimetype": null,
+      "name": "plot_60_winternitz_signatures.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/hash_signatures/plot_60_winternitz_signatures.ipynb",
+      "size": 4593,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-11-25T06:40:15.024001Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-11-25T06:40:15.024001Z",
+  "mimetype": null,
+  "name": "hash_signatures",
+  "path": "jupyterlite_contents/api/gallery/pqc/hash_signatures",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.027413Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.013436Z",
+      "mimetype": null,
+      "name": "plot_33_matsumoto_imai_patarin.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/multivariate/plot_33_matsumoto_imai_patarin.ipynb",
+      "size": 4125,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.027719Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.013706Z",
+      "mimetype": null,
+      "name": "plot_34_oil_and_vinegar.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/multivariate/plot_34_oil_and_vinegar.ipynb",
+      "size": 4117,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-11-25T06:40:15.028030Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-11-25T06:40:12.014013Z",
+      "mimetype": null,
+      "name": "plot_35_beullens_rainbow.ipynb",
+      "path": "jupyterlite_contents/api/gallery/pqc/multivariate/plot_35_beullens_rainbow.ipynb",
+      "size": 6044,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-11-25T06:40:15.028030Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-11-25T06:40:15.028030Z",
+  "mimetype": null,
+  "name": "multivariate",
+  "path": "jupyterlite_contents/api/gallery/pqc/multivariate",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

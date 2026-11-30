@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_pqc_hash_signatures:
+
+Hash-based signatures
+---------------------
+
+Winternitz chains, XMSS Merkle trees and SPHINCS-style stateless signatures.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Lamport&#x27;s one-time signature reveals one of two secrets per message bit, as taught in blockchainkit&#x27;s Lamport example. Robert Winternitz&#x27;s idea, published by Merkle, signs \log_2 w bits at once: each base-w digit d_i of the digest is signed by hashing a secret d_i times along a chain whose end is public,">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/hash_signatures/images/thumb/sphx_glr_plot_60_winternitz_signatures_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/hash_signatures/plot_60_winternitz_signatures`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Winternitz one-time signatures (Winternitz, 1979)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A one-time key signs one message. Merkle&#x27;s answer, taught in blockchainkit&#x27;s Merkle tree entry, is to hash 2^h one-time public keys into a tree and publish only the root. XMSS uses Winternitz keys as leaves; a signature carries the leaf index i, the one-time signature and the h sibling hashes that lead from leaf to root,">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/hash_signatures/images/thumb/sphx_glr_plot_61_xmss_merkle_signatures_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/hash_signatures/plot_61_xmss_merkle_signatures`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">XMSS Merkle signatures and state rollback (Buchmann, Dahmen and Hülsing, 2011)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="XMSS breaks if its state is lost. SPHINCS removes the state: the message itself, hashed with a secret randomizer, picks one of 2^{dh} leaves of a hypertree of d layers of height h. That leaf holds a HORST few-time key, which reveals k of its t = 2^a secrets per message. Leaves are picked at random, so a few-time key will sometimes sign twice; HORST is built so that this costs only a little security. After r signatures on one key, a forger needs every index of a new message to be already revealed,">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/hash_signatures/images/thumb/sphx_glr_plot_62_sphincs_stateless_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/hash_signatures/plot_62_sphincs_stateless`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">SPHINCS stateless hash-based signatures (Bernstein et al., 2015)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/pqc/hash_signatures/plot_60_winternitz_signatures
+   /api/gallery/pqc/hash_signatures/plot_61_xmss_merkle_signatures
+   /api/gallery/pqc/hash_signatures/plot_62_sphincs_stateless
+

@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_pqc_quantum:
+
+Quantum algorithms
+------------------
+
+State-vector simulations of Shor's period finding and Grover's search, the two threats behind post-quantum cryptography.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Factoring N reduces to finding the order r of a random base a modulo N: if r is even and a^{r/2} \not\equiv -1, then \gcd(a^{r/2} \pm 1, N) are factors. Peter Shor&#x27;s quantum step puts a register of Q = 2^q values in superposition, computes a^x \bmod N, and applies the quantum Fourier transform. Measurement then lands near a multiple of Q / r:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/quantum/images/thumb/sphx_glr_plot_02_shor_period_finding_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/quantum/plot_02_shor_period_finding`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Shor's period finding (Shor, 1994)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Lov Grover found a quantum search over N items that needs only about \sqrt{N} oracle calls. Each iteration flips the sign of the marked items and then reflects every amplitude about the mean, which rotates the state by 2\theta towards the marked items:">
+
+.. only:: html
+
+  .. image:: /api/gallery/pqc/quantum/images/thumb/sphx_glr_plot_03_grover_search_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/pqc/quantum/plot_03_grover_search`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Grover's search (Grover, 1996)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/pqc/quantum/plot_02_shor_period_finding
+   /api/gallery/pqc/quantum/plot_03_grover_search
+

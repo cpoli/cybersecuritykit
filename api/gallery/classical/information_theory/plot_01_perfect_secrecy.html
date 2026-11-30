@@ -454,7 +454,16 @@
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="../../symmetric/index.html">cybersecuritykit.symmetric</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../pqc/index.html">cybersecuritykit.pqc</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../pqc/index.html">cybersecuritykit.pqc</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../pqc/codes/index.html">Code-based cryptography</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../pqc/hash_signatures/index.html">Hash-based signatures</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../pqc/lattice_signatures/index.html">Lattice signatures</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../pqc/lattices/index.html">Lattices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../pqc/lwe/index.html">Learning with errors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../pqc/multivariate/index.html">Multivariate cryptography</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../pqc/quantum/index.html">Quantum algorithms</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1"><a class="reference internal" href="../../protocols/index.html">cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../auth/index.html">cybersecuritykit.auth</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../access/index.html">cybersecuritykit.access</a></li>
@@ -561,7 +570,7 @@ a shift cipher meets it for one letter but not for two.</p>
 <p>AB shifts to BC with key 1, but no single shift turns AC into BC.</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="dict"><span class="n">prior</span></a> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;</span><span class="s2">AB</span><span class="s2">&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">AC</span><span class="s2">&quot;</span><span class="p">:</span> <span class="mf">0.25</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">ZZ</span><span class="s2">&quot;</span><span class="p">:</span> <span class="mf">0.25</span><span class="p">}</span><span class="w">
 </span><a class="sphx-glr-backref-module-cybersecuritykit-classical sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../../classical.html#cybersecuritykit.classical.core.base.SecrecyResult" title="cybersecuritykit.classical.SecrecyResult"><span class="n">shift</span></a> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">classical</span><span class="o">.</span><span class="n">shift_cipher_posterior</span><span class="p">(</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="dict"><span class="n">prior</span></a><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">BC</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
-</span><span class="k">assert</span> <span class="ow">not</span> <a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="bool"><span class="n">shift</span><span class="o">.</span><span class="n">perfect</span></a> <span class="ow">and</span> <span class="nb">abs</span><span class="p">(</span><a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="dict"><span class="n">shift</span><span class="o">.</span><span class="n">posterior</span></a><span class="p">[</span><span class="s2">&quot;</span><span class="s2">AB</span><span class="s2">&quot;</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">1e-10</span><span class="w">
+</span><span class="k">assert</span> <span class="ow">not</span> <a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="bool"><span class="n">shift</span><span class="o">.</span><span class="n">perfect</span></a> <span class="ow">and</span> <span class="nb">abs</span><span class="p">(</span><a class="sphx-glr-backref-module-cybersecuritykit-classical sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../../classical.html#cybersecuritykit.classical.core.base.SecrecyResult" title="cybersecuritykit.classical.SecrecyResult"><span class="n">shift</span></a><span class="o">.</span><span class="n">posterior</span><span class="p">[</span><span class="s2">&quot;</span><span class="s2">AB</span><span class="s2">&quot;</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">1e-10</span><span class="w">
 </span></pre></div></div>
 </section>
 <section id="two-letters-under-a-one-time-pad-perfectly-secret-again">
@@ -582,7 +591,7 @@ a shift cipher meets it for one letter but not for two.</p>
 <p>With a prior over all 676 two-letter messages, how many shift keys would
 perfect secrecy need? Compare with the 26 the shift cipher has.</p>
 <p>A worked solution is in <a class="reference internal" href="../../../../exercises/classical.html"><span class="doc">Exercises: cybersecuritykit.classical</span></a>.</p>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.064 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.140 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-api-gallery-classical-information-theory-plot-01-perfect-secrecy-py">
 <div class="lite-badge docutils container">
 <a class="reference external image-reference" href="../../../../lite/lab/index.html?path=api/gallery/classical/information_theory/plot_01_perfect_secrecy.ipynb"><img alt="Launch JupyterLite" src="../../../../_images/jupyterlite_badge_logo4.svg" style="width: 150px;" />
