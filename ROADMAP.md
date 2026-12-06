@@ -39,6 +39,9 @@ images, glossary, quickstart, tutorials or logo.
 image, glossary, start-here and quickstart pages, `notebooks/quickstart.ipynb`,
 three or four cross-domain tutorials (for example "one password's life",
 "from frequency analysis to side channels"), a logo, and conf.py alias cleanup.
+**Done:** S14 (2026-11-27): README and index bullets and figures, hero image
+and logo, start-here, quickstart and glossary pages, the quickstart notebook,
+three tutorials, conf.py alias cleanup, and scope page refresh.
 
 ## R4. Release 0.1.0
 

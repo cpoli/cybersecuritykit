@@ -130,3 +130,9 @@
   Song-Wagner-Tian keystroke timing and Genkin-Shamir-Tromer acoustic
   cryptanalysis, all against toy devices; a 15-entry history page, 16
   gallery examples and 16 exercises.
+- Landing pages: README and docs index with a logo, a hero figure and one
+  bullet and figure per subpackage; start-here, quickstart and glossary
+  pages; `notebooks/quickstart.ipynb` (Colab); three cross-domain doctested
+  tutorials ("One password's life", "From frequency analysis to side
+  channels", "Anatomy of an incident"); and a consolidated
+  `napoleon_type_aliases` table in `docs/source/conf.py`.

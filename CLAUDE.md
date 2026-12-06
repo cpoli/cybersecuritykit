@@ -10,7 +10,7 @@ cybersecuritykit is a sibling of `../blockchainkit`, `../mathematicskit`, `../ph
 
 ## Scope rule (non-negotiable)
 
-Everything is simulated. No sockets, packet capture or injection, scanning of real hosts, real exploits or shellcode, self-replicating code, credential harvesting, or real personal data. Attacks run against toy targets defined in this package (a toy VM, toy ciphers, simulated host stacks, synthetic datasets). Simulated hosts use `constants.EXAMPLE_DOMAIN` (`.test`, RFC 2606) and `constants.DOCUMENTATION_NETWORKS` (RFC 5737). A breakthrough that cannot be taught under this rule is replaced, not approximated with live tooling. See `SECURITY.md` and `docs/source/scope.rst`.
+Everything is simulated. No sockets, packet capture or injection, scanning of real hosts, real exploits or shellcode, self-replicating code, credential harvesting, or real personal data. Attacks run against toy targets defined in this package (a toy VM, toy ciphers, simulated host stacks, synthetic datasets). Simulated hosts use `constants.EXAMPLE_DOMAIN` (`.test`, RFC 2606) and `constants.DOCUMENTATION_NETWORKS` (RFC 5737). A breakthrough that cannot be taught under this rule is replaced, not approximated with live tooling. See `SECURITY.md`.
 
 **Boundary with blockchainkit:** blockchainkit owns hashes, elliptic curves, signatures (including Lamport), commitments, zero knowledge and PBKDF2/scrypt. Here, use `hashlib`/`hmac` from the stdlib, implement public-key pieces (toy RSA, DH) only where a protocol or attack needs them, and cross-link overlapping topics instead of re-teaching them. There is no import dependency between the kits. `privacy` means data privacy (anonymization, differential privacy).
 

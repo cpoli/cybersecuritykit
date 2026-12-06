@@ -4,9 +4,19 @@ Tutorials
 Narrative routes through several subpackages at once. Every code line on these
 pages is run by the documentation build.
 
-.. note::
-
-   The tutorials are written once the subpackages they cross are complete; see
-   ``ROADMAP.md``.
+- :doc:`one_passwords_life` -- one password at rest, in transit and as it is
+  typed (``auth``, ``protocols``, ``sidechannel``).
+- :doc:`frequency_to_side_channels` -- from al-Kindi's letter counts to
+  padding oracles and power analysis (``classical``, ``symmetric``,
+  ``sidechannel``).
+- :doc:`anatomy_of_an_incident` -- a scan and a SYN flood, detected and priced
+  (``network``, ``detection``, ``risk``).
 
 Worked solutions to the gallery's exercises are in :doc:`/exercises/index`.
+
+.. toctree::
+   :hidden:
+
+   one_passwords_life
+   frequency_to_side_channels
+   anatomy_of_an_incident
