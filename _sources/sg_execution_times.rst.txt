@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**01:49.511** total execution time for 222 files **from all galleries**:
+**00:00.575** total execution time for 222 files **from all galleries**:
 
 .. container::
 
@@ -32,669 +32,669 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_malware_scanning_plot_08_hit_list_permutation.py` (``../../examples/malware/scanning/plot_08_hit_list_permutation.py``)
-     - 00:30.916
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_16_padding_oracle.py` (``../../examples/symmetric/modes/plot_16_padding_oracle.py``)
-     - 00:12.475
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_14_dart_concolic_testing.py` (``../../examples/software/bug_finding/plot_14_dart_concolic_testing.py``)
-     - 00:06.321
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_scanning_plot_06_code_red_logistic.py` (``../../examples/malware/scanning/plot_06_code_red_logistic.py``)
-     - 00:06.185
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_substitution_solvers_plot_02_zodiac_homophonic.py` (``../../examples/classical/substitution_solvers/plot_02_zodiac_homophonic.py``)
-     - 00:04.203
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_07_modes_ecb_penguin.py` (``../../examples/symmetric/modes/plot_07_modes_ecb_penguin.py``)
-     - 00:03.385
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_lwe_plot_10_lwe_lattice_attack.py` (``../../examples/pqc/lwe/plot_10_lwe_lattice_attack.py``)
-     - 00:03.136
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_02_brumley_boneh.py` (``../../examples/sidechannel/timing/plot_02_brumley_boneh.py``)
-     - 00:02.178
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_02_differential_power_analysis.py` (``../../examples/sidechannel/power/plot_02_differential_power_analysis.py``)
-     - 00:02.068
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_03_epss.py` (``../../examples/risk/vulnerabilities/plot_03_epss.py``)
-     - 00:01.929
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_13_slide_attack.py` (``../../examples/symmetric/cryptanalysis/plot_13_slide_attack.py``)
-     - 00:01.867
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_digraphic_plot_01_playfair.py` (``../../examples/classical/digraphic/plot_01_playfair.py``)
-     - 00:01.584
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_lwe_plot_09_kyber_kem.py` (``../../examples/pqc/lwe/plot_09_kyber_kem.py``)
-     - 00:01.293
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_01_kocher_timing.py` (``../../examples/sidechannel/timing/plot_01_kocher_timing.py``)
-     - 00:01.133
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_epidemics_plot_03_morris_worm.py` (``../../examples/malware/epidemics/plot_03_morris_worm.py``)
-     - 00:01.055
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_01_masking.py` (``../../examples/sidechannel/countermeasures/plot_01_masking.py``)
-     - 00:00.958
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_reidentification_plot_12_homer_genomic_mixture.py` (``../../examples/privacy/reidentification/plot_12_homer_genomic_mixture.py``)
-     - 00:00.812
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_lwe_plot_06_regev_lwe.py` (``../../examples/pqc/lwe/plot_06_regev_lwe.py``)
-     - 00:00.725
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_04_correlation_power_analysis.py` (``../../examples/sidechannel/power/plot_04_correlation_power_analysis.py``)
-     - 00:00.715
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_12_square_attack.py` (``../../examples/symmetric/cryptanalysis/plot_12_square_attack.py``)
-     - 00:00.686
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_standards_plot_04_des.py` (``../../examples/symmetric/standards/plot_04_des.py``)
-     - 00:00.624
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_09_differential_cryptanalysis.py` (``../../examples/symmetric/cryptanalysis/plot_09_differential_cryptanalysis.py``)
-     - 00:00.601
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_10_linear_cryptanalysis.py` (``../../examples/symmetric/cryptanalysis/plot_10_linear_cryptanalysis.py``)
-     - 00:00.598
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_defences_plot_11_pax_aslr.py` (``../../examples/software/defences/plot_11_pax_aslr.py``)
-     - 00:00.570
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_04_lucky_thirteen.py` (``../../examples/sidechannel/timing/plot_04_lucky_thirteen.py``)
-     - 00:00.538
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_traceback_plot_02_backscatter.py` (``../../examples/network/traceback/plot_02_backscatter.py``)
-     - 00:00.518
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_lattice_signatures_plot_08_fiat_shamir_aborts.py` (``../../examples/pqc/lattice_signatures/plot_08_fiat_shamir_aborts.py``)
-     - 00:00.512
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_18_sweet32.py` (``../../examples/symmetric/modes/plot_18_sweet32.py``)
-     - 00:00.489
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_fractionation_plot_01_adfgvx.py` (``../../examples/classical/fractionation/plot_01_adfgvx.py``)
-     - 00:00.480
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_reidentification_plot_11_netflix_deanonymization.py` (``../../examples/privacy/reidentification/plot_11_netflix_deanonymization.py``)
-     - 00:00.470
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_16_afl_coverage_fuzzing.py` (``../../examples/software/bug_finding/plot_16_afl_coverage_fuzzing.py``)
-     - 00:00.390
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_01_shannon_spn.py` (``../../examples/symmetric/foundations/plot_01_shannon_spn.py``)
-     - 00:00.372
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_04_logjam.py` (``../../examples/protocols/tls/plot_04_logjam.py``)
-     - 00:00.371
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_cracking_plot_06_weir_pcfg_guessing.py` (``../../examples/auth/cracking/plot_06_weir_pcfg_guessing.py``)
-     - 00:00.364
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_standards_plot_14_aes.py` (``../../examples/symmetric/standards/plot_14_aes.py``)
-     - 00:00.362
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_11_cbc_mac_forgery.py` (``../../examples/symmetric/modes/plot_11_cbc_mac_forgery.py``)
-     - 00:00.359
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_03_kerberos.py` (``../../examples/protocols/authentication/plot_03_kerberos.py``)
-     - 00:00.342
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_botnets_plot_16_mirai_default_credentials.py` (``../../examples/malware/botnets/plot_16_mirai_default_credentials.py``)
-     - 00:00.332
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_cracking_plot_04_klein_mangling_rules.py` (``../../examples/auth/cracking/plot_04_klein_mangling_rules.py``)
-     - 00:00.328
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_scanning_plot_02_zmap.py` (``../../examples/network/scanning/plot_02_zmap.py``)
-     - 00:00.303
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_24_rappor.py` (``../../examples/privacy/differential/plot_24_rappor.py``)
-     - 00:00.302
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_30_prange_isd.py` (``../../examples/pqc/codes/plot_30_prange_isd.py``)
-     - 00:00.302
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_dns_plot_01_kaminsky.py` (``../../examples/network/dns/plot_01_kaminsky.py``)
-     - 00:00.292
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_62_sphincs_stateless.py` (``../../examples/pqc/hash_signatures/plot_62_sphincs_stateless.py``)
-     - 00:00.291
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_challenge_plot_14_chap_challenge_response.py` (``../../examples/auth/challenge/plot_14_chap_challenge_response.py``)
-     - 00:00.285
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_flooding_plot_01_syn_cookies.py` (``../../examples/network/flooding/plot_01_syn_cookies.py``)
-     - 00:00.266
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_15_fms_wep.py` (``../../examples/symmetric/cryptanalysis/plot_15_fms_wep.py``)
-     - 00:00.262
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_flooding_plot_03_rossow_amplification.py` (``../../examples/network/flooding/plot_03_rossow_amplification.py``)
-     - 00:00.253
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_17_gcm_forbidden_attack.py` (``../../examples/symmetric/modes/plot_17_gcm_forbidden_attack.py``)
-     - 00:00.253
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_reidentification_plot_13_membership_inference.py` (``../../examples/privacy/reidentification/plot_13_membership_inference.py``)
-     - 00:00.236
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_02_bleichenbacher.py` (``../../examples/protocols/tls/plot_02_bleichenbacher.py``)
-     - 00:00.232
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_epidemics_plot_07_scale_free_threshold.py` (``../../examples/malware/epidemics/plot_07_scale_free_threshold.py``)
-     - 00:00.222
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_03_tvla.py` (``../../examples/sidechannel/countermeasures/plot_03_tvla.py``)
-     - 00:00.212
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_key_exchange_plot_01_diffie_hellman_mitm.py` (``../../examples/protocols/key_exchange/plot_01_diffie_hellman_mitm.py``)
-     - 00:00.211
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_statistics_plot_01_roc_curves.py` (``../../examples/detection/statistics/plot_01_roc_curves.py``)
-     - 00:00.207
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_02_denning_sacco.py` (``../../examples/protocols/authentication/plot_02_denning_sacco.py``)
-     - 00:00.205
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_04_bellare_rogaway.py` (``../../examples/protocols/authentication/plot_04_bellare_rogaway.py``)
-     - 00:00.199
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_03_bernstein_cache_timing.py` (``../../examples/sidechannel/timing/plot_03_bernstein_cache_timing.py``)
-     - 00:00.199
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_01_needham_schroeder.py` (``../../examples/protocols/authentication/plot_01_needham_schroeder.py``)
-     - 00:00.197
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_wireless_plot_01_krack.py` (``../../examples/protocols/wireless/plot_01_krack.py``)
-     - 00:00.196
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_faults_plot_02_differential_fault_analysis.py` (``../../examples/sidechannel/faults/plot_02_differential_fault_analysis.py``)
-     - 00:00.195
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_08_luby_rackoff.py` (``../../examples/symmetric/foundations/plot_08_luby_rackoff.py``)
-     - 00:00.193
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_passwords_plot_01_eke.py` (``../../examples/protocols/passwords/plot_01_eke.py``)
-     - 00:00.190
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_generic_plot_06_meet_in_the_middle.py` (``../../examples/symmetric/generic/plot_06_meet_in_the_middle.py``)
-     - 00:00.189
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_06_breach_sizes.py` (``../../examples/risk/economics/plot_06_breach_sizes.py``)
-     - 00:00.188
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_traceback_plot_01_packet_marking.py` (``../../examples/network/traceback/plot_01_packet_marking.py``)
-     - 00:00.178
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_frequency_analysis_plot_01_al_kindi.py` (``../../examples/classical/frequency_analysis/plot_01_al_kindi.py``)
-     - 00:00.177
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_storage_plot_03_argon2_memory_hardness.py` (``../../examples/auth/storage/plot_03_argon2_memory_hardness.py``)
-     - 00:00.176
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_25_dp_sgd.py` (``../../examples/privacy/differential/plot_25_dp_sgd.py``)
-     - 00:00.172
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_code_reuse_plot_06_return_into_libc.py` (``../../examples/software/code_reuse/plot_06_return_into_libc.py``)
-     - 00:00.171
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_03_template_attack.py` (``../../examples/sidechannel/power/plot_03_template_attack.py``)
-     - 00:00.168
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_dns_plot_02_doh.py` (``../../examples/network/dns/plot_02_doh.py``)
-     - 00:00.167
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_03_feistel_network.py` (``../../examples/symmetric/foundations/plot_03_feistel_network.py``)
-     - 00:00.165
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_04_cyber_insurance.py` (``../../examples/risk/economics/plot_04_cyber_insurance.py``)
-     - 00:00.164
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_epidemics_plot_04_kephart_white_threshold.py` (``../../examples/malware/epidemics/plot_04_kephart_white_threshold.py``)
-     - 00:00.163
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_biometrics_plot_17_daugman_iris_codes.py` (``../../examples/auth/biometrics/plot_17_daugman_iris_codes.py``)
-     - 00:00.162
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_flooding_plot_04_dyn_ddos_capacity.py` (``../../examples/network/flooding/plot_04_dyn_ddos_capacity.py``)
-     - 00:00.161
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_60_winternitz_signatures.py` (``../../examples/pqc/hash_signatures/plot_60_winternitz_signatures.py``)
-     - 00:00.161
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_01_dolev_yao.py` (``../../examples/protocols/formal_analysis/plot_01_dolev_yao.py``)
-     - 00:00.156
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_04_miller_random_fuzzing.py` (``../../examples/software/bug_finding/plot_04_miller_random_fuzzing.py``)
-     - 00:00.152
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_32_niederreiter.py` (``../../examples/pqc/codes/plot_32_niederreiter.py``)
-     - 00:00.151
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_overflows_plot_05_aleph_one_stack_smashing.py` (``../../examples/software/overflows/plot_05_aleph_one_stack_smashing.py``)
-     - 00:00.150
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_substitution_solvers_plot_01_hill_climbing.py` (``../../examples/classical/substitution_solvers/plot_01_hill_climbing.py``)
-     - 00:00.149
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_02_ban_logic.py` (``../../examples/protocols/formal_analysis/plot_02_ban_logic.py``)
-     - 00:00.146
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_polyalphabetic_plot_01_alberti_disk.py` (``../../examples/classical/polyalphabetic/plot_01_alberti_disk.py``)
-     - 00:00.140
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_contact_worms_plot_05_melissa_address_books.py` (``../../examples/malware/contact_worms/plot_05_melissa_address_books.py``)
-     - 00:00.132
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_03_isolation_forest.py` (``../../examples/detection/anomaly/plot_03_isolation_forest.py``)
-     - 00:00.131
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_routing_plot_01_bellovin_rip_host_route.py` (``../../examples/network/routing/plot_01_bellovin_rip_host_route.py``)
-     - 00:00.126
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_cracking_plot_05_oechslin_rainbow_tables.py` (``../../examples/auth/cracking/plot_05_oechslin_rainbow_tables.py``)
-     - 00:00.126
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_flooding_plot_02_smurf.py` (``../../examples/network/flooding/plot_02_smurf.py``)
-     - 00:00.125
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_01_windows_of_vulnerability.py` (``../../examples/risk/vulnerabilities/plot_01_windows_of_vulnerability.py``)
-     - 00:00.124
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_22_advanced_composition.py` (``../../examples/privacy/differential/plot_22_advanced_composition.py``)
-     - 00:00.123
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_firewalls_plot_01_packet_filters.py` (``../../examples/network/firewalls/plot_01_packet_filters.py``)
-     - 00:00.122
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_statistics_plot_03_cusum_syn_flood.py` (``../../examples/detection/statistics/plot_03_cusum_syn_flood.py``)
-     - 00:00.115
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_02_isw_probing.py` (``../../examples/sidechannel/countermeasures/plot_02_isw_probing.py``)
-     - 00:00.113
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_routing_plot_02_youtube_bgp_hijack.py` (``../../examples/network/routing/plot_02_youtube_bgp_hijack.py``)
-     - 00:00.109
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_polyalphabetic_plot_02_vigenere.py` (``../../examples/classical/polyalphabetic/plot_02_vigenere.py``)
-     - 00:00.109
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_enigma_plot_01_rejewski.py` (``../../examples/classical/enigma/plot_01_rejewski.py``)
-     - 00:00.108
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_contact_worms_plot_13_samy_profile_worm.py` (``../../examples/malware/contact_worms/plot_13_samy_profile_worm.py``)
-     - 00:00.107
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_01_gordon_loeb.py` (``../../examples/risk/economics/plot_01_gordon_loeb.py``)
-     - 00:00.105
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_07_t_closeness.py` (``../../examples/privacy/anonymization/plot_07_t_closeness.py``)
-     - 00:00.105
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_statistics_plot_04_threshold_random_walk.py` (``../../examples/detection/statistics/plot_04_threshold_random_walk.py``)
-     - 00:00.104
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_otp_plot_12_hotp_counter_codes.py` (``../../examples/auth/otp/plot_12_hotp_counter_codes.py``)
-     - 00:00.098
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_statistics_plot_02_base_rate_fallacy.py` (``../../examples/detection/statistics/plot_02_base_rate_fallacy.py``)
-     - 00:00.097
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_05_tls13.py` (``../../examples/protocols/tls/plot_05_tls13.py``)
-     - 00:00.094
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_09_wang_zipf_law.py` (``../../examples/auth/metrics/plot_09_wang_zipf_law.py``)
-     - 00:00.093
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_21_exponential_mechanism.py` (``../../examples/privacy/differential/plot_21_exponential_mechanism.py``)
-     - 00:00.093
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_lwe_plot_07_ring_lwe.py` (``../../examples/pqc/lwe/plot_07_ring_lwe.py``)
-     - 00:00.090
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_breach_plot_16_juels_rivest_honeywords.py` (``../../examples/auth/breach/plot_16_juels_rivest_honeywords.py``)
-     - 00:00.088
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_quantum_plot_02_shor_period_finding.py` (``../../examples/pqc/quantum/plot_02_shor_period_finding.py``)
-     - 00:00.088
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_defence_plot_17_wannacry_kill_switch.py` (``../../examples/malware/defence/plot_17_wannacry_kill_switch.py``)
-     - 00:00.088
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_03_renegotiation.py` (``../../examples/protocols/tls/plot_03_renegotiation.py``)
-     - 00:00.087
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_generic_plot_05_hellman_tradeoff.py` (``../../examples/symmetric/generic/plot_05_hellman_tradeoff.py``)
-     - 00:00.086
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_scanning_plot_09_two_factor_model.py` (``../../examples/malware/scanning/plot_09_two_factor_model.py``)
-     - 00:00.086
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_05_k_anonymity.py` (``../../examples/privacy/anonymization/plot_05_k_anonymity.py``)
-     - 00:00.084
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_digraphic_plot_02_hill.py` (``../../examples/classical/digraphic/plot_02_hill.py``)
-     - 00:00.081
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_06_l_diversity.py` (``../../examples/privacy/anonymization/plot_06_l_diversity.py``)
-     - 00:00.079
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_storage_plot_10_wilkes_one_way_storage.py` (``../../examples/auth/storage/plot_10_wilkes_one_way_storage.py``)
-     - 00:00.078
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_23_renyi_dp.py` (``../../examples/privacy/differential/plot_23_renyi_dp.py``)
-     - 00:00.077
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_02_lfsr_berlekamp_massey.py` (``../../examples/symmetric/foundations/plot_02_lfsr_berlekamp_massey.py``)
-     - 00:00.075
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_storage_plot_01_salted_password_file.py` (``../../examples/auth/storage/plot_01_salted_password_file.py``)
-     - 00:00.075
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_01_van_eck.py` (``../../examples/sidechannel/emanations/plot_01_van_eck.py``)
-     - 00:00.073
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_05_rejecting_advice.py` (``../../examples/risk/economics/plot_05_rejecting_advice.py``)
-     - 00:00.071
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_spoofing_plot_02_morris_sequence_prediction.py` (``../../examples/network/spoofing/plot_02_morris_sequence_prediction.py``)
-     - 00:00.071
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_04_alert_correlation.py` (``../../examples/detection/monitoring/plot_04_alert_correlation.py``)
-     - 00:00.070
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_01_ssl3_downgrade.py` (``../../examples/protocols/tls/plot_01_ssl3_downgrade.py``)
-     - 00:00.069
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_safety_plot_06_harrison_ruzzo_ullman_safety.py` (``../../examples/access/safety/plot_06_harrison_ruzzo_ullman_safety.py``)
-     - 00:00.068
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_34_oil_and_vinegar.py` (``../../examples/pqc/multivariate/plot_34_oil_and_vinegar.py``)
-     - 00:00.068
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_queries_plot_03_dinur_nissim.py` (``../../examples/privacy/queries/plot_03_dinur_nissim.py``)
-     - 00:00.068
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_botnets_plot_15_conficker_dga.py` (``../../examples/malware/botnets/plot_15_conficker_dga.py``)
-     - 00:00.066
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_stream_plot_01_two_time_pad.py` (``../../examples/classical/stream/plot_01_two_time_pad.py``)
-     - 00:00.065
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_evaluation_plot_02_closed_world.py` (``../../examples/detection/evaluation/plot_02_closed_world.py``)
-     - 00:00.065
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_35_beullens_rainbow.py` (``../../examples/pqc/multivariate/plot_35_beullens_rainbow.py``)
-     - 00:00.065
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_07_komanduri_composition_policies.py` (``../../examples/auth/metrics/plot_07_komanduri_composition_policies.py``)
-     - 00:00.064
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_loss_plot_02_fair.py` (``../../examples/risk/loss/plot_02_fair.py``)
-     - 00:00.064
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_02_bro_events.py` (``../../examples/detection/monitoring/plot_02_bro_events.py``)
-     - 00:00.063
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_02_king_symbolic_execution.py` (``../../examples/software/bug_finding/plot_02_king_symbolic_execution.py``)
-     - 00:00.063
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_defences_plot_12_wx_non_executable_memory.py` (``../../examples/software/defences/plot_12_wx_non_executable_memory.py``)
-     - 00:00.063
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_lorenz_plot_01_tutte.py` (``../../examples/classical/lorenz/plot_01_tutte.py``)
-     - 00:00.062
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_leaks_plot_17_heartbleed.py` (``../../examples/software/leaks/plot_17_heartbleed.py``)
-     - 00:00.061
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_key_exchange_plot_02_sigma.py` (``../../examples/protocols/key_exchange/plot_02_sigma.py``)
-     - 00:00.061
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_information_theory_plot_02_unicity_distance.py` (``../../examples/classical/information_theory/plot_02_unicity_distance.py``)
-     - 00:00.061
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_scanning_plot_01_nmap_scan_types.py` (``../../examples/network/scanning/plot_01_nmap_scan_types.py``)
-     - 00:00.061
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_messaging_plot_01_x3dh.py` (``../../examples/protocols/messaging/plot_01_x3dh.py``)
-     - 00:00.059
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_20_laplace_mechanism.py` (``../../examples/privacy/differential/plot_20_laplace_mechanism.py``)
-     - 00:00.058
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_01_stoll_honeypot.py` (``../../examples/detection/monitoring/plot_01_stoll_honeypot.py``)
-     - 00:00.057
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_31_mceliece.py` (``../../examples/pqc/codes/plot_31_mceliece.py``)
-     - 00:00.057
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_botnets_plot_14_storm_p2p_resilience.py` (``../../examples/malware/botnets/plot_14_storm_p2p_resilience.py``)
-     - 00:00.054
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_05_ntru.py` (``../../examples/pqc/lattices/plot_05_ntru.py``)
-     - 00:00.054
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_02_interdependent_security.py` (``../../examples/risk/economics/plot_02_interdependent_security.py``)
-     - 00:00.053
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_storage_plot_02_bcrypt_adaptive_cost.py` (``../../examples/auth/storage/plot_02_bcrypt_adaptive_cost.py``)
-     - 00:00.052
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_01_lll_reduction.py` (``../../examples/pqc/lattices/plot_01_lll_reduction.py``)
-     - 00:00.052
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_policies_plot_14_ferraiolo_kuhn_rbac.py` (``../../examples/access/policies/plot_14_ferraiolo_kuhn_rbac.py``)
-     - 00:00.052
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_03_snort_rules.py` (``../../examples/detection/signatures/plot_03_snort_rules.py``)
-     - 00:00.052
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_08_bonneau_guessing_metrics.py` (``../../examples/auth/metrics/plot_08_bonneau_guessing_metrics.py``)
-     - 00:00.051
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_01_aho_corasick.py` (``../../examples/detection/signatures/plot_01_aho_corasick.py``)
-     - 00:00.049
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_defences_plot_07_stackguard_canaries.py` (``../../examples/software/defences/plot_07_stackguard_canaries.py``)
-     - 00:00.048
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_03_lowe_attack.py` (``../../examples/protocols/formal_analysis/plot_03_lowe_attack.py``)
-     - 00:00.047
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_attack_graphs_plot_02_kill_chain.py` (``../../examples/risk/attack_graphs/plot_02_kill_chain.py``)
-     - 00:00.047
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_61_xmss_merkle_signatures.py` (``../../examples/pqc/hash_signatures/plot_61_xmss_merkle_signatures.py``)
-     - 00:00.046
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_02_forrest_ngrams.py` (``../../examples/detection/anomaly/plot_02_forrest_ngrams.py``)
-     - 00:00.045
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_trees_plot_02_attack_trees.py` (``../../examples/risk/trees/plot_02_attack_trees.py``)
-     - 00:00.045
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_scanning_plot_11_slammer_bandwidth.py` (``../../examples/malware/scanning/plot_11_slammer_bandwidth.py``)
-     - 00:00.045
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_queries_plot_02_tracker.py` (``../../examples/privacy/queries/plot_02_tracker.py``)
-     - 00:00.045
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_otp_plot_13_totp_clock_drift.py` (``../../examples/auth/otp/plot_13_totp_clock_drift.py``)
-     - 00:00.045
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_information_theory_plot_01_perfect_secrecy.py` (``../../examples/classical/information_theory/plot_01_perfect_secrecy.py``)
-     - 00:00.043
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_defences_plot_13_control_flow_integrity.py` (``../../examples/software/defences/plot_13_control_flow_integrity.py``)
-     - 00:00.043
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_defence_plot_12_moore_quarantine.py` (``../../examples/malware/defence/plot_12_moore_quarantine.py``)
-     - 00:00.042
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_04_polygraph.py` (``../../examples/detection/signatures/plot_04_polygraph.py``)
-     - 00:00.042
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_evaluation_plot_01_mchugh_artifacts.py` (``../../examples/detection/evaluation/plot_01_mchugh_artifacts.py``)
-     - 00:00.042
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_02_lampson_access_matrix.py` (``../../examples/access/discretionary/plot_02_lampson_access_matrix.py``)
-     - 00:00.041
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_surveys_plot_01_randomized_response.py` (``../../examples/privacy/surveys/plot_01_randomized_response.py``)
-     - 00:00.040
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_leaks_plot_09_format_string_attacks.py` (``../../examples/software/leaks/plot_09_format_string_attacks.py``)
-     - 00:00.040
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_03_acoustic_cryptanalysis.py` (``../../examples/sidechannel/emanations/plot_03_acoustic_cryptanalysis.py``)
-     - 00:00.038
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_defence_plot_10_williamson_throttle.py` (``../../examples/malware/defence/plot_10_williamson_throttle.py``)
-     - 00:00.038
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_01_denning.py` (``../../examples/detection/anomaly/plot_01_denning.py``)
-     - 00:00.038
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_12_hardy_confused_deputy.py` (``../../examples/access/discretionary/plot_12_hardy_confused_deputy.py``)
-     - 00:00.038
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_otp_plot_11_lamport_hash_chains.py` (``../../examples/auth/otp/plot_11_lamport_hash_chains.py``)
-     - 00:00.037
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_reidentification_plot_10_sweeney_linkage.py` (``../../examples/privacy/reidentification/plot_10_sweeney_linkage.py``)
-     - 00:00.036
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_web_plot_08_sql_injection.py` (``../../examples/software/web/plot_08_sql_injection.py``)
-     - 00:00.036
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_overflows_plot_01_anderson_overflow.py` (``../../examples/software/overflows/plot_01_anderson_overflow.py``)
-     - 00:00.035
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_web_plot_10_cross_site_scripting.py` (``../../examples/software/web/plot_10_cross_site_scripting.py``)
-     - 00:00.035
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_33_matsumoto_imai_patarin.py` (``../../examples/pqc/multivariate/plot_33_matsumoto_imai_patarin.py``)
-     - 00:00.035
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_firewalls_plot_02_rule_anomalies.py` (``../../examples/network/firewalls/plot_02_rule_anomalies.py``)
-     - 00:00.035
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_quantum_plot_03_grover_search.py` (``../../examples/pqc/quantum/plot_03_grover_search.py``)
-     - 00:00.034
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_02_boyer_moore.py` (``../../examples/detection/signatures/plot_02_boyer_moore.py``)
-     - 00:00.034
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_02_cvss.py` (``../../examples/risk/vulnerabilities/plot_02_cvss.py``)
-     - 00:00.033
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_lattices_plot_04_bell_lapadula.py` (``../../examples/access/lattices/plot_04_bell_lapadula.py``)
-     - 00:00.033
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_03_free_riding.py` (``../../examples/risk/economics/plot_03_free_riding.py``)
-     - 00:00.033
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_kernels_plot_05_saltzer_schroeder_least_privilege.py` (``../../examples/access/kernels/plot_05_saltzer_schroeder_least_privilege.py``)
-     - 00:00.033
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_queries_plot_04_census_reconstruction.py` (``../../examples/privacy/queries/plot_04_census_reconstruction.py``)
-     - 00:00.032
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_enigma_plot_02_bombe.py` (``../../examples/classical/enigma/plot_02_bombe.py``)
-     - 00:00.032
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_01_dennis_van_horn_capabilities.py` (``../../examples/access/discretionary/plot_01_dennis_van_horn_capabilities.py``)
-     - 00:00.031
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_theory_plot_01_von_neumann_automaton.py` (``../../examples/malware/theory/plot_01_von_neumann_automaton.py``)
-     - 00:00.031
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_01_simple_power_analysis.py` (``../../examples/sidechannel/power/plot_01_simple_power_analysis.py``)
-     - 00:00.031
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_03_ptacek_newsham_evasion.py` (``../../examples/detection/monitoring/plot_03_ptacek_newsham_evasion.py``)
-     - 00:00.031
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_04_ajtai_sis.py` (``../../examples/pqc/lattices/plot_04_ajtai_sis.py``)
-     - 00:00.031
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_overflows_plot_03_morris_worm_fingerd.py` (``../../examples/software/overflows/plot_03_morris_worm_fingerd.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_auth_challenge_plot_15_webauthn_origin_binding.py` (``../../examples/auth/challenge/plot_15_webauthn_origin_binding.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_attack_graphs_plot_01_attack_graphs.py` (``../../examples/risk/attack_graphs/plot_01_attack_graphs.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_attack_graphs_plot_03_bayesian_attack_graph.py` (``../../examples/risk/attack_graphs/plot_03_bayesian_attack_graph.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_faults_plot_01_bellcore_rsa_crt.py` (``../../examples/sidechannel/faults/plot_01_bellcore_rsa_crt.py``)
-     - 00:00.029
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_protocols_messaging_plot_02_double_ratchet.py` (``../../examples/protocols/messaging/plot_02_double_ratchet.py``)
-     - 00:00.029
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_policies_plot_17_zanzibar_rebac.py` (``../../examples/access/policies/plot_17_zanzibar_rebac.py``)
-     - 00:00.029
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_trees_plot_01_fault_tree.py` (``../../examples/risk/trees/plot_01_fault_tree.py``)
-     - 00:00.027
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_games_plot_01_armor.py` (``../../examples/risk/games/plot_01_armor.py``)
-     - 00:00.027
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_safety_plot_07_take_grant_model.py` (``../../examples/access/safety/plot_07_take_grant_model.py``)
-     - 00:00.026
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_vigenere_cryptanalysis_plot_02_index_of_coincidence.py` (``../../examples/classical/vigenere_cryptanalysis/plot_02_index_of_coincidence.py``)
-     - 00:00.025
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_commercial_plot_13_brewer_nash_chinese_wall.py` (``../../examples/access/commercial/plot_13_brewer_nash_chinese_wall.py``)
-     - 00:00.025
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_risk_loss_plot_01_annual_loss_expectancy.py` (``../../examples/risk/loss/plot_01_annual_loss_expectancy.py``)
-     - 00:00.025
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_02_keystroke_timing.py` (``../../examples/sidechannel/emanations/plot_02_keystroke_timing.py``)
-     - 00:00.025
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_code_reuse_plot_15_return_oriented_programming.py` (``../../examples/software/code_reuse/plot_15_return_oriented_programming.py``)
-     - 00:00.024
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_policies_plot_16_xacml_abac.py` (``../../examples/access/policies/plot_16_xacml_abac.py``)
-     - 00:00.023
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_network_spoofing_plot_01_arp_cache_poisoning.py` (``../../examples/network/spoofing/plot_01_arp_cache_poisoning.py``)
-     - 00:00.023
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_kernels_plot_10_orange_book_tcsec.py` (``../../examples/access/kernels/plot_10_orange_book_tcsec.py``)
-     - 00:00.023
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_policies_plot_15_blaze_policymaker_trust_management.py` (``../../examples/access/policies/plot_15_blaze_policymaker_trust_management.py``)
-     - 00:00.023
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_kernels_plot_03_anderson_reference_monitor.py` (``../../examples/access/kernels/plot_03_anderson_reference_monitor.py``)
-     - 00:00.022
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_classical_vigenere_cryptanalysis_plot_01_kasiski.py` (``../../examples/classical/vigenere_cryptanalysis/plot_01_kasiski.py``)
-     - 00:00.022
+     - 00:00.575
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_commercial_plot_11_clark_wilson.py` (``../../examples/access/commercial/plot_11_clark_wilson.py``)
-     - 00:00.022
+     - 00:00.000
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_malware_theory_plot_02_cohen_undecidability.py` (``../../examples/malware/theory/plot_02_cohen_undecidability.py``)
-     - 00:00.022
+   * - :ref:`sphx_glr_api_gallery_access_commercial_plot_13_brewer_nash_chinese_wall.py` (``../../examples/access/commercial/plot_13_brewer_nash_chinese_wall.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_01_dennis_van_horn_capabilities.py` (``../../examples/access/discretionary/plot_01_dennis_van_horn_capabilities.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_02_lampson_access_matrix.py` (``../../examples/access/discretionary/plot_02_lampson_access_matrix.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_12_hardy_confused_deputy.py` (``../../examples/access/discretionary/plot_12_hardy_confused_deputy.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_kernels_plot_03_anderson_reference_monitor.py` (``../../examples/access/kernels/plot_03_anderson_reference_monitor.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_kernels_plot_05_saltzer_schroeder_least_privilege.py` (``../../examples/access/kernels/plot_05_saltzer_schroeder_least_privilege.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_kernels_plot_10_orange_book_tcsec.py` (``../../examples/access/kernels/plot_10_orange_book_tcsec.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_lattices_plot_04_bell_lapadula.py` (``../../examples/access/lattices/plot_04_bell_lapadula.py``)
+     - 00:00.000
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_lattices_plot_08_biba_integrity.py` (``../../examples/access/lattices/plot_08_biba_integrity.py``)
-     - 00:00.020
+     - 00:00.000
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_lattices_plot_09_goguen_meseguer_noninterference.py` (``../../examples/access/lattices/plot_09_goguen_meseguer_noninterference.py``)
-     - 00:00.018
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_policies_plot_14_ferraiolo_kuhn_rbac.py` (``../../examples/access/policies/plot_14_ferraiolo_kuhn_rbac.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_policies_plot_15_blaze_policymaker_trust_management.py` (``../../examples/access/policies/plot_15_blaze_policymaker_trust_management.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_policies_plot_16_xacml_abac.py` (``../../examples/access/policies/plot_16_xacml_abac.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_policies_plot_17_zanzibar_rebac.py` (``../../examples/access/policies/plot_17_zanzibar_rebac.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_safety_plot_06_harrison_ruzzo_ullman_safety.py` (``../../examples/access/safety/plot_06_harrison_ruzzo_ullman_safety.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_safety_plot_07_take_grant_model.py` (``../../examples/access/safety/plot_07_take_grant_model.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_biometrics_plot_17_daugman_iris_codes.py` (``../../examples/auth/biometrics/plot_17_daugman_iris_codes.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_breach_plot_16_juels_rivest_honeywords.py` (``../../examples/auth/breach/plot_16_juels_rivest_honeywords.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_challenge_plot_14_chap_challenge_response.py` (``../../examples/auth/challenge/plot_14_chap_challenge_response.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_challenge_plot_15_webauthn_origin_binding.py` (``../../examples/auth/challenge/plot_15_webauthn_origin_binding.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_cracking_plot_04_klein_mangling_rules.py` (``../../examples/auth/cracking/plot_04_klein_mangling_rules.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_cracking_plot_05_oechslin_rainbow_tables.py` (``../../examples/auth/cracking/plot_05_oechslin_rainbow_tables.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_cracking_plot_06_weir_pcfg_guessing.py` (``../../examples/auth/cracking/plot_06_weir_pcfg_guessing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_07_komanduri_composition_policies.py` (``../../examples/auth/metrics/plot_07_komanduri_composition_policies.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_08_bonneau_guessing_metrics.py` (``../../examples/auth/metrics/plot_08_bonneau_guessing_metrics.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_09_wang_zipf_law.py` (``../../examples/auth/metrics/plot_09_wang_zipf_law.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_otp_plot_11_lamport_hash_chains.py` (``../../examples/auth/otp/plot_11_lamport_hash_chains.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_otp_plot_12_hotp_counter_codes.py` (``../../examples/auth/otp/plot_12_hotp_counter_codes.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_otp_plot_13_totp_clock_drift.py` (``../../examples/auth/otp/plot_13_totp_clock_drift.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_storage_plot_01_salted_password_file.py` (``../../examples/auth/storage/plot_01_salted_password_file.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_storage_plot_02_bcrypt_adaptive_cost.py` (``../../examples/auth/storage/plot_02_bcrypt_adaptive_cost.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_storage_plot_03_argon2_memory_hardness.py` (``../../examples/auth/storage/plot_03_argon2_memory_hardness.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_auth_storage_plot_10_wilkes_one_way_storage.py` (``../../examples/auth/storage/plot_10_wilkes_one_way_storage.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_digraphic_plot_01_playfair.py` (``../../examples/classical/digraphic/plot_01_playfair.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_digraphic_plot_02_hill.py` (``../../examples/classical/digraphic/plot_02_hill.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_enigma_plot_01_rejewski.py` (``../../examples/classical/enigma/plot_01_rejewski.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_enigma_plot_02_bombe.py` (``../../examples/classical/enigma/plot_02_bombe.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_fractionation_plot_01_adfgvx.py` (``../../examples/classical/fractionation/plot_01_adfgvx.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_frequency_analysis_plot_01_al_kindi.py` (``../../examples/classical/frequency_analysis/plot_01_al_kindi.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_information_theory_plot_01_perfect_secrecy.py` (``../../examples/classical/information_theory/plot_01_perfect_secrecy.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_information_theory_plot_02_unicity_distance.py` (``../../examples/classical/information_theory/plot_02_unicity_distance.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_lorenz_plot_01_tutte.py` (``../../examples/classical/lorenz/plot_01_tutte.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_polyalphabetic_plot_01_alberti_disk.py` (``../../examples/classical/polyalphabetic/plot_01_alberti_disk.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_polyalphabetic_plot_02_vigenere.py` (``../../examples/classical/polyalphabetic/plot_02_vigenere.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_stream_plot_01_two_time_pad.py` (``../../examples/classical/stream/plot_01_two_time_pad.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_substitution_solvers_plot_01_hill_climbing.py` (``../../examples/classical/substitution_solvers/plot_01_hill_climbing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_substitution_solvers_plot_02_zodiac_homophonic.py` (``../../examples/classical/substitution_solvers/plot_02_zodiac_homophonic.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_vigenere_cryptanalysis_plot_01_kasiski.py` (``../../examples/classical/vigenere_cryptanalysis/plot_01_kasiski.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_classical_vigenere_cryptanalysis_plot_02_index_of_coincidence.py` (``../../examples/classical/vigenere_cryptanalysis/plot_02_index_of_coincidence.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_01_denning.py` (``../../examples/detection/anomaly/plot_01_denning.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_02_forrest_ngrams.py` (``../../examples/detection/anomaly/plot_02_forrest_ngrams.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_03_isolation_forest.py` (``../../examples/detection/anomaly/plot_03_isolation_forest.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_evaluation_plot_01_mchugh_artifacts.py` (``../../examples/detection/evaluation/plot_01_mchugh_artifacts.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_evaluation_plot_02_closed_world.py` (``../../examples/detection/evaluation/plot_02_closed_world.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_01_stoll_honeypot.py` (``../../examples/detection/monitoring/plot_01_stoll_honeypot.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_02_bro_events.py` (``../../examples/detection/monitoring/plot_02_bro_events.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_03_ptacek_newsham_evasion.py` (``../../examples/detection/monitoring/plot_03_ptacek_newsham_evasion.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_04_alert_correlation.py` (``../../examples/detection/monitoring/plot_04_alert_correlation.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_01_aho_corasick.py` (``../../examples/detection/signatures/plot_01_aho_corasick.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_02_boyer_moore.py` (``../../examples/detection/signatures/plot_02_boyer_moore.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_03_snort_rules.py` (``../../examples/detection/signatures/plot_03_snort_rules.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_04_polygraph.py` (``../../examples/detection/signatures/plot_04_polygraph.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_statistics_plot_01_roc_curves.py` (``../../examples/detection/statistics/plot_01_roc_curves.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_statistics_plot_02_base_rate_fallacy.py` (``../../examples/detection/statistics/plot_02_base_rate_fallacy.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_statistics_plot_03_cusum_syn_flood.py` (``../../examples/detection/statistics/plot_03_cusum_syn_flood.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_statistics_plot_04_threshold_random_walk.py` (``../../examples/detection/statistics/plot_04_threshold_random_walk.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_botnets_plot_14_storm_p2p_resilience.py` (``../../examples/malware/botnets/plot_14_storm_p2p_resilience.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_botnets_plot_15_conficker_dga.py` (``../../examples/malware/botnets/plot_15_conficker_dga.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_botnets_plot_16_mirai_default_credentials.py` (``../../examples/malware/botnets/plot_16_mirai_default_credentials.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_contact_worms_plot_05_melissa_address_books.py` (``../../examples/malware/contact_worms/plot_05_melissa_address_books.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_contact_worms_plot_13_samy_profile_worm.py` (``../../examples/malware/contact_worms/plot_13_samy_profile_worm.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_defence_plot_10_williamson_throttle.py` (``../../examples/malware/defence/plot_10_williamson_throttle.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_defence_plot_12_moore_quarantine.py` (``../../examples/malware/defence/plot_12_moore_quarantine.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_defence_plot_17_wannacry_kill_switch.py` (``../../examples/malware/defence/plot_17_wannacry_kill_switch.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_epidemics_plot_03_morris_worm.py` (``../../examples/malware/epidemics/plot_03_morris_worm.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_epidemics_plot_04_kephart_white_threshold.py` (``../../examples/malware/epidemics/plot_04_kephart_white_threshold.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_epidemics_plot_07_scale_free_threshold.py` (``../../examples/malware/epidemics/plot_07_scale_free_threshold.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_scanning_plot_06_code_red_logistic.py` (``../../examples/malware/scanning/plot_06_code_red_logistic.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_scanning_plot_08_hit_list_permutation.py` (``../../examples/malware/scanning/plot_08_hit_list_permutation.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_scanning_plot_09_two_factor_model.py` (``../../examples/malware/scanning/plot_09_two_factor_model.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_scanning_plot_11_slammer_bandwidth.py` (``../../examples/malware/scanning/plot_11_slammer_bandwidth.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_theory_plot_01_von_neumann_automaton.py` (``../../examples/malware/theory/plot_01_von_neumann_automaton.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_malware_theory_plot_02_cohen_undecidability.py` (``../../examples/malware/theory/plot_02_cohen_undecidability.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_dns_plot_01_kaminsky.py` (``../../examples/network/dns/plot_01_kaminsky.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_dns_plot_02_doh.py` (``../../examples/network/dns/plot_02_doh.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_firewalls_plot_01_packet_filters.py` (``../../examples/network/firewalls/plot_01_packet_filters.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_firewalls_plot_02_rule_anomalies.py` (``../../examples/network/firewalls/plot_02_rule_anomalies.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_flooding_plot_01_syn_cookies.py` (``../../examples/network/flooding/plot_01_syn_cookies.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_flooding_plot_02_smurf.py` (``../../examples/network/flooding/plot_02_smurf.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_flooding_plot_03_rossow_amplification.py` (``../../examples/network/flooding/plot_03_rossow_amplification.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_flooding_plot_04_dyn_ddos_capacity.py` (``../../examples/network/flooding/plot_04_dyn_ddos_capacity.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_routing_plot_01_bellovin_rip_host_route.py` (``../../examples/network/routing/plot_01_bellovin_rip_host_route.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_routing_plot_02_youtube_bgp_hijack.py` (``../../examples/network/routing/plot_02_youtube_bgp_hijack.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_scanning_plot_01_nmap_scan_types.py` (``../../examples/network/scanning/plot_01_nmap_scan_types.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_scanning_plot_02_zmap.py` (``../../examples/network/scanning/plot_02_zmap.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_spoofing_plot_01_arp_cache_poisoning.py` (``../../examples/network/spoofing/plot_01_arp_cache_poisoning.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_spoofing_plot_02_morris_sequence_prediction.py` (``../../examples/network/spoofing/plot_02_morris_sequence_prediction.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_traceback_plot_01_packet_marking.py` (``../../examples/network/traceback/plot_01_packet_marking.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_traceback_plot_02_backscatter.py` (``../../examples/network/traceback/plot_02_backscatter.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_30_prange_isd.py` (``../../examples/pqc/codes/plot_30_prange_isd.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_31_mceliece.py` (``../../examples/pqc/codes/plot_31_mceliece.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_32_niederreiter.py` (``../../examples/pqc/codes/plot_32_niederreiter.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_60_winternitz_signatures.py` (``../../examples/pqc/hash_signatures/plot_60_winternitz_signatures.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_61_xmss_merkle_signatures.py` (``../../examples/pqc/hash_signatures/plot_61_xmss_merkle_signatures.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_62_sphincs_stateless.py` (``../../examples/pqc/hash_signatures/plot_62_sphincs_stateless.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_lattice_signatures_plot_08_fiat_shamir_aborts.py` (``../../examples/pqc/lattice_signatures/plot_08_fiat_shamir_aborts.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_01_lll_reduction.py` (``../../examples/pqc/lattices/plot_01_lll_reduction.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_04_ajtai_sis.py` (``../../examples/pqc/lattices/plot_04_ajtai_sis.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_05_ntru.py` (``../../examples/pqc/lattices/plot_05_ntru.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_lwe_plot_06_regev_lwe.py` (``../../examples/pqc/lwe/plot_06_regev_lwe.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_lwe_plot_07_ring_lwe.py` (``../../examples/pqc/lwe/plot_07_ring_lwe.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_lwe_plot_09_kyber_kem.py` (``../../examples/pqc/lwe/plot_09_kyber_kem.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_lwe_plot_10_lwe_lattice_attack.py` (``../../examples/pqc/lwe/plot_10_lwe_lattice_attack.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_33_matsumoto_imai_patarin.py` (``../../examples/pqc/multivariate/plot_33_matsumoto_imai_patarin.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_34_oil_and_vinegar.py` (``../../examples/pqc/multivariate/plot_34_oil_and_vinegar.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_35_beullens_rainbow.py` (``../../examples/pqc/multivariate/plot_35_beullens_rainbow.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_quantum_plot_03_grover_search.py` (``../../examples/pqc/quantum/plot_03_grover_search.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_05_k_anonymity.py` (``../../examples/privacy/anonymization/plot_05_k_anonymity.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_06_l_diversity.py` (``../../examples/privacy/anonymization/plot_06_l_diversity.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_07_t_closeness.py` (``../../examples/privacy/anonymization/plot_07_t_closeness.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_20_laplace_mechanism.py` (``../../examples/privacy/differential/plot_20_laplace_mechanism.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_21_exponential_mechanism.py` (``../../examples/privacy/differential/plot_21_exponential_mechanism.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_22_advanced_composition.py` (``../../examples/privacy/differential/plot_22_advanced_composition.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_23_renyi_dp.py` (``../../examples/privacy/differential/plot_23_renyi_dp.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_24_rappor.py` (``../../examples/privacy/differential/plot_24_rappor.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_25_dp_sgd.py` (``../../examples/privacy/differential/plot_25_dp_sgd.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_queries_plot_02_tracker.py` (``../../examples/privacy/queries/plot_02_tracker.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_queries_plot_03_dinur_nissim.py` (``../../examples/privacy/queries/plot_03_dinur_nissim.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_queries_plot_04_census_reconstruction.py` (``../../examples/privacy/queries/plot_04_census_reconstruction.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_reidentification_plot_10_sweeney_linkage.py` (``../../examples/privacy/reidentification/plot_10_sweeney_linkage.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_reidentification_plot_11_netflix_deanonymization.py` (``../../examples/privacy/reidentification/plot_11_netflix_deanonymization.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_reidentification_plot_12_homer_genomic_mixture.py` (``../../examples/privacy/reidentification/plot_12_homer_genomic_mixture.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_reidentification_plot_13_membership_inference.py` (``../../examples/privacy/reidentification/plot_13_membership_inference.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_surveys_plot_01_randomized_response.py` (``../../examples/privacy/surveys/plot_01_randomized_response.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_01_needham_schroeder.py` (``../../examples/protocols/authentication/plot_01_needham_schroeder.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_02_denning_sacco.py` (``../../examples/protocols/authentication/plot_02_denning_sacco.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_03_kerberos.py` (``../../examples/protocols/authentication/plot_03_kerberos.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_04_bellare_rogaway.py` (``../../examples/protocols/authentication/plot_04_bellare_rogaway.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_01_dolev_yao.py` (``../../examples/protocols/formal_analysis/plot_01_dolev_yao.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_02_ban_logic.py` (``../../examples/protocols/formal_analysis/plot_02_ban_logic.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_03_lowe_attack.py` (``../../examples/protocols/formal_analysis/plot_03_lowe_attack.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_key_exchange_plot_01_diffie_hellman_mitm.py` (``../../examples/protocols/key_exchange/plot_01_diffie_hellman_mitm.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_key_exchange_plot_02_sigma.py` (``../../examples/protocols/key_exchange/plot_02_sigma.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_messaging_plot_01_x3dh.py` (``../../examples/protocols/messaging/plot_01_x3dh.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_messaging_plot_02_double_ratchet.py` (``../../examples/protocols/messaging/plot_02_double_ratchet.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_passwords_plot_01_eke.py` (``../../examples/protocols/passwords/plot_01_eke.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_01_ssl3_downgrade.py` (``../../examples/protocols/tls/plot_01_ssl3_downgrade.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_02_bleichenbacher.py` (``../../examples/protocols/tls/plot_02_bleichenbacher.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_03_renegotiation.py` (``../../examples/protocols/tls/plot_03_renegotiation.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_04_logjam.py` (``../../examples/protocols/tls/plot_04_logjam.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_tls_plot_05_tls13.py` (``../../examples/protocols/tls/plot_05_tls13.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_wireless_plot_01_krack.py` (``../../examples/protocols/wireless/plot_01_krack.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_attack_graphs_plot_01_attack_graphs.py` (``../../examples/risk/attack_graphs/plot_01_attack_graphs.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_attack_graphs_plot_02_kill_chain.py` (``../../examples/risk/attack_graphs/plot_02_kill_chain.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_attack_graphs_plot_03_bayesian_attack_graph.py` (``../../examples/risk/attack_graphs/plot_03_bayesian_attack_graph.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_01_gordon_loeb.py` (``../../examples/risk/economics/plot_01_gordon_loeb.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_02_interdependent_security.py` (``../../examples/risk/economics/plot_02_interdependent_security.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_03_free_riding.py` (``../../examples/risk/economics/plot_03_free_riding.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_04_cyber_insurance.py` (``../../examples/risk/economics/plot_04_cyber_insurance.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_05_rejecting_advice.py` (``../../examples/risk/economics/plot_05_rejecting_advice.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_economics_plot_06_breach_sizes.py` (``../../examples/risk/economics/plot_06_breach_sizes.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_games_plot_01_armor.py` (``../../examples/risk/games/plot_01_armor.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_loss_plot_01_annual_loss_expectancy.py` (``../../examples/risk/loss/plot_01_annual_loss_expectancy.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_loss_plot_02_fair.py` (``../../examples/risk/loss/plot_02_fair.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_trees_plot_01_fault_tree.py` (``../../examples/risk/trees/plot_01_fault_tree.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_trees_plot_02_attack_trees.py` (``../../examples/risk/trees/plot_02_attack_trees.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_01_windows_of_vulnerability.py` (``../../examples/risk/vulnerabilities/plot_01_windows_of_vulnerability.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_02_cvss.py` (``../../examples/risk/vulnerabilities/plot_02_cvss.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_03_epss.py` (``../../examples/risk/vulnerabilities/plot_03_epss.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_01_masking.py` (``../../examples/sidechannel/countermeasures/plot_01_masking.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_02_isw_probing.py` (``../../examples/sidechannel/countermeasures/plot_02_isw_probing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_03_tvla.py` (``../../examples/sidechannel/countermeasures/plot_03_tvla.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_01_van_eck.py` (``../../examples/sidechannel/emanations/plot_01_van_eck.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_02_keystroke_timing.py` (``../../examples/sidechannel/emanations/plot_02_keystroke_timing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_03_acoustic_cryptanalysis.py` (``../../examples/sidechannel/emanations/plot_03_acoustic_cryptanalysis.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_faults_plot_01_bellcore_rsa_crt.py` (``../../examples/sidechannel/faults/plot_01_bellcore_rsa_crt.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_faults_plot_02_differential_fault_analysis.py` (``../../examples/sidechannel/faults/plot_02_differential_fault_analysis.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_01_simple_power_analysis.py` (``../../examples/sidechannel/power/plot_01_simple_power_analysis.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_02_differential_power_analysis.py` (``../../examples/sidechannel/power/plot_02_differential_power_analysis.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_03_template_attack.py` (``../../examples/sidechannel/power/plot_03_template_attack.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_04_correlation_power_analysis.py` (``../../examples/sidechannel/power/plot_04_correlation_power_analysis.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_01_kocher_timing.py` (``../../examples/sidechannel/timing/plot_01_kocher_timing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_02_brumley_boneh.py` (``../../examples/sidechannel/timing/plot_02_brumley_boneh.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_03_bernstein_cache_timing.py` (``../../examples/sidechannel/timing/plot_03_bernstein_cache_timing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_04_lucky_thirteen.py` (``../../examples/sidechannel/timing/plot_04_lucky_thirteen.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_02_king_symbolic_execution.py` (``../../examples/software/bug_finding/plot_02_king_symbolic_execution.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_04_miller_random_fuzzing.py` (``../../examples/software/bug_finding/plot_04_miller_random_fuzzing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_14_dart_concolic_testing.py` (``../../examples/software/bug_finding/plot_14_dart_concolic_testing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_16_afl_coverage_fuzzing.py` (``../../examples/software/bug_finding/plot_16_afl_coverage_fuzzing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_code_reuse_plot_06_return_into_libc.py` (``../../examples/software/code_reuse/plot_06_return_into_libc.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_code_reuse_plot_15_return_oriented_programming.py` (``../../examples/software/code_reuse/plot_15_return_oriented_programming.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_defences_plot_07_stackguard_canaries.py` (``../../examples/software/defences/plot_07_stackguard_canaries.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_defences_plot_11_pax_aslr.py` (``../../examples/software/defences/plot_11_pax_aslr.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_defences_plot_12_wx_non_executable_memory.py` (``../../examples/software/defences/plot_12_wx_non_executable_memory.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_defences_plot_13_control_flow_integrity.py` (``../../examples/software/defences/plot_13_control_flow_integrity.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_leaks_plot_09_format_string_attacks.py` (``../../examples/software/leaks/plot_09_format_string_attacks.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_leaks_plot_17_heartbleed.py` (``../../examples/software/leaks/plot_17_heartbleed.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_overflows_plot_01_anderson_overflow.py` (``../../examples/software/overflows/plot_01_anderson_overflow.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_overflows_plot_03_morris_worm_fingerd.py` (``../../examples/software/overflows/plot_03_morris_worm_fingerd.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_overflows_plot_05_aleph_one_stack_smashing.py` (``../../examples/software/overflows/plot_05_aleph_one_stack_smashing.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_web_plot_08_sql_injection.py` (``../../examples/software/web/plot_08_sql_injection.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_web_plot_10_cross_site_scripting.py` (``../../examples/software/web/plot_10_cross_site_scripting.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_09_differential_cryptanalysis.py` (``../../examples/symmetric/cryptanalysis/plot_09_differential_cryptanalysis.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_10_linear_cryptanalysis.py` (``../../examples/symmetric/cryptanalysis/plot_10_linear_cryptanalysis.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_12_square_attack.py` (``../../examples/symmetric/cryptanalysis/plot_12_square_attack.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_13_slide_attack.py` (``../../examples/symmetric/cryptanalysis/plot_13_slide_attack.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_cryptanalysis_plot_15_fms_wep.py` (``../../examples/symmetric/cryptanalysis/plot_15_fms_wep.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_01_shannon_spn.py` (``../../examples/symmetric/foundations/plot_01_shannon_spn.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_02_lfsr_berlekamp_massey.py` (``../../examples/symmetric/foundations/plot_02_lfsr_berlekamp_massey.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_03_feistel_network.py` (``../../examples/symmetric/foundations/plot_03_feistel_network.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_08_luby_rackoff.py` (``../../examples/symmetric/foundations/plot_08_luby_rackoff.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_generic_plot_05_hellman_tradeoff.py` (``../../examples/symmetric/generic/plot_05_hellman_tradeoff.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_generic_plot_06_meet_in_the_middle.py` (``../../examples/symmetric/generic/plot_06_meet_in_the_middle.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_07_modes_ecb_penguin.py` (``../../examples/symmetric/modes/plot_07_modes_ecb_penguin.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_11_cbc_mac_forgery.py` (``../../examples/symmetric/modes/plot_11_cbc_mac_forgery.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_16_padding_oracle.py` (``../../examples/symmetric/modes/plot_16_padding_oracle.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_17_gcm_forbidden_attack.py` (``../../examples/symmetric/modes/plot_17_gcm_forbidden_attack.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_modes_plot_18_sweet32.py` (``../../examples/symmetric/modes/plot_18_sweet32.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_standards_plot_04_des.py` (``../../examples/symmetric/standards/plot_04_des.py``)
+     - 00:00.000
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_symmetric_standards_plot_14_aes.py` (``../../examples/symmetric/standards/plot_14_aes.py``)
+     - 00:00.000
      - 0.0

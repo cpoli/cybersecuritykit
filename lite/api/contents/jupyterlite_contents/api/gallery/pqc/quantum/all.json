@@ -2,15 +2,15 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.978973Z",
+      "created": "2026-12-06T06:49:56.708215Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.978973Z",
+      "last_modified": "2026-12-06T06:49:56.708215Z",
       "mimetype": null,
       "name": "plot_02_shor_period_finding.ipynb",
       "path": "jupyterlite_contents/api/gallery/pqc/quantum/plot_02_shor_period_finding.ipynb",
-      "size": 4106,
+      "size": 6618,
       "type": "notebook",
       "writable": true
     },
@@ -33,7 +33,7 @@
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T06:32:25.017032Z",
+  "last_modified": "2026-12-06T06:49:58.143743Z",
   "mimetype": null,
   "name": "quantum",
   "path": "jupyterlite_contents/api/gallery/pqc/quantum",
