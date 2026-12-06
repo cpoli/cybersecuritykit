@@ -1,0 +1,50 @@
+
+
+.. _sphx_glr_api_gallery_auth_biometrics:
+
+Biometrics
+----------
+
+Daugman's iris codes and the trade-off between false accepts and false rejects.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A biometric never matches exactly, so it needs a threshold. John Daugman encoded an iris as a bit string and compared two codes by their fractional Hamming distance. Codes from different eyes disagree like independent coin flips, so with N effective degrees of freedom an impostor reaches a distance \tau or less with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/biometrics/images/thumb/sphx_glr_plot_17_daugman_iris_codes_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/biometrics/plot_17_daugman_iris_codes`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Iris codes and the FAR/FRR trade-off (Daugman, 1993)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/auth/biometrics/plot_17_daugman_iris_codes
+

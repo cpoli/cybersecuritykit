@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.974596Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.974596Z",
+      "mimetype": null,
+      "name": "plot_01_packet_filters.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/firewalls/plot_01_packet_filters.ipynb",
+      "size": 4315,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.974744Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.974744Z",
+      "mimetype": null,
+      "name": "plot_02_rule_anomalies.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/firewalls/plot_02_rule_anomalies.ipynb",
+      "size": 4179,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.009135Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.009414Z",
+  "mimetype": null,
+  "name": "firewalls",
+  "path": "jupyterlite_contents/api/gallery/network/firewalls",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

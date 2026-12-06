@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.984468Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.984468Z",
+      "mimetype": null,
+      "name": "plot_01_armor.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/games/plot_01_armor.ipynb",
+      "size": 3564,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.028221Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.028313Z",
+  "mimetype": null,
+  "name": "games",
+  "path": "jupyterlite_contents/api/gallery/risk/games",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

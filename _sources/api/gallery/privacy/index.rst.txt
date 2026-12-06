@@ -28,6 +28,427 @@ it in the browser with JupyterLite.
 
     </div>
 
+Anonymization
+-------------
+
+Syntactic privacy models for released tables: k-anonymity, l-diversity and
+t-closeness, and the attacks that motivated each one.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Removing names does not anonymize a table: ZIP code, sex and birth date single out almost everyone. Latanya Sweeney and Pierangela Samarati asked for a guarantee instead. Call those columns the quasi-identifier. A release is k-anonymous if every combination of quasi-identifier values it contains is shared by at least k records,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/anonymization/images/thumb/sphx_glr_plot_05_k_anonymity_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/anonymization/plot_05_k_anonymity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">k-anonymity by generalization and suppression (Sweeney and Samarati, 2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="k-anonymity hides who a record belongs to, but not what it says. Ashwin Machanavajjhala, Johannes Gehrke, Daniel Kifer and Muthuramakrishnan Venkitasubramaniam pointed out two leaks. In the homogeneity attack, the attacker finds the target&#x27;s equivalence class and every record in it has the same diagnosis. In the background-knowledge attack, the attacker rules out some diagnoses and the rest of the class is homogeneous. They asked each class to hold at least l well-represented sensitive values. The simplest version counts distinct values; the entropy version asks">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/anonymization/images/thumb/sphx_glr_plot_06_l_diversity_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/anonymization/plot_06_l_diversity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">l-diversity against the homogeneity attack (Machanavajjhala et al., 2006)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="l-diversity counts distinct sensitive values, but an attacker learns from their distribution. A class whose diagnoses are all heart conditions reveals a heart condition even though no single value is certain: this is the similarity attack. Ninghui Li, Tiancheng Li and Suresh Venkatasubramanian asked instead that each class look like the whole table. A release is t-close if, for every class c, the distance between its distribution P_c and the table&#x27;s Q is at most t. For an ordered attribute they used the Earth Mover&#x27;s Distance,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/anonymization/images/thumb/sphx_glr_plot_07_t_closeness_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/anonymization/plot_07_t_closeness`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">t-closeness and the similarity attack (Li, Li and Venkatasubramanian, 2007)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Differential privacy
+--------------------
+
+The Laplace and exponential mechanisms, advanced composition, Rényi
+differential privacy, RAPPOR and DP-SGD with the moments accountant.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Every attack in this gallery so far exploits answers that are exact. Cynthia Dwork, Frank McSherry, Kobbi Nissim and Adam Smith turned the question around and defined privacy as a property of the algorithm. A randomized mechanism M is \varepsilon-differentially private if, for any two databases D, D&#x27; that differ in one person and any set of outputs S,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_20_laplace_mechanism_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_20_laplace_mechanism`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Laplace mechanism (Dwork, McSherry, Nissim and Smith, 2006)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Adding noise works for numbers, but many questions have answers that are not numbers: the most common diagnosis, the best price, the winning model. Frank McSherry and Kunal Talwar scored each candidate r with a utility u(D, r) whose sensitivity is \Delta u, and chose r with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_21_exponential_mechanism_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_21_exponential_mechanism`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The exponential mechanism (McSherry and Talwar, 2007)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Every private answer spends budget. Run k mechanisms that are each \varepsilon-differentially private and the simple bound adds them up to k\varepsilon, so a thousand small queries look like no privacy at all. Cynthia Dwork, Guy Rothblum and Salil Vadhan looked at the privacy loss \ln \frac{p(x \mid D)}{p(x \mid D&#x27;)} as a random variable. Its mean per step is only about \varepsilon^2 / 2, and the sum of k of them concentrates, so for any \delta&#x27; &gt; 0 the composition is (\varepsilon&#x27;, \delta&#x27;)-private with">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_22_advanced_composition_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_22_advanced_composition`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Advanced composition (Dwork, Rothblum and Vadhan, 2010)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Advanced composition is a worst-case bound applied once at the end. Ilya Mironov tracked the whole distribution of the privacy loss instead, through the Rényi divergence of order \alpha &gt; 1. A mechanism is (\alpha, \rho)-RDP if D_\alpha(M(D) \,\|\, M(D&#x27;)) \le \rho for all neighbours. RDP composes by plain addition at every order, and converts back to the usual guarantee at the end:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_23_renyi_dp_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_23_renyi_dp`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Rényi differential privacy (Mironov, 2017)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The mechanisms so far trust a curator with the raw data. Úlfar Erlingsson, Vasyl Pihur and Aleksandra Korolova built RAPPOR so that each browser randomizes its own report, Warner-style, before sending it. A client hashes its value (here a home page) into a Bloom filter B, then">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_24_rappor_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_24_rappor`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">RAPPOR: local differential privacy at scale (Erlingsson, Pihur and Korolova, 2014)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Membership inference shows that trained models leak their training sets. Martín Abadi, Andy Chu, Ian Goodfellow, Brendan McMahan, Ilya Mironov, Kunal Talwar and Li Zhang trained with differential privacy built into stochastic gradient descent. Each step samples a batch with probability q per example, clips every example&#x27;s gradient to norm C, and adds Gaussian noise before averaging,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_25_dp_sgd_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_25_dp_sgd`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">DP-SGD and the moments accountant (Abadi et al., 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Statistical queries
+-------------------
+
+Attacks that rebuild private records from aggregate answers: Denning's tracker,
+Dinur-Nissim reconstruction and the Census block reconstruction.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A statistical database answers only aggregate queries, and to protect individuals it refuses any query whose set C is too small or too large: it answers only when k \le |C| \le n - k. Dorothy Denning, Peter Denning and Mayer Schwartz showed that this restriction is almost always useless. A general tracker is a formula T with 2k \le |T| \le n - 2k, and with it any refused query is the combination of four permitted ones:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/queries/images/thumb/sphx_glr_plot_02_tracker_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/queries/plot_02_tracker`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The tracker against query-set-size control (Denning, Denning and Schwartz, 1979)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A curator holds a secret bit per person, d \in \{0, 1\}^n, and answers subset-sum queries with bounded noise, a_q = \sum_{i \in q} d_i + e_q with |e_q| \le E. Irit Dinur and Kobbi Nissim proved that if every subset may be queried, any candidate c consistent with all the answers is close to the truth:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/queries/images/thumb/sphx_glr_plot_03_dinur_nissim_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/queries/plot_03_dinur_nissim`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Dinur-Nissim reconstruction from noisy answers (Dinur and Nissim, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A census publishes only aggregates: per block, the count, median age and mean age of everyone, of each sex, of each race and of each sex-race pair. Simson Garfinkel, John Abowd and Christian Martindale showed how those tables act as equations. Each published statistic constrains the unknown ages x_1 \le \dots \le x_c of a group,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/queries/images/thumb/sphx_glr_plot_04_census_reconstruction_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/queries/plot_04_census_reconstruction`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Census block reconstruction (Garfinkel, Abowd and Martindale, 2018)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Re-identification
+-----------------
+
+Linking "anonymous" records back to people: Sweeney's linkage, sparse-data
+de-anonymization, genomic mixtures and membership inference.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Removing names does not anonymize a table. Latanya Sweeney bought the Cambridge, Massachusetts voter roll for twenty dollars and joined it to a &quot;de-identified&quot; state hospital release on the three fields they shared: five-digit ZIP code, sex and date of birth. The governor&#x27;s medical record came out by name. She later estimated that 87% of the US population is unique on that triple. The risk of a quasi-identifier Q is the share of people alone in their class,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/reidentification/images/thumb/sphx_glr_plot_10_sweeney_linkage_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/reidentification/plot_10_sweeney_linkage`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Linkage on ZIP code, sex and birth date (Sweeney, 1997-2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In 2006 Netflix released 100 million movie ratings with subscriber names replaced by numbers. Arvind Narayanan and Vitaly Shmatikov showed that the release was not anonymous: a few ratings known approximately, with their dates, single out one record. Their Scoreboard-RH scores every record r against the auxiliary information,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/reidentification/images/thumb/sphx_glr_plot_11_netflix_deanonymization_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/reidentification/plot_11_netflix_deanonymization`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">De-anonymizing the Netflix Prize data (Narayanan and Shmatikov, 2008)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Genome-wide association studies used to publish the allele frequencies of their case pools, on the grounds that an average over hundreds of people reveals nobody. Nils Homer and colleagues showed otherwise. Given someone&#x27;s genotype Y_j at thousands of SNPs and the frequencies of a reference population Pop_j, the published pool frequencies M_j are slightly pulled towards each member, and the pull adds up:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/reidentification/images/thumb/sphx_glr_plot_12_homer_genomic_mixture_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/reidentification/plot_12_homer_genomic_mixture`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Detecting a person in a pooled DNA mixture (Homer et al., 2008)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A trained model is a summary of its training set, and a model that has memorised its data is more confident on the records it saw. Reza Shokri, Marco Stronati, Congzheng Song and Vitaly Shmatikov turned that into an attack with only query access. The attacker trains shadow models on data from the same distribution, where it knows who was in and who was out, learns how a member&#x27;s confidence looks, and applies the rule to the target:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/reidentification/images/thumb/sphx_glr_plot_13_membership_inference_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/reidentification/plot_13_membership_inference`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Membership inference with shadow models (Shokri et al., 2017)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Surveys
+-------
+
+Warner's randomized response: asking a sensitive question so that no single
+answer convicts the person who gave it.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A survey that asks a sensitive question directly gets evasive answers. Stanley Warner&#x27;s fix lets every respondent lie on purpose. Each one privately spins a spinner and, with probability p, answers &quot;do you belong to group A?&quot;, otherwise &quot;do you not belong to group A?&quot;. The interviewer never learns which question was answered. If \lambda is the fraction of &quot;yes&quot; answers, the share \pi of group A is still estimated without bias by">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/surveys/images/thumb/sphx_glr_plot_01_randomized_response_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/surveys/plot_01_randomized_response`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Warner's randomized response (Warner, 1965)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/privacy/anonymization/index.rst
+   /api/gallery/privacy/differential/index.rst
+   /api/gallery/privacy/queries/index.rst
+   /api/gallery/privacy/reidentification/index.rst
+   /api/gallery/privacy/surveys/index.rst
+
 
 .. only:: html
 
@@ -36,6 +457,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: privacy_python.zip </api/gallery/privacy/privacy_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: privacy_jupyter.zip </api/gallery/privacy/privacy_jupyter.zip>`
 
 
 .. only:: html

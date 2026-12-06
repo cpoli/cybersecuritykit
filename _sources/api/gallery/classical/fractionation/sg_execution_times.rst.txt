@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.832** total execution time for 1 file **from api/gallery/classical/fractionation**:
+**00:00.480** total execution time for 1 file **from api/gallery/classical/fractionation**:
 
 .. container::
 
@@ -33,5 +33,5 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_classical_fractionation_plot_01_adfgvx.py` (``plot_01_adfgvx.py``)
-     - 00:00.832
+     - 00:00.480
      - 0.0

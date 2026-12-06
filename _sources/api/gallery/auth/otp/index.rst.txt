@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_auth_otp:
+
+One-time passwords
+------------------
+
+Lamport's hash chains, HOTP counters and TOTP time steps with a drifting token clock.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A password sent over a line can be recorded and replayed. Leslie Lamport proposed passwords that are each used once, taken from a hash chain run backwards. The user computes x_i = H^i(s) from a secret s, the server stores only x_n, and the k-th login sends x_{n-k}, accepted when">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/otp/images/thumb/sphx_glr_plot_11_lamport_hash_chains_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/otp/plot_11_lamport_hash_chains`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hash-chain one-time passwords (Lamport, 1981)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A hash chain runs out. HOTP, written by the Initiative for Open Authentication and published as RFC 4226, keeps a shared key K and a counter C on both the token and the server instead, and shows">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/otp/images/thumb/sphx_glr_plot_12_hotp_counter_codes_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/otp/plot_12_hotp_counter_codes`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">HMAC-based one-time passwords (HOTP, RFC 4226, 2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="RFC 6238 replaces HOTP&#x27;s counter with the number of time steps since T_0,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/otp/images/thumb/sphx_glr_plot_13_totp_clock_drift_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/otp/plot_13_totp_clock_drift`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Time-based one-time passwords and clock drift (TOTP, RFC 6238, 2011)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/auth/otp/plot_11_lamport_hash_chains
+   /api/gallery/auth/otp/plot_12_hotp_counter_codes
+   /api/gallery/auth/otp/plot_13_totp_clock_drift
+

@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_sidechannel_emanations:
+
+Emanations
+----------
+
+Secrets carried by radio, keystroke rhythm and sound, rebuilt from simulated signals.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A cathode-ray monitor draws the picture one line at a time, and its video signal radiates. Wim van Eck showed with cheap equipment that the radiation can be received at a distance and turned back into the picture. The receiver only has to find the line period, here from the autocorrelation of the signal, and stack the samples row by row.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/emanations/images/thumb/sphx_glr_plot_01_van_eck_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/emanations/plot_01_van_eck`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Van Eck's electromagnetic eavesdropping on video displays (1985)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="SSH encrypts every keystroke, but in interactive mode sends each one in its own packet as soon as it is typed. Dawn Song, David Wagner and Xuqing Tian showed that the gaps between packets reveal the gaps between keys, and those depend on the keys: two keys on alternate hands follow each other quickly, two on the same finger slowly. A hidden Markov model over key pairs ranks candidate passwords.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/emanations/images/thumb/sphx_glr_plot_02_keystroke_timing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/emanations/plot_02_keystroke_timing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Song, Wagner and Tian's keystroke timing attack on SSH (2001)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Laptops whine, and the pitch of the whine depends on what the processor computes. Daniel Genkin, Adi Shamir and Eran Tromer recorded a laptop running GnuPG and extracted 4096-bit RSA keys from the sound. They chose ciphertexts so that, during decryption modulo q, the residue&#x27;s bit pattern depends on one bit of q, and that changed the tone.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/emanations/images/thumb/sphx_glr_plot_03_acoustic_cryptanalysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/emanations/plot_03_acoustic_cryptanalysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Genkin, Shamir and Tromer's acoustic cryptanalysis of RSA (2014)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/sidechannel/emanations/plot_01_van_eck
+   /api/gallery/sidechannel/emanations/plot_02_keystroke_timing
+   /api/gallery/sidechannel/emanations/plot_03_acoustic_cryptanalysis
+

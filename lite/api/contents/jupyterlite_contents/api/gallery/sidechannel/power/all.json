@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.986566Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.986566Z",
+      "mimetype": null,
+      "name": "plot_01_simple_power_analysis.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/power/plot_01_simple_power_analysis.ipynb",
+      "size": 3174,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.986908Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.986908Z",
+      "mimetype": null,
+      "name": "plot_04_correlation_power_analysis.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/power/plot_04_correlation_power_analysis.ipynb",
+      "size": 3159,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.986689Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.986689Z",
+      "mimetype": null,
+      "name": "plot_02_differential_power_analysis.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/power/plot_02_differential_power_analysis.ipynb",
+      "size": 3177,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.986799Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.986799Z",
+      "mimetype": null,
+      "name": "plot_03_template_attack.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/power/plot_03_template_attack.ipynb",
+      "size": 3204,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.032312Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.033012Z",
+  "mimetype": null,
+  "name": "power",
+  "path": "jupyterlite_contents/api/gallery/sidechannel/power",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

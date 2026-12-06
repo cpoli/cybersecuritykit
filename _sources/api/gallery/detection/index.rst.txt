@@ -28,6 +28,422 @@ it in the browser with JupyterLite.
 
     </div>
 
+Anomaly detection
+-----------------
+
+Profiles of normal behaviour: audit statistics, system-call n-grams and isolation forests.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Dorothy Denning proposed detecting intrusions without knowing them in advance: keep a statistical profile of each user&#x27;s audit records and flag sessions that fall outside it. Her mean-and-standard-deviation model calls an observation x abnormal when it lies outside \bar{x} \pm d\,s, a bound that by Chebyshev&#x27;s inequality is crossed by at most 1/d^2 of normal sessions whatever their distribution. James Anderson&#x27;s 1980 report had already suggested that masqueraders, who log in with a stolen password, show up as departures from the owner&#x27;s habits.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/anomaly/images/thumb/sphx_glr_plot_01_denning_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/anomaly/plot_01_denning`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Denning's intrusion-detection model (1987)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Stephanie Forrest, Steven Hofmeyr, Anil Somayaji and Thomas Longstaff asked what an immune system would treat as &quot;self&quot; for a program. Their answer was short sequences of the system calls it makes: a privileged daemon runs the same code paths again and again, so a database of its length-k windows from normal runs is small and stable, while an exploit that hijacks the process makes calls the code never makes in that order. The mismatch rate of a new trace against the database is the anomaly signal.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/anomaly/images/thumb/sphx_glr_plot_02_forrest_ngrams_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/anomaly/plot_02_forrest_ngrams`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Forrest's sense of self for Unix processes (1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Most anomaly detectors model the normal data and measure distance from it. Fei Tony Liu, Kai Ming Ting and Zhi-Hua Zhou isolated anomalies directly: split the data on a random feature at a random value, again and again, and anomalies, being few and different, end up alone after few splits. Averaged over many random trees built on small subsamples, the path length h(x) gives the score">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/anomaly/images/thumb/sphx_glr_plot_03_isolation_forest_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/anomaly/plot_03_isolation_forest`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Liu, Ting and Zhou's isolation forest (2008)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Evaluation
+----------
+
+Why detectors that score well in the lab fail in the field.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The 1998 and 1999 DARPA intrusion-detection evaluations at MIT Lincoln Laboratory gave the field its first shared benchmark: weeks of synthetic traffic with labelled attacks. John McHugh pointed out that nobody had checked the synthetic background against real traffic, and later analyses found artifacts that made the attacks trivially separable, such as attack packets alone carrying certain TTL values or source addresses. A detector could score perfectly by learning the generator instead of the attack:">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/evaluation/images/thumb/sphx_glr_plot_01_mchugh_artifacts_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/evaluation/plot_01_mchugh_artifacts`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">McHugh's critique of the DARPA evaluation data (2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Machine learning excels at finding things that look like what it was trained on. Robin Sommer and Vern Paxson argued that anomaly detection asks the opposite: to find novel attacks, a model must treat everything unseen as hostile, a closed-world assumption that network traffic violates every day as users adopt new services. Each new benign service then becomes a false alarm, and with the base rates of Axelsson&#x27;s fallacy &lt;/api/gallery/detection/statistics/plot_02_base_rate_fallacy&gt; the alarms swamp the analyst. The semantic gap between an alarm and what it means for the site makes the false alarms costly to triage.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/evaluation/images/thumb/sphx_glr_plot_02_closed_world_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/evaluation/plot_02_closed_world`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Sommer and Paxson's closed-world assumption (2010)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Monitoring
+----------
+
+Honeypots, event engines, evasion by reassembly and alert correlation.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In 1986 Clifford Stoll traced a 75-cent accounting error at Lawrence Berkeley Laboratory to an intruder using the lab as a stepping stone into military networks. To hold him on the line long enough for a trace, Stoll invented the files of a fictitious &quot;SDInet&quot; project; the intruder took the bait. The principle became the honeypot: a resource with no legitimate use, so that any contact with it is suspect and the false-alarm rate is, by construction, close to zero:">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/monitoring/images/thumb/sphx_glr_plot_01_stoll_honeypot_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/monitoring/plot_01_stoll_honeypot`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Stoll's honeypot for the Lawrence Berkeley intruder (1988)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Vern Paxson designed Bro, now Zeek, to separate mechanism from policy. An event engine turns the packet stream into network-level events, such as a connection established, rejected or finished, or an HTTP request, and a policy script, written by the site, decides which events matter. Policy keeps state across events: a source that racks up many failed connections raises a PortScan notice, a request for a sensitive URI a HotURI notice. The engine needs no knowledge of attacks; the site&#x27;s policy does.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/monitoring/images/thumb/sphx_glr_plot_02_bro_events_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/monitoring/plot_02_bro_events`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Paxson's Bro event engine (1998)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A network monitor sees packets, not what the end host makes of them. Thomas Ptacek and Timothy Newsham showed that wherever the two disagree, an attacker can hide. If TCP segments overlap, one stack keeps the first copy of each byte and another keeps the last, so a decoy segment that overlaps the attack lets the monitor reassemble harmless bytes while the host reassembles the exploit:">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/monitoring/images/thumb/sphx_glr_plot_03_ptacek_newsham_evasion_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/monitoring/plot_03_ptacek_newsham_evasion`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Ptacek and Newsham's insertion and evasion attacks (1998)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Several sensors watching the same network report the same attack many times, and an analyst drowns in alerts. Alfonso Valdes and Keith Skinner fused alerts by similarity: each pair of alerts is compared feature by feature, source, target, port, attack class and time, with a weight and an optional minimum for each, and an alert joins the meta-alert it is most similar to if the weighted score passes a threshold,">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/monitoring/images/thumb/sphx_glr_plot_04_alert_correlation_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/monitoring/plot_04_alert_correlation`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Valdes and Skinner's probabilistic alert correlation (2001)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Signatures
+----------
+
+String matching, Snort rules and signatures learned from polymorphic worms.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A signature engine looks for thousands of byte strings at once. Searching for each in turn costs O(kn) for k patterns over n bytes. Alfred Aho and Margaret Corasick built the patterns into one trie with failure links: on a mismatch the automaton follows the link to the longest proper suffix that is still a trie prefix, so it reads each byte of the text once and reports every match, for O(n + m + z) work in total, with m the total pattern length and z the number of matches.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/signatures/images/thumb/sphx_glr_plot_01_aho_corasick_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/signatures/plot_01_aho_corasick`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Aho and Corasick's multi-pattern automaton (1975)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Robert Boyer and J Strother Moore compared the pattern with the text from its last byte backwards. A mismatch on a byte that does not occur in the pattern lets the whole pattern jump past it, so a search can skip most of the text. Two tables set the shift: the bad-character rule aligns the mismatched text byte with its rightmost occurrence in the pattern, and the good-suffix rule aligns the part already matched with its next occurrence. The longer the pattern, the fewer bytes are read, about n/m for a pattern of length m.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/signatures/images/thumb/sphx_glr_plot_02_boyer_moore_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/signatures/plot_02_boyer_moore`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Boyer and Moore's right-to-left string search (1977)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Martin Roesch wrote Snort as a &quot;lightweight&quot; network intrusion detector: a one-line rule names an action, a protocol, source and destination addresses and ports, and options in parentheses, such as a message, TCP flags and the byte strings the payload must contain. The engine checks the cheap header fields first and runs the content search only on packets whose header matches, so most packets cost a few comparisons. Rules became the shared language of signature detection.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/signatures/images/thumb/sphx_glr_plot_03_snort_rules_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/signatures/plot_03_snort_rules`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Roesch's Snort rules (1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A polymorphic worm re-encodes itself in every copy, so no single long string is shared by all of them, and the longest-substring signatures of earlier systems missed it. James Newsome, Brad Karp and Dawn Song observed that an exploit still needs some invariant bytes, such as a protocol framing or a return address, to work. Polygraph extracts every token shared by the suspicious samples and builds three signature classes from them: the single longest token, a conjunction (all tokens, in any order) and a token subsequence (all tokens, in order). A signature is scored by its false negatives on the worms and its false positives on benign traffic.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/signatures/images/thumb/sphx_glr_plot_04_polygraph_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/signatures/plot_04_polygraph`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Polygraph's signatures for polymorphic worms (2005)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Statistics
+----------
+
+ROC curves, the base-rate fallacy and sequential tests for floods and scans.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A detector that thresholds a score trades misses for false alarms, and no single operating point describes it. W. Wesley Peterson, Theodore Birdsall and William Fox, studying radar receivers, plotted the probability of detection against the probability of false alarm as the threshold sweeps: the receiver operating characteristic. By the Neyman-Pearson lemma the likelihood-ratio test gives the highest curve, and for Gaussian noise and signal-plus-noise separated by d&#x27; standard deviations it is">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/statistics/images/thumb/sphx_glr_plot_01_roc_curves_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/statistics/plot_01_roc_curves`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Peterson, Birdsall and Fox's ROC curve (1954)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Stefan Axelsson applied Bayes&#x27; theorem to an alarm. If intrusions are rare, a base rate P(I) of a few in a hundred thousand events, then">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/statistics/images/thumb/sphx_glr_plot_02_base_rate_fallacy_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/statistics/plot_02_base_rate_fallacy`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Axelsson's base-rate fallacy in intrusion detection (2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In normal TCP each connection that opens with a SYN ends with a FIN or a RST, so the two counts track each other. A SYN flood breaks that balance. Haining Wang, Danlu Zhang and Kang Shin normalized the per-interval difference by a running average of the FIN count, so the detector needs no knowledge of the site&#x27;s traffic volume, and ran Page&#x27;s cumulative sum on it:">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/statistics/images/thumb/sphx_glr_plot_03_cusum_syn_flood_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/statistics/plot_03_cusum_syn_flood`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Wang, Zhang and Shin's SYN-FIN CUSUM flood detector (2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A scanner probes addresses it does not know, so most of its first-contact connections fail; a benign host mostly connects to servers that exist. Jaeyeon Jung, Vern Paxson, Arthur Berger and Hari Balakrishnan turned this into Wald&#x27;s sequential probability ratio test. Each first contact to a new destination multiplies a likelihood ratio by \theta_1/\theta_0 on success or (1-\theta_1)/(1-\theta_0) on failure, and the walk stops when it crosses">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/statistics/images/thumb/sphx_glr_plot_04_threshold_random_walk_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/statistics/plot_04_threshold_random_walk`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Jung, Paxson, Berger and Balakrishnan's threshold random walk (2004)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/detection/anomaly/index.rst
+   /api/gallery/detection/evaluation/index.rst
+   /api/gallery/detection/monitoring/index.rst
+   /api/gallery/detection/signatures/index.rst
+   /api/gallery/detection/statistics/index.rst
+
 
 .. only:: html
 
@@ -36,6 +452,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: detection_python.zip </api/gallery/detection/detection_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: detection_jupyter.zip </api/gallery/detection/detection_jupyter.zip>`
 
 
 .. only:: html

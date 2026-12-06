@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_network_traceback:
+
+Traceback
+---------
+
+Finding and measuring floods whose source addresses are forged.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A flood with forged sources still crosses the same routers. Savage, Wetherall, Karlin and Anderson had each router, with small probability p, write an edge (its identity, the next router&#x27;s, and a distance) into the packet. The victim sorts the edges by distance and chains them into the path. A mark from k hops away survives with probability p(1-p)^k, so the farthest router is the rarest coupon, and the victim needs fewer than \ln d / (p(1-p)^{d-1}) packets on average.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/traceback/images/thumb/sphx_glr_plot_01_packet_marking_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/traceback/plot_01_packet_marking`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Probabilistic packet marking (Savage et al., SIGCOMM 2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A victim of a spoofed flood answers each packet to its forged source, so its replies, the backscatter, land uniformly over IPv4. Moore, Voelker and Savage watched a /8, one 256th of the space, and scaled up what they saw: \hat R = (2^{32}/n) \cdot \text{observed}/T. Over three weeks of February 2001 they inferred more than 12,000 attacks on more than 5,000 targets.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/traceback/images/thumb/sphx_glr_plot_02_backscatter_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/traceback/plot_02_backscatter`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Backscatter analysis (Moore, Voelker and Savage, 2001)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/network/traceback/plot_01_packet_marking
+   /api/gallery/network/traceback/plot_02_backscatter
+

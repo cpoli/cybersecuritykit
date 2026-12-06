@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_auth_challenge:
+
+Challenge-response and origin binding
+-------------------------------------
+
+CHAP's fresh challenges and WebAuthn's origin-bound credentials against an eavesdropper and a phishing page.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="PPP&#x27;s first authentication protocol sent the password in the clear. CHAP keeps the secret off the link: the server sends an identifier and a fresh random challenge, and the client answers">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/challenge/images/thumb/sphx_glr_plot_14_chap_challenge_response_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/challenge/plot_14_chap_challenge_response`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Challenge-response authentication (CHAP, RFC 1994, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="One-time codes stop replay a day later, not relay a second later: a phishing page that forwards the code at once logs in as the user. WebAuthn, a W3C Recommendation since March 2019, gives each site its own key pair scoped to a relying-party ID and has the browser, not the user, state where the request came from. The authenticator signs">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/challenge/images/thumb/sphx_glr_plot_15_webauthn_origin_binding_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/challenge/plot_15_webauthn_origin_binding`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">WebAuthn origin binding against phishing (W3C, 2019)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/auth/challenge/plot_14_chap_challenge_response
+   /api/gallery/auth/challenge/plot_15_webauthn_origin_binding
+

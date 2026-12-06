@@ -28,6 +28,453 @@ it in the browser with JupyterLite.
 
     </div>
 
+DNS
+---
+
+Kaminsky's cache poisoning and what DNS over HTTPS hides.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A caching resolver takes the first answer that matches its query&#x27;s name, 16-bit transaction ID and source port. An off-path attacker who triggers a lookup and floods forged answers wins each race with probability s/S. Before 2008 a lost race cost a TTL: the real answer was cached. Dan Kaminsky asked for names that do not exist, each a fresh race, and put the poison in the authority section, handing the attacker the whole zone. The July 2008 fix randomized source ports (RFC 5452), multiplying S by about 2^{16}.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/dns/images/thumb/sphx_glr_plot_01_kaminsky_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/dns/plot_01_kaminsky`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Kaminsky's DNS cache poisoning (2008)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Classic DNS sends every query in the clear over UDP port 53, so anyone on the path reads the name of every site a user visits. DNS over HTTPS (DoH), standardized in October 2018, carries the same messages inside HTTPS to a resolver. The lookup is hidden, but the visit is not: the TLS handshake names the site in its Server Name Indication unless Encrypted Client Hello (ECH) hides it, and the destination address names it whenever that address serves no other site the user visits.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/dns/images/thumb/sphx_glr_plot_02_doh_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/dns/plot_02_doh`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">DNS over HTTPS (RFC 8484, 2018)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Firewalls
+---------
+
+First-match packet filters and the anomalies of their rule sets.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A packet filter applies the first rule that matches and otherwise a default, which should be deny. A stateless filter cannot tell a reply from a forgery, so it admits inbound TCP with the ACK bit set, on the theory that such packets belong to connections opened from inside. Cheswick and Bellovin&#x27;s Firewalls and Internet Security explains this &quot;established&quot; test and its weakness: a lone forged ACK passes it too. A stateful filter remembers the SYNs it let out and admits only packets of those connections.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/firewalls/images/thumb/sphx_glr_plot_01_packet_filters_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/firewalls/plot_01_packet_filters`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Stateless and stateful packet filters (Cheswick and Bellovin, 1994)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In a first-match list, a rule means what it means only given every rule above it. Al-Shaer and Hamed compared every pair of rules field by field and named four ways a pair goes wrong: shadowing (a later rule can never fire because an earlier one with the opposite action catches all its packets), redundancy (the same with the same action), generalization (an earlier exception to a wider later rule) and correlation (partial overlap with opposite actions, so order silently decides).">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/firewalls/images/thumb/sphx_glr_plot_02_rule_anomalies_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/firewalls/plot_02_rule_anomalies`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Firewall rule-set anomalies (Al-Shaer and Hamed, 2004)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Flooding
+--------
+
+SYN floods, Smurf, UDP amplification and the Dyn DDoS.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A listening TCP stack holds a backlog slot for each half-open connection until the client&#x27;s ACK arrives or a timeout expires. A flood of SYNs from spoofed, silent sources fills the backlog, and genuine clients are turned away; the New York ISP Panix went down this way in September 1996. Dan Bernstein&#x27;s answer was to keep no state once the backlog is full: encode the connection in the server&#x27;s own initial sequence number, a cookie, and rebuild it from the client&#x27;s ACK.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/flooding/images/thumb/sphx_glr_plot_01_syn_cookies_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/flooding/plot_01_syn_cookies`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">SYN flooding and SYN cookies (Bernstein, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="An ICMP echo request to a network&#x27;s broadcast address is answered by every host on it. If the router in front of that network forwards directed broadcasts from outside, an attacker who forges the victim&#x27;s address turns one request into one reply per host, all aimed at the victim. CERT warned of the smurf program in January 1998, and RFC 2644 (1999) made routers drop directed broadcasts by default.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/flooding/images/thumb/sphx_glr_plot_02_smurf_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/flooding/plot_02_smurf`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Smurf attack (CERT CA-1998-01)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A UDP server answers whoever the source address claims to be. If its response is much larger than the request, an attacker who forges the victim&#x27;s address gets free bandwidth: the bandwidth amplification factor (BAF) is the ratio of UDP payload lengths. Christian Rossow measured fourteen protocols; NTP&#x27;s monlist reached 556.9 and carried the record attacks of early 2014. The cure for every amplifier at once is source-address validation at the attacker&#x27;s network (BCP 38).">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/flooding/images/thumb/sphx_glr_plot_03_rossow_amplification_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/flooding/plot_03_rossow_amplification`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Amplification hell (Rossow, 2014)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="On 21 October 2016 the Mirai botnet, made of cameras, video recorders and routers that still had factory passwords, flooded the managed DNS provider Dyn in three waves. Sites whose name servers sat only at Dyn could not be resolved for hours. The bots sent ordinary-looking queries, and resolvers whose lookups failed retried, adding legitimate load just when capacity ran short.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/flooding/images/thumb/sphx_glr_plot_04_dyn_ddos_capacity_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/flooding/plot_04_dyn_ddos_capacity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Dyn DDoS (21 October 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Routing
+-------
+
+Forged RIP host routes and BGP prefix hijacking.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="RIP (RFC 1058) believes every response it hears: it adds one hop to the advertised metric and installs the route if it is new or shorter. Steven Bellovin pointed out that an attacker on any attached network can advertise a host route, a /32, to one server. Longest-prefix match then sends that server&#x27;s traffic to the attacker while every other address in the network still routes normally, so nobody else notices.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/routing/images/thumb/sphx_glr_plot_01_bellovin_rip_host_route_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/routing/plot_01_bellovin_rip_host_route`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A forged RIP host route (Bellovin, 1989)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Any autonomous system can originate any prefix, and BGP routers pass the announcement on. Routers prefer the shorter AS path for the same prefix, but forward along the longest matching prefix whatever its path. Pakistan Telecom, meaning to block YouTube at home, announced a /24 inside YouTube&#x27;s /22; its upstream passed it on, and most of the Internet sent YouTube&#x27;s traffic to Pakistan for about two hours. Route origin validation (RPKI, RFC 6811) lets an AS drop announcements from the wrong origin.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/routing/images/thumb/sphx_glr_plot_02_youtube_bgp_hijack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/routing/plot_02_youtube_bgp_hijack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The YouTube BGP hijack (24 February 2008)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Scanning
+--------
+
+Nmap's stealth scans and ZMap's Internet-wide scans.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Fyodor&#x27;s &quot;The Art of Port Scanning&quot; collected the ways a scanner reads a host&#x27;s ports from how its TCP stack answers, and released Nmap to run them. A connect scan completes the handshake, so the service may log it; a SYN scan resets after the SYN-ACK and the application never hears of it. The FIN, Xmas and null scans use a line of RFC 793: a closed port answers a segment without SYN, RST or ACK with RST, and an open port stays silent. Windows stacks ignored that line and answered RST everywhere.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/scanning/images/thumb/sphx_glr_plot_01_nmap_scan_types_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/scanning/plot_01_nmap_scan_types`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Nmap's scan types (Fyodor, Phrack 51, 1997)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Durumeric, Wustrow and Halderman&#x27;s ZMap sends one probe per target as fast as the link allows and keeps no per-target state. To spread the load it visits addresses in a pseudorandom order that needs two integers of state: it walks the cyclic group modulo a prime p just above the address space, x_{k+1} = g x_k \bmod p, with g a primitive root. At the gigabit line rate of about 1.49 million minimum-size frames a second, a scan of all of IPv4 takes about 48 minutes.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/scanning/images/thumb/sphx_glr_plot_02_zmap_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/scanning/plot_02_zmap`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">ZMap: Internet-wide scanning in under an hour (2013)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Spoofing
+--------
+
+Forged ARP replies and blind TCP connections from predicted sequence numbers.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="ARP maps an IPv4 address to an Ethernet address and authenticates nothing. RFC 826&#x27;s reception algorithm merges first: if the sender&#x27;s IP is already in the cache, its hardware address is overwritten, whether or not the packet was meant for this host. A forged reply that claims the gateway&#x27;s address with the attacker&#x27;s MAC therefore rewrites the victim&#x27;s entry, and the attacker relays the victim&#x27;s traffic until the real gateway speaks again.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/spoofing/images/thumb/sphx_glr_plot_01_arp_cache_poisoning_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/spoofing/plot_01_arp_cache_poisoning`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">ARP cache poisoning (RFC 826, 1982)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="4.2BSD chose each TCP initial sequence number (ISN) from a counter that grew by 128 a second and 64 a connection. Robert T. Morris showed that an attacker who opens one genuine connection learns the counter, and can then forge a connection from a trusted host, acknowledging the server&#x27;s SYN-ACK without ever seeing it. The trusted host must be silenced first, or its RST resets the forgery. RFC 1948 (1996) added a keyed hash of the connection&#x27;s addresses and ports, so the attacker&#x27;s own connection reveals nothing.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/spoofing/images/thumb/sphx_glr_plot_02_morris_sequence_prediction_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/spoofing/plot_02_morris_sequence_prediction`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Morris's sequence-number prediction (1985)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Traceback
+---------
+
+Finding and measuring floods whose source addresses are forged.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A flood with forged sources still crosses the same routers. Savage, Wetherall, Karlin and Anderson had each router, with small probability p, write an edge (its identity, the next router&#x27;s, and a distance) into the packet. The victim sorts the edges by distance and chains them into the path. A mark from k hops away survives with probability p(1-p)^k, so the farthest router is the rarest coupon, and the victim needs fewer than \ln d / (p(1-p)^{d-1}) packets on average.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/traceback/images/thumb/sphx_glr_plot_01_packet_marking_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/traceback/plot_01_packet_marking`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Probabilistic packet marking (Savage et al., SIGCOMM 2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A victim of a spoofed flood answers each packet to its forged source, so its replies, the backscatter, land uniformly over IPv4. Moore, Voelker and Savage watched a /8, one 256th of the space, and scaled up what they saw: \hat R = (2^{32}/n) \cdot \text{observed}/T. Over three weeks of February 2001 they inferred more than 12,000 attacks on more than 5,000 targets.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/traceback/images/thumb/sphx_glr_plot_02_backscatter_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/traceback/plot_02_backscatter`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Backscatter analysis (Moore, Voelker and Savage, 2001)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/network/dns/index.rst
+   /api/gallery/network/firewalls/index.rst
+   /api/gallery/network/flooding/index.rst
+   /api/gallery/network/routing/index.rst
+   /api/gallery/network/scanning/index.rst
+   /api/gallery/network/spoofing/index.rst
+   /api/gallery/network/traceback/index.rst
+
 
 .. only:: html
 
@@ -36,6 +483,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: network_python.zip </api/gallery/network/network_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: network_jupyter.zip </api/gallery/network/network_jupyter.zip>`
 
 
 .. only:: html

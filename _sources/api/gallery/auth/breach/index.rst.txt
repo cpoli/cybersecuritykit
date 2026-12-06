@@ -1,0 +1,50 @@
+
+
+.. _sphx_glr_api_gallery_auth_breach:
+
+Breach detection
+----------------
+
+Juels and Rivest's honeywords, which turn a cracked password file into an alarm.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Password files keep being stolen and cracked, often long before anyone notices. Ari Juels and Ronald Rivest proposed storing, for every account, k sweetwords: the real password and k - 1 honeywords that look like it. A separate honeychecker holds only the index of the real one. A thief who cracks every hash must still guess, and a honeyword login raises an alarm, so a single attempt is detected with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/breach/images/thumb/sphx_glr_plot_16_juels_rivest_honeywords_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/breach/plot_16_juels_rivest_honeywords`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Honeywords (Juels and Rivest, 2013)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/auth/breach/plot_16_juels_rivest_honeywords
+

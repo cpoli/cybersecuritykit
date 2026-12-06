@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_api_gallery_risk_attack_graphs:
+
+Attack graphs and the kill chain
+--------------------------------
+
+Multi-step intrusions on simulated ``.test`` networks: attack graphs by model
+checking, the intrusion kill chain, and Bayesian attack graphs.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Sheyner, Haines, Jha, Lippmann and Wing wrote each exploit on a network as a rule: if the attacker holds its preconditions, he gains its postconditions. A model checker then enumerates every state the attacker can reach, and the smallest sets of exploits whose removal cuts every path to the goal tell the defender what to fix first.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/attack_graphs/images/thumb/sphx_glr_plot_01_attack_graphs_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/attack_graphs/plot_01_attack_graphs`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Attack graphs by model checking (Sheyner et al., 2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Hutchins, Cloppert and Amin of Lockheed Martin observed that an intrusion must complete seven phases in order, from reconnaissance to actions on objectives, and that the defender wins by breaking any one of them. Detections at several phases multiply the attacker&#x27;s chance of failure: defence in depth in numbers.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/attack_graphs/images/thumb/sphx_glr_plot_02_kill_chain_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/attack_graphs/plot_02_kill_chain`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The intrusion kill chain (Hutchins, Cloppert and Amin, 2011)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Poolsappasit, Dewri and Ray turned the attack graph into a Bayesian network. Each node is an attacker state that holds with some probability: an AND node needs all its parents and their exploits, an OR node any one of them. The defender gets the unconditional risk of every state and, when an intrusion detector reports one state, the updated risk of all the others.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/attack_graphs/images/thumb/sphx_glr_plot_03_bayesian_attack_graph_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/attack_graphs/plot_03_bayesian_attack_graph`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Bayesian attack graphs (Poolsappasit, Dewri and Ray, 2012)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/risk/attack_graphs/plot_01_attack_graphs
+   /api/gallery/risk/attack_graphs/plot_02_kill_chain
+   /api/gallery/risk/attack_graphs/plot_03_bayesian_attack_graph
+

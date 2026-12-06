@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.364** total execution time for 3 files **from api/gallery/pqc/lattices**:
+**00:00.136** total execution time for 3 files **from api/gallery/pqc/lattices**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_05_ntru.py` (``plot_05_ntru.py``)
-     - 00:00.148
+     - 00:00.054
      - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_01_lll_reduction.py` (``plot_01_lll_reduction.py``)
-     - 00:00.111
+     - 00:00.052
      - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_lattices_plot_04_ajtai_sis.py` (``plot_04_ajtai_sis.py``)
-     - 00:00.105
+     - 00:00.031
      - 0.0

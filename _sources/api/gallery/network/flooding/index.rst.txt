@@ -1,0 +1,104 @@
+
+
+.. _sphx_glr_api_gallery_network_flooding:
+
+Flooding
+--------
+
+SYN floods, Smurf, UDP amplification and the Dyn DDoS.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A listening TCP stack holds a backlog slot for each half-open connection until the client&#x27;s ACK arrives or a timeout expires. A flood of SYNs from spoofed, silent sources fills the backlog, and genuine clients are turned away; the New York ISP Panix went down this way in September 1996. Dan Bernstein&#x27;s answer was to keep no state once the backlog is full: encode the connection in the server&#x27;s own initial sequence number, a cookie, and rebuild it from the client&#x27;s ACK.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/flooding/images/thumb/sphx_glr_plot_01_syn_cookies_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/flooding/plot_01_syn_cookies`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">SYN flooding and SYN cookies (Bernstein, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="An ICMP echo request to a network&#x27;s broadcast address is answered by every host on it. If the router in front of that network forwards directed broadcasts from outside, an attacker who forges the victim&#x27;s address turns one request into one reply per host, all aimed at the victim. CERT warned of the smurf program in January 1998, and RFC 2644 (1999) made routers drop directed broadcasts by default.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/flooding/images/thumb/sphx_glr_plot_02_smurf_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/flooding/plot_02_smurf`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Smurf attack (CERT CA-1998-01)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A UDP server answers whoever the source address claims to be. If its response is much larger than the request, an attacker who forges the victim&#x27;s address gets free bandwidth: the bandwidth amplification factor (BAF) is the ratio of UDP payload lengths. Christian Rossow measured fourteen protocols; NTP&#x27;s monlist reached 556.9 and carried the record attacks of early 2014. The cure for every amplifier at once is source-address validation at the attacker&#x27;s network (BCP 38).">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/flooding/images/thumb/sphx_glr_plot_03_rossow_amplification_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/flooding/plot_03_rossow_amplification`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Amplification hell (Rossow, 2014)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="On 21 October 2016 the Mirai botnet, made of cameras, video recorders and routers that still had factory passwords, flooded the managed DNS provider Dyn in three waves. Sites whose name servers sat only at Dyn could not be resolved for hours. The bots sent ordinary-looking queries, and resolvers whose lookups failed retried, adding legitimate load just when capacity ran short.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/flooding/images/thumb/sphx_glr_plot_04_dyn_ddos_capacity_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/flooding/plot_04_dyn_ddos_capacity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Dyn DDoS (21 October 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/network/flooding/plot_01_syn_cookies
+   /api/gallery/network/flooding/plot_02_smurf
+   /api/gallery/network/flooding/plot_03_rossow_amplification
+   /api/gallery/network/flooding/plot_04_dyn_ddos_capacity
+

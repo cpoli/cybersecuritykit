@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.967233Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.967233Z",
+      "mimetype": null,
+      "name": "plot_13_totp_clock_drift.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/otp/plot_13_totp_clock_drift.ipynb",
+      "size": 4959,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.966985Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.966985Z",
+      "mimetype": null,
+      "name": "plot_11_lamport_hash_chains.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/otp/plot_11_lamport_hash_chains.ipynb",
+      "size": 3892,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.967098Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.967098Z",
+      "mimetype": null,
+      "name": "plot_12_hotp_counter_codes.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/otp/plot_12_hotp_counter_codes.ipynb",
+      "size": 4289,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.994621Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.995115Z",
+  "mimetype": null,
+  "name": "otp",
+  "path": "jupyterlite_contents/api/gallery/auth/otp",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

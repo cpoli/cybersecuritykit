@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.software.core.base &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/software/core/base';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/software/core/base.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.software.core.base</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.software.core.base</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Frozen result dataclasses for :mod:`cybersecuritykit.software`."""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">_validation</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"ASLRResult"</span><span class="p">,</span>
+    <span class="s2">"ConcolicResult"</span><span class="p">,</span>
+    <span class="s2">"FuzzResult"</span><span class="p">,</span>
+    <span class="s2">"Gadget"</span><span class="p">,</span>
+    <span class="s2">"HeartbleedResult"</span><span class="p">,</span>
+    <span class="s2">"Instruction"</span><span class="p">,</span>
+    <span class="s2">"Layout"</span><span class="p">,</span>
+    <span class="s2">"Mitigations"</span><span class="p">,</span>
+    <span class="s2">"Program"</span><span class="p">,</span>
+    <span class="s2">"QueryResult"</span><span class="p">,</span>
+    <span class="s2">"Region"</span><span class="p">,</span>
+    <span class="s2">"SmashResult"</span><span class="p">,</span>
+    <span class="s2">"SymbolicPath"</span><span class="p">,</span>
+    <span class="s2">"VMResult"</span><span class="p">,</span>
+    <span class="s2">"XSSResult"</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">MAX_ASLR_BITS</span> <span class="o">=</span> <span class="mi">8</span>
+
+
+<div class="viewcode-block" id="Mitigations">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.Mitigations">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Mitigations</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Switchable defences of the toy VM.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    canary : bool</span>
+<span class="sd">        StackGuard canaries: ``CANARY`` pushes a secret word and ``CHECK`` aborts</span>
+<span class="sd">        when it changed. Off, the slot is still reserved but holds zero.</span>
+<span class="sd">    wx : bool</span>
+<span class="sd">        W^X: code is readable and executable, data and stack readable and</span>
+<span class="sd">        writable, never both. Off, every mapped byte is all three.</span>
+<span class="sd">    aslr_bits : int</span>
+<span class="sd">        Bits of randomization (0 to 8) of the toy libc base and the stack top,</span>
+<span class="sd">        in steps of 16 bytes.</span>
+<span class="sd">    cfi : bool</span>
+<span class="sd">        Control-flow integrity: returns must match a shadow stack and indirect</span>
+<span class="sd">        calls must land on an ``ENTRY`` label.</span>
+<span class="sd">    """</span>
+
+    <span class="n">canary</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+    <span class="n">wx</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+    <span class="n">aslr_bits</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">cfi</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"canary"</span><span class="p">,</span> <span class="s2">"wx"</span><span class="p">,</span> <span class="s2">"cfi"</span><span class="p">):</span>
+            <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">))</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">bool</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> must be a bool"</span><span class="p">)</span>
+        <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">aslr_bits</span><span class="p">,</span> <span class="s2">"aslr_bits"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">aslr_bits</span> <span class="o">&gt;</span> <span class="n">MAX_ASLR_BITS</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"aslr_bits must be at most </span><span class="si">{</span><span class="n">MAX_ASLR_BITS</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="Instruction">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.Instruction">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Instruction</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One decoded toy-VM instruction.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    address : int</span>
+<span class="sd">        Where it starts.</span>
+<span class="sd">    mnemonic : str</span>
+<span class="sd">        Its name, such as ``"MOVI"``.</span>
+<span class="sd">    operands : tuple of int</span>
+<span class="sd">        Register numbers and 16-bit immediates, in source order.</span>
+<span class="sd">    size : int</span>
+<span class="sd">        Its length in bytes.</span>
+<span class="sd">    text : str</span>
+<span class="sd">        Assembly text, such as ``"MOVI r0, 0x3000"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">address</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">mnemonic</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">operands</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">size</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">text</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="Program">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.Program">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Program</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An assembled toy-VM program.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    text : bytes</span>
+<span class="sd">        Code (and read-only strings), loaded at ``text_base``.</span>
+<span class="sd">    data : bytes</span>
+<span class="sd">        Writable globals, loaded at ``data_base``.</span>
+<span class="sd">    text_base, data_base : int</span>
+<span class="sd">        Load addresses.</span>
+<span class="sd">    symbols : tuple of tuple</span>
+<span class="sd">        Every label and its address, sorted by name.</span>
+<span class="sd">    """</span>
+
+    <span class="n">text</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">text_base</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">data_base</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">symbols</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+
+<div class="viewcode-block" id="Program.address">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.Program.address">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">address</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Return the address of label ``name``.</span>
+
+<span class="sd">        Raises</span>
+<span class="sd">        ------</span>
+<span class="sd">        ValueError</span>
+<span class="sd">            The program has no such label.</span>
+<span class="sd">        """</span>
+        <span class="k">for</span> <span class="n">label</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">symbols</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">label</span> <span class="o">==</span> <span class="n">name</span><span class="p">:</span>
+                <span class="k">return</span> <span class="n">value</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"no label </span><span class="si">{</span><span class="n">name</span><span class="si">!r}</span><span class="s2">"</span><span class="p">)</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="Layout">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.Layout">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Layout</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Where one run placed the randomized parts of memory.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    libc_base : int</span>
+<span class="sd">        Load address of the toy libc.</span>
+<span class="sd">    stack_top : int</span>
+<span class="sd">        Highest stack address; the environment sits just below it.</span>
+<span class="sd">    canary : int</span>
+<span class="sd">        The run's canary word, used only when canaries are on.</span>
+<span class="sd">    """</span>
+
+    <span class="n">libc_base</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">stack_top</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">canary</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="Region">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.Region">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Region</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A mapped region of toy-VM memory.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    name : str</span>
+<span class="sd">        ``"text"``, ``"data"``, ``"libc"`` or ``"stack"``.</span>
+<span class="sd">    start, end : int</span>
+<span class="sd">        Half-open address range.</span>
+<span class="sd">    permissions : str</span>
+<span class="sd">        ``"rwx"``-style flags, such as ``"r-x"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">start</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">end</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">permissions</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="VMResult">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.VMResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">VMResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""How a toy-VM run ended.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    outcome : str</span>
+<span class="sd">        ``"exit"`` (``HALT``), ``"shell"`` (the toy privileged action ran),</span>
+<span class="sd">        ``"abort"`` (a planted ``ABORT``), ``"fault"`` or ``"timeout"``.</span>
+<span class="sd">    reason : str</span>
+<span class="sd">        A human-readable explanation of the outcome.</span>
+<span class="sd">    output : bytes</span>
+<span class="sd">        Everything written to the output tape.</span>
+<span class="sd">    shell_command : bytes or None</span>
+<span class="sd">        The string passed to ``SHELL``, when it ran.</span>
+<span class="sd">    steps : int</span>
+<span class="sd">        Instructions executed.</span>
+<span class="sd">    coverage : frozenset of tuple</span>
+<span class="sd">        Control-flow edges ``(from, to)`` taken by jumps, branches, calls and returns.</span>
+<span class="sd">    layout : Layout</span>
+<span class="sd">        The run's libc base, stack top and canary.</span>
+<span class="sd">    mitigation : str or None</span>
+<span class="sd">        ``"canary"``, ``"wx"`` or ``"cfi"`` when that defence stopped the run.</span>
+<span class="sd">    """</span>
+
+    <span class="n">outcome</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">reason</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">output</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">shell_command</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">steps</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">coverage</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+    <span class="n">layout</span><span class="p">:</span> <span class="n">Layout</span>
+    <span class="n">mitigation</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">crashed</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Whether the run ended in an ``abort`` or a ``fault``."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">outcome</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"abort"</span><span class="p">,</span> <span class="s2">"fault"</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="SmashResult">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.SmashResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SmashResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Repeated stack smashing against a stack shifted by unknown environment sizes.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    sled_length : int</span>
+<span class="sd">        NOPs in front of the shellcode.</span>
+<span class="sd">    jitter : int</span>
+<span class="sd">        Largest environment size; each trial draws one uniformly from 0 to it.</span>
+<span class="sd">    trials : int</span>
+<span class="sd">        Attempts made.</span>
+<span class="sd">    successes : int</span>
+<span class="sd">        Attempts that reached ``SHELL``.</span>
+<span class="sd">    success_rate : float</span>
+<span class="sd">        ``successes / trials``.</span>
+<span class="sd">    expected_rate : float</span>
+<span class="sd">        The landing probability ``(min(sled, jitter) + 1) / (jitter + 1)``.</span>
+<span class="sd">    environment_sizes : tuple of int</span>
+<span class="sd">        The size drawn for each trial.</span>
+<span class="sd">    target_address : int</span>
+<span class="sd">        The return address the attacker wrote: the buffer's address with an</span>
+<span class="sd">        empty environment.</span>
+<span class="sd">    """</span>
+
+    <span class="n">sled_length</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">jitter</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">trials</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">successes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">success_rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">expected_rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">environment_sizes</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">target_address</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="Gadget">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.Gadget">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Gadget</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A short instruction sequence ending in ``RET``, reusable in a ROP chain.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    address : int</span>
+<span class="sd">        Where it starts; it need not be an instruction boundary of the program.</span>
+<span class="sd">    instructions : tuple of Instruction</span>
+<span class="sd">        The decoded sequence, ``RET`` last.</span>
+<span class="sd">    text : str</span>
+<span class="sd">        The sequence as assembly, joined with ``"; "``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">address</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">instructions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Instruction</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">text</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="ASLRResult">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.ASLRResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ASLRResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of :func:`~cybersecuritykit.software.systems.aslr.aslr_brute_force`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    bits : int</span>
+<span class="sd">        Bits of libc randomization.</span>
+<span class="sd">    rerandomize : bool</span>
+<span class="sd">        Whether every attempt met a freshly randomized target.</span>
+<span class="sd">    attempts : int</span>
+<span class="sd">        Attacks sent, the successful one included.</span>
+<span class="sd">    success : bool</span>
+<span class="sd">        Whether one of them reached ``system("/bin/sh")``.</span>
+<span class="sd">    libc_base : int or None</span>
+<span class="sd">        The libc base that worked, or ``None``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">bits</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">rerandomize</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">attempts</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">success</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">libc_base</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="HeartbleedResult">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.HeartbleedResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HeartbleedResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of :func:`~cybersecuritykit.software.systems.heartbleed.heartbleed`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    payload : bytes</span>
+<span class="sd">        Bytes the heartbeat request actually carried.</span>
+<span class="sd">    claimed_length : int</span>
+<span class="sd">        Length the request claimed.</span>
+<span class="sd">    response : bytes</span>
+<span class="sd">        What the server echoed back.</span>
+<span class="sd">    leaked : bytes</span>
+<span class="sd">        The part of the response beyond the payload: memory the client never sent.</span>
+<span class="sd">    """</span>
+
+    <span class="n">payload</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">claimed_length</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">response</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">leaked</span><span class="p">:</span> <span class="nb">bytes</span></div>
+
+
+
+<div class="viewcode-block" id="FuzzResult">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.FuzzResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">FuzzResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A fuzzing campaign against one toy program.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    executions : int</span>
+<span class="sd">        Inputs run.</span>
+<span class="sd">    crashes : int</span>
+<span class="sd">        Runs that ended in an ``abort`` or a ``fault``.</span>
+<span class="sd">    first_crash : bytes or None</span>
+<span class="sd">        The first crashing input.</span>
+<span class="sd">    first_crash_at : int or None</span>
+<span class="sd">        Its 1-based execution number.</span>
+<span class="sd">    coverage_history : tuple of int</span>
+<span class="sd">        Distinct control-flow edges seen after each execution.</span>
+<span class="sd">    corpus : tuple of bytes</span>
+<span class="sd">        Seeds and inputs kept because they reached new edges; empty for random fuzzing.</span>
+<span class="sd">    """</span>
+
+    <span class="n">executions</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">crashes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">first_crash</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">first_crash_at</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">coverage_history</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">corpus</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="SymbolicPath">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.SymbolicPath">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SymbolicPath</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One feasible path, found by symbolic execution.</span>
+
+<span class="sd">    From :func:`~cybersecuritykit.software.systems.symbolic.symbolic_execute`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    constraints : tuple of str</span>
+<span class="sd">        The path condition, one branch decision per entry, over input bytes</span>
+<span class="sd">        ``in[0]``, ``in[1]``, ... (arithmetic is modulo 2**16).</span>
+<span class="sd">    outcome : str</span>
+<span class="sd">        ``"exit"``, ``"abort"`` or ``"timeout"``.</span>
+<span class="sd">    example : bytes</span>
+<span class="sd">        An input that satisfies the path condition.</span>
+<span class="sd">    """</span>
+
+    <span class="n">constraints</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">outcome</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">example</span><span class="p">:</span> <span class="nb">bytes</span></div>
+
+
+
+<div class="viewcode-block" id="ConcolicResult">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.ConcolicResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ConcolicResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A DART-style directed test run.</span>
+
+<span class="sd">    From :func:`~cybersecuritykit.software.systems.symbolic.concolic_test`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    inputs : tuple of bytes</span>
+<span class="sd">        Every input executed, in order; the first is random.</span>
+<span class="sd">    paths : tuple of tuple of str</span>
+<span class="sd">        The path condition each input followed.</span>
+<span class="sd">    crash : bytes or None</span>
+<span class="sd">        The first input that reached ``ABORT``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">inputs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">paths</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">crash</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="QueryResult">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.QueryResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">QueryResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A login attempt on the toy query language.</span>
+
+<span class="sd">    From :func:`~cybersecuritykit.software.systems.web.login`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    sql : str</span>
+<span class="sd">        The statement the page sent.</span>
+<span class="sd">    rows : tuple of tuple of str</span>
+<span class="sd">        The ``(name, role)`` rows it returned.</span>
+<span class="sd">    user : str or None</span>
+<span class="sd">        The account logged in as: the first row's name, or None.</span>
+<span class="sd">    """</span>
+
+    <span class="n">sql</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">rows</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">user</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="XSSResult">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.core.base.XSSResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">XSSResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A rendered page, from :func:`~cybersecuritykit.software.systems.web.reflected_xss`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    page : str</span>
+<span class="sd">        The HTML sent to the victim's browser.</span>
+<span class="sd">    scripts : tuple of str</span>
+<span class="sd">        Every script body the page would run.</span>
+<span class="sd">    injected : tuple of str</span>
+<span class="sd">        The scripts the page's template did not contain.</span>
+<span class="sd">    """</span>
+
+    <span class="n">page</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">scripts</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">injected</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.sidechannel.systems.power &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/sidechannel/systems/power';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/sidechannel/systems/power.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.sidechannel.systems.power</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.sidechannel.systems.power</h1><div class="highlight"><pre>
+<span></span><span class="sa">r</span><span class="sd">"""Simple and differential power analysis (Kocher, Jaffe and Jun, CRYPTO 1999).</span>
+
+<span class="sd">A chip draws current in proportion to the bits it switches, so its power</span>
+<span class="sd">trace is a running record of the data it handles. *Simple* power analysis</span>
+<span class="sd">reads the operation sequence of one exponentiation off a single trace.</span>
+<span class="sd">*Differential* power analysis needs no model of the trace at all: guess a key</span>
+<span class="sd">byte, predict one bit of an intermediate value for every plaintext, split the</span>
+<span class="sd">traces by that bit and subtract the means,</span>
+
+<span class="sd">.. math::</span>
+
+<span class="sd">   \Delta_k[t] = \overline{T[t] \mid b_k = 1} - \overline{T[t] \mid b_k = 0},</span>
+
+<span class="sd">which shows a peak at the sample :math:`t` where the device handled the bit</span>
+<span class="sd">only for the right guess :math:`k`. Correlation power analysis (Brier, Clavier</span>
+<span class="sd">and Olivier, CHES 2004) replaces the one-bit split by Pearson's correlation</span>
+<span class="sd">with the Hamming weight of the whole intermediate byte.</span>
+
+<span class="sd">The simulated devices leak exactly the Hamming-weight model plus seeded</span>
+<span class="sd">Gaussian noise; real traces need alignment, filtering and far more samples.</span>
+<span class="sd">"""</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">operator</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Sequence</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">_validation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">DEFAULT_SEED</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.core.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">RSAPrivateKey</span><span class="p">,</span> <span class="n">RSAPublicKey</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.sidechannel.core.base</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">ExponentRecoveryResult</span><span class="p">,</span>
+    <span class="n">KeyByteResult</span><span class="p">,</span>
+    <span class="n">PowerTraces</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.sidechannel.utils.montgomery</span><span class="w"> </span><span class="kn">import</span> <span class="n">montgomery_power</span><span class="p">,</span> <span class="n">to_montgomery</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.sidechannel.utils.noise</span><span class="w"> </span><span class="kn">import</span> <span class="n">check_noise</span><span class="p">,</span> <span class="n">jitter</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.sidechannel.utils.statistics</span><span class="w"> </span><span class="kn">import</span> <span class="n">centered</span><span class="p">,</span> <span class="n">hamming_weight</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.symmetric.systems.aes</span><span class="w"> </span><span class="kn">import</span> <span class="n">AES_SBOX</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"LEAK_SAMPLES"</span><span class="p">,</span>
+    <span class="s2">"MULTIPLY_LEVEL"</span><span class="p">,</span>
+    <span class="s2">"SQUARE_LEVEL"</span><span class="p">,</span>
+    <span class="s2">"aes_power_traces"</span><span class="p">,</span>
+    <span class="s2">"cpa_attack"</span><span class="p">,</span>
+    <span class="s2">"dpa_attack"</span><span class="p">,</span>
+    <span class="s2">"modexp_power_trace"</span><span class="p">,</span>
+    <span class="s2">"spa_attack"</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">LEAK_SAMPLES</span> <span class="o">=</span> <span class="mi">32</span>
+<span class="sd">"""int: Key-dependent samples of an AES trace: 16 AddRoundKey bytes, then 16 S-box outputs."""</span>
+
+<span class="n">SQUARE_LEVEL</span> <span class="o">=</span> <span class="mf">1.0</span>
+<span class="sd">"""float: Mean power of a modular squaring in :func:`modexp_power_trace`."""</span>
+
+<span class="n">MULTIPLY_LEVEL</span> <span class="o">=</span> <span class="mf">1.6</span>
+<span class="sd">"""float: Mean power of a modular multiplication, which loads a second operand."""</span>
+
+<span class="n">_OP_SAMPLES</span> <span class="o">=</span> <span class="mi">6</span>
+<span class="n">_GAP_SAMPLES</span> <span class="o">=</span> <span class="mi">2</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_check_key</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="s2">"key"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">key</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">16</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"key must be 16 bytes (AES-128)"</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_check_byte</span><span class="p">(</span><span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">byte</span><span class="p">,</span> <span class="s2">"byte"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">byte</span> <span class="o">&gt;</span> <span class="mi">15</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"byte must be a key-byte position from 0 to 15"</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="aes_power_traces">
+<a class="viewcode-back" href="../../../../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.aes_power_traces">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">aes_power_traces</span><span class="p">(</span>
+    <span class="n">key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
+    <span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">noise</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0</span><span class="p">,</span>
+    <span class="n">masked</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="n">fixed</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">extra_samples</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">8</span><span class="p">,</span>
+    <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">PowerTraces</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Simulate the power traces of the first AES round on ``count`` plaintexts.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    key : bytes</span>
+<span class="sd">        The 16-byte AES-128 key inside the device.</span>
+<span class="sd">    count : int</span>
+<span class="sd">        Number of traces, at least 1.</span>
+<span class="sd">    noise : float, default 1.0</span>
+<span class="sd">        Standard deviation of the Gaussian noise on every sample.</span>
+<span class="sd">    masked : bool, default False</span>
+<span class="sd">        Whether the device applies first-order Boolean masking: every S-box</span>
+<span class="sd">        output is XORed with a fresh random byte, and the device leaks the</span>
+<span class="sd">        mask and the masked value instead of the value itself.</span>
+<span class="sd">    fixed : bytes, optional</span>
+<span class="sd">        Encrypt this 16-byte plaintext every time instead of random ones, the</span>
+<span class="sd">        *fixed* class of a TVLA test.</span>
+<span class="sd">    extra_samples : int, default 8</span>
+<span class="sd">        Samples of unrelated switching activity appended to each trace.</span>
+<span class="sd">    seed : int</span>
+<span class="sd">        Seed of the plaintexts, masks and noise.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ~cybersecuritykit.sidechannel.core.base.PowerTraces</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import sidechannel, symmetric</span>
+<span class="sd">    &gt;&gt;&gt; traces = sidechannel.aes_power_traces(bytes(16), 3, noise=0)</span>
+<span class="sd">    &gt;&gt;&gt; traces.count, traces.samples</span>
+<span class="sd">    (3, 40)</span>
+<span class="sd">    &gt;&gt;&gt; traces.traces[0][16] == bin(symmetric.AES_SBOX[traces.plaintexts[0][0]]).count("1")</span>
+<span class="sd">    True</span>
+<span class="sd">    """</span>
+    <span class="n">_check_key</span><span class="p">(</span><span class="n">key</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">count</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">,</span> <span class="n">minimum</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">check_noise</span><span class="p">(</span><span class="n">noise</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">extra_samples</span><span class="p">,</span> <span class="s2">"extra_samples"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">fixed</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">fixed</span><span class="p">,</span> <span class="s2">"fixed"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">fixed</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">16</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"fixed must be a 16-byte plaintext"</span><span class="p">)</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">plaintexts</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">traces</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">count</span><span class="p">):</span>
+        <span class="n">p</span> <span class="o">=</span> <span class="n">fixed</span> <span class="k">if</span> <span class="n">fixed</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">rng</span><span class="o">.</span><span class="n">randbytes</span><span class="p">(</span><span class="mi">16</span><span class="p">)</span>
+        <span class="n">x</span> <span class="o">=</span> <span class="p">[</span><span class="n">a</span> <span class="o">^</span> <span class="n">b</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">key</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">)]</span>
+        <span class="n">y</span> <span class="o">=</span> <span class="p">[</span><span class="n">AES_SBOX</span><span class="p">[</span><span class="n">v</span><span class="p">]</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">x</span><span class="p">]</span>
+        <span class="k">if</span> <span class="n">masked</span><span class="p">:</span>
+            <span class="n">masks</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">randbytes</span><span class="p">(</span><span class="mi">16</span><span class="p">)</span>
+            <span class="n">leak</span> <span class="o">=</span> <span class="p">[</span><span class="o">*</span><span class="n">masks</span><span class="p">,</span> <span class="o">*</span><span class="p">(</span><span class="n">v</span> <span class="o">^</span> <span class="n">m</span> <span class="k">for</span> <span class="n">v</span><span class="p">,</span> <span class="n">m</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">masks</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">))]</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">leak</span> <span class="o">=</span> <span class="p">[</span><span class="o">*</span><span class="n">x</span><span class="p">,</span> <span class="o">*</span><span class="n">y</span><span class="p">]</span>
+        <span class="n">leak</span> <span class="o">+=</span> <span class="p">[</span><span class="n">rng</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">256</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">extra_samples</span><span class="p">)]</span>
+        <span class="n">plaintexts</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
+        <span class="n">traces</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">hamming_weight</span><span class="p">(</span><span class="n">v</span><span class="p">)</span> <span class="o">+</span> <span class="n">jitter</span><span class="p">(</span><span class="n">rng</span><span class="p">,</span> <span class="n">noise</span><span class="p">)</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">leak</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">PowerTraces</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">plaintexts</span><span class="p">),</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">traces</span><span class="p">))</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_columns</span><span class="p">(</span><span class="n">traces</span><span class="p">:</span> <span class="n">PowerTraces</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]]:</span>
+    <span class="k">return</span> <span class="p">[</span><span class="n">centered</span><span class="p">(</span><span class="n">column</span><span class="p">)</span> <span class="k">for</span> <span class="n">column</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="o">*</span><span class="n">traces</span><span class="o">.</span><span class="n">traces</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">)]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_dot</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">float</span><span class="p">],</span> <span class="n">b</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">float</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">math</span><span class="o">.</span><span class="n">fsum</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="n">operator</span><span class="o">.</span><span class="n">mul</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">))</span>
+
+
+<div class="viewcode-block" id="dpa_attack">
+<a class="viewcode-back" href="../../../../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.dpa_attack">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">dpa_attack</span><span class="p">(</span><span class="n">traces</span><span class="p">:</span> <span class="n">PowerTraces</span><span class="p">,</span> <span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">bit</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">KeyByteResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Kocher's difference of means on one bit of the first-round S-box output.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    traces : ~cybersecuritykit.sidechannel.core.base.PowerTraces</span>
+<span class="sd">        Traces with known plaintexts, from :func:`aes_power_traces`.</span>
+<span class="sd">    byte : int</span>
+<span class="sd">        Key-byte position, 0 to 15.</span>
+<span class="sd">    bit : int, default 0</span>
+<span class="sd">        The selection bit of :math:`S(p \\oplus k)`, 0 (least significant) to 7.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ~cybersecuritykit.sidechannel.core.base.KeyByteResult</span>
+<span class="sd">        Each guess scores the largest :math:`|\\Delta_k[t]|` over the trace.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import sidechannel</span>
+<span class="sd">    &gt;&gt;&gt; traces = sidechannel.aes_power_traces(bytes(range(16)), 300, noise=0.5)</span>
+<span class="sd">    &gt;&gt;&gt; sidechannel.dpa_attack(traces, 3).key_byte</span>
+<span class="sd">    3</span>
+<span class="sd">    """</span>
+    <span class="n">_check_byte</span><span class="p">(</span><span class="n">byte</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">bit</span><span class="p">,</span> <span class="s2">"bit"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">bit</span> <span class="o">&gt;</span> <span class="mi">7</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"bit must be from 0 to 7"</span><span class="p">)</span>
+    <span class="n">columns</span> <span class="o">=</span> <span class="n">_columns</span><span class="p">(</span><span class="n">traces</span><span class="p">)</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">traces</span><span class="o">.</span><span class="n">count</span>
+    <span class="n">scores</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">):</span>
+        <span class="n">select</span> <span class="o">=</span> <span class="p">[</span><span class="n">AES_SBOX</span><span class="p">[</span><span class="n">p</span><span class="p">[</span><span class="n">byte</span><span class="p">]</span> <span class="o">^</span> <span class="n">k</span><span class="p">]</span> <span class="o">&gt;&gt;</span> <span class="n">bit</span> <span class="o">&amp;</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">traces</span><span class="o">.</span><span class="n">plaintexts</span><span class="p">]</span>
+        <span class="n">ones</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">select</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">ones</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">n</span><span class="p">):</span>
+            <span class="n">scores</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span>
+            <span class="k">continue</span>
+        <span class="c1"># Columns are centred, so the mean of the zero group is -sum1 / n0.</span>
+        <span class="n">sums</span> <span class="o">=</span> <span class="p">[</span><span class="n">_dot</span><span class="p">(</span><span class="n">select</span><span class="p">,</span> <span class="n">col</span><span class="p">)</span> <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">columns</span><span class="p">]</span>
+        <span class="n">scores</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">s</span> <span class="o">/</span> <span class="n">ones</span> <span class="o">+</span> <span class="n">s</span> <span class="o">/</span> <span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="n">ones</span><span class="p">))</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">sums</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">KeyByteResult</span><span class="p">(</span>
+        <span class="n">key_byte</span><span class="o">=</span><span class="nb">max</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">),</span> <span class="n">key</span><span class="o">=</span><span class="n">scores</span><span class="o">.</span><span class="fm">__getitem__</span><span class="p">),</span> <span class="n">scores</span><span class="o">=</span><span class="nb">tuple</span><span class="p">(</span><span class="n">scores</span><span class="p">),</span> <span class="n">traces</span><span class="o">=</span><span class="n">n</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="cpa_attack">
+<a class="viewcode-back" href="../../../../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.cpa_attack">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">cpa_attack</span><span class="p">(</span><span class="n">traces</span><span class="p">:</span> <span class="n">PowerTraces</span><span class="p">,</span> <span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">KeyByteResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Correlation power analysis (Brier, Clavier and Olivier, 2004) on the S-box output.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    traces : ~cybersecuritykit.sidechannel.core.base.PowerTraces</span>
+<span class="sd">        Traces with known plaintexts.</span>
+<span class="sd">    byte : int</span>
+<span class="sd">        Key-byte position, 0 to 15.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ~cybersecuritykit.sidechannel.core.base.KeyByteResult</span>
+<span class="sd">        Each guess scores the largest :math:`|\\rho|` between</span>
+<span class="sd">        :math:`\\mathrm{HW}(S(p \\oplus k))` and any sample.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import sidechannel</span>
+<span class="sd">    &gt;&gt;&gt; traces = sidechannel.aes_power_traces(bytes(range(16)), 60, noise=1.0)</span>
+<span class="sd">    &gt;&gt;&gt; sidechannel.cpa_attack(traces, 7).key_byte</span>
+<span class="sd">    7</span>
+<span class="sd">    """</span>
+    <span class="n">_check_byte</span><span class="p">(</span><span class="n">byte</span><span class="p">)</span>
+    <span class="n">columns</span> <span class="o">=</span> <span class="n">_columns</span><span class="p">(</span><span class="n">traces</span><span class="p">)</span>
+    <span class="n">norms</span> <span class="o">=</span> <span class="p">[</span><span class="n">_dot</span><span class="p">(</span><span class="n">col</span><span class="p">,</span> <span class="n">col</span><span class="p">)</span> <span class="o">**</span> <span class="mf">0.5</span> <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">columns</span><span class="p">]</span>
+    <span class="n">scores</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">):</span>
+        <span class="n">h</span> <span class="o">=</span> <span class="n">centered</span><span class="p">([</span><span class="nb">float</span><span class="p">(</span><span class="n">hamming_weight</span><span class="p">(</span><span class="n">AES_SBOX</span><span class="p">[</span><span class="n">p</span><span class="p">[</span><span class="n">byte</span><span class="p">]</span> <span class="o">^</span> <span class="n">k</span><span class="p">]))</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">traces</span><span class="o">.</span><span class="n">plaintexts</span><span class="p">])</span>
+        <span class="n">hn</span> <span class="o">=</span> <span class="n">_dot</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">h</span><span class="p">)</span> <span class="o">**</span> <span class="mf">0.5</span>
+        <span class="n">best</span> <span class="o">=</span> <span class="mf">0.0</span>
+        <span class="k">for</span> <span class="n">col</span><span class="p">,</span> <span class="n">norm</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">columns</span><span class="p">,</span> <span class="n">norms</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">norm</span> <span class="ow">and</span> <span class="n">hn</span><span class="p">:</span>
+                <span class="n">best</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">best</span><span class="p">,</span> <span class="nb">abs</span><span class="p">(</span><span class="n">_dot</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">col</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">hn</span> <span class="o">*</span> <span class="n">norm</span><span class="p">))</span>
+        <span class="n">scores</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">best</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">KeyByteResult</span><span class="p">(</span>
+        <span class="n">key_byte</span><span class="o">=</span><span class="nb">max</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">),</span> <span class="n">key</span><span class="o">=</span><span class="n">scores</span><span class="o">.</span><span class="fm">__getitem__</span><span class="p">),</span> <span class="n">scores</span><span class="o">=</span><span class="nb">tuple</span><span class="p">(</span><span class="n">scores</span><span class="p">),</span> <span class="n">traces</span><span class="o">=</span><span class="n">traces</span><span class="o">.</span><span class="n">count</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="modexp_power_trace">
+<a class="viewcode-back" href="../../../../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.modexp_power_trace">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">modexp_power_trace</span><span class="p">(</span>
+    <span class="n">private</span><span class="p">:</span> <span class="n">RSAPrivateKey</span><span class="p">,</span> <span class="n">message</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">noise</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""The power trace of one square-and-multiply exponentiation :math:`m^d \\bmod n`.</span>
+
+<span class="sd">    Each operation is a burst of six samples at :data:`SQUARE_LEVEL` or</span>
+<span class="sd">    :data:`MULTIPLY_LEVEL`, followed by two idle samples at 0.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    private : ~cybersecuritykit.protocols.core.base.RSAPrivateKey</span>
+<span class="sd">        The key inside the device.</span>
+<span class="sd">    message : int</span>
+<span class="sd">        The input, in :math:`[0, n)`.</span>
+<span class="sd">    noise : float, default 0.1</span>
+<span class="sd">        Standard deviation of the noise on every sample.</span>
+<span class="sd">    seed : int</span>
+<span class="sd">        Seed of the noise.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    tuple of float</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import protocols, sidechannel</span>
+<span class="sd">    &gt;&gt;&gt; key = protocols.rsa_key(61, 53, e=17).private</span>
+<span class="sd">    &gt;&gt;&gt; len(sidechannel.modexp_power_trace(key, 42)) == 8 * (11 + bin(key.d).count("1") - 1)</span>
+<span class="sd">    True</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">message</span><span class="p">,</span> <span class="s2">"message"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">message</span> <span class="o">&gt;=</span> <span class="n">private</span><span class="o">.</span><span class="n">n</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"message must be smaller than the modulus"</span><span class="p">)</span>
+    <span class="n">check_noise</span><span class="p">(</span><span class="n">noise</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">_</span><span class="p">,</span> <span class="n">ops</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">montgomery_power</span><span class="p">(</span><span class="n">to_montgomery</span><span class="p">(</span><span class="n">message</span><span class="p">,</span> <span class="n">private</span><span class="o">.</span><span class="n">n</span><span class="p">),</span> <span class="n">private</span><span class="o">.</span><span class="n">d</span><span class="p">,</span> <span class="n">private</span><span class="o">.</span><span class="n">n</span><span class="p">)</span>
+    <span class="n">trace</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">op</span> <span class="ow">in</span> <span class="n">ops</span><span class="p">:</span>
+        <span class="n">level</span> <span class="o">=</span> <span class="n">SQUARE_LEVEL</span> <span class="k">if</span> <span class="n">op</span> <span class="o">==</span> <span class="s2">"S"</span> <span class="k">else</span> <span class="n">MULTIPLY_LEVEL</span>
+        <span class="n">trace</span> <span class="o">+=</span> <span class="p">[</span><span class="n">level</span> <span class="o">+</span> <span class="n">jitter</span><span class="p">(</span><span class="n">rng</span><span class="p">,</span> <span class="n">noise</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">_OP_SAMPLES</span><span class="p">)]</span>
+        <span class="n">trace</span> <span class="o">+=</span> <span class="p">[</span><span class="n">jitter</span><span class="p">(</span><span class="n">rng</span><span class="p">,</span> <span class="n">noise</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">_GAP_SAMPLES</span><span class="p">)]</span>
+    <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">trace</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="spa_attack">
+<a class="viewcode-back" href="../../../../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.spa_attack">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">spa_attack</span><span class="p">(</span><span class="n">public</span><span class="p">:</span> <span class="n">RSAPublicKey</span><span class="p">,</span> <span class="n">trace</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">ExponentRecoveryResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Read the private exponent off a single power trace.</span>
+
+<span class="sd">    The trace is cut into bursts where it rises above a quarter of its peak level,</span>
+<span class="sd">    the bursts are split into two clusters by mean power, and the louder</span>
+<span class="sd">    cluster is taken to be the multiplications. A square followed by a</span>
+<span class="sd">    multiply is a 1 bit, a square alone a 0 bit.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    public : ~cybersecuritykit.protocols.core.base.RSAPublicKey</span>
+<span class="sd">        Used only to check the result.</span>
+<span class="sd">    trace : tuple of float</span>
+<span class="sd">        From :func:`modexp_power_trace`.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ~cybersecuritykit.sidechannel.core.base.ExponentRecoveryResult</span>
+<span class="sd">        ``margins`` holds each burst's mean power minus the cluster boundary.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import protocols, sidechannel</span>
+<span class="sd">    &gt;&gt;&gt; keys = protocols.rsa_keygen(64, seed=2)</span>
+<span class="sd">    &gt;&gt;&gt; trace = sidechannel.modexp_power_trace(keys.private, 1234, seed=1)</span>
+<span class="sd">    &gt;&gt;&gt; sidechannel.spa_attack(keys.public, trace).exponent == keys.private.d</span>
+<span class="sd">    True</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">trace</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"trace must not be empty"</span><span class="p">)</span>
+    <span class="n">threshold</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">trace</span><span class="p">)</span> <span class="o">/</span> <span class="mi">4</span>
+    <span class="n">bursts</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">inside</span> <span class="o">=</span> <span class="kc">False</span>
+    <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">trace</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">v</span> <span class="o">&gt;</span> <span class="n">threshold</span><span class="p">:</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">inside</span><span class="p">:</span>
+                <span class="n">bursts</span><span class="o">.</span><span class="n">append</span><span class="p">([])</span>
+            <span class="n">bursts</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
+        <span class="n">inside</span> <span class="o">=</span> <span class="n">v</span> <span class="o">&gt;</span> <span class="n">threshold</span>
+    <span class="n">levels</span> <span class="o">=</span> <span class="p">[</span><span class="nb">sum</span><span class="p">(</span><span class="n">b</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">b</span><span class="p">)</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">bursts</span><span class="p">]</span>
+    <span class="n">low</span><span class="p">,</span> <span class="n">high</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">levels</span><span class="p">),</span> <span class="nb">max</span><span class="p">(</span><span class="n">levels</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>  <span class="c1"># one-dimensional 2-means</span>
+        <span class="n">boundary</span> <span class="o">=</span> <span class="p">(</span><span class="n">low</span> <span class="o">+</span> <span class="n">high</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span>
+        <span class="n">quiet</span> <span class="o">=</span> <span class="p">[</span><span class="n">v</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">levels</span> <span class="k">if</span> <span class="n">v</span> <span class="o">&lt;=</span> <span class="n">boundary</span><span class="p">]</span> <span class="ow">or</span> <span class="p">[</span><span class="n">low</span><span class="p">]</span>
+        <span class="n">loud</span> <span class="o">=</span> <span class="p">[</span><span class="n">v</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">levels</span> <span class="k">if</span> <span class="n">v</span> <span class="o">&gt;</span> <span class="n">boundary</span><span class="p">]</span> <span class="ow">or</span> <span class="p">[</span><span class="n">high</span><span class="p">]</span>
+        <span class="n">low</span><span class="p">,</span> <span class="n">high</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">quiet</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">quiet</span><span class="p">),</span> <span class="nb">sum</span><span class="p">(</span><span class="n">loud</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">loud</span><span class="p">)</span>
+    <span class="n">boundary</span> <span class="o">=</span> <span class="p">(</span><span class="n">low</span> <span class="o">+</span> <span class="n">high</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span>
+    <span class="n">ops</span> <span class="o">=</span> <span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="s2">"M"</span> <span class="k">if</span> <span class="n">v</span> <span class="o">&gt;</span> <span class="n">boundary</span> <span class="k">else</span> <span class="s2">"S"</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">levels</span><span class="p">)</span>
+    <span class="n">exponent</span> <span class="o">=</span> <span class="mi">1</span>
+    <span class="k">for</span> <span class="n">op</span> <span class="ow">in</span> <span class="n">ops</span><span class="p">:</span>
+        <span class="n">exponent</span> <span class="o">=</span> <span class="n">exponent</span> <span class="o">+</span> <span class="mi">1</span> <span class="k">if</span> <span class="n">op</span> <span class="o">==</span> <span class="s2">"M"</span> <span class="k">else</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">exponent</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">public</span><span class="o">.</span><span class="n">n</span>
+    <span class="n">success</span> <span class="o">=</span> <span class="nb">all</span><span class="p">(</span><span class="nb">pow</span><span class="p">(</span><span class="nb">pow</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">exponent</span><span class="p">,</span> <span class="n">n</span><span class="p">),</span> <span class="n">public</span><span class="o">.</span><span class="n">e</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span> <span class="o">==</span> <span class="n">m</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">ExponentRecoveryResult</span><span class="p">(</span>
+        <span class="n">exponent</span><span class="o">=</span><span class="n">exponent</span><span class="p">,</span>
+        <span class="n">success</span><span class="o">=</span><span class="n">success</span><span class="p">,</span>
+        <span class="n">queries</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+        <span class="n">operations</span><span class="o">=</span><span class="n">ops</span><span class="p">,</span>
+        <span class="n">margins</span><span class="o">=</span><span class="nb">tuple</span><span class="p">(</span><span class="n">v</span> <span class="o">-</span> <span class="n">boundary</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">levels</span><span class="p">),</span>
+    <span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

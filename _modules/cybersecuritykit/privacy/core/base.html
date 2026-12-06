@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.privacy.core.base &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/privacy/core/base';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/privacy/core/base.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.privacy.core.base</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.privacy.core.base</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Frozen result dataclasses for :mod:`cybersecuritykit.privacy`.</span>
+
+<span class="sd">Every dataset here is synthetic and seeded: the people, residents, ratings</span>
+<span class="sd">and genotypes are generated by seeded functions in</span>
+<span class="sd">``cybersecuritykit.privacy.systems`` and describe no one.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"AnonymizedTable"</span><span class="p">,</span>
+    <span class="s2">"CensusReconstruction"</span><span class="p">,</span>
+    <span class="s2">"CensusStat"</span><span class="p">,</span>
+    <span class="s2">"CensusTables"</span><span class="p">,</span>
+    <span class="s2">"ClassificationData"</span><span class="p">,</span>
+    <span class="s2">"DisclosureResult"</span><span class="p">,</span>
+    <span class="s2">"DPSGDResult"</span><span class="p">,</span>
+    <span class="s2">"EquivalenceClass"</span><span class="p">,</span>
+    <span class="s2">"ExponentialChoice"</span><span class="p">,</span>
+    <span class="s2">"GeneralizedRecord"</span><span class="p">,</span>
+    <span class="s2">"HistogramModel"</span><span class="p">,</span>
+    <span class="s2">"HomerTest"</span><span class="p">,</span>
+    <span class="s2">"LabeledRecords"</span><span class="p">,</span>
+    <span class="s2">"LaplaceRelease"</span><span class="p">,</span>
+    <span class="s2">"LinkageResult"</span><span class="p">,</span>
+    <span class="s2">"MembershipAttack"</span><span class="p">,</span>
+    <span class="s2">"Person"</span><span class="p">,</span>
+    <span class="s2">"PrivacyBudget"</span><span class="p">,</span>
+    <span class="s2">"PrivacyLoss"</span><span class="p">,</span>
+    <span class="s2">"QueryRelease"</span><span class="p">,</span>
+    <span class="s2">"RandomizedResponseResult"</span><span class="p">,</span>
+    <span class="s2">"RapporEstimate"</span><span class="p">,</span>
+    <span class="s2">"RapporReports"</span><span class="p">,</span>
+    <span class="s2">"Rating"</span><span class="p">,</span>
+    <span class="s2">"RatingsDataset"</span><span class="p">,</span>
+    <span class="s2">"RDPAccount"</span><span class="p">,</span>
+    <span class="s2">"ReconstructionResult"</span><span class="p">,</span>
+    <span class="s2">"Resident"</span><span class="p">,</span>
+    <span class="s2">"SparseMatch"</span><span class="p">,</span>
+    <span class="s2">"TrackerAttack"</span><span class="p">,</span>
+    <span class="s2">"Uniqueness"</span><span class="p">,</span>
+<span class="p">]</span>
+
+
+<div class="viewcode-block" id="RandomizedResponseResult">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.RandomizedResponseResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RandomizedResponseResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A survey run with Warner's randomized response.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    responses : tuple of bool</span>
+<span class="sd">        What each respondent said, after the spinner.</span>
+<span class="sd">    p : float</span>
+<span class="sd">        Probability of answering the direct question.</span>
+<span class="sd">    true_fraction : float</span>
+<span class="sd">        Share of respondents truly in group A (unknown to the interviewer).</span>
+<span class="sd">    yes_fraction : float</span>
+<span class="sd">        Observed share of yes answers, :math:`\\hat\\lambda`.</span>
+<span class="sd">    estimate : float</span>
+<span class="sd">        Warner's estimate :math:`(\\hat\\lambda - (1 - p)) / (2p - 1)`; it can</span>
+<span class="sd">        leave :math:`[0, 1]` by chance.</span>
+<span class="sd">    standard_error : float</span>
+<span class="sd">        Square root of Warner's variance at the estimate clipped to [0, 1].</span>
+<span class="sd">    epsilon : float</span>
+<span class="sd">        Local privacy loss :math:`|\\ln(p / (1 - p))|`, infinite when ``p`` is 0 or 1.</span>
+<span class="sd">    """</span>
+
+    <span class="n">responses</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">p</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">true_fraction</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">yes_fraction</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">estimate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">standard_error</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">epsilon</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="Person">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.Person">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Person</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One invented person of the synthetic population.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    name : str</span>
+<span class="sd">        Invented identifier such as ``"Person 0001"``.</span>
+<span class="sd">    zip_code : str</span>
+<span class="sd">        Five-digit ZIP code.</span>
+<span class="sd">    sex : str</span>
+<span class="sd">        ``"F"`` or ``"M"``.</span>
+<span class="sd">    birth_date : str</span>
+<span class="sd">        ISO date ``YYYY-MM-DD``.</span>
+<span class="sd">    age : int</span>
+<span class="sd">        Age in whole years at the reference date.</span>
+<span class="sd">    condition : str</span>
+<span class="sd">        The sensitive attribute: a diagnosis.</span>
+<span class="sd">    """</span>
+
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">zip_code</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">sex</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">birth_date</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">age</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">condition</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="TrackerAttack">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.TrackerAttack">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">TrackerAttack</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A refused statistical query answered through a tracker.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    direct : float or None</span>
+<span class="sd">        The database's answer to the query itself, ``None`` when refused.</span>
+<span class="sd">    answer : float</span>
+<span class="sd">        The attacker's answer, :math:`q(C \\lor T) + q(C \\lor \\lnot T) - q(T) - q(\\lnot T)`.</span>
+<span class="sd">    truth : float</span>
+<span class="sd">        The true value of the query.</span>
+<span class="sd">    queries : tuple of float</span>
+<span class="sd">        The four permitted answers used, empty when the direct query was answered.</span>
+<span class="sd">    """</span>
+
+    <span class="n">direct</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">answer</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">truth</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">queries</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="Uniqueness">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.Uniqueness">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Uniqueness</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""How identifying a quasi-identifier is in a population.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    quasi : tuple of str</span>
+<span class="sd">        The attributes combined.</span>
+<span class="sd">    total : int</span>
+<span class="sd">        Number of people.</span>
+<span class="sd">    unique : int</span>
+<span class="sd">        People alone in their class.</span>
+<span class="sd">    fraction : float</span>
+<span class="sd">        ``unique / total``.</span>
+<span class="sd">    class_sizes : tuple of int</span>
+<span class="sd">        Sizes of every class, ascending.</span>
+<span class="sd">    """</span>
+
+    <span class="n">quasi</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">total</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">unique</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">fraction</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">class_sizes</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="LinkageResult">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.LinkageResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LinkageResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A de-identified release joined to a named voter roll.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    quasi : tuple of str</span>
+<span class="sd">        The join attributes.</span>
+<span class="sd">    released : int</span>
+<span class="sd">        Records in the release.</span>
+<span class="sd">    linked : int</span>
+<span class="sd">        Records matching exactly one voter.</span>
+<span class="sd">    correct : int</span>
+<span class="sd">        Links that name the right person.</span>
+<span class="sd">    links : tuple of tuple of str</span>
+<span class="sd">        ``(voter name, released condition)`` for every link.</span>
+<span class="sd">    """</span>
+
+    <span class="n">quasi</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">released</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">linked</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">correct</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">links</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="GeneralizedRecord">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.GeneralizedRecord">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">GeneralizedRecord</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A released record with generalized quasi-identifiers.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    zip_code : str</span>
+<span class="sd">        ZIP code with masked trailing digits, such as ``"130**"``.</span>
+<span class="sd">    age : str</span>
+<span class="sd">        Exact age, a band such as ``"20-29"``, or ``"*"``.</span>
+<span class="sd">    sex : str</span>
+<span class="sd">        ``"F"``, ``"M"`` or ``"*"``.</span>
+<span class="sd">    condition : str</span>
+<span class="sd">        The sensitive value, released as is.</span>
+<span class="sd">    """</span>
+
+    <span class="n">zip_code</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">age</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">sex</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">condition</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="AnonymizedTable">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.AnonymizedTable">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">AnonymizedTable</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A generalized release of the private table.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    records : tuple of GeneralizedRecord</span>
+<span class="sd">        The released records, in the private table's order.</span>
+<span class="sd">    levels : tuple of int</span>
+<span class="sd">        The ``(zip, age, sex)`` generalization levels.</span>
+<span class="sd">    suppressed : int</span>
+<span class="sd">        Records withheld from the release.</span>
+<span class="sd">    """</span>
+
+    <span class="n">records</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">GeneralizedRecord</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">levels</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+    <span class="n">suppressed</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="EquivalenceClass">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.EquivalenceClass">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">EquivalenceClass</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Records sharing one generalized quasi-identifier.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    zip_code : str</span>
+<span class="sd">    age : str</span>
+<span class="sd">    sex : str</span>
+<span class="sd">    conditions : tuple of str</span>
+<span class="sd">        The sensitive values of its records.</span>
+<span class="sd">    """</span>
+
+    <span class="n">zip_code</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">age</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">sex</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">conditions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="DisclosureResult">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.DisclosureResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DisclosureResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What a release reveals about one person whose quasi-identifier is known.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    candidates : int</span>
+<span class="sd">        Released records consistent with the attacker's knowledge.</span>
+<span class="sd">    conditions : tuple of str</span>
+<span class="sd">        Their distinct sensitive values, sorted.</span>
+<span class="sd">    disclosed : str or None</span>
+<span class="sd">        The person's condition when only one value remains.</span>
+<span class="sd">    confidence : float</span>
+<span class="sd">        Share of the candidates with the most common value, 0 if none.</span>
+<span class="sd">    """</span>
+
+    <span class="n">candidates</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">conditions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">disclosed</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">confidence</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="QueryRelease">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.QueryRelease">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">QueryRelease</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Noisy answers to subset-sum queries.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    queries : tuple of int</span>
+<span class="sd">        Each query as a bit mask: bit ``i`` set means position ``i`` is summed.</span>
+<span class="sd">    answers : tuple of int</span>
+<span class="sd">        The perturbed sums.</span>
+<span class="sd">    noise : int</span>
+<span class="sd">        Bound :math:`E` on the absolute perturbation.</span>
+<span class="sd">    """</span>
+
+    <span class="n">queries</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">answers</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">noise</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="ReconstructionResult">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.ReconstructionResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ReconstructionResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A database reconstructed from noisy subset sums.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    truth : tuple of int</span>
+<span class="sd">        The secret bits.</span>
+<span class="sd">    candidate : tuple of int</span>
+<span class="sd">        The first candidate consistent with every answer.</span>
+<span class="sd">    errors : int</span>
+<span class="sd">        Hamming distance between candidate and truth.</span>
+<span class="sd">    queries : int</span>
+<span class="sd">        Number of queries answered.</span>
+<span class="sd">    noise : int</span>
+<span class="sd">        Noise bound :math:`E`.</span>
+<span class="sd">    bound : int</span>
+<span class="sd">        Dinur and Nissim's guarantee :math:`4E` when all queries are asked.</span>
+<span class="sd">    """</span>
+
+    <span class="n">truth</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">candidate</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">errors</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">queries</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">noise</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">bound</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="Resident">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.Resident">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">order</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Resident</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One invented resident of a census block.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    age : int</span>
+<span class="sd">    sex : str</span>
+<span class="sd">        ``"F"`` or ``"M"``.</span>
+<span class="sd">    race : str</span>
+<span class="sd">        ``"A"`` or ``"B"``, two abstract categories.</span>
+<span class="sd">    """</span>
+
+    <span class="n">age</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">sex</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">race</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="CensusStat">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.CensusStat">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">CensusStat</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One published row: count, median age and mean age of a group.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    group : str</span>
+<span class="sd">        ``"total"``, a sex or a race.</span>
+<span class="sd">    count : int</span>
+<span class="sd">    median : float or None</span>
+<span class="sd">        ``None`` for an empty group.</span>
+<span class="sd">    mean : float or None</span>
+<span class="sd">        ``None`` for an empty group.</span>
+<span class="sd">    """</span>
+
+    <span class="n">group</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">count</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">median</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">mean</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="CensusTables">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.CensusTables">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">CensusTables</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The statistics a block publishes.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    stats : tuple of CensusStat</span>
+<span class="sd">    """</span>
+
+    <span class="n">stats</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">CensusStat</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="CensusReconstruction">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.CensusReconstruction">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">CensusReconstruction</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Every block consistent with the published tables.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    solutions : tuple of tuple of Resident</span>
+<span class="sd">        Distinct consistent blocks, each sorted.</span>
+<span class="sd">    truncated : bool</span>
+<span class="sd">        The search stopped at its limit.</span>
+<span class="sd">    """</span>
+
+    <span class="n">solutions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Resident</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">truncated</span><span class="p">:</span> <span class="nb">bool</span></div>
+
+
+
+<div class="viewcode-block" id="LaplaceRelease">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.LaplaceRelease">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LaplaceRelease</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Noisy releases of one numeric query by the Laplace mechanism.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    value : float</span>
+<span class="sd">        The true answer, which is never published.</span>
+<span class="sd">    sensitivity : float</span>
+<span class="sd">        Largest change of the answer between neighbouring datasets.</span>
+<span class="sd">    epsilon : float</span>
+<span class="sd">    scale : float</span>
+<span class="sd">        Laplace scale :math:`b = \\Delta / \\varepsilon`.</span>
+<span class="sd">    releases : tuple of float</span>
+<span class="sd">        Independent noisy answers.</span>
+<span class="sd">    """</span>
+
+    <span class="n">value</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">sensitivity</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">epsilon</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">scale</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">releases</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="ExponentialChoice">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.ExponentialChoice">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ExponentialChoice</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A selection by the exponential mechanism.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    candidates : tuple of str</span>
+<span class="sd">    scores : tuple of float</span>
+<span class="sd">        Utility of each candidate on the private data.</span>
+<span class="sd">    probabilities : tuple of float</span>
+<span class="sd">        Selection probability of each candidate.</span>
+<span class="sd">    choices : tuple of str</span>
+<span class="sd">        Independent selections.</span>
+<span class="sd">    """</span>
+
+    <span class="n">candidates</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">scores</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">probabilities</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">choices</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="PrivacyBudget">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.PrivacyBudget">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PrivacyBudget</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An :math:`(\\varepsilon, \\delta)` differential privacy guarantee.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    epsilon : float</span>
+<span class="sd">    delta : float</span>
+<span class="sd">    """</span>
+
+    <span class="n">epsilon</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">delta</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="PrivacyLoss">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.PrivacyLoss">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PrivacyLoss</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Sampled privacy loss of ``k`` composed Laplace releases.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    epsilon : float</span>
+<span class="sd">        Per-release budget.</span>
+<span class="sd">    k : int</span>
+<span class="sd">        Number of composed releases.</span>
+<span class="sd">    losses : tuple of float</span>
+<span class="sd">        One total privacy loss per sampled transcript.</span>
+<span class="sd">    mean : float</span>
+<span class="sd">    """</span>
+
+    <span class="n">epsilon</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">k</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">losses</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">mean</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="RDPAccount">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.RDPAccount">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RDPAccount</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Renyi differential privacy ledger converted to :math:`(\\varepsilon, \\delta)`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    alphas : tuple of float</span>
+<span class="sd">        Renyi orders tracked.</span>
+<span class="sd">    rdp : tuple of float</span>
+<span class="sd">        Composed Renyi epsilon at each order.</span>
+<span class="sd">    epsilons : tuple of float</span>
+<span class="sd">        The :math:`(\\varepsilon, \\delta)` epsilon each order implies.</span>
+<span class="sd">    epsilon : float</span>
+<span class="sd">        The best of ``epsilons``.</span>
+<span class="sd">    alpha : float</span>
+<span class="sd">        The order that attains it.</span>
+<span class="sd">    steps : int</span>
+<span class="sd">    delta : float</span>
+<span class="sd">    """</span>
+
+    <span class="n">alphas</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">rdp</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">epsilons</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">epsilon</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">alpha</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">steps</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">delta</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="ClassificationData">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.ClassificationData">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ClassificationData</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A synthetic two-class dataset in the plane.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    features : tuple of tuple of float</span>
+<span class="sd">        One ``(x1, x2)`` point per example.</span>
+<span class="sd">    labels : tuple of int</span>
+<span class="sd">        Class 0 or 1 of each example.</span>
+<span class="sd">    """</span>
+
+    <span class="n">features</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">labels</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="DPSGDResult">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.DPSGDResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DPSGDResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A logistic regression trained by differentially private SGD.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    weights : tuple of float</span>
+<span class="sd">    bias : float</span>
+<span class="sd">    accuracy : float</span>
+<span class="sd">        Training accuracy of the final model.</span>
+<span class="sd">    losses : tuple of float</span>
+<span class="sd">        Mean training log loss after each step.</span>
+<span class="sd">    epsilon : float</span>
+<span class="sd">        Moments-accountant budget at the requested delta; ``inf`` without noise.</span>
+<span class="sd">    delta : float</span>
+<span class="sd">    """</span>
+
+    <span class="n">weights</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">bias</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">accuracy</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">losses</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">epsilon</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">delta</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="RapporReports">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.RapporReports">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RapporReports</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One RAPPOR report per client, each a Bloom-filter-sized bit mask.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    bits : int</span>
+<span class="sd">        Bloom filter size :math:`k`.</span>
+<span class="sd">    hashes : int</span>
+<span class="sd">        Hash functions :math:`h`.</span>
+<span class="sd">    f : float</span>
+<span class="sd">        Permanent randomized response noise.</span>
+<span class="sd">    p : float</span>
+<span class="sd">        Instantaneous probability of reporting 1 for a 0 bit.</span>
+<span class="sd">    q : float</span>
+<span class="sd">        Instantaneous probability of reporting 1 for a 1 bit.</span>
+<span class="sd">    reports : tuple of int</span>
+<span class="sd">        Bit ``i`` of a report is bit ``i`` of the integer.</span>
+<span class="sd">    epsilon : float</span>
+<span class="sd">        Longitudinal budget :math:`2h\\ln((1 - f/2)/(f/2))`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">bits</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">hashes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">f</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">p</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">q</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">reports</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">epsilon</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="RapporEstimate">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.RapporEstimate">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RapporEstimate</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Decoded frequencies of candidate strings from RAPPOR reports.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    candidates : tuple of str</span>
+<span class="sd">    counts : tuple of int</span>
+<span class="sd">        Reports with each bit set.</span>
+<span class="sd">    bloom_estimates : tuple of float</span>
+<span class="sd">        Debiased number of true Bloom filters with each bit set.</span>
+<span class="sd">    estimates : tuple of float</span>
+<span class="sd">        Least-squares count of clients holding each candidate.</span>
+<span class="sd">    """</span>
+
+    <span class="n">candidates</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">counts</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">bloom_estimates</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">estimates</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="Rating">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.Rating">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Rating</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One star rating in a sparse ratings release.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    item : int</span>
+<span class="sd">        Item (film) index.</span>
+<span class="sd">    stars : int</span>
+<span class="sd">        Rating from 1 to 5.</span>
+<span class="sd">    day : int</span>
+<span class="sd">        Day of the year it was given, 0 to 364.</span>
+<span class="sd">    """</span>
+
+    <span class="n">item</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">stars</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">day</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="RatingsDataset">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.RatingsDataset">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RatingsDataset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A synthetic, pseudonymous ratings release: one record per user.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    records : tuple of tuple of Rating</span>
+<span class="sd">        Record ``u`` is everything user ``u`` rated.</span>
+<span class="sd">    items : int</span>
+<span class="sd">        Size of the catalogue.</span>
+<span class="sd">    """</span>
+
+    <span class="n">records</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Rating</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">items</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="SparseMatch">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.SparseMatch">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SparseMatch</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Scoreboard of the Narayanan-Shmatikov de-anonymization attack.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    scores : tuple of float</span>
+<span class="sd">        Weighted similarity of the auxiliary information to each record.</span>
+<span class="sd">    eccentricity : float</span>
+<span class="sd">        ``(best - second best) / standard deviation`` of the scores.</span>
+<span class="sd">    phi : float</span>
+<span class="sd">        Eccentricity needed to declare a match.</span>
+<span class="sd">    match : int or None</span>
+<span class="sd">        Index of the matched record, or ``None`` when no record stands out.</span>
+<span class="sd">    """</span>
+
+    <span class="n">scores</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">eccentricity</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">phi</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">match</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="HomerTest">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.HomerTest">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HomerTest</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Homer et al.'s test of whether a genotype is in a pooled mixture.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    distances : tuple of float</span>
+<span class="sd">        Per-SNP :math:`D_j = |Y_j - Pop_j| - |Y_j - M_j|`.</span>
+<span class="sd">    mean_distance : float</span>
+<span class="sd">        Mean of the distances.</span>
+<span class="sd">    t_statistic : float</span>
+<span class="sd">        One-sample :math:`t` statistic of the distances.</span>
+<span class="sd">    threshold : float</span>
+<span class="sd">        Statistic above which the individual is declared in the mixture.</span>
+<span class="sd">    member : bool</span>
+<span class="sd">        Whether the statistic exceeds the threshold.</span>
+<span class="sd">    """</span>
+
+    <span class="n">distances</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">mean_distance</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">t_statistic</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">threshold</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">member</span><span class="p">:</span> <span class="nb">bool</span></div>
+
+
+
+<div class="viewcode-block" id="LabeledRecords">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.LabeledRecords">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">LabeledRecords</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Synthetic binary-feature records with binary labels.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    features : tuple of tuple of int</span>
+<span class="sd">        One 0/1 feature vector per record.</span>
+<span class="sd">    labels : tuple of int</span>
+<span class="sd">        One 0/1 label per record.</span>
+<span class="sd">    """</span>
+
+    <span class="n">features</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">labels</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="HistogramModel">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.HistogramModel">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HistogramModel</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A lookup-table classifier: label counts for every feature vector seen.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    width : int</span>
+<span class="sd">        Number of features.</span>
+<span class="sd">    cells : tuple of tuple</span>
+<span class="sd">        ``(features, (count of label 0, count of label 1))`` per cell: a tuple</span>
+<span class="sd">        of int features and a pair of float counts.</span>
+<span class="sd">    smoothing : float</span>
+<span class="sd">        Additive (Laplace) smoothing of the confidences.</span>
+<span class="sd">    epsilon : float or None</span>
+<span class="sd">        Differential privacy budget of the counts, ``None`` when exact.</span>
+<span class="sd">    """</span>
+
+    <span class="n">width</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">cells</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">smoothing</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">epsilon</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="MembershipAttack">
+<a class="viewcode-back" href="../../../../api/privacy.html#cybersecuritykit.privacy.core.base.MembershipAttack">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MembershipAttack</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A threshold membership-inference attack calibrated on shadow models.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    threshold : float</span>
+<span class="sd">        Confidence above which a record is declared a member.</span>
+<span class="sd">    accuracy : float</span>
+<span class="sd">        Fraction of members and outsiders classified correctly.</span>
+<span class="sd">    advantage : float</span>
+<span class="sd">        True positive rate minus false positive rate.</span>
+<span class="sd">    member_scores : tuple of float</span>
+<span class="sd">        Target-model confidence in the true label of each member.</span>
+<span class="sd">    outsider_scores : tuple of float</span>
+<span class="sd">        The same for each outsider.</span>
+<span class="sd">    """</span>
+
+    <span class="n">threshold</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">accuracy</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">advantage</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">member_scores</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">outsider_scores</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

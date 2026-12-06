@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-30T12:59:12.977203Z",
+      "created": "2026-12-06T06:32:22.968978Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-30T12:59:09.965261Z",
+      "last_modified": "2026-12-06T06:32:22.968978Z",
       "mimetype": null,
       "name": "plot_01_tutte.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/lorenz/plot_01_tutte.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-30T12:59:12.977203Z",
+  "created": "2026-12-06T06:32:24.998581Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-30T12:59:12.977203Z",
+  "last_modified": "2026-12-06T06:32:24.998641Z",
   "mimetype": null,
   "name": "lorenz",
   "path": "jupyterlite_contents/api/gallery/classical/lorenz",

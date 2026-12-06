@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975466Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975466Z",
+      "mimetype": null,
+      "name": "plot_02_youtube_bgp_hijack.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/routing/plot_02_youtube_bgp_hijack.ipynb",
+      "size": 3766,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975361Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975361Z",
+      "mimetype": null,
+      "name": "plot_01_bellovin_rip_host_route.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/routing/plot_01_bellovin_rip_host_route.ipynb",
+      "size": 3967,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.010515Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.010790Z",
+  "mimetype": null,
+  "name": "routing",
+  "path": "jupyterlite_contents/api/gallery/network/routing",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

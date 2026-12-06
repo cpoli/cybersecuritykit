@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.network.core.base &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/network/core/base';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/network/core/base.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.network.core.base</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.network.core.base</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Frozen packet, traffic and result dataclasses for :mod:`cybersecuritykit.network`.</span>
+
+<span class="sd">A :class:`Packet` is a record of header fields, never bytes on a wire: there</span>
+<span class="sd">is no socket anywhere in the package, and every address is checked to lie in</span>
+<span class="sd">an RFC 5737 documentation block.</span>
+<span class="sd">"""</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">ipaddress</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">_validation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.network.utils.addresses</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">check_address</span><span class="p">,</span>
+    <span class="n">check_asn</span><span class="p">,</span>
+    <span class="n">check_mac</span><span class="p">,</span>
+    <span class="n">check_port</span><span class="p">,</span>
+    <span class="n">check_prefix</span><span class="p">,</span>
+    <span class="n">check_time</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"ANOMALY_KINDS"</span><span class="p">,</span>
+    <span class="s2">"ARP_OPS"</span><span class="p">,</span>
+    <span class="s2">"ARP_POLICIES"</span><span class="p">,</span>
+    <span class="s2">"DNS_POISON_METHODS"</span><span class="p">,</span>
+    <span class="s2">"DOH_TRANSPORTS"</span><span class="p">,</span>
+    <span class="s2">"FIREWALL_ACTIONS"</span><span class="p">,</span>
+    <span class="s2">"ICMP_TYPES"</span><span class="p">,</span>
+    <span class="s2">"PROTOCOLS"</span><span class="p">,</span>
+    <span class="s2">"RIP_INFINITY"</span><span class="p">,</span>
+    <span class="s2">"ROUTE_SOURCES"</span><span class="p">,</span>
+    <span class="s2">"SCAN_KINDS"</span><span class="p">,</span>
+    <span class="s2">"STACK_STYLES"</span><span class="p">,</span>
+    <span class="s2">"TCP_FLAGS"</span><span class="p">,</span>
+    <span class="s2">"AmplificationResult"</span><span class="p">,</span>
+    <span class="s2">"ArpCache"</span><span class="p">,</span>
+    <span class="s2">"ArpPacket"</span><span class="p">,</span>
+    <span class="s2">"ArpPoisonResult"</span><span class="p">,</span>
+    <span class="s2">"AsGraph"</span><span class="p">,</span>
+    <span class="s2">"BackscatterResult"</span><span class="p">,</span>
+    <span class="s2">"DdosResult"</span><span class="p">,</span>
+    <span class="s2">"DnsPoisonResult"</span><span class="p">,</span>
+    <span class="s2">"FilterResult"</span><span class="p">,</span>
+    <span class="s2">"FirewallRule"</span><span class="p">,</span>
+    <span class="s2">"HijackResult"</span><span class="p">,</span>
+    <span class="s2">"HostStack"</span><span class="p">,</span>
+    <span class="s2">"MarkingResult"</span><span class="p">,</span>
+    <span class="s2">"ObserverView"</span><span class="p">,</span>
+    <span class="s2">"Packet"</span><span class="p">,</span>
+    <span class="s2">"ReflectionResult"</span><span class="p">,</span>
+    <span class="s2">"RipUpdate"</span><span class="p">,</span>
+    <span class="s2">"Route"</span><span class="p">,</span>
+    <span class="s2">"RoutingTable"</span><span class="p">,</span>
+    <span class="s2">"RuleAnomaly"</span><span class="p">,</span>
+    <span class="s2">"ScanEstimate"</span><span class="p">,</span>
+    <span class="s2">"ScanOrder"</span><span class="p">,</span>
+    <span class="s2">"ScanResult"</span><span class="p">,</span>
+    <span class="s2">"SequencePredictionResult"</span><span class="p">,</span>
+    <span class="s2">"SmurfResult"</span><span class="p">,</span>
+    <span class="s2">"SynFloodResult"</span><span class="p">,</span>
+    <span class="s2">"Traffic"</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">PROTOCOLS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"tcp"</span><span class="p">,</span> <span class="s2">"udp"</span><span class="p">,</span> <span class="s2">"icmp"</span><span class="p">)</span>
+<span class="sd">"""Transport protocols a simulated :class:`Packet` may carry."""</span>
+
+<span class="n">TCP_FLAGS</span> <span class="o">=</span> <span class="s2">"FSRPAUEC"</span>
+<span class="sd">"""TCP flag letters, in order FIN, SYN, RST, PSH, ACK, URG, ECE and CWR."""</span>
+
+<span class="n">ICMP_TYPES</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"echo"</span><span class="p">,</span> <span class="s2">"echo-reply"</span><span class="p">,</span> <span class="s2">"unreachable"</span><span class="p">,</span> <span class="s2">"redirect"</span><span class="p">)</span>
+<span class="sd">"""ICMP message types the simulations use, carried in :attr:`Packet.flags`."""</span>
+
+<span class="n">_HEADER</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"tcp"</span><span class="p">:</span> <span class="mi">20</span><span class="p">,</span> <span class="s2">"udp"</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span> <span class="s2">"icmp"</span><span class="p">:</span> <span class="mi">8</span><span class="p">}</span>
+
+
+<div class="viewcode-block" id="Packet">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.Packet">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Packet</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One simulated IPv4 packet, as header fields.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : float</span>
+<span class="sd">        Seconds since the start of the simulation.</span>
+<span class="sd">    src, dst : str</span>
+<span class="sd">        Addresses in the RFC 5737 documentation blocks.</span>
+<span class="sd">    protocol : str</span>
+<span class="sd">        ``"tcp"``, ``"udp"`` or ``"icmp"``.</span>
+<span class="sd">    sport, dport : int</span>
+<span class="sd">        Ports, 0 to 65535; zero for ICMP.</span>
+<span class="sd">    flags : str</span>
+<span class="sd">        For TCP, a set of flag letters from :data:`TCP_FLAGS` such as ``"S"``</span>
+<span class="sd">        or ``"SA"``; for ICMP, one of :data:`ICMP_TYPES`; empty for UDP.</span>
+<span class="sd">    seq, ack : int</span>
+<span class="sd">        TCP sequence and acknowledgment numbers, below :math:`2^{32}`.</span>
+<span class="sd">    payload : bytes</span>
+<span class="sd">        Application data.</span>
+<span class="sd">    label : str</span>
+<span class="sd">        Ground truth for detection: ``"benign"`` or the attack that sent it.</span>
+<span class="sd">    """</span>
+
+    <span class="n">time</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">src</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">dst</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">protocol</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">sport</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">dport</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">flags</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span>
+    <span class="n">seq</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">ack</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">payload</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">""</span>
+    <span class="n">label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"benign"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">check_time</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">time</span><span class="p">)</span>
+        <span class="n">check_address</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">src</span><span class="p">,</span> <span class="s2">"src"</span><span class="p">)</span>
+        <span class="n">check_address</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dst</span><span class="p">,</span> <span class="s2">"dst"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">protocol</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">PROTOCOLS</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"protocol must be one of </span><span class="si">{</span><span class="n">PROTOCOLS</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">check_port</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">sport</span><span class="p">,</span> <span class="s2">"sport"</span><span class="p">)</span>
+        <span class="n">check_port</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dport</span><span class="p">,</span> <span class="s2">"dport"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">protocol</span> <span class="o">==</span> <span class="s2">"tcp"</span><span class="p">:</span>
+            <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">f</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">TCP_FLAGS</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">flags</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">flags</span><span class="p">))</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">flags</span>
+            <span class="p">):</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"TCP flags must be distinct letters from </span><span class="si">{</span><span class="n">TCP_FLAGS</span><span class="si">!r}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="bp">self</span><span class="o">.</span><span class="n">protocol</span> <span class="o">==</span> <span class="s2">"icmp"</span><span class="p">:</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">flags</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ICMP_TYPES</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"ICMP flags must be one of </span><span class="si">{</span><span class="n">ICMP_TYPES</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="bp">self</span><span class="o">.</span><span class="n">flags</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"UDP packets carry no flags"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"seq"</span><span class="p">,</span> <span class="s2">"ack"</span><span class="p">):</span>
+            <span class="n">value</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+            <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">value</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="o">**</span><span class="mi">32</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> must be below 2**32"</span><span class="p">)</span>
+        <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">payload</span><span class="p">,</span> <span class="s2">"payload"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">label</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"label must be a non-empty string"</span><span class="p">)</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">size</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Bytes on the wire, a 20-byte IPv4 header plus the transport header and payload."""</span>
+        <span class="k">return</span> <span class="mi">20</span> <span class="o">+</span> <span class="n">_HEADER</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">protocol</span><span class="p">]</span> <span class="o">+</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">payload</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="Traffic">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.Traffic">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Traffic</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A time-ordered trace of simulated packets over the window ``[start, end]``.</span>
+
+<span class="sd">    This is the interface :mod:`cybersecuritykit.detection` consumes; its</span>
+<span class="sd">    fields are stable.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    packets : tuple of Packet</span>
+<span class="sd">        Sorted by :attr:`Packet.time`.</span>
+<span class="sd">    start, end : float</span>
+<span class="sd">        The observation window in seconds.</span>
+<span class="sd">    """</span>
+
+    <span class="n">packets</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Packet</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">start</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">end</span><span class="p">:</span> <span class="nb">float</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__len__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">packets</span><span class="p">)</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">labels</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""The distinct :attr:`Packet.label` values, sorted."""</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">({</span><span class="n">packet</span><span class="o">.</span><span class="n">label</span> <span class="k">for</span> <span class="n">packet</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">packets</span><span class="p">}))</span>
+
+<div class="viewcode-block" id="Traffic.labelled">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.Traffic.labelled">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">labelled</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"Traffic"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""The packets carrying ``label``, over the same window."""</span>
+        <span class="n">kept</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">packet</span> <span class="k">for</span> <span class="n">packet</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">packets</span> <span class="k">if</span> <span class="n">packet</span><span class="o">.</span><span class="n">label</span> <span class="o">==</span> <span class="n">label</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">Traffic</span><span class="p">(</span><span class="n">kept</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">start</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">end</span><span class="p">)</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="SequencePredictionResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.SequencePredictionResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SequencePredictionResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of Morris's blind TCP spoofing attack.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    scheme : str</span>
+<span class="sd">        The server's ISN generator.</span>
+<span class="sd">    observed : int</span>
+<span class="sd">        The ISN the attacker saw on its own connection.</span>
+<span class="sd">    actual : int</span>
+<span class="sd">        The ISN the server gave the forged connection.</span>
+<span class="sd">    predictions : tuple of int</span>
+<span class="sd">        The attacker's guesses, most likely first.</span>
+<span class="sd">    guesses_used : int</span>
+<span class="sd">        Blind ACKs sent before success or giving up.</span>
+<span class="sd">    packets : int</span>
+<span class="sd">        Packets the attacker sent: its own SYN and RST, the forged SYN, the ACKs.</span>
+<span class="sd">    success : bool</span>
+<span class="sd">        Whether a guess completed the forged handshake.</span>
+<span class="sd">    reason : str</span>
+<span class="sd">        ``"predicted"``, ``"no guess matched"`` or ``"reset by trusted host"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">observed</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">actual</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">predictions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">guesses_used</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">packets</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">success</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">reason</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<span class="n">ROUTE_SOURCES</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"connected"</span><span class="p">,</span> <span class="s2">"static"</span><span class="p">,</span> <span class="s2">"rip"</span><span class="p">)</span>
+<span class="sd">"""Where a :class:`Route` came from."""</span>
+
+<span class="n">RIP_INFINITY</span> <span class="o">=</span> <span class="mi">16</span>
+<span class="sd">"""The RIP metric that means unreachable (RFC 1058)."""</span>
+
+
+<div class="viewcode-block" id="Route">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.Route">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Route</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One routing-table entry.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    prefix : str</span>
+<span class="sd">        Destination network in CIDR form, inside an RFC 5737 block.</span>
+<span class="sd">    next_hop : str</span>
+<span class="sd">        The neighbour to forward to.</span>
+<span class="sd">    metric : int</span>
+<span class="sd">        Hop count, 0 to :data:`RIP_INFINITY`; 16 means unreachable.</span>
+<span class="sd">    source : str</span>
+<span class="sd">        One of :data:`ROUTE_SOURCES`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">prefix</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">next_hop</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">metric</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">source</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"rip"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">check_prefix</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">prefix</span><span class="p">)</span>
+        <span class="n">check_address</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">next_hop</span><span class="p">,</span> <span class="s2">"next_hop"</span><span class="p">)</span>
+        <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">metric</span><span class="p">,</span> <span class="s2">"metric"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">metric</span> <span class="o">&gt;</span> <span class="n">RIP_INFINITY</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"metric must be at most </span><span class="si">{</span><span class="n">RIP_INFINITY</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">source</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ROUTE_SOURCES</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"source must be one of </span><span class="si">{</span><span class="n">ROUTE_SOURCES</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="RoutingTable">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.RoutingTable">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RoutingTable</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An immutable routing table with longest-prefix-match lookup.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    routes : tuple of Route</span>
+<span class="sd">        At most one route per prefix.</span>
+<span class="sd">    """</span>
+
+    <span class="n">routes</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Route</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">all</span><span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">route</span><span class="p">,</span> <span class="n">Route</span><span class="p">)</span> <span class="k">for</span> <span class="n">route</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">routes</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s2">"routes must be Route instances"</span><span class="p">)</span>
+        <span class="nb">object</span><span class="o">.</span><span class="fm">__setattr__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"routes"</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">routes</span><span class="p">))</span>
+
+<div class="viewcode-block" id="RoutingTable.lookup">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.RoutingTable.lookup">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">lookup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">address</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"Route | None"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""The reachable route with the longest prefix containing ``address``, if any."""</span>
+        <span class="n">check_address</span><span class="p">(</span><span class="n">address</span><span class="p">)</span>
+        <span class="n">target</span> <span class="o">=</span> <span class="n">ipaddress</span><span class="o">.</span><span class="n">IPv4Address</span><span class="p">(</span><span class="n">address</span><span class="p">)</span>
+        <span class="n">best</span><span class="p">:</span> <span class="n">Route</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="n">best_length</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span>
+        <span class="k">for</span> <span class="n">route</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">routes</span><span class="p">:</span>
+            <span class="n">network</span> <span class="o">=</span> <span class="n">ipaddress</span><span class="o">.</span><span class="n">IPv4Network</span><span class="p">(</span><span class="n">route</span><span class="o">.</span><span class="n">prefix</span><span class="p">)</span>
+            <span class="n">usable</span> <span class="o">=</span> <span class="n">route</span><span class="o">.</span><span class="n">metric</span> <span class="o">&lt;</span> <span class="n">RIP_INFINITY</span> <span class="ow">and</span> <span class="n">target</span> <span class="ow">in</span> <span class="n">network</span>
+            <span class="k">if</span> <span class="n">usable</span> <span class="ow">and</span> <span class="n">network</span><span class="o">.</span><span class="n">prefixlen</span> <span class="o">&gt;</span> <span class="n">best_length</span><span class="p">:</span>
+                <span class="n">best</span><span class="p">,</span> <span class="n">best_length</span> <span class="o">=</span> <span class="n">route</span><span class="p">,</span> <span class="n">network</span><span class="o">.</span><span class="n">prefixlen</span>
+        <span class="k">return</span> <span class="n">best</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="RipUpdate">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.RipUpdate">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RipUpdate</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A router's table after processing one RIP response.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    table : RoutingTable</span>
+<span class="sd">        The table after the update.</span>
+<span class="sd">    accepted : tuple of Route</span>
+<span class="sd">        Routes installed or changed, with the metric plus one.</span>
+<span class="sd">    rejected : tuple of Route</span>
+<span class="sd">        Advertised routes not installed, with the metric plus one.</span>
+<span class="sd">    """</span>
+
+    <span class="n">table</span><span class="p">:</span> <span class="n">RoutingTable</span>
+    <span class="n">accepted</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Route</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">rejected</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Route</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<span class="n">ARP_OPS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"request"</span><span class="p">,</span> <span class="s2">"reply"</span><span class="p">)</span>
+<span class="sd">"""ARP operation codes."""</span>
+
+<span class="n">ARP_POLICIES</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"rfc826"</span><span class="p">,</span> <span class="s2">"static"</span><span class="p">)</span>
+<span class="sd">"""How an :class:`ArpCache` treats incoming packets."""</span>
+
+<span class="n">_UNKNOWN_MAC</span> <span class="o">=</span> <span class="s2">"00:00:5e:00:53:00"</span>
+
+
+<div class="viewcode-block" id="ArpPacket">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ArpPacket">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ArpPacket</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One simulated ARP packet on an Ethernet segment.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    op : str</span>
+<span class="sd">        ``"request"`` or ``"reply"``.</span>
+<span class="sd">    sender_ip, target_ip : str</span>
+<span class="sd">        Documentation addresses.</span>
+<span class="sd">    sender_mac, target_mac : str</span>
+<span class="sd">        RFC 7042 documentation MACs; a request's target MAC is unknown and</span>
+<span class="sd">        defaults to ``00:00:5e:00:53:00``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">op</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">sender_ip</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">sender_mac</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">target_ip</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">target_mac</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">_UNKNOWN_MAC</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">op</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ARP_OPS</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"op must be one of </span><span class="si">{</span><span class="n">ARP_OPS</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">check_address</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">sender_ip</span><span class="p">,</span> <span class="s2">"sender_ip"</span><span class="p">)</span>
+        <span class="n">check_mac</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">sender_mac</span><span class="p">,</span> <span class="s2">"sender_mac"</span><span class="p">)</span>
+        <span class="n">check_address</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">target_ip</span><span class="p">,</span> <span class="s2">"target_ip"</span><span class="p">)</span>
+        <span class="n">check_mac</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">target_mac</span><span class="p">,</span> <span class="s2">"target_mac"</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ArpCache">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ArpCache">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ArpCache</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A host's IP-to-MAC translation table.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    owner : str</span>
+<span class="sd">        The host's own IP address.</span>
+<span class="sd">    entries : tuple of tuple of str</span>
+<span class="sd">        ``(ip, mac)`` pairs, at most one per IP.</span>
+<span class="sd">    policy : str</span>
+<span class="sd">        ``"rfc826"`` merges every packet as RFC 826 prescribes; ``"static"``</span>
+<span class="sd">        never changes the table.</span>
+<span class="sd">    """</span>
+
+    <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">entries</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">policy</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"rfc826"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">check_address</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">owner</span><span class="p">,</span> <span class="s2">"owner"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">policy</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ARP_POLICIES</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"policy must be one of </span><span class="si">{</span><span class="n">ARP_POLICIES</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">entries</span><span class="p">:</span>
+            <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">entry</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">2</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"entries must be (ip, mac) pairs"</span><span class="p">)</span>
+            <span class="n">check_address</span><span class="p">(</span><span class="n">entry</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="s2">"entry ip"</span><span class="p">)</span>
+            <span class="n">check_mac</span><span class="p">(</span><span class="n">entry</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="s2">"entry mac"</span><span class="p">)</span>
+        <span class="nb">object</span><span class="o">.</span><span class="fm">__setattr__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"entries"</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">entries</span><span class="p">)</span><span class="o">.</span><span class="n">items</span><span class="p">())))</span>
+
+<div class="viewcode-block" id="ArpCache.resolve">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ArpCache.resolve">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">resolve</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ip</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"str | None"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""The cached MAC for ``ip``, or ``None``."""</span>
+        <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">entries</span><span class="p">)</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">ip</span><span class="p">)</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="ArpPoisonResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ArpPoisonResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ArpPoisonResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of an ARP-spoofing man-in-the-middle run.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    policy : str</span>
+<span class="sd">        The victim's cache policy.</span>
+<span class="sd">    frames : int</span>
+<span class="sd">        Frames the victim sent to its gateway.</span>
+<span class="sd">    intercepted : int</span>
+<span class="sd">        Frames that went to the attacker's MAC instead.</span>
+<span class="sd">    fraction : float</span>
+<span class="sd">        ``intercepted / frames``.</span>
+<span class="sd">    final_mac : str</span>
+<span class="sd">        The MAC the victim held for the gateway at the end.</span>
+<span class="sd">    """</span>
+
+    <span class="n">policy</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">frames</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">intercepted</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">fraction</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">final_mac</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<span class="n">FIREWALL_ACTIONS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"allow"</span><span class="p">,</span> <span class="s2">"deny"</span><span class="p">)</span>
+<span class="sd">"""What a :class:`FirewallRule` does with a matching packet."""</span>
+
+<span class="n">ANOMALY_KINDS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"shadowing"</span><span class="p">,</span> <span class="s2">"correlation"</span><span class="p">,</span> <span class="s2">"generalization"</span><span class="p">,</span> <span class="s2">"redundancy"</span><span class="p">)</span>
+<span class="sd">"""The rule-pair anomalies of Al-Shaer and Hamed (2004)."""</span>
+
+<span class="n">_ALL_PORTS</span> <span class="o">=</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">65535</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_port_range</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">2</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> must be a (low, high) pair of ports"</span><span class="p">)</span>
+    <span class="n">check_port</span><span class="p">(</span><span class="n">value</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">name</span><span class="p">)</span>
+    <span class="n">check_port</span><span class="p">(</span><span class="n">value</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">name</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">value</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">value</span><span class="p">[</span><span class="mi">1</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> must have low &lt;= high"</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="FirewallRule">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.FirewallRule">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">FirewallRule</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One packet-filter rule.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    action : str</span>
+<span class="sd">        ``"allow"`` or ``"deny"``.</span>
+<span class="sd">    protocol : str</span>
+<span class="sd">        ``"any"`` or one of :data:`PROTOCOLS`.</span>
+<span class="sd">    src, dst : str</span>
+<span class="sd">        ``"any"`` or a CIDR prefix inside an RFC 5737 block.</span>
+<span class="sd">    sport, dport : tuple of int</span>
+<span class="sd">        Inclusive port ranges; ICMP packets carry port 0.</span>
+<span class="sd">    established : bool</span>
+<span class="sd">        Match only TCP packets with ACK set: the stateless test for "a reply</span>
+<span class="sd">        to a connection opened from inside", which a forged ACK also passes.</span>
+<span class="sd">    name : str</span>
+<span class="sd">        A label for reports.</span>
+<span class="sd">    """</span>
+
+    <span class="n">action</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">protocol</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"any"</span>
+    <span class="n">src</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"any"</span>
+    <span class="n">dst</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"any"</span>
+    <span class="n">sport</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">_ALL_PORTS</span>
+    <span class="n">dport</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">_ALL_PORTS</span>
+    <span class="n">established</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">action</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">FIREWALL_ACTIONS</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"action must be one of </span><span class="si">{</span><span class="n">FIREWALL_ACTIONS</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">protocol</span> <span class="o">!=</span> <span class="s2">"any"</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">protocol</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">PROTOCOLS</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"protocol must be 'any' or one of </span><span class="si">{</span><span class="n">PROTOCOLS</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"src"</span><span class="p">,</span> <span class="s2">"dst"</span><span class="p">):</span>
+            <span class="k">if</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span> <span class="o">!=</span> <span class="s2">"any"</span><span class="p">:</span>
+                <span class="n">check_prefix</span><span class="p">(</span><span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">),</span> <span class="n">name</span><span class="p">)</span>
+        <span class="n">_port_range</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">sport</span><span class="p">,</span> <span class="s2">"sport"</span><span class="p">)</span>
+        <span class="n">_port_range</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dport</span><span class="p">,</span> <span class="s2">"dport"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">established</span><span class="p">,</span> <span class="nb">bool</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s2">"established must be a bool"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">established</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">protocol</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"any"</span><span class="p">,</span> <span class="s2">"tcp"</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"established applies to TCP only"</span><span class="p">)</span>
+
+<div class="viewcode-block" id="FirewallRule.matches">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.FirewallRule.matches">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">matches</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">packet</span><span class="p">:</span> <span class="n">Packet</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Whether ``packet`` satisfies every field of this rule (statelessly)."""</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">protocol</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"any"</span><span class="p">,</span> <span class="n">packet</span><span class="o">.</span><span class="n">protocol</span><span class="p">):</span>
+            <span class="k">return</span> <span class="kc">False</span>
+        <span class="k">for</span> <span class="n">prefix</span><span class="p">,</span> <span class="n">address</span> <span class="ow">in</span> <span class="p">((</span><span class="bp">self</span><span class="o">.</span><span class="n">src</span><span class="p">,</span> <span class="n">packet</span><span class="o">.</span><span class="n">src</span><span class="p">),</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dst</span><span class="p">,</span> <span class="n">packet</span><span class="o">.</span><span class="n">dst</span><span class="p">)):</span>
+            <span class="k">if</span> <span class="n">prefix</span> <span class="o">!=</span> <span class="s2">"any"</span> <span class="ow">and</span> <span class="n">ipaddress</span><span class="o">.</span><span class="n">IPv4Address</span><span class="p">(</span><span class="n">address</span><span class="p">)</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ipaddress</span><span class="o">.</span><span class="n">IPv4Network</span><span class="p">(</span>
+                <span class="n">prefix</span>
+            <span class="p">):</span>
+                <span class="k">return</span> <span class="kc">False</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">sport</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">packet</span><span class="o">.</span><span class="n">sport</span> <span class="o">&lt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">sport</span><span class="p">[</span><span class="mi">1</span><span class="p">]:</span>
+            <span class="k">return</span> <span class="kc">False</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">dport</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">packet</span><span class="o">.</span><span class="n">dport</span> <span class="o">&lt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">dport</span><span class="p">[</span><span class="mi">1</span><span class="p">]:</span>
+            <span class="k">return</span> <span class="kc">False</span>
+        <span class="k">return</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">established</span> <span class="ow">or</span> <span class="p">(</span><span class="n">packet</span><span class="o">.</span><span class="n">protocol</span> <span class="o">==</span> <span class="s2">"tcp"</span> <span class="ow">and</span> <span class="s2">"A"</span> <span class="ow">in</span> <span class="n">packet</span><span class="o">.</span><span class="n">flags</span><span class="p">)</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="FilterResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.FilterResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">FilterResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A filter's verdict on a packet sequence.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    decisions : tuple of str</span>
+<span class="sd">        ``"allow"`` or ``"deny"`` per packet.</span>
+<span class="sd">    matched : tuple of int or None</span>
+<span class="sd">        Index of the rule that decided each packet, or ``None`` for the</span>
+<span class="sd">        default action or the connection table.</span>
+<span class="sd">    allowed, denied : int</span>
+<span class="sd">        Totals.</span>
+<span class="sd">    """</span>
+
+    <span class="n">decisions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">matched</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">allowed</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">denied</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="RuleAnomaly">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.RuleAnomaly">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RuleAnomaly</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One anomaly between two rules of a first-match rule list.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    kind : str</span>
+<span class="sd">        One of :data:`ANOMALY_KINDS`.</span>
+<span class="sd">    first, second : int</span>
+<span class="sd">        Indices of the earlier and the later rule.</span>
+<span class="sd">    """</span>
+
+    <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">first</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">second</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="SynFloodResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.SynFloodResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SynFloodResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""How a listening server fared under a SYN flood.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    syncookies : bool</span>
+<span class="sd">        Whether the server answered with SYN cookies once its backlog filled.</span>
+<span class="sd">    legit_attempts, legit_served : int</span>
+<span class="sd">        Genuine connection attempts and how many completed.</span>
+<span class="sd">    success_rate : float</span>
+<span class="sd">        ``legit_served / legit_attempts`` (1.0 when there were none).</span>
+<span class="sd">    peak_backlog : int</span>
+<span class="sd">        The most half-open connections held at once.</span>
+<span class="sd">    cookies_sent : int</span>
+<span class="sd">        SYN-ACKs that carried a cookie instead of creating state.</span>
+<span class="sd">    """</span>
+
+    <span class="n">syncookies</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">legit_attempts</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">legit_served</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">success_rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">peak_backlog</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">cookies_sent</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<span class="n">SCAN_KINDS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"connect"</span><span class="p">,</span> <span class="s2">"syn"</span><span class="p">,</span> <span class="s2">"fin"</span><span class="p">,</span> <span class="s2">"xmas"</span><span class="p">,</span> <span class="s2">"null"</span><span class="p">,</span> <span class="s2">"ack"</span><span class="p">)</span>
+<span class="sd">"""Port-scan techniques of :func:`~cybersecuritykit.network.systems.scanning.port_scan`."""</span>
+
+<span class="n">STACK_STYLES</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"rfc793"</span><span class="p">,</span> <span class="s2">"windows"</span><span class="p">)</span>
+<span class="sd">"""How a simulated stack answers a segment that carries none of SYN, RST and ACK."""</span>
+
+
+<div class="viewcode-block" id="HostStack">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.HostStack">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HostStack</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A simulated TCP stack with a packet filter in front of it.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    address : str</span>
+<span class="sd">        The host, in an RFC 5737 documentation block.</span>
+<span class="sd">    open_ports : tuple of int</span>
+<span class="sd">        Ports with a listening service.</span>
+<span class="sd">    filtered_ports : tuple of int</span>
+<span class="sd">        Ports whose probes the filter drops silently.</span>
+<span class="sd">    style : str</span>
+<span class="sd">        ``"rfc793"`` drops a stray FIN, Xmas or null segment to an open port,</span>
+<span class="sd">        as RFC 793 requires; ``"windows"`` answers every one with RST.</span>
+<span class="sd">    """</span>
+
+    <span class="n">address</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">open_ports</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+    <span class="n">filtered_ports</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+    <span class="n">style</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"rfc793"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">check_address</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">address</span><span class="p">,</span> <span class="s2">"address"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"open_ports"</span><span class="p">,</span> <span class="s2">"filtered_ports"</span><span class="p">):</span>
+            <span class="n">ports</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">port</span> <span class="ow">in</span> <span class="n">ports</span><span class="p">:</span>
+                <span class="n">check_port</span><span class="p">(</span><span class="n">port</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+            <span class="nb">object</span><span class="o">.</span><span class="fm">__setattr__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">ports</span><span class="p">))))</span>
+        <span class="k">if</span> <span class="nb">set</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">open_ports</span><span class="p">)</span> <span class="o">&amp;</span> <span class="nb">set</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">filtered_ports</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"a port cannot be both open and filtered"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">STACK_STYLES</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"style must be one of </span><span class="si">{</span><span class="n">STACK_STYLES</span><span class="si">}</span><span class="s2">, got </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="si">!r}</span><span class="s2">"</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ScanResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ScanResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ScanResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What a port scan concluded about each port.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    kind : str</span>
+<span class="sd">        The technique, one of :data:`SCAN_KINDS`.</span>
+<span class="sd">    states : tuple of tuple</span>
+<span class="sd">        Each probed port with its verdict: ``"open"``, ``"closed"``,</span>
+<span class="sd">        ``"filtered"``, ``"open|filtered"`` or ``"unfiltered"``. Sorted by port.</span>
+<span class="sd">    probes : int</span>
+<span class="sd">        Probe segments sent.</span>
+<span class="sd">    logged : int</span>
+<span class="sd">        Connections the target's applications saw, and so could log.</span>
+<span class="sd">    traffic : Traffic</span>
+<span class="sd">        The probes and answers, labelled ``"port_scan"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">states</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">probes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">logged</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">traffic</span><span class="p">:</span> <span class="n">Traffic</span></div>
+
+
+
+<div class="viewcode-block" id="SmurfResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.SmurfResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SmurfResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The traffic a Smurf attack reflected onto its victim.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    directed_broadcast : bool</span>
+<span class="sd">        Whether the amplifier network's router forwarded directed broadcasts.</span>
+<span class="sd">    requests, replies : int</span>
+<span class="sd">        Spoofed echo requests sent and echo replies that reached the victim.</span>
+<span class="sd">    request_bytes, reply_bytes : int</span>
+<span class="sd">        Bytes the attacker sent and bytes the victim received.</span>
+<span class="sd">    amplification : float</span>
+<span class="sd">        ``reply_bytes / request_bytes``.</span>
+<span class="sd">    traffic : Traffic</span>
+<span class="sd">        The requests and replies, labelled ``"smurf"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">directed_broadcast</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">requests</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">replies</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">request_bytes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">reply_bytes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">amplification</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">traffic</span><span class="p">:</span> <span class="n">Traffic</span></div>
+
+
+
+<div class="viewcode-block" id="MarkingResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.MarkingResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MarkingResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What a victim learned from edge-sampling marks.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    path_length : int</span>
+<span class="sd">        Routers between the attacker and the victim.</span>
+<span class="sd">    p : float</span>
+<span class="sd">        Each router's marking probability.</span>
+<span class="sd">    packets : int</span>
+<span class="sd">        Attack packets the victim received.</span>
+<span class="sd">    marks : tuple of int</span>
+<span class="sd">        Packets whose final mark came from the router ``k`` hops from the</span>
+<span class="sd">        victim, for ``k = 0, 1, ...``.</span>
+<span class="sd">    path : tuple of str</span>
+<span class="sd">        The routers the victim could chain together from its nearest</span>
+<span class="sd">        neighbour outward, listed from the attacker's end.</span>
+<span class="sd">    complete : bool</span>
+<span class="sd">        Whether ``path`` reaches all the way back to the attacker.</span>
+<span class="sd">    """</span>
+
+    <span class="n">path_length</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">p</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">packets</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">marks</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">path</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">complete</span><span class="p">:</span> <span class="nb">bool</span></div>
+
+
+
+<div class="viewcode-block" id="BackscatterResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.BackscatterResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">BackscatterResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A network telescope's estimate of a spoofed flood it never saw directly.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    attack_rate : float</span>
+<span class="sd">        The true attack rate in packets per second.</span>
+<span class="sd">    duration : float</span>
+<span class="sd">        Seconds the telescope watched.</span>
+<span class="sd">    telescope_bits : int</span>
+<span class="sd">        The telescope covers one :math:`/k` of the IPv4 space, a fraction</span>
+<span class="sd">        :math:`2^{-k}`.</span>
+<span class="sd">    sent : int</span>
+<span class="sd">        Attack packets the victim received.</span>
+<span class="sd">    observed : int</span>
+<span class="sd">        Victim replies that landed in the telescope.</span>
+<span class="sd">    estimated_rate : float</span>
+<span class="sd">        ``observed * 2**telescope_bits / duration``.</span>
+<span class="sd">    relative_error : float</span>
+<span class="sd">        ``|estimated_rate - attack_rate| / attack_rate``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">attack_rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">duration</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">telescope_bits</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">sent</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">observed</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">estimated_rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">relative_error</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<span class="n">DNS_POISON_METHODS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"classic"</span><span class="p">,</span> <span class="s2">"kaminsky"</span><span class="p">)</span>
+<span class="sd">"""Attack styles of :func:`~cybersecuritykit.network.systems.dns.dns_cache_poisoning`."""</span>
+
+
+<div class="viewcode-block" id="DnsPoisonResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.DnsPoisonResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DnsPoisonResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The outcome of racing forged answers against a resolver's real one.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    method : str</span>
+<span class="sd">        One of :data:`DNS_POISON_METHODS`.</span>
+<span class="sd">    randomize_ports : bool</span>
+<span class="sd">        Whether the resolver picks a random source port per query.</span>
+<span class="sd">    space : int</span>
+<span class="sd">        Values an off-path attacker must guess: transaction IDs, times</span>
+<span class="sd">        source ports when those are random.</span>
+<span class="sd">    spoofs : int</span>
+<span class="sd">        Forged answers per race.</span>
+<span class="sd">    races : int</span>
+<span class="sd">        Races the attacker ran.</span>
+<span class="sd">    success : bool</span>
+<span class="sd">        Whether a forged answer was accepted.</span>
+<span class="sd">    races_to_success : int or None</span>
+<span class="sd">        The race that won, counting from 1.</span>
+<span class="sd">    time_to_success : float or None</span>
+<span class="sd">        Seconds from the first race to the winning one.</span>
+<span class="sd">    expected_races : float</span>
+<span class="sd">        ``space / spoofs``, the mean of the geometric number of races.</span>
+<span class="sd">    target : str</span>
+<span class="sd">        What a win poisons: one name for the classic race, the whole zone</span>
+<span class="sd">        for Kaminsky's forged referral.</span>
+<span class="sd">    """</span>
+
+    <span class="n">method</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">randomize_ports</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">space</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">spoofs</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">races</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">success</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">races_to_success</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">time_to_success</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">expected_races</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">target</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="AsGraph">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.AsGraph">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">AsGraph</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An undirected graph of autonomous systems with documentation ASNs.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    asns : tuple of int</span>
+<span class="sd">        The AS numbers, from the RFC 5398 documentation ranges, sorted.</span>
+<span class="sd">    links : tuple of tuple</span>
+<span class="sd">        Peering links, each with the lower ASN first, sorted.</span>
+<span class="sd">    """</span>
+
+    <span class="n">asns</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">links</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">asns</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">asns</span><span class="p">)))</span>
+        <span class="k">for</span> <span class="n">asn</span> <span class="ow">in</span> <span class="n">asns</span><span class="p">:</span>
+            <span class="n">check_asn</span><span class="p">(</span><span class="n">asn</span><span class="p">)</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">asns</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"an AS graph needs at least two ASes"</span><span class="p">)</span>
+        <span class="n">links</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+        <span class="k">for</span> <span class="n">link</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">links</span><span class="p">:</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">link</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">link</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">2</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"each link must be a pair of ASNs"</span><span class="p">)</span>
+            <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">link</span>
+            <span class="k">if</span> <span class="n">a</span> <span class="o">==</span> <span class="n">b</span> <span class="ow">or</span> <span class="n">a</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">asns</span> <span class="ow">or</span> <span class="n">b</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">asns</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"link </span><span class="si">{</span><span class="n">link</span><span class="si">}</span><span class="s2"> must join two different ASes of the graph"</span><span class="p">)</span>
+            <span class="n">links</span><span class="o">.</span><span class="n">add</span><span class="p">((</span><span class="nb">min</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">),</span> <span class="nb">max</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)))</span>
+        <span class="nb">object</span><span class="o">.</span><span class="fm">__setattr__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"asns"</span><span class="p">,</span> <span class="n">asns</span><span class="p">)</span>
+        <span class="nb">object</span><span class="o">.</span><span class="fm">__setattr__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"links"</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">links</span><span class="p">)))</span>
+
+<div class="viewcode-block" id="AsGraph.neighbours">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.AsGraph.neighbours">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">neighbours</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">asn</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""The ASes linked to ``asn``, sorted."""</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">({</span><span class="n">b</span> <span class="k">if</span> <span class="n">a</span> <span class="o">==</span> <span class="n">asn</span> <span class="k">else</span> <span class="n">a</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">links</span> <span class="k">if</span> <span class="n">asn</span> <span class="ow">in</span> <span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)}))</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="HijackResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.HijackResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HijackResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Where traffic for a victim's prefix went after a hijack announcement.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    victim, attacker : int</span>
+<span class="sd">        The legitimate and the hijacking origin AS.</span>
+<span class="sd">    announced : str</span>
+<span class="sd">        The prefix the attacker announced.</span>
+<span class="sd">    routes : tuple of tuple</span>
+<span class="sd">        Each AS with the origin its traffic reaches, sorted by AS.</span>
+<span class="sd">    hijacked : tuple of int</span>
+<span class="sd">        ASes other than the two origins whose traffic reaches the attacker.</span>
+<span class="sd">    fraction : float</span>
+<span class="sd">        ``len(hijacked)`` over the number of ASes other than the origins.</span>
+<span class="sd">    """</span>
+
+    <span class="n">victim</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">attacker</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">announced</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">routes</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">hijacked</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">fraction</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="ScanOrder">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ScanOrder">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ScanOrder</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A ZMap-style permutation of a prefix from a cyclic multiplicative group.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    prefix : str</span>
+<span class="sd">        The scanned prefix.</span>
+<span class="sd">    prime : int</span>
+<span class="sd">        The smallest prime above the prefix size; the group is the integers</span>
+<span class="sd">        ``1`` to ``prime - 1`` under multiplication modulo ``prime``.</span>
+<span class="sd">    generator : int</span>
+<span class="sd">        The primitive root each step multiplies by.</span>
+<span class="sd">    start : int</span>
+<span class="sd">        The group element the scan starts from; element ``x`` is address</span>
+<span class="sd">        ``x - 1`` of the prefix.</span>
+<span class="sd">    addresses : tuple of str</span>
+<span class="sd">        Every address of the prefix once, in scan order.</span>
+<span class="sd">    """</span>
+
+    <span class="n">prefix</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">prime</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">generator</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">start</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">addresses</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="ScanEstimate">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ScanEstimate">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ScanEstimate</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""How long a single-packet-per-probe scan takes at a given packet rate.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    targets : int</span>
+<span class="sd">        Addresses probed.</span>
+<span class="sd">    ports : int</span>
+<span class="sd">        Ports probed per address.</span>
+<span class="sd">    rate : float</span>
+<span class="sd">        Probes sent per second.</span>
+<span class="sd">    probes : int</span>
+<span class="sd">        ``targets * ports``.</span>
+<span class="sd">    seconds : float</span>
+<span class="sd">        ``probes / rate``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">targets</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">ports</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">probes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">seconds</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="AmplificationResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.AmplificationResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">AmplificationResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The bandwidth amplification factor of one request and its response.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    protocol : str</span>
+<span class="sd">        The UDP protocol the request uses.</span>
+<span class="sd">    request_bytes : int</span>
+<span class="sd">        UDP payload bytes of the request.</span>
+<span class="sd">    response_bytes : int</span>
+<span class="sd">        UDP payload bytes of every response packet together.</span>
+<span class="sd">    factor : float</span>
+<span class="sd">        ``response_bytes / request_bytes``, Rossow's BAF.</span>
+<span class="sd">    """</span>
+
+    <span class="n">protocol</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">request_bytes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">response_bytes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">factor</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="ReflectionResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ReflectionResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ReflectionResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What a reflection attack delivers to its victim.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    protocol : str</span>
+<span class="sd">        The abused protocol.</span>
+<span class="sd">    factor : float</span>
+<span class="sd">        Its bandwidth amplification factor.</span>
+<span class="sd">    uplink : float</span>
+<span class="sd">        Bits per second of spoofed requests the attacker sends.</span>
+<span class="sd">    reflectors : int</span>
+<span class="sd">        Amplifiers the requests are spread over.</span>
+<span class="sd">    per_reflector : float</span>
+<span class="sd">        Bits per second each amplifier sends the victim.</span>
+<span class="sd">    victim_bandwidth : float</span>
+<span class="sd">        ``uplink * factor``, bits per second arriving at the victim.</span>
+<span class="sd">    """</span>
+
+    <span class="n">protocol</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">factor</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">uplink</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">reflectors</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">per_reflector</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">victim_bandwidth</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="DdosResult">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.DdosResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DdosResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Steady state of an anycast DNS service under a flood, with resolver retries.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    attack : float</span>
+<span class="sd">        Attack queries per second (bots times queries per bot).</span>
+<span class="sd">    legit : float</span>
+<span class="sd">        Legitimate queries per second before retries.</span>
+<span class="sd">    legit_load : float</span>
+<span class="sd">        Legitimate queries per second including retries.</span>
+<span class="sd">    capacity : float</span>
+<span class="sd">        Queries per second all sites can answer together.</span>
+<span class="sd">    served : float</span>
+<span class="sd">        Fraction of queries answered, the same for attack and legitimate ones.</span>
+<span class="sd">    resolved : float</span>
+<span class="sd">        Fraction of legitimate lookups that succeed within the retries.</span>
+<span class="sd">    retry_multiplier : float</span>
+<span class="sd">        ``legit_load / legit``.</span>
+<span class="sd">    sites_needed : int</span>
+<span class="sd">        Sites needed to answer every query, retries included, at the</span>
+<span class="sd">        no-retry load ``attack + legit``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">attack</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">legit</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">legit_load</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">capacity</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">served</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">resolved</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">retry_multiplier</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">sites_needed</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<span class="n">DOH_TRANSPORTS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"udp53"</span><span class="p">,</span> <span class="s2">"doh"</span><span class="p">)</span>
+<span class="sd">"""DNS transports an on-path observer can face, plain UDP port 53 or DNS over HTTPS."""</span>
+
+
+<div class="viewcode-block" id="ObserverView">
+<a class="viewcode-back" href="../../../../api/network.html#cybersecuritykit.network.core.base.ObserverView">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ObserverView</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What an on-path observer learns about a browsing session.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    transport : str</span>
+<span class="sd">        One of :data:`DOH_TRANSPORTS`.</span>
+<span class="sd">    ech : bool</span>
+<span class="sd">        Whether TLS Encrypted Client Hello hides the server name.</span>
+<span class="sd">    visited : tuple of str</span>
+<span class="sd">        The distinct names the user visited, in order of first visit.</span>
+<span class="sd">    hosting : tuple of tuple of str and str</span>
+<span class="sd">        ``(name, address)`` for every visited name, sorted by name.</span>
+<span class="sd">    from_dns : tuple of str</span>
+<span class="sd">        Names read from DNS queries in the clear.</span>
+<span class="sd">    from_sni : tuple of str</span>
+<span class="sd">        Names read from the TLS Server Name Indication.</span>
+<span class="sd">    from_address : tuple of str</span>
+<span class="sd">        Names given away by a destination address that hosts no other visited name.</span>
+<span class="sd">    identified : tuple of str</span>
+<span class="sd">        Every name the observer learns, in visit order.</span>
+<span class="sd">    fraction : float</span>
+<span class="sd">        ``len(identified) / len(visited)``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">transport</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">ech</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">visited</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">hosting</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">from_dns</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">from_sni</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">from_address</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">identified</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">fraction</span><span class="p">:</span> <span class="nb">float</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.966162Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.966162Z",
+      "mimetype": null,
+      "name": "plot_04_klein_mangling_rules.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/cracking/plot_04_klein_mangling_rules.ipynb",
+      "size": 3755,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.966528Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.966528Z",
+      "mimetype": null,
+      "name": "plot_06_weir_pcfg_guessing.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/cracking/plot_06_weir_pcfg_guessing.ipynb",
+      "size": 4247,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.966283Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.966283Z",
+      "mimetype": null,
+      "name": "plot_05_oechslin_rainbow_tables.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/cracking/plot_05_oechslin_rainbow_tables.ipynb",
+      "size": 4934,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.993202Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.993721Z",
+  "mimetype": null,
+  "name": "cracking",
+  "path": "jupyterlite_contents/api/gallery/auth/cracking",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

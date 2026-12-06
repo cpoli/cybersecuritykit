@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.797** total execution time for 2 files **from api/gallery/pqc/quantum**:
+**00:00.122** total execution time for 2 files **from api/gallery/pqc/quantum**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_pqc_quantum_plot_02_shor_period_finding.py` (``plot_02_shor_period_finding.py``)
-     - 00:00.726
+     - 00:00.088
      - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_quantum_plot_03_grover_search.py` (``plot_03_grover_search.py``)
-     - 00:00.071
+     - 00:00.034
      - 0.0

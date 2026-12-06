@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_api_gallery_privacy_queries:
+
+Statistical queries
+-------------------
+
+Attacks that rebuild private records from aggregate answers: Denning's tracker,
+Dinur-Nissim reconstruction and the Census block reconstruction.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A statistical database answers only aggregate queries, and to protect individuals it refuses any query whose set C is too small or too large: it answers only when k \le |C| \le n - k. Dorothy Denning, Peter Denning and Mayer Schwartz showed that this restriction is almost always useless. A general tracker is a formula T with 2k \le |T| \le n - 2k, and with it any refused query is the combination of four permitted ones:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/queries/images/thumb/sphx_glr_plot_02_tracker_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/queries/plot_02_tracker`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The tracker against query-set-size control (Denning, Denning and Schwartz, 1979)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A curator holds a secret bit per person, d \in \{0, 1\}^n, and answers subset-sum queries with bounded noise, a_q = \sum_{i \in q} d_i + e_q with |e_q| \le E. Irit Dinur and Kobbi Nissim proved that if every subset may be queried, any candidate c consistent with all the answers is close to the truth:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/queries/images/thumb/sphx_glr_plot_03_dinur_nissim_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/queries/plot_03_dinur_nissim`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Dinur-Nissim reconstruction from noisy answers (Dinur and Nissim, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A census publishes only aggregates: per block, the count, median age and mean age of everyone, of each sex, of each race and of each sex-race pair. Simson Garfinkel, John Abowd and Christian Martindale showed how those tables act as equations. Each published statistic constrains the unknown ages x_1 \le \dots \le x_c of a group,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/queries/images/thumb/sphx_glr_plot_04_census_reconstruction_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/queries/plot_04_census_reconstruction`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Census block reconstruction (Garfinkel, Abowd and Martindale, 2018)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/privacy/queries/plot_02_tracker
+   /api/gallery/privacy/queries/plot_03_dinur_nissim
+   /api/gallery/privacy/queries/plot_04_census_reconstruction
+

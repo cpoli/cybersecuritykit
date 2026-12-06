@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.982536Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.982536Z",
+      "mimetype": null,
+      "name": "plot_01_x3dh.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/messaging/plot_01_x3dh.ipynb",
+      "size": 3719,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.982633Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.982633Z",
+      "mimetype": null,
+      "name": "plot_02_double_ratchet.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/messaging/plot_02_double_ratchet.ipynb",
+      "size": 3477,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.023694Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.023947Z",
+  "mimetype": null,
+  "name": "messaging",
+  "path": "jupyterlite_contents/api/gallery/protocols/messaging",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.987553Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.987553Z",
+      "mimetype": null,
+      "name": "plot_02_king_symbolic_execution.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/bug_finding/plot_02_king_symbolic_execution.ipynb",
+      "size": 4708,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.987712Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.987712Z",
+      "mimetype": null,
+      "name": "plot_04_miller_random_fuzzing.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/bug_finding/plot_04_miller_random_fuzzing.ipynb",
+      "size": 4548,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.988118Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.988118Z",
+      "mimetype": null,
+      "name": "plot_16_afl_coverage_fuzzing.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/bug_finding/plot_16_afl_coverage_fuzzing.ipynb",
+      "size": 3649,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.987976Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.987976Z",
+      "mimetype": null,
+      "name": "plot_14_dart_concolic_testing.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/bug_finding/plot_14_dart_concolic_testing.ipynb",
+      "size": 4061,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.034197Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.035042Z",
+  "mimetype": null,
+  "name": "bug_finding",
+  "path": "jupyterlite_contents/api/gallery/software/bug_finding",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

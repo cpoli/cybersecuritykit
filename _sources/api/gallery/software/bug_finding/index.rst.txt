@@ -1,0 +1,105 @@
+
+
+.. _sphx_glr_api_gallery_software_bug_finding:
+
+Finding bugs automatically
+--------------------------
+
+King's symbolic execution, Miller's random fuzzing, DART's concolic testing and
+AFL's coverage-guided fuzzing against toy VM programs.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="James C. King proposed running a program on symbols instead of numbers. Every input byte becomes a variable x_i, registers hold expressions over them, and a branch on an expression e splits execution in two, adding e = 0 to one path condition and e \neq 0 to the other. A path is feasible when its condition has a solution, and any solution is a test input that drives the program down that path:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/bug_finding/images/thumb/sphx_glr_plot_02_king_symbolic_execution_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/bug_finding/plot_02_king_symbolic_execution`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">King's symbolic execution (King, 1976)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="On a stormy night in 1988 a noisy dial-up line fed Barton Miller&#x27;s Unix utilities garbage, and many of them crashed. His class then built fuzz, a generator of random characters, and crashed or hung about a quarter of the Unix utilities they tried. Random testing needs no model of the program; it finds a bug with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/bug_finding/images/thumb/sphx_glr_plot_04_miller_random_fuzzing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/bug_finding/plot_04_miller_random_fuzzing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Miller's random fuzzing (Miller, Fredriksen and So, 1990)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="King&#x27;s symbolic execution stalled on what solvers could not handle. DART combined it with concrete runs: execute the program on a random input, record the path condition, negate its last undecided branch, solve for a new input and run again. Concrete values stand in for whatever the solver cannot model, and each run explores a new path:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/bug_finding/images/thumb/sphx_glr_plot_14_dart_concolic_testing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/bug_finding/plot_14_dart_concolic_testing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">DART's directed automated random testing (Godefroid, Klarlund and Sen, 2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Michał Zalewski&#x27;s american fuzzy lop instruments the program to record which control-flow edges each input takes. An input that reaches a new edge joins the corpus, and mutations of corpus entries drive the search. A magic value that random fuzzing must guess whole is then learned one byte at a time:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/bug_finding/images/thumb/sphx_glr_plot_16_afl_coverage_fuzzing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/bug_finding/plot_16_afl_coverage_fuzzing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">AFL's coverage-guided fuzzing (Zalewski, 2013)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/software/bug_finding/plot_02_king_symbolic_execution
+   /api/gallery/software/bug_finding/plot_04_miller_random_fuzzing
+   /api/gallery/software/bug_finding/plot_14_dart_concolic_testing
+   /api/gallery/software/bug_finding/plot_16_afl_coverage_fuzzing
+

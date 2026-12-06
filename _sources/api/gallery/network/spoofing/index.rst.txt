@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_network_spoofing:
+
+Spoofing
+--------
+
+Forged ARP replies and blind TCP connections from predicted sequence numbers.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="ARP maps an IPv4 address to an Ethernet address and authenticates nothing. RFC 826&#x27;s reception algorithm merges first: if the sender&#x27;s IP is already in the cache, its hardware address is overwritten, whether or not the packet was meant for this host. A forged reply that claims the gateway&#x27;s address with the attacker&#x27;s MAC therefore rewrites the victim&#x27;s entry, and the attacker relays the victim&#x27;s traffic until the real gateway speaks again.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/spoofing/images/thumb/sphx_glr_plot_01_arp_cache_poisoning_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/spoofing/plot_01_arp_cache_poisoning`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">ARP cache poisoning (RFC 826, 1982)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="4.2BSD chose each TCP initial sequence number (ISN) from a counter that grew by 128 a second and 64 a connection. Robert T. Morris showed that an attacker who opens one genuine connection learns the counter, and can then forge a connection from a trusted host, acknowledging the server&#x27;s SYN-ACK without ever seeing it. The trusted host must be silenced first, or its RST resets the forgery. RFC 1948 (1996) added a keyed hash of the connection&#x27;s addresses and ports, so the attacker&#x27;s own connection reveals nothing.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/spoofing/images/thumb/sphx_glr_plot_02_morris_sequence_prediction_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/spoofing/plot_02_morris_sequence_prediction`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Morris's sequence-number prediction (1985)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/network/spoofing/plot_01_arp_cache_poisoning
+   /api/gallery/network/spoofing/plot_02_morris_sequence_prediction
+

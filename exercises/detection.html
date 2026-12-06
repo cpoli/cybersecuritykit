@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/detection.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.detection, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.detection, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.detection &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/detection';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Exercises: cybersecuritykit.privacy" href="privacy.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.network" href="network.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -449,7 +426,7 @@
 <li class="toctree-l1"><a class="reference internal" href="sidechannel.html">Exercises: cybersecuritykit.sidechannel</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware.html">Exercises: cybersecuritykit.malware</a></li>
 <li class="toctree-l1"><a class="reference internal" href="network.html">Exercises: cybersecuritykit.network</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.detection</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.detection</a></li>
 <li class="toctree-l1"><a class="reference internal" href="privacy.html">Exercises: cybersecuritykit.privacy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="risk.html">Exercises: cybersecuritykit.risk</a></li>
 </ul>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,569 @@
                   
   <section id="exercises-cybersecuritykit-detection">
 <h1>Exercises: cybersecuritykit.detection<a class="headerlink" href="#exercises-cybersecuritykit-detection" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/detection.html#module-cybersecuritykit.detection" title="cybersecuritykit.detection"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.detection</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work.</p>
+<section id="aho-corasick-a-signature-inside-a-signature">
+<h2>1. Aho-Corasick: a signature inside a signature<a class="headerlink" href="#aho-corasick-a-signature-inside-a-signature" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/signatures/plot_01_aho_corasick.html"><span class="doc">Aho and Corasick’s multi-pattern automaton (1975)</span></a>.
+Add a sixth signature that is a suffix of another (say <code class="docutils literal notranslate"><span class="pre">passwd</span></code>). How do
+the failure links make the automaton report it without reading the text
+twice?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">signatures</span> <span class="o">=</span> <span class="p">[</span><span class="sa">b</span><span class="s2">&quot;/etc/passwd&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;cmd.exe&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;&lt;script&gt;&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;TOY-EXPLOIT&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;../&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="p">(</span>
+<span class="gp">... </span>    <span class="sa">b</span><span class="s2">&quot;GET /index.html HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span>
+<span class="gp">... </span>    <span class="sa">b</span><span class="s2">&quot;GET /cgi-bin/view?file=../../etc/passwd HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span>
+<span class="gp">... </span>    <span class="sa">b</span><span class="s2">&quot;POST /form HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">name=&lt;script&gt;alert(1)&lt;/script&gt;&quot;</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">five</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick_search</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">(</span><span class="n">signatures</span><span class="p">),</span> <span class="n">text</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">six</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick_search</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">(</span><span class="n">signatures</span> <span class="o">+</span> <span class="p">[</span><span class="sa">b</span><span class="s2">&quot;passwd&quot;</span><span class="p">]),</span> <span class="n">text</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">text</span><span class="p">),</span> <span class="n">five</span><span class="o">.</span><span class="n">steps</span><span class="p">,</span> <span class="n">six</span><span class="o">.</span><span class="n">steps</span>
+<span class="go">(205, 240, 245)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">((</span><span class="n">m</span><span class="o">.</span><span class="n">start</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">pattern</span><span class="p">)</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">six</span><span class="o">.</span><span class="n">matches</span> <span class="k">if</span> <span class="sa">b</span><span class="s2">&quot;passwd&quot;</span> <span class="ow">in</span> <span class="n">m</span><span class="o">.</span><span class="n">pattern</span><span class="p">)</span>
+<span class="go">[(80, b&#39;/etc/passwd&#39;), (85, b&#39;passwd&#39;)]</span>
+</pre></div>
 </div>
+<p class="sd-card-text">The automaton still reads each of the 205 bytes once; the few extra steps
+are failure transitions inside the new <code class="docutils literal notranslate"><span class="pre">passwd</span></code> branch of the trie. Both
+matches end on the same byte. When the automaton reaches the state for
+<code class="docutils literal notranslate"><span class="pre">/etc/passwd</span></code>, its failure link points at the state for <code class="docutils literal notranslate"><span class="pre">passwd</span></code> (the
+longest proper suffix that is also in the trie), and the construction
+copies that state’s output into the longer one. So one state reports both
+patterns at once, and the text is never re-scanned from position 85.</p>
+</div>
+</details></section>
+<section id="boyer-moore-the-worst-case">
+<h2>2. Boyer-Moore: the worst case<a class="headerlink" href="#boyer-moore-the-worst-case" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/signatures/plot_02_boyer_moore.html"><span class="doc">Boyer and Moore’s right-to-left string search (1977)</span></a>.
+Construct a text and pattern on which Boyer-Moore must examine almost every
+byte. Which rule fails to give a long shift there?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;a&quot;</span> <span class="o">*</span> <span class="mi">1000</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">p</span><span class="p">:</span> <span class="n">detection</span><span class="o">.</span><span class="n">boyer_moore</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span><span class="o">.</span><span class="n">steps</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="p">(</span><span class="sa">b</span><span class="s2">&quot;b&quot;</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">&quot;a&quot;</span> <span class="o">*</span> <span class="mi">9</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;ab&quot;</span> <span class="o">*</span> <span class="mi">5</span><span class="p">)}</span>
+<span class="go">{b&#39;baaaaaaaaa&#39;: 1000, b&#39;ababababab&#39;: 991}</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With <code class="docutils literal notranslate"><span class="pre">b</span></code> followed by nine <code class="docutils literal notranslate"><span class="pre">a</span></code> the comparison from the right matches
+nine bytes and fails on the tenth, so every text byte is examined. The
+bad-character rule is the one that fails: the mismatched text byte is an
+<code class="docutils literal notranslate"><span class="pre">a</span></code>, which occurs right before the pattern’s end, so it allows a shift of
+one. The good suffix <code class="docutils literal notranslate"><span class="pre">aaaaaaaaa</span></code> gives no help either, because it never
+recurs in the pattern. With <code class="docutils literal notranslate"><span class="pre">abababab</span></code> the very first comparison fails on
+an <code class="docutils literal notranslate"><span class="pre">a</span></code>, no suffix has matched, and the bad-character shift is again one.
+Boyer-Moore’s sublinear behaviour depends on mismatching bytes that are
+rare in the pattern; repetitive text and patterns take it away.</p>
+</div>
+</details></section>
+<section id="snort-a-rule-that-fires-only-on-the-scan">
+<h2>3. Snort: a rule that fires only on the scan<a class="headerlink" href="#snort-a-rule-that-fires-only-on-the-scan" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/signatures/plot_03_snort_rules.html"><span class="doc">Roesch’s Snort rules (1999)</span></a>.
+Rewrite the SYN rule so it fires only on the scan. Which header field or
+option separates the scanner’s SYNs from the clients’, and would that hold
+against a scanner that changes it?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">servers</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">({</span><span class="n">p</span><span class="o">.</span><span class="n">dst</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">normal</span><span class="o">.</span><span class="n">packets</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">dport</span> <span class="o">==</span> <span class="mi">80</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">servers</span><span class="p">[:</span><span class="mi">1</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">41</span><span class="p">),</span> <span class="n">start</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">traffic</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">scan</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">({</span><span class="n">p</span><span class="o">.</span><span class="n">dport</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">normal</span><span class="o">.</span><span class="n">packets</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">dst</span> <span class="ow">in</span> <span class="n">servers</span><span class="p">})</span>
+<span class="go">[80]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">fired</span><span class="p">(</span><span class="n">rule</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">alerts</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">snort</span><span class="p">(</span><span class="n">traffic</span><span class="p">,</span> <span class="p">[</span><span class="n">rule</span><span class="p">])</span><span class="o">.</span><span class="n">alerts</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="n">alerts</span><span class="p">),</span> <span class="nb">sum</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">is_attack</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">alerts</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fired</span><span class="p">(</span><span class="s1">&#39;alert tcp any any -&gt; any 1:79 (msg:&quot;low port SYN&quot;; flags:S; sid:2;)&#39;</span><span class="p">)</span>
+<span class="go">(40, 40)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fired</span><span class="p">(</span><span class="s1">&#39;alert tcp 198.51.100.0/24 any -&gt; any any (msg:&quot;outside SYN&quot;; flags:S; sid:2;)&#39;</span><span class="p">)</span>
+<span class="go">(40, 40)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Every benign client opens port 80, while the scan touches ports 1 to 40,
+so the destination port separates them; so does the source address, since
+the clients sit in 192.0.2.0/24. Both rules catch all 40 scan SYNs and no
+benign one. Neither holds against a scanner that adapts: one that also
+probes port 80, or sweeps from inside 192.0.2.0/24, escapes the first or
+the second. Header rules only describe what one attacker happened to do;
+a scan is better recognised by behaviour, many failed connections from
+one source, as Bro and the threshold random walk do.</p>
+</div>
+</details></section>
+<section id="polygraph-a-benign-request-with-the-worm-s-token">
+<h2>4. Polygraph: a benign request with the worm’s token<a class="headerlink" href="#polygraph-a-benign-request-with-the-worm-s-token" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/signatures/plot_04_polygraph.html"><span class="doc">Polygraph’s signatures for polymorphic worms (2005)</span></a>.
+Add a benign upload whose body happens to end with the worm’s longest
+token, <code class="docutils literal notranslate"><span class="pre">\x13\x37\x13\x37</span> <span class="pre">HTTP/1.1</span></code> and the Host header. Which signature
+class gains false positives, and why do the other two keep none?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">worms</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">polymorphic_worm</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">benign</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="sa">b</span><span class="s2">&quot;GET /</span><span class="si">%s</span><span class="s2"> HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span> <span class="o">%</span> <span class="n">page</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">page</span> <span class="ow">in</span> <span class="p">(</span><span class="sa">b</span><span class="s2">&quot;index.html&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;news&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;about&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;toy.cgi?q=weather&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;style.css&quot;</span><span class="p">)</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">upload</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;GET /files/key</span><span class="se">\x13\x37\x13\x37</span><span class="s2"> HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span>
+<span class="gp">... </span>    <span class="n">kind</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">polygraph_signature</span><span class="p">(</span><span class="n">worms</span><span class="p">,</span> <span class="n">benign</span> <span class="o">+</span> <span class="p">[</span><span class="n">upload</span><span class="p">],</span> <span class="n">kind</span><span class="o">=</span><span class="n">kind</span><span class="p">)</span><span class="o">.</span><span class="n">false_positives</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">kind</span> <span class="ow">in</span> <span class="n">detection</span><span class="o">.</span><span class="n">SIGNATURE_KINDS</span>
+<span class="gp">... </span><span class="p">}</span>
+<span class="go">{&#39;longest&#39;: 0.167, &#39;conjunction&#39;: 0.0, &#39;subsequence&#39;: 0.0}</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The longest-substring signature is a single token, and the upload contains
+it, so one of the six benign requests matches. The conjunction also needs
+<code class="docutils literal notranslate"><span class="pre">GET</span> <span class="pre">/toy.cgi?q=</span></code> and <code class="docutils literal notranslate"><span class="pre">\xde\xad\xbe\xef</span></code>, which the upload lacks; the
+subsequence needs all three tokens in order. Polygraph’s point is that
+the invariant bytes of a polymorphic worm are individually short and
+common, and only their combination is rare in benign traffic.</p>
+</div>
+</details></section>
+<section id="denning-one-metric-at-a-time">
+<h2>5. Denning: one metric at a time<a class="headerlink" href="#denning-one-metric-at-a-time" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/anomaly/plot_01_denning.html"><span class="doc">Denning’s intrusion-detection model (1987)</span></a>.
+Restrict <code class="docutils literal notranslate"><span class="pre">metrics</span></code> to one audit metric at a time. Which metric alone
+catches the masqueraders with the fewest false alarms at d = 2, and why?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">log</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">audit_log</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="n">masquerades</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">attack_from</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">train</span> <span class="o">=</span> <span class="p">[</span><span class="n">r</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">log</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">day</span> <span class="o">&lt;</span> <span class="mi">10</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">test</span> <span class="o">=</span> <span class="p">[</span><span class="n">r</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">log</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">day</span> <span class="o">&gt;=</span> <span class="mi">10</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">denning_model</span><span class="p">(</span><span class="n">train</span><span class="p">,</span> <span class="n">test</span><span class="p">,</span> <span class="n">d</span><span class="o">=</span><span class="mf">2.0</span><span class="p">)</span><span class="o">.</span><span class="n">confusion</span>
+<span class="go">Confusion(tp=4, fp=26, tn=50, fn=0)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">metric</span> <span class="ow">in</span> <span class="n">detection</span><span class="o">.</span><span class="n">AUDIT_METRICS</span><span class="p">:</span>
+<span class="gp">... </span>    <span class="n">c</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">denning_model</span><span class="p">(</span><span class="n">train</span><span class="p">,</span> <span class="n">test</span><span class="p">,</span> <span class="n">d</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="n">metric</span><span class="p">])</span><span class="o">.</span><span class="n">confusion</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">metric</span><span class="si">:</span><span class="s2">&gt;8</span><span class="si">}</span><span class="s2">: caught </span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">tp</span><span class="si">}</span><span class="s2">/4, false alarms </span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">fp</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="go">    hour: caught 4/4, false alarms 7</span>
+<span class="go">     cpu: caught 4/4, false alarms 10</span>
+<span class="go">   files: caught 4/4, false alarms 12</span>
+<span class="go">failures: caught 4/4, false alarms 4</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Every metric alone catches all four masqueraders, so the difference is in
+the false alarms, and failed logins win with four. A masquerader guesses
+at commands and passwords, so failures are far outside a user’s profile,
+while a genuine user’s failures stay near zero with little spread. Using
+all four metrics together flags a session when any one is unusual, so the
+false alarms add up to 26: with Chebyshev’s bound, each extra metric is
+another chance for an honest session to stray by d standard deviations.</p>
+</div>
+</details></section>
+<section id="forrest-how-much-normal-behaviour-is-enough">
+<h2>6. Forrest: how much normal behaviour is enough?<a class="headerlink" href="#forrest-how-much-normal-behaviour-is-enough" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/anomaly/plot_02_forrest_ngrams.html"><span class="doc">Forrest’s sense of self for Unix processes (1996)</span></a>.
+Train with only two normal runs. Do fresh normal runs still score zero?
+How many training runs does the model need before false alarms vanish?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fresh</span> <span class="o">=</span> <span class="p">[</span><span class="n">detection</span><span class="o">.</span><span class="n">syscall_trace</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">100</span> <span class="o">+</span> <span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">30</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">false_alarms</span><span class="p">(</span><span class="n">k</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">model</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">ngram_model</span><span class="p">([</span><span class="n">detection</span><span class="o">.</span><span class="n">syscall_trace</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">k</span><span class="p">)],</span> <span class="n">n</span><span class="o">=</span><span class="mi">6</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">ngram_score</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">t</span><span class="p">)</span><span class="o">.</span><span class="n">mismatches</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">fresh</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">false_alarms</span><span class="p">(</span><span class="n">k</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">)}</span>
+<span class="go">{1: 30, 2: 24, 3: 19, 4: 14, 5: 10, 6: 0}</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With two training runs, 24 of the 30 fresh normal runs contain a 6-gram the
+model has never seen. The count falls as more runs fill in the program’s
+rare branches, and reaches zero at six. Forrest and her colleagues found
+the same in practice: the normal database must cover every code path a
+program normally takes, and until it does, rare but legitimate behaviour
+looks exactly like an intrusion.</p>
+</div>
+</details></section>
+<section id="isolation-forest-masking-and-subsampling">
+<h2>7. Isolation forest: masking and subsampling<a class="headerlink" href="#isolation-forest-masking-and-subsampling" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/anomaly/plot_03_isolation_forest.html"><span class="doc">Liu, Ting and Zhou’s isolation forest (2008)</span></a>.
+Shrink <code class="docutils literal notranslate"><span class="pre">sample_size</span></code> to 16 and grow the exfiltration group to 100 flows.
+Which setting isolates a dense cluster of anomalies better, and why does
+subsampling help against masking?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="p">[(</span><span class="n">rng</span><span class="o">.</span><span class="n">gauss</span><span class="p">(</span><span class="mf">4.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span> <span class="n">rng</span><span class="o">.</span><span class="n">gauss</span><span class="p">(</span><span class="mf">1.5</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">))</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">500</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">exfil</span> <span class="o">=</span> <span class="p">[(</span><span class="n">rng</span><span class="o">.</span><span class="n">gauss</span><span class="p">(</span><span class="mf">40.0</span><span class="p">,</span> <span class="mf">5.0</span><span class="p">),</span> <span class="n">rng</span><span class="o">.</span><span class="n">gauss</span><span class="p">(</span><span class="mf">12.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">))</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">labels</span> <span class="o">=</span> <span class="p">[</span><span class="kc">False</span><span class="p">]</span> <span class="o">*</span> <span class="mi">500</span> <span class="o">+</span> <span class="p">[</span><span class="kc">True</span><span class="p">]</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">size</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="mi">16</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">forest</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">isolation_forest</span><span class="p">(</span><span class="n">normal</span> <span class="o">+</span> <span class="n">exfil</span><span class="p">,</span> <span class="n">trees</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span> <span class="n">sample_size</span><span class="o">=</span><span class="n">size</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">scores</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">isolation_scores</span><span class="p">(</span><span class="n">forest</span><span class="p">,</span> <span class="n">normal</span> <span class="o">+</span> <span class="n">exfil</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">auc</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">roc_curve</span><span class="p">(</span><span class="n">scores</span><span class="p">,</span> <span class="n">labels</span><span class="p">)</span><span class="o">.</span><span class="n">auc</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">size</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">auc</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="nb">min</span><span class="p">(</span><span class="n">scores</span><span class="p">[</span><span class="mi">500</span><span class="p">:]),</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="n">scores</span><span class="p">[:</span><span class="mi">500</span><span class="p">]),</span> <span class="mi">3</span><span class="p">))</span>
+<span class="go">256 0.975 0.525 0.639</span>
+<span class="go">16 1.0 0.653 0.559</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With 256-point subsamples each tree sees about 40 exfiltration flows,
+which form a cluster of their own and need several splits to separate:
+the weakest anomaly scores 0.525, below the most unusual normal flow.
+That is masking. A 16-point subsample holds only two or three of them, so
+one split cuts them off from the normal mass, every anomaly scores above
+every normal flow and the AUC is 1. Liu, Ting and Zhou made small
+subsamples the default for exactly this reason.</p>
+</div>
+</details></section>
+<section id="roc-how-good-must-a-detector-be">
+<h2>8. ROC: how good must a detector be?<a class="headerlink" href="#roc-how-good-must-a-detector-be" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/statistics/plot_01_roc_curves.html"><span class="doc">Peterson, Birdsall and Fox’s ROC curve (1954)</span></a>.
+How far apart, in standard deviations, must the score distributions be
+for a detector to catch 90% of attacks at a false-alarm rate of 0.1%?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">statistics</span><span class="w"> </span><span class="kn">import</span> <span class="n">NormalDist</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">z</span> <span class="o">=</span> <span class="n">NormalDist</span><span class="p">()</span><span class="o">.</span><span class="n">inv_cdf</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">d</span> <span class="o">=</span> <span class="n">z</span><span class="p">(</span><span class="mf">0.9</span><span class="p">)</span> <span class="o">-</span> <span class="n">z</span><span class="p">(</span><span class="mf">0.001</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">4.37</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">curve</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">binormal_roc</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">points</span><span class="o">=</span><span class="mi">2001</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fpr</span><span class="p">,</span> <span class="n">tpr</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">curve</span><span class="o">.</span><span class="n">fpr</span><span class="p">,</span> <span class="n">curve</span><span class="o">.</span><span class="n">tpr</span><span class="p">),</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">pt</span><span class="p">:</span> <span class="nb">abs</span><span class="p">(</span><span class="n">pt</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="mf">0.001</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">fpr</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">tpr</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">(0.001, 0.9)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">For two unit-variance normal distributions with means d apart, the
+threshold at false-alarm rate <span class="math notranslate nohighlight">\(\alpha\)</span> sits <span class="math notranslate nohighlight">\(z(1 - \alpha)\)</span>
+above the benign mean and catches <span class="math notranslate nohighlight">\(\Phi(d - z(1 - \alpha))\)</span> of the
+attacks. Setting that to 0.9 gives
+<span class="math notranslate nohighlight">\(d' = z(0.9) + z(0.999) \approx 1.28 + 3.09 = 4.37\)</span>. Most of the
+separation is spent on the false-alarm rate, not on the detection rate.</p>
+</div>
+</details></section>
+<section id="base-rate-does-the-detection-rate-matter">
+<h2>9. Base rate: does the detection rate matter?<a class="headerlink" href="#base-rate-does-the-detection-rate-matter" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/statistics/plot_02_base_rate_fallacy.html"><span class="doc">Axelsson’s base-rate fallacy in intrusion detection (2000)</span></a>.
+With a detection rate of 0.7 instead of 1, what false-alarm rate keeps
+<span class="math notranslate nohighlight">\(P(I \mid A)\)</span> at 2/3 for Axelsson’s base rate? How much does the
+detection rate matter compared with the false-alarm rate?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">tpr</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.7</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">tpr</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">detection</span><span class="o">.</span><span class="n">required_false_alarm_rate</span><span class="p">(</span><span class="mf">2e-5</span><span class="p">,</span><span class="w"> </span><span class="n">tpr</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="si">:</span><span class="s2">.2e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="go">1.0 1.00e-05</span>
+<span class="go">0.7 7.00e-06</span>
+</pre></div>
+</div>
+<p class="sd-card-text">From Bayes’ theorem the required false-alarm rate is
+<span class="math notranslate nohighlight">\(P(A \mid \neg I) = P(A \mid I)\,P(I)\,(1 - p) / (p\,(1 - P(I)))\)</span>
+for a target precision p, so it is proportional to the detection rate.
+Losing 30% of the detections tightens the requirement by only 30%, from
+1e-5 to 7e-6. The false-alarm rate is the factor that has to move by
+orders of magnitude, because the base rate of 2e-5 multiplies the
+detection rate and leaves it no leverage.</p>
+</div>
+</details></section>
+<section id="cusum-the-weakest-flood">
+<h2>10. CUSUM: the weakest flood<a class="headerlink" href="#cusum-the-weakest-flood" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/statistics/plot_03_cusum_syn_flood.html"><span class="doc">Wang, Zhang and Shin’s SYN-FIN CUSUM flood detector (2002)</span></a>.
+Lower the flood rate step by step. What is the weakest flood the default
+drift and threshold still detect within ten seconds, and what does
+raising the drift do to it?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">10.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">alarm</span><span class="p">(</span><span class="n">rate</span><span class="p">,</span> <span class="n">drift</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">flood</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">syn_flood_traffic</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="s2">&quot;203.0.113.10&quot;</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mf">30.0</span><span class="p">,</span> <span class="n">duration</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">rate</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">syn_fin_cusum</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">flood</span><span class="p">),</span> <span class="n">drift</span><span class="o">=</span><span class="n">drift</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">result</span><span class="o">.</span><span class="n">alarm_time</span> <span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">detected</span> <span class="k">else</span> <span class="kc">None</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">rate</span><span class="p">:</span> <span class="n">alarm</span><span class="p">(</span><span class="n">rate</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">)</span> <span class="k">for</span> <span class="n">rate</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">4</span><span class="p">)}</span>
+<span class="go">{50: 31.0, 20: 32.0, 10: 34.0, 8: 35.0, 6: 38.0, 5: 39.0, 4: None}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">rate</span><span class="p">:</span> <span class="n">alarm</span><span class="p">(</span><span class="n">rate</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span> <span class="k">for</span> <span class="n">rate</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">6</span><span class="p">)}</span>
+<span class="go">{10: 35.0, 8: 37.0, 6: None}</span>
+</pre></div>
+</div>
+<p class="sd-card-text">At the default drift a flood of 5 SYNs a second, starting at 30 s, raises
+the alarm at 39 s, inside the ten seconds; 4 a second is never detected.
+The drift is subtracted from every interval’s normalized SYN-FIN
+difference before it is accumulated, so raising it to 1 absorbs more of
+a small flood: the weakest detected flood rises to 8 a second, and every
+alarm comes later. The drift buys fewer false alarms on benign bursts at
+the price of missing slow floods, the trade Wang, Zhang and Shin tune.</p>
+</div>
+</details></section>
+<section id="threshold-random-walk-a-scanner-that-sometimes-succeeds">
+<h2>11. Threshold random walk: a scanner that sometimes succeeds<a class="headerlink" href="#threshold-random-walk-a-scanner-that-sometimes-succeeds" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/statistics/plot_04_threshold_random_walk.html"><span class="doc">Jung, Paxson, Berger and Balakrishnan’s threshold random walk (2004)</span></a>.
+Let a third of the scanned addresses answer on port 445. How many attempts
+does the walk now need, and how does that compare with Wald’s estimate for
+a scanner whose success rate equals that fraction?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">targets</span> <span class="o">=</span> <span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">host_address</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">60</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">live</span> <span class="o">=</span> <span class="n">targets</span><span class="p">[::</span><span class="mi">3</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">live</span><span class="p">,</span> <span class="p">[</span><span class="mi">445</span><span class="p">],</span> <span class="n">open_ports</span><span class="o">=</span><span class="p">[</span><span class="mi">445</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span>
+<span class="gp">... </span>    <span class="p">),</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">t</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">targets</span> <span class="k">if</span> <span class="n">t</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">live</span><span class="p">],</span> <span class="p">[</span><span class="mi">445</span><span class="p">],</span>
+<span class="gp">... </span>        <span class="n">start</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="p">),</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">5.0</span><span class="p">,</span> <span class="n">servers</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">threshold_random_walk</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">scan</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">d</span><span class="o">.</span><span class="n">decision</span><span class="p">,</span> <span class="n">d</span><span class="o">.</span><span class="n">attempts</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">decisions</span> <span class="k">if</span> <span class="n">d</span><span class="o">.</span><span class="n">source</span> <span class="o">==</span> <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">]</span>
+<span class="go">[(&#39;scanner&#39;, 32)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">live</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">targets</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">0.35</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">trw_expected_attempts</span><span class="p">(</span><span class="n">theta1</span><span class="o">=</span><span class="mf">0.35</span><span class="p">)</span><span class="o">.</span><span class="n">scanner</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">9.44</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The scanner is still caught, but only after 32 attempts. Wald’s estimate
+for a scanner that really succeeds with <span class="math notranslate nohighlight">\(\theta_1 = 0.35\)</span> is about
+9.4, but the walk here is still tuned for <span class="math notranslate nohighlight">\(\theta_1 = 0.2\)</span>: every
+success moves it a long step toward the benign threshold, and at a 35%
+success rate the failures only just outweigh them, so the walk drifts to
+the scanner threshold slowly. The closer a scanner’s success rate comes to
+the benign <span class="math notranslate nohighlight">\(\theta_0 = 0.8\)</span>, the less each observation says, and
+the longer any sequential test must wait.</p>
+</div>
+</details></section>
+<section id="stoll-the-careful-intruder">
+<h2>12. Stoll: the careful intruder<a class="headerlink" href="#stoll-the-careful-intruder" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/monitoring/plot_01_stoll_honeypot.html"><span class="doc">Stoll’s honeypot for the Lawrence Berkeley intruder (1988)</span></a>.
+A careful intruder only connects to hosts named in DNS answers he has seen.
+Which simulated traffic would the decoy then miss, and what bait, like
+Stoll’s SDInet files, would draw him in?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">known</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">({</span><span class="n">p</span><span class="o">.</span><span class="n">dst</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">normal</span><span class="o">.</span><span class="n">packets</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">dst</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;203.&quot;</span><span class="p">)})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">known</span>
+<span class="go">[&#39;203.0.113.10&#39;, &#39;203.0.113.11&#39;, &#39;203.0.113.53&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">careful</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">known</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">missed</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">honeypot</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">careful</span><span class="p">),</span> <span class="p">[</span><span class="s2">&quot;203.0.113.44&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">missed</span><span class="o">.</span><span class="n">sources</span><span class="p">,</span> <span class="n">missed</span><span class="o">.</span><span class="n">confusion</span><span class="o">.</span><span class="n">fn</span>
+<span class="go">((), 1)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">baited</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">known</span> <span class="o">+</span> <span class="p">[</span><span class="s2">&quot;203.0.113.44&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">honeypot</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">baited</span><span class="p">),</span> <span class="p">[</span><span class="s2">&quot;203.0.113.44&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">sources</span>
+<span class="go">(&#39;198.51.100.7&#39;,)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The intruder probes only the two web servers and the resolver, so the
+decoy at 203.0.113.44 never sees him and the attack is a false negative.
+A decoy catches only intruders who look for it, so it has to be
+advertised where the attacker looks: a DNS name for it, a host entry or
+a configuration file on a compromised machine that mentions it. Stoll
+did this with invented SDInet files, too interesting to leave alone.
+Because no legitimate user is told about the bait, any contact with it is
+still free of false alarms.</p>
+</div>
+</details></section>
+<section id="bro-a-distributed-port-scan">
+<h2>13. Bro: a distributed port scan<a class="headerlink" href="#bro-a-distributed-port-scan" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/monitoring/plot_02_bro_events.html"><span class="doc">Paxson’s Bro event engine (1998)</span></a>.
+Spread the scan over four sources, ten ports each. Does the default policy
+still raise a <code class="docutils literal notranslate"><span class="pre">PortScan</span></code> notice? Write the change to the policy that
+would, and say what it costs in false alarms.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scans</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="sa">f</span><span class="s2">&quot;198.51.100.</span><span class="si">{</span><span class="mi">7</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">i</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">*</span> <span class="n">i</span><span class="p">,</span> <span class="mi">11</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">*</span> <span class="n">i</span><span class="p">),</span>
+<span class="gp">... </span>        <span class="n">start</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span> <span class="o">+</span> <span class="n">i</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">traffic</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="o">*</span><span class="n">scans</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">scanners</span><span class="p">(</span><span class="n">threshold</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">notices</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">bro</span><span class="p">(</span><span class="n">traffic</span><span class="p">,</span> <span class="n">scan_threshold</span><span class="o">=</span><span class="n">threshold</span><span class="p">)</span><span class="o">.</span><span class="n">notices</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">sorted</span><span class="p">((</span><span class="n">a</span><span class="o">.</span><span class="n">src</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">is_attack</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">notices</span> <span class="k">if</span> <span class="n">a</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">&quot;PortScan&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scanners</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span>
+<span class="go">[]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scanners</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="go">[(&#39;198.51.100.10&#39;, True), (&#39;198.51.100.7&#39;, True),</span>
+<span class="go"> (&#39;198.51.100.8&#39;, True), (&#39;198.51.100.9&#39;, True)]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Each source fails only ten times, half the default threshold of 20, so the
+policy stays silent. Lowering <code class="docutils literal notranslate"><span class="pre">scan_threshold</span></code> to 10 names all four.
+The simulated clients never fail a connection, so here the change costs
+nothing, but on a real network a client whose server is down, or a
+misconfigured service retrying, also collects ten failures; the lower the
+threshold, the more of them become notices. Bro’s answer is that the
+policy is a script: a site can count failures per destination as well as
+per source, which catches four sources sweeping one host without
+lowering the per-source bar.</p>
+</div>
+</details></section>
+<section id="ptacek-and-newsham-the-decoy-segment">
+<h2>14. Ptacek and Newsham: the decoy segment<a class="headerlink" href="#ptacek-and-newsham-the-decoy-segment" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/monitoring/plot_03_ptacek_newsham_evasion.html"><span class="doc">Ptacek and Newsham’s insertion and evasion attacks (1998)</span></a>.
+Print the packets of the first/last evasion. Which segment is the decoy,
+and how would a monitor that knew the host’s policy (Shankar and Paxson’s
+active mapping) avoid normalizing?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">trick</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">&quot;first&quot;</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">&quot;last&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">p</span><span class="o">.</span><span class="n">seq</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">payload</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">trick</span><span class="o">.</span><span class="n">packets</span><span class="p">]</span>
+<span class="go">[(1000, b&#39;TOY-E&#39;), (1005, b&#39;xxxxxx&#39;), (1005, b&#39;XPLOIT&#39;)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">trick</span><span class="o">.</span><span class="n">nids_stream</span><span class="p">,</span> <span class="n">trick</span><span class="o">.</span><span class="n">host_stream</span>
+<span class="go">(b&#39;TOY-Exxxxxx&#39;, b&#39;TOY-EXPLOIT&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mapped</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">&quot;last&quot;</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">&quot;last&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mapped</span><span class="o">.</span><span class="n">evaded</span><span class="p">,</span> <span class="n">mapped</span><span class="o">.</span><span class="n">nids_stream</span>
+<span class="go">(False, b&#39;TOY-EXPLOIT&#39;)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The decoy is the second segment, <code class="docutils literal notranslate"><span class="pre">xxxxxx</span></code> at sequence number 1005. The
+third segment covers the same bytes. A monitor that keeps the first copy
+reassembles the harmless <code class="docutils literal notranslate"><span class="pre">TOY-Exxxxxx</span></code>, while the host keeps the last
+copy and receives <code class="docutils literal notranslate"><span class="pre">TOY-EXPLOIT</span></code>. Active mapping probes each protected
+host once to learn its overlap policy, then reassembles that host’s
+streams with the same policy, as in the last call. The monitor sees what
+the host sees, without rewriting the traffic the way a normalizer does.</p>
+</div>
+</details></section>
+<section id="alert-correlation-one-incident-per-scanner">
+<h2>15. Alert correlation: one incident per scanner<a class="headerlink" href="#alert-correlation-one-incident-per-scanner" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/monitoring/plot_04_alert_correlation.html"><span class="doc">Valdes and Skinner’s probabilistic alert correlation (2001)</span></a>.
+Raise the threshold until each target gets its own meta-alert. Which
+feature weight would you change, instead, to keep one incident per
+scanner however many hosts it touches?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">targets</span> <span class="o">=</span> <span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">host_address</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">,</span> <span class="mi">23</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">traffic</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">scan</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="s1">&#39;alert tcp 198.51.100.0/24 any -&gt; 203.0.113.0/24 any (msg:&quot;scan&quot;; flags:S;)&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stream</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">detection</span><span class="o">.</span><span class="n">snort</span><span class="p">(</span><span class="n">traffic</span><span class="p">,</span> <span class="p">[</span><span class="n">rule</span><span class="p">])</span><span class="o">.</span><span class="n">alerts</span>
+<span class="gp">... </span>    <span class="o">+</span> <span class="n">detection</span><span class="o">.</span><span class="n">bro</span><span class="p">(</span><span class="n">traffic</span><span class="p">,</span> <span class="n">scan_threshold</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">notices</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">time</span><span class="p">,</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">t</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">correlate_alerts</span><span class="p">(</span><span class="n">stream</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="n">t</span><span class="p">)</span><span class="o">.</span><span class="n">meta_alerts</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.85</span><span class="p">,</span> <span class="mf">0.9</span><span class="p">)}</span>
+<span class="go">{0.85: 1, 0.9: 21}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">weights</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;src&quot;</span><span class="p">:</span> <span class="mf">3.0</span><span class="p">,</span> <span class="s2">&quot;dst&quot;</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span> <span class="s2">&quot;dport&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">&quot;kind&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">&quot;time&quot;</span><span class="p">:</span> <span class="mf">2.0</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">correlate_alerts</span><span class="p">(</span><span class="n">stream</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">weights</span><span class="o">=</span><span class="n">weights</span><span class="p">)</span><span class="o">.</span><span class="n">meta_alerts</span><span class="p">)</span>
+<span class="go">1</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Up to 0.85 the whole scan is one meta-alert; at 0.9 the 21 alerts fall
+apart, one each, because alerts on different targets differ in their
+destination feature. To keep one incident per scanner regardless of how
+many hosts it touches, set the destination weight to zero and raise the
+source weight, as Valdes and Skinner do for scans: the expected
+similarity of the destination feature is low for this attack class, so
+it should not vote.</p>
+</div>
+</details></section>
+<section id="mchugh-a-rule-that-survives-the-move">
+<h2>16. McHugh: a rule that survives the move<a class="headerlink" href="#mchugh-a-rule-that-survives-the-move" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/evaluation/plot_01_mchugh_artifacts.html"><span class="doc">McHugh’s critique of the DARPA evaluation data (2000)</span></a>.
+The <code class="docutils literal notranslate"><span class="pre">state</span></code> rule survives the move. What false-alarm rate does it have
+in the field, and what benign traffic would make it fail too?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">dataclasses</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">targets</span> <span class="o">=</span> <span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">host_address</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">60</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">lab</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">field</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;192.0.2.77&quot;</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">one_feature_rule</span><span class="p">(</span><span class="n">lab</span><span class="p">,</span> <span class="n">field</span><span class="p">,</span> <span class="s2">&quot;state&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">rule</span><span class="o">.</span><span class="n">attack_values</span><span class="p">),</span> <span class="n">rule</span><span class="o">.</span><span class="n">test</span><span class="o">.</span><span class="n">fpr</span>
+<span class="go">([&#39;REJ&#39;], 0.0)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">refused</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;192.0.2.12&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">down</span> <span class="o">=</span> <span class="p">[</span><span class="n">dataclasses</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;benign&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">refused</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">one_feature_rule</span><span class="p">(</span><span class="n">lab</span><span class="p">,</span> <span class="n">field</span> <span class="o">+</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">down</span><span class="p">),</span> <span class="s2">&quot;state&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">test</span><span class="o">.</span><span class="n">fp</span>
+<span class="go">1</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The rule flags rejected connections and has no false alarms in the field,
+because every simulated benign connection succeeds. Real benign traffic
+is not so tidy: a client reaching a server that is down, or a port that
+was closed after a reconfiguration, produces exactly the same <code class="docutils literal notranslate"><span class="pre">REJ</span></code>
+flow, here relabelled as benign. The rule only works because the
+synthetic background lacks failures, which is McHugh’s criticism of the
+DARPA data in another form.</p>
+</div>
+</details></section>
+<section id="sommer-and-paxson-retraining-on-a-growing-network">
+<h2>17. Sommer and Paxson: retraining on a growing network<a class="headerlink" href="#sommer-and-paxson-retraining-on-a-growing-network" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/detection/evaluation/plot_02_closed_world.html"><span class="doc">Sommer and Paxson’s closed-world assumption (2010)</span></a>.
+Retrain the detector on weeks one and two together and test on a week
+three with eight servers. Does retraining ever catch up, and what attack
+could hide inside the services it has learned?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">week1</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">servers</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">week2</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">servers</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">week3</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">servers</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.99&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">23</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">train</span> <span class="ow">in</span> <span class="p">(</span><span class="n">week1</span><span class="p">,</span> <span class="n">week1</span> <span class="o">+</span> <span class="n">week2</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">closed_world_detector</span><span class="p">(</span><span class="n">train</span><span class="p">,</span> <span class="n">week3</span> <span class="o">+</span> <span class="n">attack</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">confusion</span><span class="o">.</span><span class="n">tp</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">confusion</span><span class="o">.</span><span class="n">fp</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">novel_benign</span><span class="p">))</span>
+<span class="go">1 58 6</span>
+<span class="go">1 24 2</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">inside</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">open_ports</span><span class="o">=</span><span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">closed_world_detector</span><span class="p">(</span><span class="n">week1</span> <span class="o">+</span> <span class="n">week2</span><span class="p">,</span> <span class="n">inside</span><span class="p">)</span><span class="o">.</span><span class="n">confusion</span><span class="o">.</span><span class="n">fn</span>
+<span class="go">1</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Retraining helps, from 58 false alarms to 24, but the detector is always a
+week behind: the two servers added in week three are new again, and a
+network that keeps growing keeps producing novel benign services. An
+attack that uses a learned service, here a connection to the known web
+server on port 80, is invisible to it, however malicious its payload.
+Sommer and Paxson’s point is that novelty is not maliciousness: anomaly
+detection works when the normal world is closed, and networks are not.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -556,9 +1091,37 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aho-corasick-a-signature-inside-a-signature">1. Aho-Corasick: a signature inside a signature</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#boyer-moore-the-worst-case">2. Boyer-Moore: the worst case</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#snort-a-rule-that-fires-only-on-the-scan">3. Snort: a rule that fires only on the scan</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#polygraph-a-benign-request-with-the-worm-s-token">4. Polygraph: a benign request with the worm’s token</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#denning-one-metric-at-a-time">5. Denning: one metric at a time</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#forrest-how-much-normal-behaviour-is-enough">6. Forrest: how much normal behaviour is enough?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#isolation-forest-masking-and-subsampling">7. Isolation forest: masking and subsampling</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#roc-how-good-must-a-detector-be">8. ROC: how good must a detector be?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#base-rate-does-the-detection-rate-matter">9. Base rate: does the detection rate matter?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cusum-the-weakest-flood">10. CUSUM: the weakest flood</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#threshold-random-walk-a-scanner-that-sometimes-succeeds">11. Threshold random walk: a scanner that sometimes succeeds</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#stoll-the-careful-intruder">12. Stoll: the careful intruder</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bro-a-distributed-port-scan">13. Bro: a distributed port scan</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ptacek-and-newsham-the-decoy-segment">14. Ptacek and Newsham: the decoy segment</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#alert-correlation-one-incident-per-scanner">15. Alert correlation: one incident per scanner</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mchugh-a-rule-that-survives-the-move">16. McHugh: a rule that survives the move</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sommer-and-paxson-retraining-on-a-growing-network">17. Sommer and Paxson: retraining on a growing network</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1145,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1166,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1180,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

@@ -1,0 +1,104 @@
+
+
+.. _sphx_glr_api_gallery_detection_statistics:
+
+Statistics
+----------
+
+ROC curves, the base-rate fallacy and sequential tests for floods and scans.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A detector that thresholds a score trades misses for false alarms, and no single operating point describes it. W. Wesley Peterson, Theodore Birdsall and William Fox, studying radar receivers, plotted the probability of detection against the probability of false alarm as the threshold sweeps: the receiver operating characteristic. By the Neyman-Pearson lemma the likelihood-ratio test gives the highest curve, and for Gaussian noise and signal-plus-noise separated by d&#x27; standard deviations it is">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/statistics/images/thumb/sphx_glr_plot_01_roc_curves_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/statistics/plot_01_roc_curves`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Peterson, Birdsall and Fox's ROC curve (1954)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Stefan Axelsson applied Bayes&#x27; theorem to an alarm. If intrusions are rare, a base rate P(I) of a few in a hundred thousand events, then">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/statistics/images/thumb/sphx_glr_plot_02_base_rate_fallacy_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/statistics/plot_02_base_rate_fallacy`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Axelsson's base-rate fallacy in intrusion detection (2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In normal TCP each connection that opens with a SYN ends with a FIN or a RST, so the two counts track each other. A SYN flood breaks that balance. Haining Wang, Danlu Zhang and Kang Shin normalized the per-interval difference by a running average of the FIN count, so the detector needs no knowledge of the site&#x27;s traffic volume, and ran Page&#x27;s cumulative sum on it:">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/statistics/images/thumb/sphx_glr_plot_03_cusum_syn_flood_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/statistics/plot_03_cusum_syn_flood`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Wang, Zhang and Shin's SYN-FIN CUSUM flood detector (2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A scanner probes addresses it does not know, so most of its first-contact connections fail; a benign host mostly connects to servers that exist. Jaeyeon Jung, Vern Paxson, Arthur Berger and Hari Balakrishnan turned this into Wald&#x27;s sequential probability ratio test. Each first contact to a new destination multiplies a likelihood ratio by \theta_1/\theta_0 on success or (1-\theta_1)/(1-\theta_0) on failure, and the walk stops when it crosses">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/statistics/images/thumb/sphx_glr_plot_04_threshold_random_walk_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/statistics/plot_04_threshold_random_walk`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Jung, Paxson, Berger and Balakrishnan's threshold random walk (2004)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/detection/statistics/plot_01_roc_curves
+   /api/gallery/detection/statistics/plot_02_base_rate_fallacy
+   /api/gallery/detection/statistics/plot_03_cusum_syn_flood
+   /api/gallery/detection/statistics/plot_04_threshold_random_walk
+

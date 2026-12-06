@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_protocols_key_exchange:
+
+Key exchange
+------------
+
+Diffie-Hellman, the man in the middle, and identity binding in signed key exchange.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Whitfield Diffie and Martin Hellman showed that two parties who share no secret can agree on one over a channel everybody reads: each publishes g^x \bmod p and keeps x. An eavesdropper has to solve a discrete logarithm. An active attacker does not: she sits in the middle and runs one exchange with each side.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/key_exchange/images/thumb/sphx_glr_plot_01_diffie_hellman_mitm_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/key_exchange/plot_01_diffie_hellman_mitm`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Agreeing on a key in public (Diffie-Hellman, 1976)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Signing the Diffie-Hellman values stops a man in the middle from changing them, but a signature alone does not say who the key is shared with. In the &quot;identity misbinding&quot; attack Mallory forwards Alice&#x27;s messages to Bob, but replaces Alice&#x27;s signature with her own. Bob ends up sharing a key with Alice while believing he talks to Mallory, so anything he credits to Mallory was in fact sent by Alice.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/key_exchange/images/thumb/sphx_glr_plot_02_sigma_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/key_exchange/plot_02_sigma`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Binding identities to keys (SIGMA, 2003)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/protocols/key_exchange/plot_01_diffie_hellman_mitm
+   /api/gallery/protocols/key_exchange/plot_02_sigma
+

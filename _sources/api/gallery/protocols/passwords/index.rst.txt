@@ -1,0 +1,50 @@
+
+
+.. _sphx_glr_api_gallery_protocols_passwords:
+
+Password protocols
+------------------
+
+Encrypted key exchange and why it resists offline dictionary attacks.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A password has little entropy. If a protocol sends anything an eavesdropper can check a guess against, such as a challenge and its keyed response, she records one login and tries a dictionary at leisure. Steven Bellovin and Michael Merritt&#x27;s Encrypted Key Exchange encrypts ephemeral Diffie-Hellman values under the password instead. Every guess decrypts them to some plausible group element, so a recording rules out no candidate; an attacker has to guess online, one login attempt per password.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/passwords/images/thumb/sphx_glr_plot_01_eke_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/passwords/plot_01_eke`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Passwords that cannot be tested offline (EKE, 1992)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/protocols/passwords/plot_01_eke
+

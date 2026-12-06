@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.644** total execution time for 3 files **from api/gallery/pqc/hash_signatures**:
+**00:00.497** total execution time for 3 files **from api/gallery/pqc/hash_signatures**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_62_sphincs_stateless.py` (``plot_62_sphincs_stateless.py``)
-     - 00:00.384
+     - 00:00.291
      - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_60_winternitz_signatures.py` (``plot_60_winternitz_signatures.py``)
-     - 00:00.131
+     - 00:00.161
      - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_hash_signatures_plot_61_xmss_merkle_signatures.py` (``plot_61_xmss_merkle_signatures.py``)
-     - 00:00.128
+     - 00:00.046
      - 0.0

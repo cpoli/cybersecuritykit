@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.symmetric.systems.gcm &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/symmetric/systems/gcm';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/symmetric/systems/gcm.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.symmetric.systems.gcm</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.symmetric.systems.gcm</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Galois/Counter Mode (2004) and Joux's forbidden attack (2006).</span>
+
+<span class="sd">D. A. McGrew and J. Viega, "The security and performance of the</span>
+<span class="sd">Galois/Counter Mode (GCM) of operation", *INDOCRYPT 2004*, LNCS 3348,</span>
+<span class="sd">343-355, https://doi.org/10.1007/978-3-540-30556-9_27, standardized in</span>
+<span class="sd">NIST SP 800-38D (2007), https://doi.org/10.6028/NIST.SP.800-38D. GCM</span>
+<span class="sd">encrypts in counter mode and authenticates with a polynomial in the hash</span>
+<span class="sd">key :math:`H = E_K(0^{128})` over :math:`\\mathrm{GF}(2^{128})`:</span>
+
+<span class="sd">.. math::</span>
+
+<span class="sd">    T = E_K(J_0) \\oplus \\sum_{i=1}^{m} X_i H^{m - i + 1},</span>
+
+<span class="sd">where :math:`X_1, \\dots, X_m` are the padded AAD blocks, the ciphertext</span>
+<span class="sd">blocks and a final length block. A. Joux's comment to NIST, "Authentication</span>
+<span class="sd">failures in NIST version of GCM" (2006), shows why the nonce must never</span>
+<span class="sd">repeat: two messages under one nonce share the mask :math:`E_K(J_0)`, so</span>
+<span class="sd">their tags' sum is a known polynomial in :math:`H`. For one-block</span>
+<span class="sd">ciphertexts with equal AAD it is</span>
+<span class="sd">:math:`T_1 \\oplus T_2 = (C_1 \\oplus C_2) H^2`, which gives :math:`H`, then</span>
+<span class="sd">the mask, then a valid tag for any ciphertext. Here the cipher is AES-128</span>
+<span class="sd">and the nonce is 96 bits.</span>
+<span class="sd">"""</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">hmac</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">_validation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.symmetric.core.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">GCMCiphertext</span><span class="p">,</span> <span class="n">GCMForgery</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.symmetric.systems.aes</span><span class="w"> </span><span class="kn">import</span> <span class="n">aes_encrypt</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"gcm_decrypt"</span><span class="p">,</span> <span class="s2">"gcm_encrypt"</span><span class="p">,</span> <span class="s2">"gcm_forbidden_attack"</span><span class="p">,</span> <span class="s2">"gf128_multiply"</span><span class="p">,</span> <span class="s2">"ghash"</span><span class="p">]</span>
+
+<span class="n">_R</span> <span class="o">=</span> <span class="mh">0xE1</span> <span class="o">&lt;&lt;</span> <span class="mi">120</span>
+<span class="n">_MASK</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">128</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span>
+
+
+<div class="viewcode-block" id="gf128_multiply">
+<a class="viewcode-back" href="../../../../api/symmetric.html#cybersecuritykit.symmetric.systems.gcm.gf128_multiply">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">gf128_multiply</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Multiply in GCM's :math:`\\mathrm{GF}(2^{128})`, bits reflected as in SP 800-38D.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    x, y : int</span>
+<span class="sd">        128-bit field elements; the most significant bit is the coefficient</span>
+<span class="sd">        of :math:`1`, so the field's one is ``1 &lt;&lt; 127``.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    int</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import symmetric</span>
+<span class="sd">    &gt;&gt;&gt; symmetric.gf128_multiply(0x1234, 1 &lt;&lt; 127) == 0x1234</span>
+<span class="sd">    True</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="n">_MASK</span> <span class="ow">or</span> <span class="n">y</span> <span class="o">&gt;</span> <span class="n">_MASK</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"field elements must fit in 128 bits"</span><span class="p">)</span>
+    <span class="n">z</span><span class="p">,</span> <span class="n">v</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">y</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">127</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;&gt;</span> <span class="n">i</span> <span class="o">&amp;</span> <span class="mi">1</span><span class="p">:</span>
+            <span class="n">z</span> <span class="o">^=</span> <span class="n">v</span>
+        <span class="n">v</span> <span class="o">=</span> <span class="p">(</span><span class="n">v</span> <span class="o">&gt;&gt;</span> <span class="mi">1</span><span class="p">)</span> <span class="o">^</span> <span class="n">_R</span> <span class="k">if</span> <span class="n">v</span> <span class="o">&amp;</span> <span class="mi">1</span> <span class="k">else</span> <span class="n">v</span> <span class="o">&gt;&gt;</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">z</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_power</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">e</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">127</span>
+    <span class="k">while</span> <span class="n">e</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">e</span> <span class="o">&amp;</span> <span class="mi">1</span><span class="p">:</span>
+            <span class="n">result</span> <span class="o">=</span> <span class="n">gf128_multiply</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+        <span class="n">x</span> <span class="o">=</span> <span class="n">gf128_multiply</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+        <span class="n">e</span> <span class="o">&gt;&gt;=</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">result</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_blocks</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]:</span>
+    <span class="n">padded</span> <span class="o">=</span> <span class="n">data</span> <span class="o">+</span> <span class="nb">bytes</span><span class="p">(</span><span class="o">-</span><span class="nb">len</span><span class="p">(</span><span class="n">data</span><span class="p">)</span> <span class="o">%</span> <span class="mi">16</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">[</span><span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">padded</span><span class="p">[</span><span class="n">i</span> <span class="p">:</span> <span class="n">i</span> <span class="o">+</span> <span class="mi">16</span><span class="p">],</span> <span class="s2">"big"</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">padded</span><span class="p">),</span> <span class="mi">16</span><span class="p">)]</span>
+
+
+<div class="viewcode-block" id="ghash">
+<a class="viewcode-back" href="../../../../api/symmetric.html#cybersecuritykit.symmetric.systems.gcm.ghash">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">ghash</span><span class="p">(</span><span class="n">hash_key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">aad</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">ciphertext</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""GHASH of the AAD, the ciphertext and their bit lengths under ``hash_key``.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    hash_key : bytes</span>
+<span class="sd">        :math:`H`, 16 bytes.</span>
+<span class="sd">    aad, ciphertext : bytes</span>
+<span class="sd">        Each zero-padded to whole blocks.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    bytes</span>
+<span class="sd">        16 bytes.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import symmetric</span>
+<span class="sd">    &gt;&gt;&gt; symmetric.ghash(bytes(16), b"", b"any")</span>
+<span class="sd">    b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">hash_key</span><span class="p">,</span> <span class="s2">"hash_key"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">hash_key</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">16</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"hash key must be 16 bytes"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">aad</span><span class="p">,</span> <span class="s2">"aad"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">,</span> <span class="s2">"ciphertext"</span><span class="p">)</span>
+    <span class="n">h</span> <span class="o">=</span> <span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">hash_key</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">)</span>
+    <span class="n">length</span> <span class="o">=</span> <span class="p">(</span><span class="mi">8</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">aad</span><span class="p">))</span> <span class="o">&lt;&lt;</span> <span class="mi">64</span> <span class="o">|</span> <span class="mi">8</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">)</span>
+    <span class="n">y</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">block</span> <span class="ow">in</span> <span class="p">[</span><span class="o">*</span><span class="n">_blocks</span><span class="p">(</span><span class="n">aad</span><span class="p">),</span> <span class="o">*</span><span class="n">_blocks</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">),</span> <span class="n">length</span><span class="p">]:</span>
+        <span class="n">y</span> <span class="o">=</span> <span class="n">gf128_multiply</span><span class="p">(</span><span class="n">y</span> <span class="o">^</span> <span class="n">block</span><span class="p">,</span> <span class="n">h</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">y</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_setup</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">nonce</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="nb">int</span><span class="p">]:</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="s2">"key"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">key</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">16</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"key must be 16 bytes (AES-128)"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">nonce</span><span class="p">,</span> <span class="s2">"nonce"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">nonce</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">12</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"nonce must be 12 bytes"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">aes_encrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="n">key</span><span class="p">),</span> <span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">nonce</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">)</span> <span class="o">&lt;&lt;</span> <span class="mi">32</span> <span class="o">|</span> <span class="mi">1</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_ctr</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">j0</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">n</span><span class="p">,</span> <span class="n">start</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">data</span><span class="p">),</span> <span class="mi">16</span><span class="p">),</span> <span class="n">start</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
+        <span class="n">counter</span> <span class="o">=</span> <span class="p">(</span><span class="n">j0</span> <span class="o">&amp;</span> <span class="o">~</span><span class="mh">0xFFFFFFFF</span><span class="p">)</span> <span class="o">|</span> <span class="p">((</span><span class="n">j0</span> <span class="o">+</span> <span class="n">n</span><span class="p">)</span> <span class="o">&amp;</span> <span class="mh">0xFFFFFFFF</span><span class="p">)</span>
+        <span class="n">stream</span> <span class="o">=</span> <span class="n">aes_encrypt</span><span class="p">(</span><span class="n">counter</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">),</span> <span class="n">key</span><span class="p">)</span>
+        <span class="n">out</span> <span class="o">+=</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">a</span> <span class="o">^</span> <span class="n">b</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="n">start</span> <span class="p">:</span> <span class="n">start</span> <span class="o">+</span> <span class="mi">16</span><span class="p">],</span> <span class="n">stream</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+    <span class="k">return</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">out</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_tag</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">h</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">j0</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">aad</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">ciphertext</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">ghash</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">aad</span><span class="p">,</span> <span class="n">ciphertext</span><span class="p">)</span>
+    <span class="n">mask</span> <span class="o">=</span> <span class="n">aes_encrypt</span><span class="p">(</span><span class="n">j0</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">),</span> <span class="n">key</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">a</span> <span class="o">^</span> <span class="n">b</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">mask</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
+
+
+<div class="viewcode-block" id="gcm_encrypt">
+<a class="viewcode-back" href="../../../../api/symmetric.html#cybersecuritykit.symmetric.systems.gcm.gcm_encrypt">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">gcm_encrypt</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">nonce</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">plaintext</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">aad</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">""</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">GCMCiphertext</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Encrypt and authenticate with AES-128-GCM.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    key : bytes</span>
+<span class="sd">        16-byte AES key.</span>
+<span class="sd">    nonce : bytes</span>
+<span class="sd">        12-byte nonce; must never repeat under one key.</span>
+<span class="sd">    plaintext : bytes</span>
+<span class="sd">    aad : bytes, optional</span>
+<span class="sd">        Additional authenticated data, not encrypted.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    GCMCiphertext</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import symmetric</span>
+<span class="sd">    &gt;&gt;&gt; symmetric.gcm_encrypt(bytes(16), bytes(12), b"").tag.hex()</span>
+<span class="sd">    '58e2fccefa7e3061367f1d57a4e7455a'</span>
+<span class="sd">    """</span>
+    <span class="n">h</span><span class="p">,</span> <span class="n">j0</span> <span class="o">=</span> <span class="n">_setup</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">nonce</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">plaintext</span><span class="p">,</span> <span class="s2">"plaintext"</span><span class="p">)</span>
+    <span class="n">ciphertext</span> <span class="o">=</span> <span class="n">_ctr</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">j0</span><span class="p">,</span> <span class="n">plaintext</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">GCMCiphertext</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">,</span> <span class="n">_tag</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">h</span><span class="p">,</span> <span class="n">j0</span><span class="p">,</span> <span class="n">aad</span><span class="p">,</span> <span class="n">ciphertext</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="gcm_decrypt">
+<a class="viewcode-back" href="../../../../api/symmetric.html#cybersecuritykit.symmetric.systems.gcm.gcm_decrypt">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">gcm_decrypt</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">nonce</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">ciphertext</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">tag</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">aad</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">""</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Verify the tag, then decrypt; raise ``ValueError`` on any mismatch.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import symmetric</span>
+<span class="sd">    &gt;&gt;&gt; sealed = symmetric.gcm_encrypt(bytes(16), bytes(12), b"hi")</span>
+<span class="sd">    &gt;&gt;&gt; symmetric.gcm_decrypt(bytes(16), bytes(12), sealed.ciphertext, sealed.tag)</span>
+<span class="sd">    b'hi'</span>
+<span class="sd">    """</span>
+    <span class="n">h</span><span class="p">,</span> <span class="n">j0</span> <span class="o">=</span> <span class="n">_setup</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">nonce</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">,</span> <span class="s2">"ciphertext"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">tag</span><span class="p">,</span> <span class="s2">"tag"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">tag</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">16</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"tag must be 16 bytes"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">hmac</span><span class="o">.</span><span class="n">compare_digest</span><span class="p">(</span><span class="n">_tag</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">h</span><span class="p">,</span> <span class="n">j0</span><span class="p">,</span> <span class="n">aad</span><span class="p">,</span> <span class="n">ciphertext</span><span class="p">),</span> <span class="n">tag</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"authentication failed"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">_ctr</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">j0</span><span class="p">,</span> <span class="n">ciphertext</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="gcm_forbidden_attack">
+<a class="viewcode-back" href="../../../../api/symmetric.html#cybersecuritykit.symmetric.systems.gcm.gcm_forbidden_attack">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">gcm_forbidden_attack</span><span class="p">(</span>
+    <span class="n">ciphertext1</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
+    <span class="n">tag1</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
+    <span class="n">ciphertext2</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
+    <span class="n">tag2</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
+    <span class="n">forged_ciphertext</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
+    <span class="n">aad</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">""</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">GCMForgery</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Forge a GCM tag from two one-block messages that reused a nonce.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    ciphertext1, ciphertext2 : bytes</span>
+<span class="sd">        Two different 16-byte ciphertexts under the same key and nonce.</span>
+<span class="sd">    tag1, tag2 : bytes</span>
+<span class="sd">        Their tags.</span>
+<span class="sd">    forged_ciphertext : bytes</span>
+<span class="sd">        Any 16-byte ciphertext to authenticate.</span>
+<span class="sd">    aad : bytes, optional</span>
+<span class="sd">        The AAD shared by all three messages.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    GCMForgery</span>
+<span class="sd">        The recovered hash key and a tag that verifies for ``forged_ciphertext``</span>
+<span class="sd">        under the reused nonce.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import symmetric</span>
+<span class="sd">    &gt;&gt;&gt; key, nonce = bytes(range(16)), bytes(12)</span>
+<span class="sd">    &gt;&gt;&gt; a = symmetric.gcm_encrypt(key, nonce, b"A" * 16)</span>
+<span class="sd">    &gt;&gt;&gt; b = symmetric.gcm_encrypt(key, nonce, b"B" * 16)</span>
+<span class="sd">    &gt;&gt;&gt; f = symmetric.gcm_forbidden_attack(a.ciphertext, a.tag, b.ciphertext, b.tag, bytes(16))</span>
+<span class="sd">    &gt;&gt;&gt; keystream = bytes(x ^ ord("A") for x in a.ciphertext)</span>
+<span class="sd">    &gt;&gt;&gt; symmetric.gcm_decrypt(key, nonce, f.ciphertext, f.tag) == keystream</span>
+<span class="sd">    True</span>
+<span class="sd">    """</span>
+    <span class="n">values</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="p">(</span>
+        <span class="p">(</span><span class="s2">"ciphertext1"</span><span class="p">,</span> <span class="n">ciphertext1</span><span class="p">),</span>
+        <span class="p">(</span><span class="s2">"tag1"</span><span class="p">,</span> <span class="n">tag1</span><span class="p">),</span>
+        <span class="p">(</span><span class="s2">"ciphertext2"</span><span class="p">,</span> <span class="n">ciphertext2</span><span class="p">),</span>
+        <span class="p">(</span><span class="s2">"tag2"</span><span class="p">,</span> <span class="n">tag2</span><span class="p">),</span>
+        <span class="p">(</span><span class="s2">"forged_ciphertext"</span><span class="p">,</span> <span class="n">forged_ciphertext</span><span class="p">),</span>
+    <span class="p">):</span>
+        <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">16</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> must be 16 bytes (one block)"</span><span class="p">)</span>
+        <span class="n">values</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">))</span>
+    <span class="n">c1</span><span class="p">,</span> <span class="n">t1</span><span class="p">,</span> <span class="n">c2</span><span class="p">,</span> <span class="n">t2</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">values</span>
+    <span class="k">if</span> <span class="n">c1</span> <span class="o">==</span> <span class="n">c2</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"the two ciphertexts must differ"</span><span class="p">)</span>
+    <span class="n">h_squared</span> <span class="o">=</span> <span class="n">gf128_multiply</span><span class="p">(</span><span class="n">t1</span> <span class="o">^</span> <span class="n">t2</span><span class="p">,</span> <span class="n">_power</span><span class="p">(</span><span class="n">c1</span> <span class="o">^</span> <span class="n">c2</span><span class="p">,</span> <span class="p">(</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">128</span><span class="p">)</span> <span class="o">-</span> <span class="mi">2</span><span class="p">))</span>
+    <span class="n">h</span> <span class="o">=</span> <span class="n">_power</span><span class="p">(</span><span class="n">h_squared</span><span class="p">,</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">127</span><span class="p">)</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">)</span>
+    <span class="n">mask</span> <span class="o">=</span> <span class="n">t1</span> <span class="o">^</span> <span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">ghash</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">aad</span><span class="p">,</span> <span class="n">ciphertext1</span><span class="p">),</span> <span class="s2">"big"</span><span class="p">)</span>
+    <span class="n">tag</span> <span class="o">=</span> <span class="n">mask</span> <span class="o">^</span> <span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">ghash</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">aad</span><span class="p">,</span> <span class="n">forged_ciphertext</span><span class="p">),</span> <span class="s2">"big"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">GCMForgery</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">forged_ciphertext</span><span class="p">,</span> <span class="n">tag</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">))</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

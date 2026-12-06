@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.983396Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.983396Z",
+      "mimetype": null,
+      "name": "plot_01_krack.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/wireless/plot_01_krack.ipynb",
+      "size": 3656,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.025625Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.025697Z",
+  "mimetype": null,
+  "name": "wireless",
+  "path": "jupyterlite_contents/api/gallery/protocols/wireless",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

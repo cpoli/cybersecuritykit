@@ -28,6 +28,444 @@ it in the browser with JupyterLite.
 
     </div>
 
+Cryptanalysis
+-------------
+
+Attacks that exploit a cipher's structure: differential, linear, integral
+and slide attacks on reduced-round toy ciphers, and the FMS attack on RC4.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Eli Biham and Adi Shamir attacked DES by following how XOR differences propagate. Keys cancel in a difference, (x \oplus k) \oplus (x&#x27; \oplus k) = x \oplus x&#x27;, so only the S-boxes matter, and an S-box maps input difference \Delta x to output difference \Delta y with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_09_differential_cryptanalysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_09_differential_cryptanalysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Differential cryptanalysis (Biham and Shamir, 1990)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Mitsuru Matsui broke DES with known plaintext alone by approximating it with a linear equation. An S-box satisfies a \cdot x = b \cdot S(x) for a fraction 1/2 + \varepsilon of inputs, and the piling-up lemma combines k approximations into one with bias">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_10_linear_cryptanalysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_10_linear_cryptanalysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Linear cryptanalysis (Matsui, 1993)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Joan Daemen, Lars Knudsen and Vincent Rijmen designed Square, AES&#x27;s predecessor, and its best attack alongside it. Take a delta-set: 256 plaintexts equal in 15 bytes and taking every value in the 16th. After three rounds every state byte is again balanced,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_12_square_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_12_square_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Square (integral) attack on reduced AES (Daemen, Knudsen and Rijmen, 1997)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Alex Biryukov and David Wagner attacked ciphers whose rounds are all the same, however many there are. If every round is F_K, a pair with P&#x27; = F_K(P) slides: then also">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_13_slide_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_13_slide_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The slide attack (Biryukov and Wagner, 1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="WEP encrypts each packet with RC4 under \mathrm{IV} \| K, with a 3-byte IV sent in the clear. Scott Fluhrer, Itsik Mantin and Adi Shamir showed that IVs of the form (A + 3, 255, X) leak secret byte K[A]: with probability about e^{-3} \approx 5\% the key scheduling leaves the first output byte z_1 determined by the state after step A + 3, so">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_15_fms_wep_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_15_fms_wep`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Fluhrer, Mantin and Shamir on RC4 and WEP (2001)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Foundations
+-----------
+
+Confusion and diffusion, shift registers and the Feistel construction: the
+building blocks every later cipher reuses.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Claude Shannon asked what a secure cipher must do to the statistics of its plaintext, and answered with two words. Confusion makes the relation between key and ciphertext complicated; diffusion spreads every plaintext bit over the whole ciphertext. A substitution-permutation network alternates the two: small S-boxes for confusion, a bit permutation for diffusion, and a key XOR in between. After enough rounds each output bit flips with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/foundations/images/thumb/sphx_glr_plot_01_shannon_spn_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/foundations/plot_01_shannon_spn`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Confusion and diffusion (Shannon, 1949)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Linear feedback shift registers are cheap keystream generators: a register of length L with connection polynomial C(x) = 1 + c_1 x + \dots + c_L x^L outputs">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/foundations/images/thumb/sphx_glr_plot_02_lfsr_berlekamp_massey_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/foundations/plot_02_lfsr_berlekamp_massey`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Shift-register synthesis (Berlekamp and Massey, 1969)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Horst Feistel&#x27;s construction at IBM, the core of Lucifer and then DES, builds an invertible cipher from any round function, invertible or not. Split the block into halves and iterate">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/foundations/images/thumb/sphx_glr_plot_03_feistel_network_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/foundations/plot_03_feistel_network`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Feistel network (Feistel, 1973)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Michael Luby and Charles Rackoff proved what Feistel&#x27;s construction buys: with independent pseudorandom round functions, three rounds give a pseudorandom permutation. Two rounds do not. Feed in (L, R) and (L&#x27;, R) with the same right half; after two rounds the left outputs satisfy">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/foundations/images/thumb/sphx_glr_plot_08_luby_rackoff_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/foundations/plot_08_luby_rackoff`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Pseudorandom permutations from Feistel rounds (Luby and Rackoff, 1988)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Generic attacks
+---------------
+
+Attacks that treat the cipher as a black box and trade time, memory and
+known plaintext against the size of the key.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Martin Hellman showed how to break a cipher on a fixed plaintext P_0 faster than exhaustive search after one precomputation. Define f(K) = E_K(P_0), reduced to a key, and walk chains K_0 \to f(K_0) \to \dots \to f^t(K_0), storing only start and end points. Given C = E_K(P_0), iterate f from C until an end point appears, then rebuild that chain from its start. With m chains of length t in each of t tables,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/generic/images/thumb/sphx_glr_plot_05_hellman_tradeoff_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/generic/plot_05_hellman_tradeoff`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hellman's time-memory trade-off (Hellman, 1980)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Encrypting twice with two independent keys looks like doubling the key, but Ralph Merkle and Martin Hellman showed it does not. From a known pair,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/generic/images/thumb/sphx_glr_plot_06_meet_in_the_middle_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/generic/plot_06_meet_in_the_middle`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Meet-in-the-middle against double encryption (Merkle and Hellman, 1981)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Modes and composition
+---------------------
+
+How a secure block cipher is used: modes of operation, MACs, padding and
+authenticated encryption, and the attacks that break careless composition.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="FIPS 81 standardized four ways to use DES on messages longer than a block. Electronic codebook (ECB) encrypts each block on its own, so equal plaintext blocks give equal ciphertext blocks. Cipher block chaining (CBC) hides that by mixing in the previous ciphertext,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_07_modes_ecb_penguin_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_07_modes_ecb_penguin`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Modes of operation and the ECB penguin (FIPS 81, 1980)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="CBC-MAC authenticates a message by CBC-encrypting it with a zero IV and keeping the last block. Mihir Bellare, Joe Kilian and Phillip Rogaway proved it secure for messages of one fixed length, and the restriction is real: from two tagged messages an attacker splices a third. If T_1 = \mathrm{MAC}(M_1) and M_2 = B_1 \| \dots \| B_n has tag T_2, then">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_11_cbc_mac_forgery_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_11_cbc_mac_forgery`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">CBC-MAC and its variable-length forgery (Bellare, Kilian and Rogaway, 1994)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Serge Vaudenay showed that a CBC receiver which only says whether the PKCS #7 padding of a decrypted message is valid lets anyone decrypt. CBC decryption is P_i = D_K(C_i) \oplus C_{i-1}, so changing C_{i-1} changes P_i predictably. Guess the last byte g of the intermediate value D_K(C_i); the padding is valid, ending in 01, exactly when">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_16_padding_oracle_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_16_padding_oracle`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Vaudenay's padding oracle (Vaudenay, 2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Galois/Counter Mode authenticates with GHASH, a polynomial in the hash key H = E_K(0^{128}) over \mathrm{GF}(2^{128}). For a one-block ciphertext C with no associated data,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_17_gcm_forbidden_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_17_gcm_forbidden_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Joux's forbidden attack on GCM nonce reuse (Joux, 2006)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Karthikeyan Bhargavan and Gaëtan Leurent turned the birthday bound into a practical attack on 3DES and Blowfish in TLS and OpenVPN. In CBC two equal ciphertext blocks C_i = C_j give">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_18_sweet32_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_18_sweet32`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Sweet32: birthday attacks on 64-bit blocks (Bhargavan and Leurent, 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Standards
+---------
+
+The two federal block-cipher standards, DES and AES, checked against their
+published test vectors.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In 1977 the US National Bureau of Standards published DES, IBM&#x27;s 16-round Feistel cipher on 64-bit blocks with a 56-bit key. Its eight S-boxes were designed, it later emerged, to resist differential cryptanalysis, then known only inside IBM and the NSA. Two algebraic facts hold for every key:">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/standards/images/thumb/sphx_glr_plot_04_des_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/standards/plot_04_des`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Data Encryption Standard (NBS, 1977)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="NIST&#x27;s open competition for a DES successor ended in 2001 with Rijndael, by Joan Daemen and Vincent Rijmen, as FIPS 197. It is a substitution-permutation network on a 4 \times 4 byte state: SubBytes inverts in \mathrm{GF}(2^8) and applies an affine map, ShiftRows and MixColumns spread bytes so that two rounds already involve every input byte, and the wide trail design bounds every differential and linear trail. The S-box is">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/standards/images/thumb/sphx_glr_plot_14_aes_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/standards/plot_14_aes`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Advanced Encryption Standard (Daemen and Rijmen, 2001)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/symmetric/cryptanalysis/index.rst
+   /api/gallery/symmetric/foundations/index.rst
+   /api/gallery/symmetric/generic/index.rst
+   /api/gallery/symmetric/modes/index.rst
+   /api/gallery/symmetric/standards/index.rst
+
 
 .. only:: html
 
@@ -36,6 +474,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: symmetric_python.zip </api/gallery/symmetric/symmetric_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: symmetric_jupyter.zip </api/gallery/symmetric/symmetric_jupyter.zip>`
 
 
 .. only:: html

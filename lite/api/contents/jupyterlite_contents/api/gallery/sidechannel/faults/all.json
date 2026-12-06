@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.986387Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.986387Z",
+      "mimetype": null,
+      "name": "plot_02_differential_fault_analysis.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/faults/plot_02_differential_fault_analysis.ipynb",
+      "size": 3279,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.985966Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.985966Z",
+      "mimetype": null,
+      "name": "plot_01_bellcore_rsa_crt.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/faults/plot_01_bellcore_rsa_crt.ipynb",
+      "size": 3656,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.031837Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.032128Z",
+  "mimetype": null,
+  "name": "faults",
+  "path": "jupyterlite_contents/api/gallery/sidechannel/faults",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_protocols_formal_analysis:
+
+Formal analysis
+---------------
+
+The Dolev-Yao attacker, BAN logic, and model checking that found the attack on Needham-Schroeder.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Danny Dolev and Andrew Yao fixed the threat model that protocol analysis still uses: the attacker reads, blocks, reorders and forges every message, but treats cryptography as perfect. She can split pairs, build new ones, encrypt with any key she knows, and decrypt only with the matching key. A secret is safe if it is not in the closure of her knowledge under those rules.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/formal_analysis/images/thumb/sphx_glr_plot_01_dolev_yao_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/formal_analysis/plot_01_dolev_yao`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The attacker who owns the network (Dolev and Yao, 1983)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Michael Burrows, Martín Abadi and Roger Needham turned protocol analysis into proof. A protocol is idealized into formulas such as &quot;B sees \{T, K_{ab}\}_{K_{bs}}&quot;, the assumptions are written down, and a handful of rules (message meaning, nonce verification, jurisdiction) derive what each principal may believe. A goal that cannot be derived exposes a missing assumption.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/formal_analysis/images/thumb/sphx_glr_plot_02_ban_logic_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/formal_analysis/plot_02_ban_logic`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A logic of belief for protocols (BAN logic, 1989)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Needham-Schroeder public-key protocol had a BAN proof and seventeen years of use when Gavin Lowe encoded it in CSP and asked the FDR model checker whether Bob could finish a run with Alice when Alice had never run with Bob. FDR found a six-message trace: Alice talks to a dishonest I, who replays her messages to Bob as Alice. The fix, now called Needham-Schroeder-Lowe, adds Bob&#x27;s name to his reply.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/formal_analysis/images/thumb/sphx_glr_plot_03_lowe_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/formal_analysis/plot_03_lowe_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Seventeen years to find a flaw (Lowe's attack, 1995)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/protocols/formal_analysis/plot_01_dolev_yao
+   /api/gallery/protocols/formal_analysis/plot_02_ban_logic
+   /api/gallery/protocols/formal_analysis/plot_03_lowe_attack
+

@@ -1,0 +1,104 @@
+
+
+.. _sphx_glr_api_gallery_protocols_authentication:
+
+Authentication protocols
+------------------------
+
+Needham-Schroeder, replayed session keys, Kerberos tickets and provable matching conversations.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Roger Needham and Michael Schroeder asked how two computers that each share a long-term key only with a trusted server could obtain a fresh key for a conversation. Their symmetric-key protocol has five messages: Alice asks the server for a key, the server returns it sealed for Alice together with a ticket sealed for Bob, Alice forwards the ticket, and a nonce handshake confirms that both hold the key.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/authentication/images/thumb/sphx_glr_plot_01_needham_schroeder_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/authentication/plot_01_needham_schroeder`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A key server for a whole network (Needham-Schroeder, 1978)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Dorothy Denning and Giovanni Sacco noticed that Bob, in Needham-Schroeder, accepts any ticket the server once sealed for him. An attacker who records a run and, perhaps years later, learns that run&#x27;s session key can replay the ticket and answer Bob&#x27;s nonce challenge herself. Bob then shares a &quot;fresh&quot; session with someone he believes is Alice.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/authentication/images/thumb/sphx_glr_plot_02_denning_sacco_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/authentication/plot_02_denning_sacco`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Replaying an old session key (Denning and Sacco, 1981)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="MIT&#x27;s Project Athena built Kerberos on Needham-Schroeder with Denning and Sacco&#x27;s timestamps. A user types her password once: the authentication server (AS) issues a ticket-granting ticket (TGT), the ticket-granting server (TGS) exchanges it for a ticket to each service, and every request to a service carries a fresh authenticator, a timestamp sealed under the session key. Services reject tickets that have expired, authenticators outside the allowed clock skew, and authenticators they have seen before.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/authentication/images/thumb/sphx_glr_plot_03_kerberos_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/authentication/plot_03_kerberos`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Tickets, authenticators and clocks (Kerberos, 1988)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Protocol flaws kept turning up after publication, so Mihir Bellare and Phillip Rogaway defined what a mutual authentication protocol must achieve: whenever a party accepts, its partner must have had a matching conversation, the same messages in the same order. Against that definition they proved a simple challenge-response protocol secure, provided each MAC names the party that sent it.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/authentication/images/thumb/sphx_glr_plot_04_bellare_rogaway_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/authentication/plot_04_bellare_rogaway`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Matching conversations (Bellare and Rogaway, 1993)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/protocols/authentication/plot_01_needham_schroeder
+   /api/gallery/protocols/authentication/plot_02_denning_sacco
+   /api/gallery/protocols/authentication/plot_03_kerberos
+   /api/gallery/protocols/authentication/plot_04_bellare_rogaway
+

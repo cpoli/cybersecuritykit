@@ -1,0 +1,104 @@
+
+
+.. _sphx_glr_api_gallery_detection_monitoring:
+
+Monitoring
+----------
+
+Honeypots, event engines, evasion by reassembly and alert correlation.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In 1986 Clifford Stoll traced a 75-cent accounting error at Lawrence Berkeley Laboratory to an intruder using the lab as a stepping stone into military networks. To hold him on the line long enough for a trace, Stoll invented the files of a fictitious &quot;SDInet&quot; project; the intruder took the bait. The principle became the honeypot: a resource with no legitimate use, so that any contact with it is suspect and the false-alarm rate is, by construction, close to zero:">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/monitoring/images/thumb/sphx_glr_plot_01_stoll_honeypot_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/monitoring/plot_01_stoll_honeypot`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Stoll's honeypot for the Lawrence Berkeley intruder (1988)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Vern Paxson designed Bro, now Zeek, to separate mechanism from policy. An event engine turns the packet stream into network-level events, such as a connection established, rejected or finished, or an HTTP request, and a policy script, written by the site, decides which events matter. Policy keeps state across events: a source that racks up many failed connections raises a PortScan notice, a request for a sensitive URI a HotURI notice. The engine needs no knowledge of attacks; the site&#x27;s policy does.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/monitoring/images/thumb/sphx_glr_plot_02_bro_events_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/monitoring/plot_02_bro_events`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Paxson's Bro event engine (1998)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A network monitor sees packets, not what the end host makes of them. Thomas Ptacek and Timothy Newsham showed that wherever the two disagree, an attacker can hide. If TCP segments overlap, one stack keeps the first copy of each byte and another keeps the last, so a decoy segment that overlaps the attack lets the monitor reassemble harmless bytes while the host reassembles the exploit:">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/monitoring/images/thumb/sphx_glr_plot_03_ptacek_newsham_evasion_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/monitoring/plot_03_ptacek_newsham_evasion`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Ptacek and Newsham's insertion and evasion attacks (1998)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Several sensors watching the same network report the same attack many times, and an analyst drowns in alerts. Alfonso Valdes and Keith Skinner fused alerts by similarity: each pair of alerts is compared feature by feature, source, target, port, attack class and time, with a weight and an optional minimum for each, and an alert joins the meta-alert it is most similar to if the weighted score passes a threshold,">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/monitoring/images/thumb/sphx_glr_plot_04_alert_correlation_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/monitoring/plot_04_alert_correlation`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Valdes and Skinner's probabilistic alert correlation (2001)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/detection/monitoring/plot_01_stoll_honeypot
+   /api/gallery/detection/monitoring/plot_02_bro_events
+   /api/gallery/detection/monitoring/plot_03_ptacek_newsham_evasion
+   /api/gallery/detection/monitoring/plot_04_alert_correlation
+

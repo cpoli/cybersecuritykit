@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/access.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.access, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.access, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.access &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/access';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Exercises: cybersecuritykit.software" href="software.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.auth" href="auth.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -444,7 +421,7 @@
 <li class="toctree-l1"><a class="reference internal" href="pqc.html">Exercises: cybersecuritykit.pqc</a></li>
 <li class="toctree-l1"><a class="reference internal" href="protocols.html">Exercises: cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="auth.html">Exercises: cybersecuritykit.auth</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.access</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.access</a></li>
 <li class="toctree-l1"><a class="reference internal" href="software.html">Exercises: cybersecuritykit.software</a></li>
 <li class="toctree-l1"><a class="reference internal" href="sidechannel.html">Exercises: cybersecuritykit.sidechannel</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware.html">Exercises: cybersecuritykit.malware</a></li>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,469 @@
                   
   <section id="exercises-cybersecuritykit-access">
 <h1>Exercises: cybersecuritykit.access<a class="headerlink" href="#exercises-cybersecuritykit-access" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/access.html#module-cybersecuritykit.access" title="cybersecuritykit.access"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.access</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work. The problems
+follow the order of <a class="reference internal" href="../history/access_breakthroughs.html"><span class="doc">the history page</span></a>.</p>
+<section id="capabilities-a-reviewer-s-c-list">
+<h2>1. Capabilities: a reviewer’s C-list<a class="headerlink" href="#capabilities-a-reviewer-s-c-list" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/discretionary/plot_01_dennis_van_horn_capabilities.html"><span class="doc">Capabilities (Dennis and Van Horn, 1966)</span></a>.
+Give the reviewer a C-list holding only <code class="docutils literal notranslate"><span class="pre">review</span></code>. Which of the five
+attempts succeed for the reviewer, and why does slot 1 fail even though the
+style sheet exists?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">review</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">capability</span><span class="p">(</span><span class="s2">&quot;draft&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attempts</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">capability_invoke</span><span class="p">((</span><span class="n">review</span><span class="p">,),</span> <span class="n">i</span><span class="p">,</span> <span class="n">right</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">right</span> <span class="ow">in</span> <span class="n">attempts</span><span class="p">]</span>
+<span class="go">[True, False, False, False, False]</span>
+</pre></div>
 </div>
+<p class="sd-card-text">Only reading the draft succeeds. Writing it fails because the attenuated
+capability no longer conveys <code class="docutils literal notranslate"><span class="pre">write</span></code>. Slot 1 fails for a different
+reason: the reviewer’s C-list has one entry, so index 1 names nothing.
+A process can only refer to objects through its own list, so the style
+sheet is not merely forbidden to the reviewer, it cannot even be named.</p>
+</div>
+</details></section>
+<section id="the-access-matrix-copy-flags-and-revocation">
+<h2>2. The access matrix: copy flags and revocation<a class="headerlink" href="#the-access-matrix-copy-flags-and-revocation" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/discretionary/plot_02_lampson_access_matrix.html"><span class="doc">The access matrix (Lampson, 1971)</span></a>.
+Alice wants Carol to be able to share the report too. Which right must she
+enter in Carol’s cell? After Carol shares it with Dave, Alice revokes
+Carol’s rights: does Dave keep his?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="p">{(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;own&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">}},</span> <span class="n">subjects</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;dave&quot;</span><span class="p">]</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">matrix_grant</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">matrix_grant</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">,</span> <span class="s2">&quot;read*&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">matrix_grant</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;dave&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">right</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;read*&quot;</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">matrix_revoke</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">,</span> <span class="n">right</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">matrix_allows</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span>
+<span class="go">False</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">matrix_allows</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;dave&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Carol needs the copy flag <code class="docutils literal notranslate"><span class="pre">read*</span></code> as well as <code class="docutils literal notranslate"><span class="pre">read</span></code>. Revoking Carol
+leaves Dave’s right in place: the matrix records who holds what, not who
+granted it, so revocation does not cascade. Alice, as owner, must revoke
+Dave’s cell separately, which is why later systems kept a grant graph.</p>
+</div>
+</details></section>
+<section id="the-reference-monitor-bypass-is-not-the-same-as-violation">
+<h2>3. The reference monitor: bypass is not the same as violation<a class="headerlink" href="#the-reference-monitor-bypass-is-not-the-same-as-violation" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/kernels/plot_03_anderson_reference_monitor.html"><span class="doc">The reference monitor (Anderson, 1972)</span></a>.
+Add a request in which Alice reads the payroll over DMA. Is it a violation?
+Explain why <code class="docutils literal notranslate"><span class="pre">bypassed</span></code> and <code class="docutils literal notranslate"><span class="pre">violations</span></code> count different things.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">matrix</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="p">{(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">},</span> <span class="p">(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">}}</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">trace</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span><span class="p">(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="s2">&quot;dma&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span><span class="p">(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="s2">&quot;dma&quot;</span><span class="p">),</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">r</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">reference_monitor</span><span class="p">(</span><span class="n">matrix</span><span class="p">,</span> <span class="n">trace</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">r</span><span class="o">.</span><span class="n">bypassed</span><span class="p">,</span> <span class="n">r</span><span class="o">.</span><span class="n">violations</span><span class="p">,</span> <span class="n">r</span><span class="o">.</span><span class="n">audit</span>
+<span class="go">(2, 1, ())</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Alice’s read is not a violation, because the matrix allows it, but it is
+still a bypass: nothing checked it and nothing logged it. <code class="docutils literal notranslate"><span class="pre">bypassed</span></code>
+counts failures of complete mediation, <code class="docutils literal notranslate"><span class="pre">violations</span></code> counts the bypasses
+that the policy would have refused. A monitor that is not always invoked
+is unsafe even on the days when nothing forbidden happens, because
+nobody can tell.</p>
+</div>
+</details></section>
+<section id="bell-lapadula-the-trojan-horse">
+<h2>4. Bell-LaPadula: the Trojan horse<a class="headerlink" href="#bell-lapadula-the-trojan-horse" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/lattices/plot_04_bell_lapadula.html"><span class="doc">Bell-LaPadula confidentiality (Bell and LaPadula, 1973)</span></a>. Which levels
+may a subject at <code class="docutils literal notranslate"><span class="pre">(1,</span> <span class="pre">{&quot;NATO&quot;})</span></code> both read and write? Show that a Trojan
+horse running at that level cannot copy a NUCLEAR document into a NATO one.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">levels</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">security_lattice</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;NATO&quot;</span><span class="p">,</span> <span class="s2">&quot;NUCLEAR&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">nato</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;NATO&quot;</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">nuclear</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;NUCLEAR&quot;</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">lv</span> <span class="o">==</span> <span class="n">nato</span> <span class="k">for</span> <span class="n">lv</span> <span class="ow">in</span> <span class="n">levels</span> <span class="k">if</span> <span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">nato</span><span class="p">,</span> <span class="n">lv</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span>
+<span class="gp">... </span> <span class="ow">and</span> <span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">nato</span><span class="p">,</span> <span class="n">lv</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)]</span>
+<span class="go">[True]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">nato</span><span class="p">,</span> <span class="n">nuclear</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span>
+<span class="go">False</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">both</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">level_join</span><span class="p">(</span><span class="n">nato</span><span class="p">,</span> <span class="n">nuclear</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">both</span><span class="p">,</span> <span class="n">nuclear</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">both</span><span class="p">,</span> <span class="n">nato</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)</span>
+<span class="go">(True, False)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Only its own level: reading needs the subject to dominate the object,
+writing needs equality. The Trojan horse at secret NATO cannot read the
+NUCLEAR document at all. A process cleared for both reads it at the join
+of the two levels, and from there the *-property forbids writing down to
+NATO. Whatever the program does, no path from NUCLEAR to NATO exists.</p>
+</div>
+</details></section>
+<section id="least-privilege-an-occasional-restore">
+<h2>5. Least privilege: an occasional restore<a class="headerlink" href="#least-privilege-an-occasional-restore" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/kernels/plot_05_saltzer_schroeder_least_privilege.html"><span class="doc">Least privilege (Saltzer and Schroeder, 1975)</span></a>.
+The backup job also has to restore one file into <code class="docutils literal notranslate"><span class="pre">home/ann</span></code> once a month.
+Add that request to the workload and recompute the audit. Is the write on
+<code class="docutils literal notranslate"><span class="pre">home/bob</span></code> still excess?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">matrix</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home/ann&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">},</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home/bob&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">},</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;etc&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">},</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="s2">&quot;web&quot;</span><span class="p">,</span> <span class="s2">&quot;site&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">},</span>
+<span class="gp">... </span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">R</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">workload</span> <span class="o">=</span> <span class="p">[</span><span class="n">R</span><span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home/ann&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="n">R</span><span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home/bob&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span>
+<span class="gp">... </span>            <span class="n">R</span><span class="p">(</span><span class="s2">&quot;web&quot;</span><span class="p">,</span> <span class="s2">&quot;site&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="n">R</span><span class="p">(</span><span class="s2">&quot;web&quot;</span><span class="p">,</span> <span class="s2">&quot;logs&quot;</span><span class="p">,</span> <span class="s2">&quot;append&quot;</span><span class="p">),</span>
+<span class="gp">... </span>            <span class="n">R</span><span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home/ann&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">audit</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">least_privilege_audit</span><span class="p">(</span><span class="n">matrix</span><span class="p">,</span> <span class="n">workload</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">audit</span><span class="o">.</span><span class="n">granted</span><span class="p">,</span> <span class="n">audit</span><span class="o">.</span><span class="n">used</span>
+<span class="go">(7, 4)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">audit</span><span class="o">.</span><span class="n">excess</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home/bob&quot;</span><span class="p">)),</span> <span class="n">audit</span><span class="o">.</span><span class="n">excess</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home/ann&quot;</span><span class="p">)</span>
+<span class="go">([&#39;write&#39;], frozenset())</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The write on <code class="docutils literal notranslate"><span class="pre">home/ann</span></code> is now used, so it leaves the excess, but the
+write on <code class="docutils literal notranslate"><span class="pre">home/bob</span></code> and both rights on <code class="docutils literal notranslate"><span class="pre">etc</span></code> remain. Least privilege is
+relative to a workload: a right is justified by the requests that need
+it, not by the role the program plays.</p>
+</div>
+</details></section>
+<section id="hru-a-machine-that-never-halts">
+<h2>6. HRU: a machine that never halts<a class="headerlink" href="#hru-a-machine-that-never-halts" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/safety/plot_06_harrison_ruzzo_ullman_safety.html"><span class="doc">The safety problem (Harrison, Ruzzo and Ullman, 1976)</span></a>.
+Replace the transition on 0 with <code class="docutils literal notranslate"><span class="pre">(&quot;A&quot;,</span> <span class="pre">&quot;0&quot;):</span> <span class="pre">(&quot;A&quot;,</span> <span class="pre">&quot;0&quot;,</span> <span class="pre">&quot;R&quot;)</span></code>, so the
+machine never halts. What does <code class="docutils literal notranslate"><span class="pre">hru_safety</span></code> return for <code class="docutils literal notranslate"><span class="pre">H</span></code> with
+<code class="docutils literal notranslate"><span class="pre">max_creates=3</span></code>? Why does <code class="docutils literal notranslate"><span class="pre">exhausted=True</span></code> prove safety only within the
+creation bound?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="p">{(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;1&quot;</span><span class="p">):</span> <span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;1&quot;</span><span class="p">,</span> <span class="s2">&quot;R&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;0&quot;</span><span class="p">):</span> <span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;0&quot;</span><span class="p">,</span> <span class="s2">&quot;R&quot;</span><span class="p">)}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">encoded</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">turing_machine_hru</span><span class="p">(</span><span class="n">machine</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;H&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;1&quot;</span><span class="p">,</span> <span class="s2">&quot;1&quot;</span><span class="p">,</span> <span class="s2">&quot;0&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">r</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_safety</span><span class="p">(</span><span class="n">encoded</span><span class="p">,</span> <span class="s2">&quot;H&quot;</span><span class="p">,</span> <span class="n">max_depth</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">max_creates</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">r</span><span class="o">.</span><span class="n">leaked</span><span class="p">,</span> <span class="n">r</span><span class="o">.</span><span class="n">exhausted</span><span class="p">,</span> <span class="n">r</span><span class="o">.</span><span class="n">states</span>
+<span class="go">(False, True, 6)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">No leak, and the search ran out of states before running out of depth.
+That is a proof only for systems that create at most three new tape
+cells. The machine keeps moving right, so with more creations it would
+keep producing new states forever, and no finite bound settles the
+question in general: this is the reduction from the halting problem that
+makes HRU safety undecidable.</p>
+</div>
+</details></section>
+<section id="take-grant-reversing-an-edge">
+<h2>7. Take-grant: reversing an edge<a class="headerlink" href="#take-grant-reversing-an-edge" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/safety/plot_07_take_grant_model.html"><span class="doc">The take-grant model (Jones, Lipton and Snyder, 1976)</span></a>. Reverse
+Alice’s edge, so that Bob holds take over Alice. Can Alice still obtain read
+over Dave? Check the theorem and give the derivation the rules find.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="p">[</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;dave&quot;</span><span class="p">,</span> <span class="s2">&quot;erin&quot;</span><span class="p">],</span> <span class="p">[],</span>
+<span class="gp">... </span>    <span class="p">[(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;t&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;g&quot;</span><span class="p">),</span>
+<span class="gp">... </span>     <span class="p">(</span><span class="s2">&quot;carol&quot;</span><span class="p">,</span> <span class="s2">&quot;dave&quot;</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;erin&quot;</span><span class="p">,</span> <span class="s2">&quot;dave&quot;</span><span class="p">,</span> <span class="s2">&quot;w&quot;</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">take_grant_can_share</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;dave&quot;</span><span class="p">)</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">step</span><span class="o">.</span><span class="n">rule</span> <span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_share</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;dave&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">derivation</span><span class="p">]</span>
+<span class="go">[&#39;create&#39;, &#39;take&#39;, &#39;grant&#39;, &#39;grant&#39;, &#39;take&#39;]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Yes. Islands ignore edge direction, so Alice, Bob and Carol are still one
+island. The derivation is longer: Alice creates a vertex she holds take
+and grant over, Bob takes grant over it from Alice, Carol grants her read
+edge to Bob, Bob grants it into the new vertex, and Alice takes it from
+there. The new vertex is a mailbox that turns Bob’s power over Alice into
+a channel towards her.</p>
+</div>
+</details></section>
+<section id="biba-a-category-the-binaries-lack">
+<h2>8. Biba: a category the binaries lack<a class="headerlink" href="#biba-a-category-the-binaries-lack" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/lattices/plot_08_biba_integrity.html"><span class="doc">Biba integrity (Biba, 1977)</span></a>. Give the
+installer the category <code class="docutils literal notranslate"><span class="pre">{&quot;signed&quot;}</span></code> but leave the system binaries without
+it. Which of the four checks change? Explain in terms of dominance.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">installer</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;signed&quot;</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">system</span><span class="p">,</span> <span class="n">download</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">biba_allows</span><span class="p">(</span><span class="n">installer</span><span class="p">,</span> <span class="n">o</span><span class="p">,</span> <span class="n">m</span><span class="p">)</span> <span class="k">for</span> <span class="n">o</span><span class="p">,</span> <span class="n">m</span> <span class="ow">in</span>
+<span class="gp">... </span> <span class="p">[(</span><span class="n">system</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="p">(</span><span class="n">download</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="p">(</span><span class="n">system</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">),</span> <span class="p">(</span><span class="n">download</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)]]</span>
+<span class="go">[False, False, False, True]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Only “read system” changes, from allowed to refused. Strict integrity
+lets a subject read an object whose level dominates its own. The system
+level has a higher rank but lacks <code class="docutils literal notranslate"><span class="pre">signed</span></code>, so it no longer dominates
+the installer, and the two are incomparable. Writing the system is still
+refused, and writing the download is still allowed because the installer
+dominates it.</p>
+</div>
+</details></section>
+<section id="noninterference-from-low-to-high">
+<h2>9. Noninterference: from low to high<a class="headerlink" href="#noninterference-from-low-to-high" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/lattices/plot_09_goguen_meseguer_noninterference.html"><span class="doc">Noninterference (Goguen and Meseguer, 1982)</span></a>.
+Check the <code class="docutils literal notranslate"><span class="pre">&quot;partitioned&quot;</span></code> machine with high as the observer. Does low
+interfere with high? Explain why that is allowed under Bell-LaPadula.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">shared_file_machine</span><span class="p">(</span><span class="s2">&quot;partitioned&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">noninterference</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">access</span><span class="o">.</span><span class="n">SHARED_FILE_COMMANDS</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;high&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">holds</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The check holds, and trivially so: it purges the users above the
+observer, and nobody is above high. Low may well affect what high sees,
+for instance by writing a file high reads, but that is information
+flowing up, which Bell-LaPadula permits. Noninterference is a statement
+about one direction of flow; the policy says which directions matter.</p>
+</div>
+</details></section>
+<section id="the-orange-book-a-c2-system-with-extras">
+<h2>10. The Orange Book: a C2 system with extras<a class="headerlink" href="#the-orange-book-a-c2-system-with-extras" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/kernels/plot_10_orange_book_tcsec.html"><span class="doc">The Orange Book (US Department of Defense, 1985)</span></a>. A vendor
+adds a formal policy model and a trusted path to the C2 system. What is its
+rating, and what does it still need for B2?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">features</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;identification_authentication&quot;</span><span class="p">,</span> <span class="s2">&quot;discretionary_access_control&quot;</span><span class="p">,</span>
+<span class="gp">... </span>            <span class="s2">&quot;audit&quot;</span><span class="p">,</span> <span class="s2">&quot;object_reuse&quot;</span><span class="p">,</span> <span class="s2">&quot;formal_policy_model&quot;</span><span class="p">,</span> <span class="s2">&quot;trusted_path&quot;</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rated</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">tcsec_rating</span><span class="p">(</span><span class="n">features</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rated</span><span class="o">.</span><span class="n">rating</span><span class="p">,</span> <span class="n">rated</span><span class="o">.</span><span class="n">next_class</span><span class="p">,</span> <span class="n">rated</span><span class="o">.</span><span class="n">missing</span>
+<span class="go">(&#39;C2&#39;, &#39;B1&#39;, (&#39;informal_policy_model&#39;, &#39;labels&#39;, &#39;mandatory_access_control&#39;))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">b2</span> <span class="o">=</span> <span class="p">{</span><span class="n">f</span> <span class="k">for</span> <span class="n">c</span><span class="p">,</span> <span class="n">fs</span> <span class="ow">in</span> <span class="n">access</span><span class="o">.</span><span class="n">TCSEC_REQUIREMENTS</span><span class="p">[:</span><span class="mi">4</span><span class="p">]</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">fs</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">b2</span> <span class="o">-</span> <span class="n">features</span><span class="p">)</span>
+<span class="go">[&#39;configuration_management&#39;, &#39;covert_storage_analysis&#39;, &#39;informal_policy_model&#39;, &#39;labels&#39;, &#39;mandatory_access_control&#39;]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">It stays C2. The classes are cumulative, and B1 requires sensitivity
+labels, mandatory access control and an informal policy model, so B2
+features count for nothing until B1’s are in place. For B2 it still needs
+those three plus covert storage channel analysis and configuration
+management.</p>
+</div>
+</details></section>
+<section id="clark-wilson-a-tamper-that-keeps-the-totals">
+<h2>11. Clark-Wilson: a tamper that keeps the totals<a class="headerlink" href="#clark-wilson-a-tamper-that-keeps-the-totals" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/commercial/plot_11_clark_wilson.html"><span class="doc">Clark-Wilson integrity (Clark and Wilson, 1987)</span></a>. Run the
+careless policy again with the <code class="docutils literal notranslate"><span class="pre">tamper</span></code> amount set to 70. Does the IVP
+pass? What does that say about an IVP that checks only totals?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">careless</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_policy</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="p">{</span><span class="s2">&quot;transfer&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;cash&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">},</span> <span class="s2">&quot;tamper&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;cash&quot;</span><span class="p">}},</span>
+<span class="gp">... </span>    <span class="p">[(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;cash&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">}),</span> <span class="p">(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;tamper&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;cash&quot;</span><span class="p">})])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">requests</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;cash&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">),</span> <span class="mi">30</span><span class="p">),</span>
+<span class="gp">... </span>            <span class="p">(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;cash&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">),</span> <span class="mi">500</span><span class="p">),</span>
+<span class="gp">... </span>            <span class="p">(</span><span class="s2">&quot;intern&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;cash&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">),</span> <span class="mi">10</span><span class="p">),</span>
+<span class="gp">... </span>            <span class="p">(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;tamper&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;cash&quot;</span><span class="p">,),</span> <span class="mi">70</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">run</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_run</span><span class="p">(</span><span class="n">careless</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;cash&quot;</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">},</span> <span class="n">requests</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">(</span><span class="n">run</span><span class="o">.</span><span class="n">state</span><span class="p">),</span> <span class="n">run</span><span class="o">.</span><span class="n">valid</span>
+<span class="go">({&#39;cash&#39;: 70, &#39;payroll&#39;: 30}, (True, True, True, True))</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The IVP passes, because setting cash to the 70 it already held changes
+nothing. A different tamper that kept the total, say moving money between
+two accounts without a record, would pass too. An IVP checks only the
+invariants it was written for; the model’s real guarantee is that every
+change goes through a certified procedure and is logged, and certifying
+<code class="docutils literal notranslate"><span class="pre">tamper</span></code> broke it.</p>
+</div>
+</details></section>
+<section id="the-confused-deputy-the-statistics-file">
+<h2>12. The confused deputy: the statistics file<a class="headerlink" href="#the-confused-deputy-the-statistics-file" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/discretionary/plot_12_hardy_confused_deputy.html"><span class="doc">The confused deputy (Hardy, 1988)</span></a>.
+The user names <code class="docutils literal notranslate"><span class="pre">SYSX/STAT</span></code> as the output. Is that a misuse under
+<code class="docutils literal notranslate"><span class="pre">&quot;acl&quot;</span></code>? How would a capability system still let the compiler update its
+statistics file for itself?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hardy_matrix</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">confused_deputy</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;user&quot;</span><span class="p">,</span> <span class="s2">&quot;compiler&quot;</span><span class="p">,</span> <span class="s2">&quot;SYSX/STAT&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">misused</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">confused_deputy</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;user&quot;</span><span class="p">,</span> <span class="s2">&quot;compiler&quot;</span><span class="p">,</span> <span class="s2">&quot;SYSX/STAT&quot;</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;capability&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">written</span>
+<span class="go">False</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Yes. The user has no right to the statistics file, so overwriting it on
+the user’s request is the same misuse as overwriting the bill, only less
+costly. With capabilities the compiler keeps its own capability for
+<code class="docutils literal notranslate"><span class="pre">SYSX/STAT</span></code> and uses it for its own bookkeeping, while output named by
+the user goes through the capability the user passed. Each write is
+made with the authority of the party that wants it.</p>
+</div>
+</details></section>
+<section id="the-chinese-wall-how-many-companies">
+<h2>13. The Chinese wall: how many companies<a class="headerlink" href="#the-chinese-wall-how-many-companies" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/commercial/plot_13_brewer_nash_chinese_wall.html"><span class="doc">The Chinese wall (Brewer and Nash, 1989)</span></a>.
+Show that no single consultant can ever read both banks, whatever order the
+requests come in. What is the largest number of companies one consultant can
+read here?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">itertools</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">datasets</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;bank_a.xls&quot;</span><span class="p">:</span> <span class="s2">&quot;BankA&quot;</span><span class="p">,</span> <span class="s2">&quot;bank_b.xls&quot;</span><span class="p">:</span> <span class="s2">&quot;BankB&quot;</span><span class="p">,</span>
+<span class="gp">... </span>            <span class="s2">&quot;oil_x.doc&quot;</span><span class="p">:</span> <span class="s2">&quot;OilX&quot;</span><span class="p">,</span> <span class="s2">&quot;oil_y.doc&quot;</span><span class="p">:</span> <span class="s2">&quot;OilY&quot;</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">classes</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;BankA&quot;</span><span class="p">:</span> <span class="s2">&quot;banks&quot;</span><span class="p">,</span> <span class="s2">&quot;BankB&quot;</span><span class="p">:</span> <span class="s2">&quot;banks&quot;</span><span class="p">,</span> <span class="s2">&quot;OilX&quot;</span><span class="p">:</span> <span class="s2">&quot;oil&quot;</span><span class="p">,</span> <span class="s2">&quot;OilY&quot;</span><span class="p">:</span> <span class="s2">&quot;oil&quot;</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">seen</span> <span class="o">=</span> <span class="p">[</span><span class="nb">set</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">chinese_wall</span><span class="p">([(</span><span class="s2">&quot;c&quot;</span><span class="p">,</span> <span class="n">o</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">order</span><span class="p">],</span>
+<span class="gp">... </span>                                <span class="n">datasets</span><span class="p">,</span> <span class="n">classes</span><span class="p">)</span><span class="o">.</span><span class="n">accessed</span><span class="p">[</span><span class="s2">&quot;c&quot;</span><span class="p">])</span>
+<span class="gp">... </span>        <span class="k">for</span> <span class="n">order</span> <span class="ow">in</span> <span class="n">itertools</span><span class="o">.</span><span class="n">permutations</span><span class="p">(</span><span class="n">datasets</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">any</span><span class="p">({</span><span class="s2">&quot;BankA&quot;</span><span class="p">,</span> <span class="s2">&quot;BankB&quot;</span><span class="p">}</span> <span class="o">&lt;=</span> <span class="n">s</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">seen</span><span class="p">),</span> <span class="nb">max</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">seen</span><span class="p">)</span>
+<span class="go">(False, 2)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Over all 24 orders, no consultant reads both banks. The first bank read
+puts the other on the far side of the wall, whatever came before. A
+consultant reads at most one company per conflict class, so two here;
+with <span class="math notranslate nohighlight">\(k\)</span> classes the bound is <span class="math notranslate nohighlight">\(k\)</span>.</p>
+</div>
+</details></section>
+<section id="rbac-a-new-nurse">
+<h2>14. RBAC: a new nurse<a class="headerlink" href="#rbac-a-new-nurse" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/policies/plot_14_ferraiolo_kuhn_rbac.html"><span class="doc">Role-based access control (Ferraiolo and Kuhn, 1992)</span></a>.
+Flatten the hospital policy with <a class="reference internal" href="../api/access.html#cybersecuritykit.access.systems.rbac.rbac_to_matrix" title="cybersecuritykit.access.systems.rbac.rbac_to_matrix"><code class="xref py py-func docutils literal notranslate"><span class="pre">rbac_to_matrix()</span></code></a>.
+How many matrix cells change when a new nurse joins, and how many RBAC
+assignments?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">perms</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">&quot;nurse&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;chart&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)),</span> <span class="p">(</span><span class="s2">&quot;doctor&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;chart&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)),</span>
+<span class="gp">... </span>         <span class="p">(</span><span class="s2">&quot;doctor&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;prescription&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)),</span> <span class="p">(</span><span class="s2">&quot;auditor&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;log&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">))]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">users</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;doctor&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;cy&quot;</span><span class="p">,</span> <span class="s2">&quot;auditor&quot;</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">before</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">(</span><span class="n">users</span><span class="p">,</span> <span class="n">perms</span><span class="p">,</span> <span class="n">hierarchy</span><span class="o">=</span><span class="p">[(</span><span class="s2">&quot;doctor&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">after</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">(</span><span class="n">users</span> <span class="o">+</span> <span class="p">[(</span><span class="s2">&quot;dee&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">)],</span> <span class="n">perms</span><span class="p">,</span>
+<span class="gp">... </span>                           <span class="n">hierarchy</span><span class="o">=</span><span class="p">[(</span><span class="s2">&quot;doctor&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">rbac_to_matrix</span><span class="p">(</span><span class="n">after</span><span class="p">)</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">&quot;dee&quot;</span><span class="p">,</span> <span class="s2">&quot;chart&quot;</span><span class="p">))</span>
+<span class="go">[&#39;read&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">rbac_size</span><span class="p">(</span><span class="n">after</span><span class="p">)</span><span class="o">.</span><span class="n">matrix_entries</span> <span class="o">-</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_size</span><span class="p">(</span><span class="n">before</span><span class="p">)</span><span class="o">.</span><span class="n">matrix_entries</span>
+<span class="go">1</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">rbac_size</span><span class="p">(</span><span class="n">after</span><span class="p">)</span><span class="o">.</span><span class="n">user_roles</span> <span class="o">-</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_size</span><span class="p">(</span><span class="n">before</span><span class="p">)</span><span class="o">.</span><span class="n">user_roles</span>
+<span class="go">1</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Here both grow by one, because a nurse has a single permission. The
+difference shows when a role carries many permissions: a new doctor adds
+three matrix entries but still one assignment, and a change to what
+nurses may do is one edit to <span class="math notranslate nohighlight">\(PA\)</span> instead of one per nurse.</p>
+</div>
+</details></section>
+<section id="policymaker-delegating-an-officer-s-key">
+<h2>15. PolicyMaker: delegating an officer’s key<a class="headerlink" href="#policymaker-delegating-an-officer-s-key" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/policies/plot_15_blaze_policymaker_trust_management.html"><span class="doc">Trust management with PolicyMaker (Blaze, Feigenbaum and Lacy, 1996)</span></a>.
+Add a credential in which <code class="docutils literal notranslate"><span class="pre">o1</span></code> delegates to <code class="docutils literal notranslate"><span class="pre">deputy</span></code> for large payments.
+Which pairs of keys now comply? Does <code class="docutils literal notranslate"><span class="pre">deputy</span></code> alone?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">itertools</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">chain</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">access</span><span class="o">.</span><span class="n">assertion</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">POLICY</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;o1&quot;</span><span class="p">,</span> <span class="s2">&quot;o2&quot;</span><span class="p">,</span> <span class="s2">&quot;o3&quot;</span><span class="p">],</span> <span class="p">{</span><span class="s2">&quot;amount&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;large&quot;</span><span class="p">}},</span> <span class="n">threshold</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">access</span><span class="o">.</span><span class="n">assertion</span><span class="p">(</span><span class="s2">&quot;o1&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;deputy&quot;</span><span class="p">],</span> <span class="p">{</span><span class="s2">&quot;amount&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;large&quot;</span><span class="p">}}),</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">pair</span> <span class="k">for</span> <span class="n">pair</span> <span class="ow">in</span> <span class="n">itertools</span><span class="o">.</span><span class="n">combinations</span><span class="p">([</span><span class="s2">&quot;o1&quot;</span><span class="p">,</span> <span class="s2">&quot;o2&quot;</span><span class="p">,</span> <span class="s2">&quot;o3&quot;</span><span class="p">,</span> <span class="s2">&quot;deputy&quot;</span><span class="p">],</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">... </span> <span class="k">if</span> <span class="n">access</span><span class="o">.</span><span class="n">compliance_check</span><span class="p">(</span><span class="n">chain</span><span class="p">,</span> <span class="n">pair</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;amount&quot;</span><span class="p">:</span> <span class="s2">&quot;large&quot;</span><span class="p">})</span><span class="o">.</span><span class="n">complies</span><span class="p">]</span>
+<span class="go">[(&#39;o1&#39;, &#39;o2&#39;), (&#39;o1&#39;, &#39;o3&#39;), (&#39;o2&#39;, &#39;o3&#39;), (&#39;o2&#39;, &#39;deputy&#39;), (&#39;o3&#39;, &#39;deputy&#39;)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">compliance_check</span><span class="p">(</span><span class="n">chain</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;deputy&quot;</span><span class="p">],</span> <span class="p">{</span><span class="s2">&quot;amount&quot;</span><span class="p">:</span> <span class="s2">&quot;large&quot;</span><span class="p">})</span><span class="o">.</span><span class="n">complies</span>
+<span class="go">False</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The deputy now stands in for <code class="docutils literal notranslate"><span class="pre">o1</span></code>, so it can complete a pair with
+<code class="docutils literal notranslate"><span class="pre">o2</span></code> or <code class="docutils literal notranslate"><span class="pre">o3</span></code>, but <code class="docutils literal notranslate"><span class="pre">o1</span></code> and the deputy together are still one
+officer and do not comply. Alone, the deputy supports only <code class="docutils literal notranslate"><span class="pre">o1</span></code>, one
+vote of the two needed. The policy never names the deputy; the officer’s
+credential is enough.</p>
+</div>
+</details></section>
+<section id="xacml-making-first-applicable-deny-first">
+<h2>16. XACML: making first-applicable deny first<a class="headerlink" href="#xacml-making-first-applicable-deny-first" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/policies/plot_16_xacml_abac.html"><span class="doc">XACML and attribute-based access control (OASIS, 2003)</span></a>. Reorder the
+rules so that first-applicable agrees with deny-overrides on every request.
+Is there a request on which the two still differ?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">C</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_condition</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">permit</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_rule</span><span class="p">(</span><span class="s2">&quot;Permit&quot;</span><span class="p">,</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">C</span><span class="p">(</span><span class="s2">&quot;subject.role&quot;</span><span class="p">,</span> <span class="s2">&quot;==&quot;</span><span class="p">,</span> <span class="s2">&quot;doctor&quot;</span><span class="p">),</span> <span class="n">C</span><span class="p">(</span><span class="s2">&quot;subject.ward&quot;</span><span class="p">,</span> <span class="s2">&quot;==&quot;</span><span class="p">,</span> <span class="s2">&quot;cardio&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">C</span><span class="p">(</span><span class="s2">&quot;resource.ward&quot;</span><span class="p">,</span> <span class="s2">&quot;==&quot;</span><span class="p">,</span> <span class="s2">&quot;cardio&quot;</span><span class="p">),</span> <span class="n">C</span><span class="p">(</span><span class="s2">&quot;action&quot;</span><span class="p">,</span> <span class="s2">&quot;==&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">deny</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_rule</span><span class="p">(</span><span class="s2">&quot;Deny&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">C</span><span class="p">(</span><span class="s2">&quot;environment.hour&quot;</span><span class="p">,</span> <span class="s2">&quot;&lt;=&quot;</span><span class="p">,</span> <span class="mi">7</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">first</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_policy</span><span class="p">([</span><span class="n">deny</span><span class="p">,</span> <span class="n">permit</span><span class="p">],</span> <span class="s2">&quot;first-applicable&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">overrides</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_policy</span><span class="p">([</span><span class="n">permit</span><span class="p">,</span> <span class="n">deny</span><span class="p">],</span> <span class="s2">&quot;deny-overrides&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">base</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;subject.role&quot;</span><span class="p">:</span> <span class="s2">&quot;doctor&quot;</span><span class="p">,</span> <span class="s2">&quot;subject.ward&quot;</span><span class="p">:</span> <span class="s2">&quot;cardio&quot;</span><span class="p">,</span> <span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;read&quot;</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">requests</span> <span class="o">=</span> <span class="p">[{</span><span class="o">**</span><span class="n">base</span><span class="p">,</span> <span class="s2">&quot;environment.hour&quot;</span><span class="p">:</span> <span class="n">h</span><span class="p">,</span> <span class="s2">&quot;resource.ward&quot;</span><span class="p">:</span> <span class="n">w</span><span class="p">}</span>
+<span class="gp">... </span>            <span class="k">for</span> <span class="n">h</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span> <span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;cardio&quot;</span><span class="p">,</span> <span class="s2">&quot;neuro&quot;</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">abac_decide</span><span class="p">(</span><span class="n">first</span><span class="p">,</span> <span class="n">r</span><span class="p">)</span><span class="o">.</span><span class="n">decision</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">requests</span><span class="p">]</span>
+<span class="go">[&#39;Deny&#39;, &#39;Deny&#39;, &#39;Permit&#39;, &#39;NotApplicable&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">all</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">abac_decide</span><span class="p">(</span><span class="n">first</span><span class="p">,</span> <span class="n">r</span><span class="p">)</span><span class="o">.</span><span class="n">decision</span> <span class="o">==</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_decide</span><span class="p">(</span><span class="n">overrides</span><span class="p">,</span> <span class="n">r</span><span class="p">)</span><span class="o">.</span><span class="n">decision</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">requests</span><span class="p">)</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Put the Deny rule first. Then whenever a Deny matches, first-applicable
+reaches it before any Permit, and when none matches, the first matching
+Permit decides, exactly as under deny-overrides. With all Deny rules
+listed before all Permit rules the two algorithms agree on every
+request, not only these four.</p>
+</div>
+</details></section>
+<section id="zanzibar-removing-and-nesting">
+<h2>17. Zanzibar: removing and nesting<a class="headerlink" href="#zanzibar-removing-and-nesting" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/access/policies/plot_17_zanzibar_rebac.html"><span class="doc">Zanzibar and relationship-based access control (Pang et al., 2019)</span></a>. Remove Bob
+from the group with one tuple deletion. How many checks change? Then give
+folders the rewrite <code class="docutils literal notranslate"><span class="pre">viewer</span> <span class="pre">=</span> <span class="pre">this</span> <span class="pre">+</span> <span class="pre">parent's</span> <span class="pre">viewer</span></code> and store
+<code class="docutils literal notranslate"><span class="pre">folder:eng#parent&#64;folder:root</span></code>. Which one more tuple lets Carol view the
+readme?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">tuples</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;doc:readme#owner@alice&quot;</span><span class="p">,</span> <span class="s2">&quot;doc:readme#parent@folder:eng&quot;</span><span class="p">,</span>
+<span class="gp">... </span>          <span class="s2">&quot;folder:eng#viewer@group:eng#member&quot;</span><span class="p">,</span> <span class="s2">&quot;group:eng#member@bob&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">store</span> <span class="o">=</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">relation_tuple</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">tuples</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">config</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;doc&quot;</span><span class="p">:</span> <span class="p">{</span>
+<span class="gp">... </span>    <span class="s2">&quot;editor&quot;</span><span class="p">:</span> <span class="p">[(</span><span class="s2">&quot;this&quot;</span><span class="p">,),</span> <span class="p">(</span><span class="s2">&quot;computed_userset&quot;</span><span class="p">,</span> <span class="s2">&quot;owner&quot;</span><span class="p">)],</span>
+<span class="gp">... </span>    <span class="s2">&quot;viewer&quot;</span><span class="p">:</span> <span class="p">[(</span><span class="s2">&quot;this&quot;</span><span class="p">,),</span> <span class="p">(</span><span class="s2">&quot;computed_userset&quot;</span><span class="p">,</span> <span class="s2">&quot;editor&quot;</span><span class="p">),</span>
+<span class="gp">... </span>               <span class="p">(</span><span class="s2">&quot;tuple_to_userset&quot;</span><span class="p">,</span> <span class="s2">&quot;parent&quot;</span><span class="p">,</span> <span class="s2">&quot;viewer&quot;</span><span class="p">)]}}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">zanzibar_check</span><span class="p">(</span><span class="n">store</span><span class="p">[:</span><span class="mi">3</span><span class="p">],</span> <span class="n">config</span><span class="p">,</span> <span class="s2">&quot;doc:readme&quot;</span><span class="p">,</span> <span class="s2">&quot;viewer&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">allowed</span>
+<span class="go">False</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;folder&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;viewer&quot;</span><span class="p">:</span> <span class="p">[(</span><span class="s2">&quot;this&quot;</span><span class="p">,),</span> <span class="p">(</span><span class="s2">&quot;tuple_to_userset&quot;</span><span class="p">,</span> <span class="s2">&quot;parent&quot;</span><span class="p">,</span> <span class="s2">&quot;viewer&quot;</span><span class="p">)]}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">nested</span> <span class="o">=</span> <span class="n">store</span> <span class="o">+</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">relation_tuple</span><span class="p">(</span><span class="s2">&quot;folder:eng#parent@folder:root&quot;</span><span class="p">),</span>
+<span class="gp">... </span>                  <span class="n">access</span><span class="o">.</span><span class="n">relation_tuple</span><span class="p">(</span><span class="s2">&quot;folder:root#viewer@carol&quot;</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">check</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">zanzibar_check</span><span class="p">(</span><span class="n">nested</span><span class="p">,</span> <span class="n">config</span><span class="p">,</span> <span class="s2">&quot;doc:readme&quot;</span><span class="p">,</span> <span class="s2">&quot;viewer&quot;</span><span class="p">,</span> <span class="s2">&quot;carol&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">check</span><span class="o">.</span><span class="n">allowed</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">check</span><span class="o">.</span><span class="n">path</span><span class="p">)</span>
+<span class="go">(True, 3)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Deleting <code class="docutils literal notranslate"><span class="pre">group:eng#member&#64;bob</span></code> changes one check, Bob as viewer; Bob
+was never an editor. With the folder rewrite, <code class="docutils literal notranslate"><span class="pre">folder:root#viewer&#64;carol</span></code>
+is enough: the check walks from the readme to its folder, from the
+folder to the root, and finds Carol there. Every document under the root
+inherits her access without one tuple per document, which is how Drive
+folders work.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -556,9 +991,37 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#capabilities-a-reviewer-s-c-list">1. Capabilities: a reviewer’s C-list</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-access-matrix-copy-flags-and-revocation">2. The access matrix: copy flags and revocation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-reference-monitor-bypass-is-not-the-same-as-violation">3. The reference monitor: bypass is not the same as violation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bell-lapadula-the-trojan-horse">4. Bell-LaPadula: the Trojan horse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#least-privilege-an-occasional-restore">5. Least privilege: an occasional restore</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hru-a-machine-that-never-halts">6. HRU: a machine that never halts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#take-grant-reversing-an-edge">7. Take-grant: reversing an edge</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#biba-a-category-the-binaries-lack">8. Biba: a category the binaries lack</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#noninterference-from-low-to-high">9. Noninterference: from low to high</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-orange-book-a-c2-system-with-extras">10. The Orange Book: a C2 system with extras</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clark-wilson-a-tamper-that-keeps-the-totals">11. Clark-Wilson: a tamper that keeps the totals</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-confused-deputy-the-statistics-file">12. The confused deputy: the statistics file</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-chinese-wall-how-many-companies">13. The Chinese wall: how many companies</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rbac-a-new-nurse">14. RBAC: a new nurse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#policymaker-delegating-an-officer-s-key">15. PolicyMaker: delegating an officer’s key</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#xacml-making-first-applicable-deny-first">16. XACML: making first-applicable deny first</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zanzibar-removing-and-nesting">17. Zanzibar: removing and nesting</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1045,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1066,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1080,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.964634Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.964634Z",
+      "mimetype": null,
+      "name": "plot_09_goguen_meseguer_noninterference.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/lattices/plot_09_goguen_meseguer_noninterference.ipynb",
+      "size": 4854,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.964379Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.964379Z",
+      "mimetype": null,
+      "name": "plot_04_bell_lapadula.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/lattices/plot_04_bell_lapadula.ipynb",
+      "size": 3999,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.964489Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.964489Z",
+      "mimetype": null,
+      "name": "plot_08_biba_integrity.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/lattices/plot_08_biba_integrity.ipynb",
+      "size": 4692,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.989494Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.990133Z",
+  "mimetype": null,
+  "name": "lattices",
+  "path": "jupyterlite_contents/api/gallery/access/lattices",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

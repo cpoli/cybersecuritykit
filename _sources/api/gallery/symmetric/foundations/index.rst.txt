@@ -1,0 +1,105 @@
+
+
+.. _sphx_glr_api_gallery_symmetric_foundations:
+
+Foundations
+-----------
+
+Confusion and diffusion, shift registers and the Feistel construction: the
+building blocks every later cipher reuses.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Claude Shannon asked what a secure cipher must do to the statistics of its plaintext, and answered with two words. Confusion makes the relation between key and ciphertext complicated; diffusion spreads every plaintext bit over the whole ciphertext. A substitution-permutation network alternates the two: small S-boxes for confusion, a bit permutation for diffusion, and a key XOR in between. After enough rounds each output bit flips with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/foundations/images/thumb/sphx_glr_plot_01_shannon_spn_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/foundations/plot_01_shannon_spn`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Confusion and diffusion (Shannon, 1949)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Linear feedback shift registers are cheap keystream generators: a register of length L with connection polynomial C(x) = 1 + c_1 x + \dots + c_L x^L outputs">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/foundations/images/thumb/sphx_glr_plot_02_lfsr_berlekamp_massey_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/foundations/plot_02_lfsr_berlekamp_massey`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Shift-register synthesis (Berlekamp and Massey, 1969)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Horst Feistel&#x27;s construction at IBM, the core of Lucifer and then DES, builds an invertible cipher from any round function, invertible or not. Split the block into halves and iterate">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/foundations/images/thumb/sphx_glr_plot_03_feistel_network_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/foundations/plot_03_feistel_network`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Feistel network (Feistel, 1973)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Michael Luby and Charles Rackoff proved what Feistel&#x27;s construction buys: with independent pseudorandom round functions, three rounds give a pseudorandom permutation. Two rounds do not. Feed in (L, R) and (L&#x27;, R) with the same right half; after two rounds the left outputs satisfy">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/foundations/images/thumb/sphx_glr_plot_08_luby_rackoff_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/foundations/plot_08_luby_rackoff`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Pseudorandom permutations from Feistel rounds (Luby and Rackoff, 1988)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/symmetric/foundations/plot_01_shannon_spn
+   /api/gallery/symmetric/foundations/plot_02_lfsr_berlekamp_massey
+   /api/gallery/symmetric/foundations/plot_03_feistel_network
+   /api/gallery/symmetric/foundations/plot_08_luby_rackoff
+

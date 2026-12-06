@@ -1,0 +1,123 @@
+
+
+.. _sphx_glr_api_gallery_symmetric_modes:
+
+Modes and composition
+---------------------
+
+How a secure block cipher is used: modes of operation, MACs, padding and
+authenticated encryption, and the attacks that break careless composition.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="FIPS 81 standardized four ways to use DES on messages longer than a block. Electronic codebook (ECB) encrypts each block on its own, so equal plaintext blocks give equal ciphertext blocks. Cipher block chaining (CBC) hides that by mixing in the previous ciphertext,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_07_modes_ecb_penguin_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_07_modes_ecb_penguin`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Modes of operation and the ECB penguin (FIPS 81, 1980)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="CBC-MAC authenticates a message by CBC-encrypting it with a zero IV and keeping the last block. Mihir Bellare, Joe Kilian and Phillip Rogaway proved it secure for messages of one fixed length, and the restriction is real: from two tagged messages an attacker splices a third. If T_1 = \mathrm{MAC}(M_1) and M_2 = B_1 \| \dots \| B_n has tag T_2, then">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_11_cbc_mac_forgery_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_11_cbc_mac_forgery`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">CBC-MAC and its variable-length forgery (Bellare, Kilian and Rogaway, 1994)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Serge Vaudenay showed that a CBC receiver which only says whether the PKCS #7 padding of a decrypted message is valid lets anyone decrypt. CBC decryption is P_i = D_K(C_i) \oplus C_{i-1}, so changing C_{i-1} changes P_i predictably. Guess the last byte g of the intermediate value D_K(C_i); the padding is valid, ending in 01, exactly when">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_16_padding_oracle_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_16_padding_oracle`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Vaudenay's padding oracle (Vaudenay, 2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Galois/Counter Mode authenticates with GHASH, a polynomial in the hash key H = E_K(0^{128}) over \mathrm{GF}(2^{128}). For a one-block ciphertext C with no associated data,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_17_gcm_forbidden_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_17_gcm_forbidden_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Joux's forbidden attack on GCM nonce reuse (Joux, 2006)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Karthikeyan Bhargavan and Gaëtan Leurent turned the birthday bound into a practical attack on 3DES and Blowfish in TLS and OpenVPN. In CBC two equal ciphertext blocks C_i = C_j give">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/modes/images/thumb/sphx_glr_plot_18_sweet32_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/modes/plot_18_sweet32`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Sweet32: birthday attacks on 64-bit blocks (Bhargavan and Leurent, 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/symmetric/modes/plot_07_modes_ecb_penguin
+   /api/gallery/symmetric/modes/plot_11_cbc_mac_forgery
+   /api/gallery/symmetric/modes/plot_16_padding_oracle
+   /api/gallery/symmetric/modes/plot_17_gcm_forbidden_attack
+   /api/gallery/symmetric/modes/plot_18_sweet32
+

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.991640Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.991640Z",
+      "mimetype": null,
+      "name": "plot_08_luby_rackoff.ipynb",
+      "path": "jupyterlite_contents/api/gallery/symmetric/foundations/plot_08_luby_rackoff.ipynb",
+      "size": 3422,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.991305Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.991305Z",
+      "mimetype": null,
+      "name": "plot_02_lfsr_berlekamp_massey.ipynb",
+      "path": "jupyterlite_contents/api/gallery/symmetric/foundations/plot_02_lfsr_berlekamp_massey.ipynb",
+      "size": 3932,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.991478Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.991478Z",
+      "mimetype": null,
+      "name": "plot_03_feistel_network.ipynb",
+      "path": "jupyterlite_contents/api/gallery/symmetric/foundations/plot_03_feistel_network.ipynb",
+      "size": 4806,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.991149Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.991149Z",
+      "mimetype": null,
+      "name": "plot_01_shannon_spn.ipynb",
+      "path": "jupyterlite_contents/api/gallery/symmetric/foundations/plot_01_shannon_spn.ipynb",
+      "size": 3994,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.039966Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.040639Z",
+  "mimetype": null,
+  "name": "foundations",
+  "path": "jupyterlite_contents/api/gallery/symmetric/foundations",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_sidechannel_faults:
+
+Fault attacks
+-------------
+
+One wrong computation is enough: faults injected into simulated RSA-CRT and AES devices.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="RSA signers use the Chinese remainder theorem to run four times faster: they sign modulo p and modulo q and recombine. Dan Boneh, Richard DeMillo and Richard Lipton, at Bellcore, noticed that one fault in either half breaks the key. A faulty signature s&#x27; is still right modulo p, so s&#x27;^e - m is a multiple of p but not of q, and a greatest common divisor gives the factor.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/faults/images/thumb/sphx_glr_plot_01_bellcore_rsa_crt_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/faults/plot_01_bellcore_rsa_crt`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Boneh, DeMillo and Lipton's fault attack on RSA-CRT (1997)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Within weeks of the Bellcore attack, Eli Biham and Adi Shamir showed that symmetric ciphers fall to faults too. Their target was DES; on AES the simplest version flips one bit just before the last S-box. For each faulty ciphertext byte only key guesses k with">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/faults/images/thumb/sphx_glr_plot_02_differential_fault_analysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/faults/plot_02_differential_fault_analysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Biham and Shamir's differential fault analysis (1997)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/sidechannel/faults/plot_01_bellcore_rsa_crt
+   /api/gallery/sidechannel/faults/plot_02_differential_fault_analysis
+

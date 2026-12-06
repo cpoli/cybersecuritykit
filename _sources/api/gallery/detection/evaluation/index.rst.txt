@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_detection_evaluation:
+
+Evaluation
+----------
+
+Why detectors that score well in the lab fail in the field.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The 1998 and 1999 DARPA intrusion-detection evaluations at MIT Lincoln Laboratory gave the field its first shared benchmark: weeks of synthetic traffic with labelled attacks. John McHugh pointed out that nobody had checked the synthetic background against real traffic, and later analyses found artifacts that made the attacks trivially separable, such as attack packets alone carrying certain TTL values or source addresses. A detector could score perfectly by learning the generator instead of the attack:">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/evaluation/images/thumb/sphx_glr_plot_01_mchugh_artifacts_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/evaluation/plot_01_mchugh_artifacts`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">McHugh's critique of the DARPA evaluation data (2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Machine learning excels at finding things that look like what it was trained on. Robin Sommer and Vern Paxson argued that anomaly detection asks the opposite: to find novel attacks, a model must treat everything unseen as hostile, a closed-world assumption that network traffic violates every day as users adopt new services. Each new benign service then becomes a false alarm, and with the base rates of Axelsson&#x27;s fallacy &lt;/api/gallery/detection/statistics/plot_02_base_rate_fallacy&gt; the alarms swamp the analyst. The semantic gap between an alarm and what it means for the site makes the false alarms costly to triage.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/evaluation/images/thumb/sphx_glr_plot_02_closed_world_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/evaluation/plot_02_closed_world`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Sommer and Paxson's closed-world assumption (2010)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/detection/evaluation/plot_01_mchugh_artifacts
+   /api/gallery/detection/evaluation/plot_02_closed_world
+

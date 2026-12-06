@@ -1,0 +1,104 @@
+
+
+.. _sphx_glr_api_gallery_sidechannel_power:
+
+Power analysis
+--------------
+
+Reading keys from simulated power traces: simple, differential, template and correlation power analysis.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A smart card draws more current while it computes, and squaring and multiplying draw different amounts. Paul Kocher, Joshua Jaffe and Benjamin Jun showed that one power trace of a square-and-multiply exponentiation can be read like a barcode: a square followed by a multiply is a 1 bit, a square alone is a 0 bit.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/power/images/thumb/sphx_glr_plot_01_simple_power_analysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/power/plot_01_simple_power_analysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Kocher, Jaffe and Jun's simple power analysis (1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Simple power analysis needs operations that look different. Differential power analysis needs only a statistic. For every guess k of a key byte, split the traces by one bit of S(p \oplus k), the first AES S-box output. The difference of the two mean traces is flat noise for wrong guesses, and shows a peak where the device handles that value for the right one.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/power/images/thumb/sphx_glr_plot_02_differential_power_analysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/power/plot_02_differential_power_analysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Kocher, Jaffe and Jun's differential power analysis (1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="An attacker with a copy of the device can do better than statistics over many victim traces. Suresh Chari, Josyula Rao and Pankaj Rohatgi profiled the copy first: for every value of the targeted byte they fit a multivariate Gaussian, a template, to the samples that leak it. A few victim traces are then classified by maximum likelihood.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/power/images/thumb/sphx_glr_plot_03_template_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/power/plot_03_template_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Chari, Rao and Rohatgi's template attack (2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="DPA splits traces on a single bit and throws the other seven away. Eric Brier, Christophe Clavier and Francis Olivier used a leakage model instead: the Pearson correlation between the traces and the predicted Hamming weight \mathrm{HW}(S(p \oplus k)) for each guess k. Using all eight bits, it needs far fewer traces.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/power/images/thumb/sphx_glr_plot_04_correlation_power_analysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/power/plot_04_correlation_power_analysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Brier, Clavier and Olivier's correlation power analysis (2004)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/sidechannel/power/plot_01_simple_power_analysis
+   /api/gallery/sidechannel/power/plot_02_differential_power_analysis
+   /api/gallery/sidechannel/power/plot_03_template_attack
+   /api/gallery/sidechannel/power/plot_04_correlation_power_analysis
+

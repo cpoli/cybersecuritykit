@@ -1,0 +1,104 @@
+
+
+.. _sphx_glr_api_gallery_detection_signatures:
+
+Signatures
+----------
+
+String matching, Snort rules and signatures learned from polymorphic worms.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A signature engine looks for thousands of byte strings at once. Searching for each in turn costs O(kn) for k patterns over n bytes. Alfred Aho and Margaret Corasick built the patterns into one trie with failure links: on a mismatch the automaton follows the link to the longest proper suffix that is still a trie prefix, so it reads each byte of the text once and reports every match, for O(n + m + z) work in total, with m the total pattern length and z the number of matches.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/signatures/images/thumb/sphx_glr_plot_01_aho_corasick_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/signatures/plot_01_aho_corasick`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Aho and Corasick's multi-pattern automaton (1975)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Robert Boyer and J Strother Moore compared the pattern with the text from its last byte backwards. A mismatch on a byte that does not occur in the pattern lets the whole pattern jump past it, so a search can skip most of the text. Two tables set the shift: the bad-character rule aligns the mismatched text byte with its rightmost occurrence in the pattern, and the good-suffix rule aligns the part already matched with its next occurrence. The longer the pattern, the fewer bytes are read, about n/m for a pattern of length m.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/signatures/images/thumb/sphx_glr_plot_02_boyer_moore_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/signatures/plot_02_boyer_moore`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Boyer and Moore's right-to-left string search (1977)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Martin Roesch wrote Snort as a &quot;lightweight&quot; network intrusion detector: a one-line rule names an action, a protocol, source and destination addresses and ports, and options in parentheses, such as a message, TCP flags and the byte strings the payload must contain. The engine checks the cheap header fields first and runs the content search only on packets whose header matches, so most packets cost a few comparisons. Rules became the shared language of signature detection.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/signatures/images/thumb/sphx_glr_plot_03_snort_rules_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/signatures/plot_03_snort_rules`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Roesch's Snort rules (1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A polymorphic worm re-encodes itself in every copy, so no single long string is shared by all of them, and the longest-substring signatures of earlier systems missed it. James Newsome, Brad Karp and Dawn Song observed that an exploit still needs some invariant bytes, such as a protocol framing or a return address, to work. Polygraph extracts every token shared by the suspicious samples and builds three signature classes from them: the single longest token, a conjunction (all tokens, in any order) and a token subsequence (all tokens, in order). A signature is scored by its false negatives on the worms and its false positives on benign traffic.">
+
+.. only:: html
+
+  .. image:: /api/gallery/detection/signatures/images/thumb/sphx_glr_plot_04_polygraph_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/detection/signatures/plot_04_polygraph`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Polygraph's signatures for polymorphic worms (2005)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/detection/signatures/plot_01_aho_corasick
+   /api/gallery/detection/signatures/plot_02_boyer_moore
+   /api/gallery/detection/signatures/plot_03_snort_rules
+   /api/gallery/detection/signatures/plot_04_polygraph
+

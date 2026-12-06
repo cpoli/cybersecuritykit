@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.981956Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.981956Z",
+      "mimetype": null,
+      "name": "plot_01_dolev_yao.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/formal_analysis/plot_01_dolev_yao.ipynb",
+      "size": 3862,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.982063Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.982063Z",
+      "mimetype": null,
+      "name": "plot_02_ban_logic.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/formal_analysis/plot_02_ban_logic.ipynb",
+      "size": 4360,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.982193Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.982193Z",
+      "mimetype": null,
+      "name": "plot_03_lowe_attack.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/formal_analysis/plot_03_lowe_attack.ipynb",
+      "size": 3700,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.022558Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.023059Z",
+  "mimetype": null,
+  "name": "formal_analysis",
+  "path": "jupyterlite_contents/api/gallery/protocols/formal_analysis",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.984666Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.984666Z",
+      "mimetype": null,
+      "name": "plot_02_fair.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/loss/plot_02_fair.ipynb",
+      "size": 3311,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.984570Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.984570Z",
+      "mimetype": null,
+      "name": "plot_01_annual_loss_expectancy.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/loss/plot_01_annual_loss_expectancy.ipynb",
+      "size": 3663,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.028539Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.028902Z",
+  "mimetype": null,
+  "name": "loss",
+  "path": "jupyterlite_contents/api/gallery/risk/loss",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

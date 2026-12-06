@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_api_gallery_risk_trees:
+
+Fault trees and attack trees
+----------------------------
+
+Bell Labs' fault trees and Schneier's attack trees: AND/OR gates over basic
+events, cut sets, and the cheapest way in.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="H. A. Watson&#x27;s fault tree, built for the Minuteman launch-control system, writes an unwanted top event as AND and OR gates over basic failures. Its minimal cut sets are the smallest groups of failures that cause the top event on their own, and with independent failures the tree gives the top event&#x27;s probability.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/trees/images/thumb/sphx_glr_plot_01_fault_tree_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/trees/plot_01_fault_tree`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Fault-tree analysis (Watson, Bell Labs, 1961)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Bruce Schneier&#x27;s attack trees turn the fault tree on the attacker: the root is the attacker&#x27;s goal, OR nodes are alternatives and AND nodes are steps that must all succeed. Putting a cost on every leaf and taking the minimum over the alternatives gives the cheapest attack, and marking leaves impossible shows what a defence buys.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/trees/images/thumb/sphx_glr_plot_02_attack_trees_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/trees/plot_02_attack_trees`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Attack trees (Schneier, 1999)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/risk/trees/plot_01_fault_tree
+   /api/gallery/risk/trees/plot_02_attack_trees
+

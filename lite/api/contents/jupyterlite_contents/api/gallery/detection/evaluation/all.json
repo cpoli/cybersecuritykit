@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.970293Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.970293Z",
+      "mimetype": null,
+      "name": "plot_01_mchugh_artifacts.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/evaluation/plot_01_mchugh_artifacts.ipynb",
+      "size": 4570,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.970439Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.970439Z",
+      "mimetype": null,
+      "name": "plot_02_closed_world.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/evaluation/plot_02_closed_world.ipynb",
+      "size": 4224,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.001424Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.001719Z",
+  "mimetype": null,
+  "name": "evaluation",
+  "path": "jupyterlite_contents/api/gallery/detection/evaluation",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,141 @@
+
+
+.. _sphx_glr_api_gallery_privacy_differential:
+
+Differential privacy
+--------------------
+
+The Laplace and exponential mechanisms, advanced composition, Rényi
+differential privacy, RAPPOR and DP-SGD with the moments accountant.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Every attack in this gallery so far exploits answers that are exact. Cynthia Dwork, Frank McSherry, Kobbi Nissim and Adam Smith turned the question around and defined privacy as a property of the algorithm. A randomized mechanism M is \varepsilon-differentially private if, for any two databases D, D&#x27; that differ in one person and any set of outputs S,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_20_laplace_mechanism_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_20_laplace_mechanism`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Laplace mechanism (Dwork, McSherry, Nissim and Smith, 2006)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Adding noise works for numbers, but many questions have answers that are not numbers: the most common diagnosis, the best price, the winning model. Frank McSherry and Kunal Talwar scored each candidate r with a utility u(D, r) whose sensitivity is \Delta u, and chose r with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_21_exponential_mechanism_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_21_exponential_mechanism`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The exponential mechanism (McSherry and Talwar, 2007)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Every private answer spends budget. Run k mechanisms that are each \varepsilon-differentially private and the simple bound adds them up to k\varepsilon, so a thousand small queries look like no privacy at all. Cynthia Dwork, Guy Rothblum and Salil Vadhan looked at the privacy loss \ln \frac{p(x \mid D)}{p(x \mid D&#x27;)} as a random variable. Its mean per step is only about \varepsilon^2 / 2, and the sum of k of them concentrates, so for any \delta&#x27; &gt; 0 the composition is (\varepsilon&#x27;, \delta&#x27;)-private with">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_22_advanced_composition_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_22_advanced_composition`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Advanced composition (Dwork, Rothblum and Vadhan, 2010)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Advanced composition is a worst-case bound applied once at the end. Ilya Mironov tracked the whole distribution of the privacy loss instead, through the Rényi divergence of order \alpha &gt; 1. A mechanism is (\alpha, \rho)-RDP if D_\alpha(M(D) \,\|\, M(D&#x27;)) \le \rho for all neighbours. RDP composes by plain addition at every order, and converts back to the usual guarantee at the end:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_23_renyi_dp_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_23_renyi_dp`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Rényi differential privacy (Mironov, 2017)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The mechanisms so far trust a curator with the raw data. Úlfar Erlingsson, Vasyl Pihur and Aleksandra Korolova built RAPPOR so that each browser randomizes its own report, Warner-style, before sending it. A client hashes its value (here a home page) into a Bloom filter B, then">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_24_rappor_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_24_rappor`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">RAPPOR: local differential privacy at scale (Erlingsson, Pihur and Korolova, 2014)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Membership inference shows that trained models leak their training sets. Martín Abadi, Andy Chu, Ian Goodfellow, Brendan McMahan, Ilya Mironov, Kunal Talwar and Li Zhang trained with differential privacy built into stochastic gradient descent. Each step samples a batch with probability q per example, clips every example&#x27;s gradient to norm C, and adds Gaussian noise before averaging,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/differential/images/thumb/sphx_glr_plot_25_dp_sgd_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/differential/plot_25_dp_sgd`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">DP-SGD and the moments accountant (Abadi et al., 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/privacy/differential/plot_20_laplace_mechanism
+   /api/gallery/privacy/differential/plot_21_exponential_mechanism
+   /api/gallery/privacy/differential/plot_22_advanced_composition
+   /api/gallery/privacy/differential/plot_23_renyi_dp
+   /api/gallery/privacy/differential/plot_24_rappor
+   /api/gallery/privacy/differential/plot_25_dp_sgd
+

@@ -1,0 +1,51 @@
+
+
+.. _sphx_glr_api_gallery_privacy_surveys:
+
+Surveys
+-------
+
+Warner's randomized response: asking a sensitive question so that no single
+answer convicts the person who gave it.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A survey that asks a sensitive question directly gets evasive answers. Stanley Warner&#x27;s fix lets every respondent lie on purpose. Each one privately spins a spinner and, with probability p, answers &quot;do you belong to group A?&quot;, otherwise &quot;do you not belong to group A?&quot;. The interviewer never learns which question was answered. If \lambda is the fraction of &quot;yes&quot; answers, the share \pi of group A is still estimated without bias by">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/surveys/images/thumb/sphx_glr_plot_01_randomized_response_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/surveys/plot_01_randomized_response`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Warner's randomized response (Warner, 1965)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/privacy/surveys/plot_01_randomized_response
+

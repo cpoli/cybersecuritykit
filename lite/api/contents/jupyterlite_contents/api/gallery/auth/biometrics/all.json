@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.965630Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.965630Z",
+      "mimetype": null,
+      "name": "plot_17_daugman_iris_codes.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/biometrics/plot_17_daugman_iris_codes.ipynb",
+      "size": 4569,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.992217Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.992279Z",
+  "mimetype": null,
+  "name": "biometrics",
+  "path": "jupyterlite_contents/api/gallery/auth/biometrics",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

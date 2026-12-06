@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_api_gallery_software_code_reuse:
+
+Code reuse
+----------
+
+Return-into-libc and return-oriented programming: attacks that run no injected
+code, only code already in memory.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A non-executable stack stops the fingerd and Aleph One attacks: the CPU refuses to run the injected bytes. In his 1997 Bugtraq post &quot;Getting around non-executable stack (and fix)&quot;, Solar Designer showed that the attacker does not need to inject code at all. The overflow overwrites the return address with the address of libc&#x27;s system, then lays out the stack the way system expects to find its argument on entry:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/code_reuse/images/thumb/sphx_glr_plot_06_return_into_libc_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/code_reuse/plot_06_return_into_libc`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Return-into-libc (Solar Designer, 1997)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Return-into-libc calls whole functions. Hovav Shacham&#x27;s &quot;The Geometry of Innocent Flesh on the Bone&quot; went further: libc is full of short instruction sequences that end in ret, some of them never intended by the compiler because they start in the middle of another instruction. Each such gadget does a little work and returns to the next address on the stack, so a stack of gadget addresses is a program:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/code_reuse/images/thumb/sphx_glr_plot_15_return_oriented_programming_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/code_reuse/plot_15_return_oriented_programming`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Return-oriented programming (Shacham, 2007)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/software/code_reuse/plot_06_return_into_libc
+   /api/gallery/software/code_reuse/plot_15_return_oriented_programming
+

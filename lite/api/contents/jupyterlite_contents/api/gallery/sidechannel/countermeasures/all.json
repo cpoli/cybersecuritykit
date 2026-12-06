@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.985340Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.985340Z",
+      "mimetype": null,
+      "name": "plot_01_masking.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/countermeasures/plot_01_masking.ipynb",
+      "size": 3260,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.985542Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.985542Z",
+      "mimetype": null,
+      "name": "plot_03_tvla.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/countermeasures/plot_03_tvla.ipynb",
+      "size": 2828,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.985446Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.985446Z",
+      "mimetype": null,
+      "name": "plot_02_isw_probing.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/countermeasures/plot_02_isw_probing.ipynb",
+      "size": 3190,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.030509Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.031008Z",
+  "mimetype": null,
+  "name": "countermeasures",
+  "path": "jupyterlite_contents/api/gallery/sidechannel/countermeasures",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

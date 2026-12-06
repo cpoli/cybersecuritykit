@@ -1,0 +1,141 @@
+
+
+.. _sphx_glr_api_gallery_risk_economics:
+
+Economics of security
+---------------------
+
+How much to invest, why protection is a shared problem, when insurance
+markets fail, why users ignore advice, and what breach sizes look like.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Lawrence Gordon and Martin Loeb asked how much a firm should spend to protect an information set facing a loss L with breach probability v. For two broad classes of breach probability functions the optimal investment never exceeds vL/e, about 37% of the expected loss, and it does not always rise with the vulnerability.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_01_gordon_loeb_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_01_gordon_loeb`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Gordon-Loeb investment model (2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Howard Kunreuther and Geoffrey Heal studied risks that spread between agents, such as a bomb in luggage transferred from one airline to another. Protecting yourself does not protect you from your neighbour&#x27;s failure, so the value of investing depends on whether the others invest. For some costs both &quot;everyone invests&quot; and &quot;nobody invests&quot; are equilibria, and the agents can be stuck in the worse one.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_02_interdependent_security_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_02_interdependent_security`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Interdependent security (Kunreuther and Heal, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Hal Varian, following Ross Anderson&#x27;s argument that security failures are often economic ones, asked how a system&#x27;s security depends on its users&#x27; efforts. If it depends on the sum of efforts (total effort) or the best one (best shot), all but the user who values it most free ride; if it depends on the weakest link, everyone does the same, too little.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_03_free_riding_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_03_free_riding`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Weakest link, total effort and best shot (Varian, 2004)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Rainer Böhme argued that a monoculture of software makes cyber risks correlated: one exploit hits many insured firms in the same year. The number of claims is then beta-binomial with a fat right tail, the insurer must charge for the bad years, and once the premium exceeds what risk-averse firms will pay for cover, the market does not exist.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_04_cyber_insurance_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_04_cyber_insurance`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Cyber-insurance and correlated risk (Böhme, 2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Cormac Herley pointed out that security advice costs every user a little time every day, while the losses it prevents fall on few users. Valuing an hour at twice the US minimum wage, one minute a day from 180 million online adults costs about 16 billion dollars a year, more than the direct losses most advice prevents. Ignoring the advice is then the rational choice.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_05_rejecting_advice_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_05_rejecting_advice`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The rational rejection of security advice (Herley, 2009)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Edwards, Hofmeyr and Forrest fitted ten years of reported data breaches and found that their sizes follow a lognormal distribution rather than a power law, and that once the heavy tail is accounted for, breaches were not growing in size or frequency. A few huge breaches are what heavy-tailed data looks like, not a trend.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_06_breach_sizes_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_06_breach_sizes`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Heavy-tailed breach sizes (Edwards, Hofmeyr and Forrest, 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/risk/economics/plot_01_gordon_loeb
+   /api/gallery/risk/economics/plot_02_interdependent_security
+   /api/gallery/risk/economics/plot_03_free_riding
+   /api/gallery/risk/economics/plot_04_cyber_insurance
+   /api/gallery/risk/economics/plot_05_rejecting_advice
+   /api/gallery/risk/economics/plot_06_breach_sizes
+

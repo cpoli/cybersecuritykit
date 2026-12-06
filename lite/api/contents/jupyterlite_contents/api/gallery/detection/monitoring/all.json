@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.970722Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.970722Z",
+      "mimetype": null,
+      "name": "plot_02_bro_events.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/monitoring/plot_02_bro_events.ipynb",
+      "size": 3723,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.970582Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.970582Z",
+      "mimetype": null,
+      "name": "plot_01_stoll_honeypot.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/monitoring/plot_01_stoll_honeypot.ipynb",
+      "size": 4317,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.970958Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.970958Z",
+      "mimetype": null,
+      "name": "plot_04_alert_correlation.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/monitoring/plot_04_alert_correlation.ipynb",
+      "size": 3990,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.970842Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.970842Z",
+      "mimetype": null,
+      "name": "plot_03_ptacek_newsham_evasion.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/monitoring/plot_03_ptacek_newsham_evasion.ipynb",
+      "size": 4074,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.001916Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.002865Z",
+  "mimetype": null,
+  "name": "monitoring",
+  "path": "jupyterlite_contents/api/gallery/detection/monitoring",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

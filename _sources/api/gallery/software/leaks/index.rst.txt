@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_api_gallery_software_leaks:
+
+Reading memory
+--------------
+
+Format-string bugs and Heartbleed: attacks that read and write memory through an
+interface that was only meant to print or echo.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In 1999-2000 a run of advisories for wu-ftpd and rpc.statd showed that printf(buf) with user input as the format is a memory-corruption bug. printf takes its arguments from the stack, so %x reads the caller&#x27;s frame (canaries and return addresses included), and %n writes the number of characters printed so far through a pointer argument. With positional arguments %N$ the attacker reads any slot and writes through a pointer they planted in the buffer itself:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/leaks/images/thumb/sphx_glr_plot_09_format_string_attacks_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/leaks/plot_09_format_string_attacks`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Format-string attacks (Newsham, 2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="TLS heartbeats (RFC 6520) let a peer send a payload with a 16-bit length and get the same bytes back. OpenSSL 1.0.1 trusted the length field: it copied claimed bytes from the request buffer whatever the record actually held, so a 1-byte payload claiming 65535 returned up to 64 KiB of the server&#x27;s heap, private keys and session cookies included. The leak per request is">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/leaks/images/thumb/sphx_glr_plot_17_heartbleed_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/leaks/plot_17_heartbleed`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Heartbleed (CVE-2014-0160, 2014)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/software/leaks/plot_09_format_string_attacks
+   /api/gallery/software/leaks/plot_17_heartbleed
+

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.964911Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.964911Z",
+      "mimetype": null,
+      "name": "plot_15_blaze_policymaker_trust_management.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/policies/plot_15_blaze_policymaker_trust_management.ipynb",
+      "size": 4152,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.965042Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.965042Z",
+      "mimetype": null,
+      "name": "plot_16_xacml_abac.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/policies/plot_16_xacml_abac.ipynb",
+      "size": 4379,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.964784Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.964784Z",
+      "mimetype": null,
+      "name": "plot_14_ferraiolo_kuhn_rbac.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/policies/plot_14_ferraiolo_kuhn_rbac.ipynb",
+      "size": 4996,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.965187Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.965187Z",
+      "mimetype": null,
+      "name": "plot_17_zanzibar_rebac.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/policies/plot_17_zanzibar_rebac.ipynb",
+      "size": 4236,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.990463Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.991461Z",
+  "mimetype": null,
+  "name": "policies",
+  "path": "jupyterlite_contents/api/gallery/access/policies",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

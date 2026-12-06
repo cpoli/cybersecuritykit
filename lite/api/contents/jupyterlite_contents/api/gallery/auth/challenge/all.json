@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.965874Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.965874Z",
+      "mimetype": null,
+      "name": "plot_14_chap_challenge_response.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/challenge/plot_14_chap_challenge_response.ipynb",
+      "size": 4226,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.966022Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.966022Z",
+      "mimetype": null,
+      "name": "plot_15_webauthn_origin_binding.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/challenge/plot_15_webauthn_origin_binding.ipynb",
+      "size": 4900,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.992688Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.992994Z",
+  "mimetype": null,
+  "name": "challenge",
+  "path": "jupyterlite_contents/api/gallery/auth/challenge",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

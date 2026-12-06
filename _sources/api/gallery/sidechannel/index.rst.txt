@@ -28,6 +28,405 @@ it in the browser with JupyterLite.
 
     </div>
 
+Countermeasures and evaluation
+------------------------------
+
+Masking, the probing model that proves it secure, and the t-test that certifies devices.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Goubin and Patarin, and Chari, Jutla, Rao and Rohatgi, proposed to split every secret into random shares, so no single sample depends on it. A first-order masked device computes S(p \oplus k) \oplus r and leaks r and S(p \oplus k) \oplus r separately. Correlation on one sample fails, but combining the two samples, as Messerges showed in 2000, brings the leak back.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/countermeasures/images/thumb/sphx_glr_plot_01_masking_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/countermeasures/plot_01_masking`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Masking and second-order attacks (1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Masking needed a proof. Yuval Ishai, Amit Sahai and David Wagner modelled the attacker as reading any t wires of a circuit, and gave an AND gadget on t + 1 shares in which every set of t probes is independent of the secret. A naive gadget that recombines shares fails at the first probe.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/countermeasures/images/thumb/sphx_glr_plot_02_isw_probing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/countermeasures/plot_02_isw_probing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Ishai, Sahai and Wagner's probing model (2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Running every known attack is no way to certify a device. Goodwill, Jun, Jaffe and Rohatgi proposed a test that needs no attack at all: record traces for a fixed plaintext and for random ones, and compute Welch&#x27;s t statistic at every sample. If any |t| exceeds 4.5, the device leaks.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/countermeasures/images/thumb/sphx_glr_plot_03_tvla_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/countermeasures/plot_03_tvla`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Test vector leakage assessment by Welch's t-test (2011)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Emanations
+----------
+
+Secrets carried by radio, keystroke rhythm and sound, rebuilt from simulated signals.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A cathode-ray monitor draws the picture one line at a time, and its video signal radiates. Wim van Eck showed with cheap equipment that the radiation can be received at a distance and turned back into the picture. The receiver only has to find the line period, here from the autocorrelation of the signal, and stack the samples row by row.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/emanations/images/thumb/sphx_glr_plot_01_van_eck_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/emanations/plot_01_van_eck`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Van Eck's electromagnetic eavesdropping on video displays (1985)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="SSH encrypts every keystroke, but in interactive mode sends each one in its own packet as soon as it is typed. Dawn Song, David Wagner and Xuqing Tian showed that the gaps between packets reveal the gaps between keys, and those depend on the keys: two keys on alternate hands follow each other quickly, two on the same finger slowly. A hidden Markov model over key pairs ranks candidate passwords.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/emanations/images/thumb/sphx_glr_plot_02_keystroke_timing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/emanations/plot_02_keystroke_timing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Song, Wagner and Tian's keystroke timing attack on SSH (2001)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Laptops whine, and the pitch of the whine depends on what the processor computes. Daniel Genkin, Adi Shamir and Eran Tromer recorded a laptop running GnuPG and extracted 4096-bit RSA keys from the sound. They chose ciphertexts so that, during decryption modulo q, the residue&#x27;s bit pattern depends on one bit of q, and that changed the tone.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/emanations/images/thumb/sphx_glr_plot_03_acoustic_cryptanalysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/emanations/plot_03_acoustic_cryptanalysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Genkin, Shamir and Tromer's acoustic cryptanalysis of RSA (2014)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Fault attacks
+-------------
+
+One wrong computation is enough: faults injected into simulated RSA-CRT and AES devices.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="RSA signers use the Chinese remainder theorem to run four times faster: they sign modulo p and modulo q and recombine. Dan Boneh, Richard DeMillo and Richard Lipton, at Bellcore, noticed that one fault in either half breaks the key. A faulty signature s&#x27; is still right modulo p, so s&#x27;^e - m is a multiple of p but not of q, and a greatest common divisor gives the factor.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/faults/images/thumb/sphx_glr_plot_01_bellcore_rsa_crt_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/faults/plot_01_bellcore_rsa_crt`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Boneh, DeMillo and Lipton's fault attack on RSA-CRT (1997)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Within weeks of the Bellcore attack, Eli Biham and Adi Shamir showed that symmetric ciphers fall to faults too. Their target was DES; on AES the simplest version flips one bit just before the last S-box. For each faulty ciphertext byte only key guesses k with">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/faults/images/thumb/sphx_glr_plot_02_differential_fault_analysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/faults/plot_02_differential_fault_analysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Biham and Shamir's differential fault analysis (1997)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Power analysis
+--------------
+
+Reading keys from simulated power traces: simple, differential, template and correlation power analysis.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A smart card draws more current while it computes, and squaring and multiplying draw different amounts. Paul Kocher, Joshua Jaffe and Benjamin Jun showed that one power trace of a square-and-multiply exponentiation can be read like a barcode: a square followed by a multiply is a 1 bit, a square alone is a 0 bit.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/power/images/thumb/sphx_glr_plot_01_simple_power_analysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/power/plot_01_simple_power_analysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Kocher, Jaffe and Jun's simple power analysis (1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Simple power analysis needs operations that look different. Differential power analysis needs only a statistic. For every guess k of a key byte, split the traces by one bit of S(p \oplus k), the first AES S-box output. The difference of the two mean traces is flat noise for wrong guesses, and shows a peak where the device handles that value for the right one.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/power/images/thumb/sphx_glr_plot_02_differential_power_analysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/power/plot_02_differential_power_analysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Kocher, Jaffe and Jun's differential power analysis (1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="An attacker with a copy of the device can do better than statistics over many victim traces. Suresh Chari, Josyula Rao and Pankaj Rohatgi profiled the copy first: for every value of the targeted byte they fit a multivariate Gaussian, a template, to the samples that leak it. A few victim traces are then classified by maximum likelihood.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/power/images/thumb/sphx_glr_plot_03_template_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/power/plot_03_template_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Chari, Rao and Rohatgi's template attack (2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="DPA splits traces on a single bit and throws the other seven away. Eric Brier, Christophe Clavier and Francis Olivier used a leakage model instead: the Pearson correlation between the traces and the predicted Hamming weight \mathrm{HW}(S(p \oplus k)) for each guess k. Using all eight bits, it needs far fewer traces.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/power/images/thumb/sphx_glr_plot_04_correlation_power_analysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/power/plot_04_correlation_power_analysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Brier, Clavier and Olivier's correlation power analysis (2004)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Timing and cache
+----------------
+
+Running times that depend on secret data, from Kocher's exponentiation timing to cache lookups and MAC padding.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Paul Kocher noticed that a smart card computing m^d \bmod n takes a slightly different time for every message, because some Montgomery products need an extra subtraction and some do not. Knowing the top bits of d, an attacker can replay the computation for every message she timed and predict whether the next operation would be slow under each guess for the next bit. Only the right guess splits the messages into a slow and a fast group whose mean times really differ.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/timing/images/thumb/sphx_glr_plot_01_kocher_timing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/timing/plot_01_kocher_timing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Kocher's timing attack on modular exponentiation (1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Kocher&#x27;s attack needs the exponent to be applied directly to the message. OpenSSL used the Chinese remainder theorem, so many thought timing attacks needed physical access. David Brumley and Dan Boneh showed otherwise: when the ciphertext&#x27;s residue modulo the prime q is tiny, the exponentiation needs fewer extra reductions. By choosing ciphertexts just below and just above guesses for q, an attacker on the network learns q one bit at a time.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/timing/images/thumb/sphx_glr_plot_02_brumley_boneh_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/timing/plot_02_brumley_boneh`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Brumley and Boneh's remote timing attack on RSA-CRT (2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Fast AES software looks up tables indexed by p_i \oplus k_i. Whether a lookup hits the cache depends on that index, so the encryption time depends on the key. Daniel Bernstein profiled a server he controlled with a known key, recording the mean time for every value of every plaintext byte, then collected the same profile from the target. The target&#x27;s profile is the reference one shifted by k_i \oplus k&#x27;_i, and correlating the two gives each key byte.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/timing/images/thumb/sphx_glr_plot_03_bernstein_cache_timing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/timing/plot_03_bernstein_cache_timing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Bernstein's AES cache-timing attack (2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="TLS with CBC mode checks the padding and then the MAC, and returns the same error either way. Nadhem AlFardan and Kenneth Paterson found that the MAC still runs over a different number of bytes: invalid padding is treated as one byte, so the MAC covers more data and can need one more SHA-1 compression. That extra time is a padding oracle. Thirteen, the length of the TLS header in the MAC, is what makes the boundary fall where an attacker can use it.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/timing/images/thumb/sphx_glr_plot_04_lucky_thirteen_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/timing/plot_04_lucky_thirteen`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Lucky Thirteen: a timing padding oracle in TLS (2013)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/sidechannel/countermeasures/index.rst
+   /api/gallery/sidechannel/emanations/index.rst
+   /api/gallery/sidechannel/faults/index.rst
+   /api/gallery/sidechannel/power/index.rst
+   /api/gallery/sidechannel/timing/index.rst
+
 
 .. only:: html
 
@@ -36,6 +435,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: sidechannel_python.zip </api/gallery/sidechannel/sidechannel_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: sidechannel_jupyter.zip </api/gallery/sidechannel/sidechannel_jupyter.zip>`
 
 
 .. only:: html

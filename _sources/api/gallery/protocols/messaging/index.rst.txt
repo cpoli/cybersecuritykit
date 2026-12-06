@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_protocols_messaging:
+
+Secure messaging
+----------------
+
+The Signal protocol: X3DH key agreement and the double ratchet.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Moxie Marlinspike and Trevor Perrin&#x27;s Extended Triple Diffie-Hellman lets Alice send an encrypted first message to Bob while Bob&#x27;s phone is off. Bob has left a bundle on the server: a long-term identity key, a signed prekey and a stack of one-time prekeys. Alice combines three or four Diffie-Hellman results into one key; the identity keys authenticate both sides and the ephemeral and one-time keys give forward secrecy.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/messaging/images/thumb/sphx_glr_plot_01_x3dh_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/messaging/plot_01_x3dh`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Starting a conversation with someone offline (X3DH, 2016)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="After X3DH, Signal&#x27;s double ratchet derives a new key for every message. A symmetric chain ratchet steps the chain key through HMAC, so stolen state cannot recompute earlier keys (forward secrecy). Each time the conversation changes direction the new sender draws a fresh Diffie-Hellman key and mixes the result into the root key, so an attacker who copied the state loses it at the next round trip (post-compromise security).">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/messaging/images/thumb/sphx_glr_plot_02_double_ratchet_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/messaging/plot_02_double_ratchet`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Keys that heal after a compromise (the double ratchet, 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/protocols/messaging/plot_01_x3dh
+   /api/gallery/protocols/messaging/plot_02_double_ratchet
+

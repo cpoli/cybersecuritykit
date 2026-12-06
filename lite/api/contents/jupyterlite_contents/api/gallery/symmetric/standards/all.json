@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.992895Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.992895Z",
+      "mimetype": null,
+      "name": "plot_14_aes.ipynb",
+      "path": "jupyterlite_contents/api/gallery/symmetric/standards/plot_14_aes.ipynb",
+      "size": 4202,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.992751Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.992751Z",
+      "mimetype": null,
+      "name": "plot_04_des.ipynb",
+      "path": "jupyterlite_contents/api/gallery/symmetric/standards/plot_04_des.ipynb",
+      "size": 4453,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.042524Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.042844Z",
+  "mimetype": null,
+  "name": "standards",
+  "path": "jupyterlite_contents/api/gallery/symmetric/standards",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975025Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975025Z",
+      "mimetype": null,
+      "name": "plot_02_smurf.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/flooding/plot_02_smurf.ipynb",
+      "size": 3286,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.974886Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.974886Z",
+      "mimetype": null,
+      "name": "plot_01_syn_cookies.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/flooding/plot_01_syn_cookies.ipynb",
+      "size": 4157,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975138Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975138Z",
+      "mimetype": null,
+      "name": "plot_03_rossow_amplification.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/flooding/plot_03_rossow_amplification.ipynb",
+      "size": 3651,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975250Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975250Z",
+      "mimetype": null,
+      "name": "plot_04_dyn_ddos_capacity.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/flooding/plot_04_dyn_ddos_capacity.ipynb",
+      "size": 3664,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.009603Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.010336Z",
+  "mimetype": null,
+  "name": "flooding",
+  "path": "jupyterlite_contents/api/gallery/network/flooding",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_api_gallery_risk_loss:
+
+Expected loss
+-------------
+
+From FIPS 65's annualized loss expectancy to FAIR's simulated loss
+exceedance curves.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="FIPS PUB 65, the US National Bureau of Standards&#x27; guideline for risk analysis in data processing installations, priced each threat as a loss per incident times the number of incidents per year. A safeguard is worth buying when it lowers that annual figure by more than it costs.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/loss/images/thumb/sphx_glr_plot_01_annual_loss_expectancy_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/loss/plot_01_annual_loss_expectancy`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Annualized loss expectancy (FIPS 65, 1979)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Jack Jones&#x27;s Factor Analysis of Information Risk replaces single-point guesses with ranges. Loss event frequency is threat event frequency times vulnerability, each a calibrated (minimum, most likely, maximum) estimate, and a Monte Carlo simulation turns them into a distribution of annual loss. The answer is a loss exceedance curve: the chance that a year&#x27;s losses exceed any given amount.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/loss/images/thumb/sphx_glr_plot_02_fair_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/loss/plot_02_fair`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">FAIR quantitative risk (Jones, 2006)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/risk/loss/plot_01_annual_loss_expectancy
+   /api/gallery/risk/loss/plot_02_fair
+

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/risk.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.risk, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.risk, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.risk &#8212; cybersecuritykit</title>
   
@@ -34,41 +35,41 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/risk';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
     <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/exercises/risk.html" />
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Scope and model boundaries" href="../scope.html" />
+    <link rel="next" title="API reference" href="../api/index.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.privacy" href="privacy.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -451,7 +428,7 @@
 <li class="toctree-l1"><a class="reference internal" href="network.html">Exercises: cybersecuritykit.network</a></li>
 <li class="toctree-l1"><a class="reference internal" href="detection.html">Exercises: cybersecuritykit.detection</a></li>
 <li class="toctree-l1"><a class="reference internal" href="privacy.html">Exercises: cybersecuritykit.privacy</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.risk</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.risk</a></li>
 </ul>
 </div>
 </nav></div>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,427 @@
                   
   <section id="exercises-cybersecuritykit-risk">
 <h1>Exercises: cybersecuritykit.risk<a class="headerlink" href="#exercises-cybersecuritykit-risk" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/risk.html#module-cybersecuritykit.risk" title="cybersecuritykit.risk"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.risk</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work.</p>
+<section id="fault-trees-a-third-power-feed">
+<h2>1. Fault trees: a third power feed<a class="headerlink" href="#fault-trees-a-third-power-feed" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/trees/plot_01_fault_tree.html"><span class="doc">Fault-tree analysis (Watson, Bell Labs, 1961)</span></a>. Add a third power
+feed, so the power branch needs all three feeds to fail. How much does the
+outage probability fall, and which event now dominates?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">B</span><span class="p">,</span> <span class="n">Gate</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">BasicEvent</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">Gate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">power</span> <span class="o">=</span> <span class="n">Gate</span><span class="p">(</span><span class="s2">&quot;and&quot;</span><span class="p">,</span> <span class="p">(</span><span class="n">B</span><span class="p">(</span><span class="s2">&quot;power_a&quot;</span><span class="p">),</span> <span class="n">B</span><span class="p">(</span><span class="s2">&quot;power_b&quot;</span><span class="p">),</span> <span class="n">B</span><span class="p">(</span><span class="s2">&quot;power_c&quot;</span><span class="p">)))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">outage</span> <span class="o">=</span> <span class="n">Gate</span><span class="p">(</span><span class="s2">&quot;or&quot;</span><span class="p">,</span> <span class="p">(</span><span class="n">power</span><span class="p">,</span> <span class="n">B</span><span class="p">(</span><span class="s2">&quot;disk&quot;</span><span class="p">),</span> <span class="n">Gate</span><span class="p">(</span><span class="s2">&quot;and&quot;</span><span class="p">,</span> <span class="p">(</span><span class="n">B</span><span class="p">(</span><span class="s2">&quot;disk&quot;</span><span class="p">),</span> <span class="n">B</span><span class="p">(</span><span class="s2">&quot;fan&quot;</span><span class="p">)))))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;power_a&quot;</span><span class="p">:</span> <span class="mf">0.1</span><span class="p">,</span> <span class="s2">&quot;power_b&quot;</span><span class="p">:</span> <span class="mf">0.1</span><span class="p">,</span> <span class="s2">&quot;power_c&quot;</span><span class="p">:</span> <span class="mf">0.1</span><span class="p">,</span> <span class="s2">&quot;disk&quot;</span><span class="p">:</span> <span class="mf">0.02</span><span class="p">,</span> <span class="s2">&quot;fan&quot;</span><span class="p">:</span> <span class="mf">0.2</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">fault_tree_analysis</span><span class="p">(</span><span class="n">outage</span><span class="p">,</span> <span class="n">p</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">probability</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">rare_event_bound</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">(0.02098, 0.021)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">sorted</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">cut_sets</span><span class="p">]</span>
+<span class="go">[[&#39;disk&#39;], [&#39;power_a&#39;, &#39;power_b&#39;, &#39;power_c&#39;]]</span>
+</pre></div>
 </div>
+<p class="sd-card-text">The outage probability falls from 0.0298 to 0.02098. The power cut set
+drops from 0.01 to 0.001, so the single disk, at 0.02, now causes almost
+all of the risk. A fourth feed would buy almost nothing; the next dollar
+belongs to the disk.</p>
+</div>
+</details></section>
+<section id="ale-is-the-sprinkler-worth-it">
+<h2>2. ALE: is the sprinkler worth it?<a class="headerlink" href="#ale-is-the-sprinkler-worth-it" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/loss/plot_01_annual_loss_expectancy.html"><span class="doc">Annualized loss expectancy (FIPS 65, 1979)</span></a>. A
+sprinkler system costing 3,000 a year halves the exposure factor of fire. Is
+it worthwhile? What fire rate would make it break even?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">T</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">Threat</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">before</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">T</span><span class="p">(</span><span class="s2">&quot;fire&quot;</span><span class="p">,</span> <span class="mi">500_000</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">T</span><span class="p">(</span><span class="s2">&quot;data entry error&quot;</span><span class="p">,</span> <span class="mi">20_000</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">,</span> <span class="mi">250</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">T</span><span class="p">(</span><span class="s2">&quot;laptop theft&quot;</span><span class="p">,</span> <span class="mi">8_000</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">after</span> <span class="o">=</span> <span class="p">[</span><span class="n">T</span><span class="p">(</span><span class="s2">&quot;fire&quot;</span><span class="p">,</span> <span class="mi">500_000</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">),</span> <span class="n">before</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">before</span><span class="p">[</span><span class="mi">2</span><span class="p">]]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">value</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">safeguard_value</span><span class="p">(</span><span class="n">before</span><span class="p">,</span> <span class="n">after</span><span class="p">,</span> <span class="n">annual_cost</span><span class="o">=</span><span class="mi">3_000</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">value</span><span class="o">.</span><span class="n">ale_before</span> <span class="o">-</span> <span class="n">value</span><span class="o">.</span><span class="n">ale_after</span><span class="p">,</span> <span class="n">value</span><span class="o">.</span><span class="n">net_benefit</span><span class="p">,</span> <span class="n">value</span><span class="o">.</span><span class="n">worthwhile</span>
+<span class="go">(1250.0, -1750.0, False)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="mi">3_000</span> <span class="o">/</span> <span class="p">(</span><span class="mi">500_000</span> <span class="o">*</span> <span class="p">(</span><span class="mf">0.5</span> <span class="o">-</span> <span class="mf">0.25</span><span class="p">))</span>
+<span class="go">0.024</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The sprinkler cuts the fire ALE from 2,500 to 1,250 a year, which does not
+pay for its 3,000 cost. It breaks even when the fire saving equals the
+cost, <span class="math notranslate nohighlight">\(125{,}000 \times \text{ARO} = 3{,}000\)</span>: a fire once every 42
+years rather than once a century.</p>
+</div>
+</details></section>
+<section id="attack-trees-the-door-or-the-combination">
+<h2>3. Attack trees: the door or the combination?<a class="headerlink" href="#attack-trees-the-door-or-the-combination" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/trees/plot_02_attack_trees.html"><span class="doc">Attack trees (Schneier, 1999)</span></a>. Which single
+defence, protecting the door against cutting or hiding the written
+combination, raises the cost of the cheapest attack more, and what do both
+together give?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">B</span><span class="p">,</span> <span class="n">Gate</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">BasicEvent</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">Gate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">safe</span> <span class="o">=</span> <span class="n">Gate</span><span class="p">(</span><span class="s2">&quot;or&quot;</span><span class="p">,</span> <span class="p">(</span>
+<span class="gp">... </span>    <span class="n">B</span><span class="p">(</span><span class="s2">&quot;pick lock&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">B</span><span class="p">(</span><span class="s2">&quot;cut open&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">Gate</span><span class="p">(</span><span class="s2">&quot;and&quot;</span><span class="p">,</span> <span class="p">(</span><span class="n">B</span><span class="p">(</span><span class="s2">&quot;eavesdrop&quot;</span><span class="p">),</span> <span class="n">B</span><span class="p">(</span><span class="s2">&quot;bribe&quot;</span><span class="p">))),</span>
+<span class="gp">... </span>    <span class="n">Gate</span><span class="p">(</span><span class="s2">&quot;and&quot;</span><span class="p">,</span> <span class="p">(</span><span class="n">B</span><span class="p">(</span><span class="s2">&quot;find written combo&quot;</span><span class="p">),</span> <span class="n">B</span><span class="p">(</span><span class="s2">&quot;open with combo&quot;</span><span class="p">))),</span>
+<span class="gp">... </span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">costs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;pick lock&quot;</span><span class="p">:</span> <span class="mf">30.0</span><span class="p">,</span> <span class="s2">&quot;cut open&quot;</span><span class="p">:</span> <span class="mf">10.0</span><span class="p">,</span> <span class="s2">&quot;eavesdrop&quot;</span><span class="p">:</span> <span class="mf">20.0</span><span class="p">,</span>
+<span class="gp">... </span>         <span class="s2">&quot;bribe&quot;</span><span class="p">:</span> <span class="mf">60.0</span><span class="p">,</span> <span class="s2">&quot;find written combo&quot;</span><span class="p">:</span> <span class="mf">40.0</span><span class="p">,</span> <span class="s2">&quot;open with combo&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">blocked</span> <span class="ow">in</span> <span class="p">({</span><span class="s2">&quot;cut open&quot;</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;find written combo&quot;</span><span class="p">},</span>
+<span class="gp">... </span>                <span class="p">{</span><span class="s2">&quot;cut open&quot;</span><span class="p">,</span> <span class="s2">&quot;find written combo&quot;</span><span class="p">}):</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">blocked</span><span class="p">),</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">cheapest_attack</span><span class="p">(</span><span class="n">safe</span><span class="p">,</span> <span class="n">costs</span><span class="p">,</span> <span class="n">blocked</span><span class="p">)</span><span class="o">.</span><span class="n">cost</span><span class="p">)</span>
+<span class="go">[&#39;cut open&#39;] 30.0</span>
+<span class="go">[&#39;find written combo&#39;] 10.0</span>
+<span class="go">[&#39;cut open&#39;, &#39;find written combo&#39;] 30.0</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Hiding the combination changes nothing, because finding it was never the
+cheapest attack; together with the door it still changes nothing, because
+picking the lock (30) is now cheapest. Only defences on the cheapest path
+raise the attacker’s cost, which is the point of computing it.</p>
+</div>
+</details></section>
+<section id="windows-of-vulnerability-a-later-script">
+<h2>4. Windows of vulnerability: a later script<a class="headerlink" href="#windows-of-vulnerability-a-later-script" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/vulnerabilities/plot_01_windows_of_vulnerability.html"><span class="doc">Windows of vulnerability (Arbaugh, Fithen and McHugh, 2000)</span></a>.
+Keep the slow patch rate but move the script from day 40 to day 80. How many
+intrusions are avoided, and what fraction still comes after the patch?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">early</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">vulnerability_window</span><span class="p">(</span><span class="mi">1_000</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">120</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">late</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">vulnerability_window</span><span class="p">(</span><span class="mi">1_000</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">120</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="n">early</span><span class="o">.</span><span class="n">intrusions</span><span class="p">),</span> <span class="nb">sum</span><span class="p">(</span><span class="n">late</span><span class="o">.</span><span class="n">intrusions</span><span class="p">)</span>
+<span class="go">(410, 60)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">late</span><span class="o">.</span><span class="n">after_patch_fraction</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">late</span><span class="o">.</span><span class="n">peak_day</span>
+<span class="go">(0.933, 82)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Forty more days of patching leave far fewer vulnerable hosts when the
+script arrives, so intrusions fall from 410 to 60. Almost all of them
+still come after the patch was released: as Arbaugh, Fithen and McHugh
+found, the damage is done by automation against hosts that never
+patched, not by the expert attacks before the patch.</p>
+</div>
+</details></section>
+<section id="attack-graphs-a-new-exploit">
+<h2>5. Attack graphs: a new exploit<a class="headerlink" href="#attack-graphs-a-new-exploit" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/attack_graphs/plot_01_attack_graphs.html"><span class="doc">Attack graphs by model checking (Sheyner et al., 2002)</span></a>. Add an
+exploit “vpn credential reuse” from <code class="docutils literal notranslate"><span class="pre">user&#64;ws.test</span></code> straight to
+<code class="docutils literal notranslate"><span class="pre">root&#64;db.test</span></code>. Is patching the local overflow still enough on its own?
+What are the new minimal critical sets?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">E</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">Exploit</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">exploits</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">E</span><span class="p">(</span><span class="s2">&quot;phish&quot;</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;internet&quot;</span><span class="p">}),</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;user@ws.test&quot;</span><span class="p">})),</span>
+<span class="gp">... </span>    <span class="n">E</span><span class="p">(</span><span class="s2">&quot;sshd overflow&quot;</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;internet&quot;</span><span class="p">}),</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;root@web.test&quot;</span><span class="p">})),</span>
+<span class="gp">... </span>    <span class="n">E</span><span class="p">(</span><span class="s2">&quot;rsh trust&quot;</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;root@web.test&quot;</span><span class="p">}),</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;user@db.test&quot;</span><span class="p">})),</span>
+<span class="gp">... </span>    <span class="n">E</span><span class="p">(</span><span class="s2">&quot;smb share&quot;</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;user@ws.test&quot;</span><span class="p">}),</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;user@db.test&quot;</span><span class="p">})),</span>
+<span class="gp">... </span>    <span class="n">E</span><span class="p">(</span><span class="s2">&quot;local overflow&quot;</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;user@db.test&quot;</span><span class="p">}),</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;root@db.test&quot;</span><span class="p">})),</span>
+<span class="gp">... </span>    <span class="n">E</span><span class="p">(</span><span class="s2">&quot;vpn credential reuse&quot;</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;user@ws.test&quot;</span><span class="p">}),</span>
+<span class="gp">... </span>      <span class="nb">frozenset</span><span class="p">({</span><span class="s2">&quot;root@db.test&quot;</span><span class="p">})),</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">patched</span> <span class="o">=</span> <span class="p">[</span><span class="n">e</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">exploits</span> <span class="k">if</span> <span class="n">e</span><span class="o">.</span><span class="n">name</span> <span class="o">!=</span> <span class="s2">&quot;local overflow&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">attack_graph</span><span class="p">({</span><span class="s2">&quot;internet&quot;</span><span class="p">},</span> <span class="n">patched</span><span class="p">,</span> <span class="s2">&quot;root@db.test&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">reachable</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">minimal_critical_sets</span><span class="p">({</span><span class="s2">&quot;internet&quot;</span><span class="p">},</span> <span class="n">exploits</span><span class="p">,</span> <span class="s2">&quot;root@db.test&quot;</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">c</span><span class="p">))</span>
+<span class="go">[&#39;local overflow&#39;, &#39;phish&#39;]</span>
+<span class="go">[&#39;local overflow&#39;, &#39;vpn credential reuse&#39;]</span>
+<span class="go">[&#39;phish&#39;, &#39;rsh trust&#39;]</span>
+<span class="go">[&#39;phish&#39;, &#39;sshd overflow&#39;]</span>
+<span class="go">[&#39;rsh trust&#39;, &#39;smb share&#39;, &#39;vpn credential reuse&#39;]</span>
+<span class="go">[&#39;smb share&#39;, &#39;sshd overflow&#39;, &#39;vpn credential reuse&#39;]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The new exploit is a second route to the goal that bypasses the local
+overflow, so the single-exploit critical set disappears. The cheapest
+fixes are now pairs, such as the local overflow with phishing, which cuts
+the workstation off from both routes.</p>
+</div>
+</details></section>
+<section id="gordon-loeb-more-productive-security-spending">
+<h2>6. Gordon-Loeb: more productive security spending<a class="headerlink" href="#gordon-loeb-more-productive-security-spending" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/economics/plot_01_gordon_loeb.html"><span class="doc">The Gordon-Loeb investment model (2002)</span></a>. Double the
+productivity <code class="docutils literal notranslate"><span class="pre">alpha</span></code> of security spending. Does the optimal investment
+double, halve, or do something else? Is it still below vL/e?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">base</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">gordon_loeb</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mi">1_000_000</span><span class="p">,</span> <span class="mf">1e-5</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">better</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">gordon_loeb</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mi">1_000_000</span><span class="p">,</span> <span class="mf">2e-5</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">base</span><span class="o">.</span><span class="n">investment</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">better</span><span class="o">.</span><span class="n">investment</span><span class="p">)</span>
+<span class="go">(123607, 108114)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">better</span><span class="o">.</span><span class="n">investment</span> <span class="o">&lt;</span> <span class="n">better</span><span class="o">.</span><span class="n">bound</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">better</span><span class="o">.</span><span class="n">breach_probability</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="go">(True, 0.1581)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">It falls, by about 13%. Each dollar now buys more protection, so the firm
+reaches a lower breach probability (0.158 instead of 0.224) with less
+money. The bound <span class="math notranslate nohighlight">\(vL/e\)</span> does not depend on <code class="docutils literal notranslate"><span class="pre">alpha</span></code> and still holds.</p>
+</div>
+</details></section>
+<section id="interdependent-security-stronger-contagion">
+<h2>7. Interdependent security: stronger contagion<a class="headerlink" href="#interdependent-security-stronger-contagion" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/economics/plot_02_interdependent_security.html"><span class="doc">Interdependent security (Kunreuther and Heal, 2003)</span></a>.
+Raise the contagion probability <code class="docutils literal notranslate"><span class="pre">q</span></code> to 0.6. Where does the band of two
+equilibria start now, and why does stronger contagion widen it?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">cost</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">35</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">105</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">cost</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">interdependent_security</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">,</span> <span class="mi">1_000</span><span class="p">,</span> <span class="n">cost</span><span class="p">)</span><span class="o">.</span><span class="n">equilibria</span><span class="p">)</span>
+<span class="go">35 (&#39;II&#39;,)</span>
+<span class="go">40 (&#39;II&#39;, &#39;NN&#39;)</span>
+<span class="go">60 (&#39;II&#39;, &#39;NN&#39;)</span>
+<span class="go">100 (&#39;II&#39;, &#39;NN&#39;)</span>
+<span class="go">105 (&#39;NN&#39;,)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Not investing is an equilibrium once the cost reaches
+<span class="math notranslate nohighlight">\(p(1 - q)L = 40\)</span>, down from 70. When the other firm does not invest,
+its breaches reach you with probability 0.6, so your own investment
+protects you less and is worth less. Investing stays an equilibrium up to
+<span class="math notranslate nohighlight">\(pL = 100\)</span>, so the band of two equilibria now runs from 40 to 100.</p>
+</div>
+</details></section>
+<section id="free-riding-one-careless-user">
+<h2>8. Free riding: one careless user<a class="headerlink" href="#free-riding-one-careless-user" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/economics/plot_03_free_riding.html"><span class="doc">Weakest link, total effort and best shot (Varian, 2004)</span></a>. Under the
+weakest link, add a fourth user who values security at only 1. What happens
+to the equilibrium level?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">three</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">free_riding</span><span class="p">([</span><span class="mf">2.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mf">8.0</span><span class="p">],</span> <span class="p">[</span><span class="mf">1.0</span><span class="p">]</span> <span class="o">*</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;weakest link&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">four</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">free_riding</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mf">8.0</span><span class="p">],</span> <span class="p">[</span><span class="mf">1.0</span><span class="p">]</span> <span class="o">*</span> <span class="mi">4</span><span class="p">,</span> <span class="s2">&quot;weakest link&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">three</span><span class="o">.</span><span class="n">nash_level</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">four</span><span class="o">.</span><span class="n">nash_level</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">four</span><span class="o">.</span><span class="n">optimal_level</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">(0.693, 0.0, 1.322)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The new user’s best effort is <span class="math notranslate nohighlight">\(\ln(1/1) = 0\)</span>, everyone else matches
+the weakest link, and the system has no security at all, although the
+social optimum is still 1.32. A large system built from many components
+is as weak as its least-motivated owner, which is why Varian argued for
+making that owner liable.</p>
+</div>
+</details></section>
+<section id="cvss-a-medium-network-bug">
+<h2>9. CVSS: a Medium network bug<a class="headerlink" href="#cvss-a-medium-network-bug" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/vulnerabilities/plot_02_cvss.html"><span class="doc">The Common Vulnerability Scoring System (CVSS, 2005)</span></a>. Find a vector
+whose base score is in the “Medium” band (4.0-6.9) with network access and
+high confidentiality impact. Which other metrics must you lower to get there?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">v</span> <span class="o">=</span> <span class="s2">&quot;CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">cvss_base_score</span><span class="p">(</span><span class="n">v</span><span class="p">)</span><span class="o">.</span><span class="n">base_score</span>
+<span class="go">7.5</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">medium</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">cvss_base_score</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;AC:L&quot;</span><span class="p">,</span> <span class="s2">&quot;AC:H&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">medium</span><span class="o">.</span><span class="n">base_score</span><span class="p">,</span> <span class="n">medium</span><span class="o">.</span><span class="n">severity</span>
+<span class="go">(5.9, &#39;Medium&#39;)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With integrity and availability both None, a network-reachable
+confidentiality bug still scores 7.5 (High). It drops to Medium only when
+it is also harder to exploit: high attack complexity gives 5.9, and
+requiring high privileges instead gives 4.9.</p>
+</div>
+</details></section>
+<section id="cyber-insurance-how-much-correlation-can-a-market-bear">
+<h2>10. Cyber-insurance: how much correlation can a market bear?<a class="headerlink" href="#cyber-insurance-how-much-correlation-can-a-market-bear" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/economics/plot_04_cyber_insurance.html"><span class="doc">Cyber-insurance and correlated risk (Böhme, 2005)</span></a>. Find, to two
+decimal places, the largest correlation at which the market for the 200
+firms still exists. What happens to it if the firms become more risk-averse?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">largest</span><span class="p">(</span><span class="n">risk_aversion</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">grid</span> <span class="o">=</span> <span class="p">[</span><span class="n">i</span> <span class="o">/</span> <span class="mi">100</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">21</span><span class="p">)]</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">max</span><span class="p">(</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">grid</span> <span class="k">if</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">cyber_insurance</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="mi">200</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="n">risk_aversion</span><span class="p">)</span><span class="o">.</span><span class="n">market_exists</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">largest</span><span class="p">(</span><span class="mf">2.0</span><span class="p">),</span> <span class="n">largest</span><span class="p">(</span><span class="mf">4.0</span><span class="p">)</span>
+<span class="go">(0.01, 0.1)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With risk aversion 2 a correlation of only 0.02 already pushes the
+premium (0.155) above what firms will pay (0.139). More risk-averse firms
+will pay more for cover (0.326), so the market survives up to a
+correlation of 0.10: risk aversion is what makes insurance possible, and
+correlation is what makes it expensive.</p>
+</div>
+</details></section>
+<section id="fair-the-effect-of-awareness-training">
+<h2>11. FAIR: the effect of awareness training<a class="headerlink" href="#fair-the-effect-of-awareness-training" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/loss/plot_02_fair.html"><span class="doc">FAIR quantitative risk (Jones, 2006)</span></a>. Training cuts the most
+likely vulnerability from 0.2 to 0.1 (and the maximum from 0.4 to 0.2). How
+much do the mean annual loss and the chance of a million-loss year fall?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">loss</span> <span class="o">=</span> <span class="p">(</span><span class="mi">10_000</span><span class="p">,</span> <span class="mi">50_000</span><span class="p">,</span> <span class="mi">1_000_000</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">base</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">fair_simulation</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">12</span><span class="p">),</span> <span class="p">(</span><span class="mf">0.05</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">),</span> <span class="n">loss</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">trained</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">fair_simulation</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">12</span><span class="p">),</span> <span class="p">(</span><span class="mf">0.05</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">),</span> <span class="n">loss</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">base</span><span class="o">.</span><span class="n">mean</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">trained</span><span class="o">.</span><span class="n">mean</span><span class="p">)</span>
+<span class="go">(201124, 104916)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">base</span><span class="o">.</span><span class="n">exceedance</span><span class="p">(</span><span class="mi">1_000_000</span><span class="p">),</span> <span class="n">trained</span><span class="o">.</span><span class="n">exceedance</span><span class="p">(</span><span class="mi">1_000_000</span><span class="p">)</span>
+<span class="go">(0.016, 0.0028)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Halving the vulnerability roughly halves the mean loss, but it cuts the
+chance of a million-loss year by a factor of almost six: a bad year needs
+several loss events, and each of them is now less likely. The loss
+exceedance curve shows effects on the tail that a single ALE number hides.</p>
+</div>
+</details></section>
+<section id="armor-a-second-patrol">
+<h2>12. ARMOR: a second patrol<a class="headerlink" href="#armor-a-second-patrol" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/games/plot_01_armor.html"><span class="doc">Stackelberg security games and ARMOR (Pita et al., 2008)</span></a>. Give the airport a second
+patrol. Which target is attacked now, and how much does the defender’s
+expected payoff improve?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">T</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">TargetPayoffs</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">targets</span> <span class="o">=</span> <span class="p">[</span><span class="n">T</span><span class="p">(</span><span class="s2">&quot;terminal 1&quot;</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="o">-</span><span class="mi">10</span><span class="p">,</span> <span class="o">-</span><span class="mi">5</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span> <span class="n">T</span><span class="p">(</span><span class="s2">&quot;terminal 2&quot;</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="o">-</span><span class="mi">6</span><span class="p">,</span> <span class="o">-</span><span class="mi">3</span><span class="p">,</span> <span class="mi">6</span><span class="p">),</span>
+<span class="gp">... </span>           <span class="n">T</span><span class="p">(</span><span class="s2">&quot;cargo&quot;</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">one</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">stackelberg_security</span><span class="p">(</span><span class="n">targets</span><span class="p">,</span> <span class="n">resources</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">two</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">stackelberg_security</span><span class="p">(</span><span class="n">targets</span><span class="p">,</span> <span class="n">resources</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">c</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">two</span><span class="o">.</span><span class="n">coverage</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+<span class="go">{&#39;terminal 1&#39;: 0.667, &#39;terminal 2&#39;: 0.667, &#39;cargo&#39;: 0.667}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">two</span><span class="o">.</span><span class="n">attacked</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">one</span><span class="o">.</span><span class="n">defender_utility</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">two</span><span class="o">.</span><span class="n">defender_utility</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">(&#39;terminal 1&#39;, -1.957, 0.0)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">In these payoffs each target’s covered and uncovered payoffs are a fixed
+multiple of each other, so with two patrols the even coverage of 2/3
+makes the attacker’s payoff zero everywhere. He is indifferent, breaks the
+tie towards terminal 1 as the strong Stackelberg equilibrium assumes, and
+the defender’s expected payoff rises from -1.957 to 0.</p>
+</div>
+</details></section>
+<section id="rejecting-advice-a-smaller-audience">
+<h2>13. Rejecting advice: a smaller audience<a class="headerlink" href="#rejecting-advice-a-smaller-audience" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/economics/plot_05_rejecting_advice.html"><span class="doc">The rational rejection of security advice (Herley, 2009)</span></a>. The same
+advice is given only to the 2 million users of one toy bank, and saves them
+50 million dollars a year. How many minutes a day can it cost before it
+stops being worthwhile?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">bank</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">security_advice_value</span><span class="p">(</span><span class="mf">2e6</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">14.5</span><span class="p">,</span> <span class="mf">50e6</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">bank</span><span class="o">.</span><span class="n">ratio</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="n">bank</span><span class="o">.</span><span class="n">worthwhile</span>
+<span class="go">(3.53, False)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">bank</span><span class="o">.</span><span class="n">break_even_minutes</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="mi">60</span> <span class="o">*</span> <span class="n">bank</span><span class="o">.</span><span class="n">break_even_minutes</span><span class="p">)</span>
+<span class="go">(0.283, 17)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Targeted at the users who carry the risk, the advice may cost each of them
+about 17 seconds a day, twenty times more than the general advice.
+Herley’s point is about who pays and who benefits: advice that costs
+everyone to protect a few is rationally ignored.</p>
+</div>
+</details></section>
+<section id="kill-chain-where-to-put-a-detector">
+<h2>14. Kill chain: where to put a detector<a class="headerlink" href="#kill-chain-where-to-put-a-detector" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/attack_graphs/plot_02_kill_chain.html"><span class="doc">The intrusion kill chain (Hutchins, Cloppert and Amin, 2011)</span></a>. A new
+detector with probability 0.4 can watch installation, or it can be combined
+with the delivery detector. Does it matter which?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;delivery&quot;</span><span class="p">:</span> <span class="mf">0.6</span><span class="p">,</span> <span class="s2">&quot;exploitation&quot;</span><span class="p">:</span> <span class="mf">0.3</span><span class="p">,</span> <span class="s2">&quot;command and control&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">install</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">kill_chain</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">detection</span><span class="p">,</span> <span class="n">installation</span><span class="o">=</span><span class="mf">0.4</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">layered</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">kill_chain</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">detection</span><span class="p">,</span> <span class="n">delivery</span><span class="o">=</span><span class="mi">1</span> <span class="o">-</span> <span class="mf">0.4</span> <span class="o">*</span> <span class="mf">0.6</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">install</span><span class="o">.</span><span class="n">analytic_success</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">layered</span><span class="o">.</span><span class="n">analytic_success</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">(0.084, 0.084)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">It does not: with independent detectors the attack succeeds with
+probability <span class="math notranslate nohighlight">\(\prod_i (1 - d_i)\)</span>, and the product is the same
+wherever the factor 0.6 goes. In practice the phases differ in what the
+detector sees and in how much damage is done before it fires, which the
+independence assumption leaves out.</p>
+</div>
+</details></section>
+<section id="bayesian-attack-graphs-a-clean-workstation">
+<h2>15. Bayesian attack graphs: a clean workstation<a class="headerlink" href="#bayesian-attack-graphs-a-clean-workstation" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/attack_graphs/plot_03_bayesian_attack_graph.html"><span class="doc">Bayesian attack graphs (Poolsappasit, Dewri and Ray, 2012)</span></a>.
+The detector reports that <code class="docutils literal notranslate"><span class="pre">ws.test</span></code> is clean. What is the posterior risk to
+the database, and why?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">N</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">BAGNode</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">nodes</span> <span class="o">=</span> <span class="p">[</span><span class="n">N</span><span class="p">(</span><span class="s2">&quot;shell@ws.test&quot;</span><span class="p">,</span> <span class="s2">&quot;or&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;phish&quot;</span><span class="p">:</span> <span class="mf">0.6</span><span class="p">,</span> <span class="s2">&quot;vpn&quot;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">}),</span>
+<span class="gp">... </span>         <span class="n">N</span><span class="p">(</span><span class="s2">&quot;db.test&quot;</span><span class="p">,</span> <span class="s2">&quot;and&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;shell@ws.test&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">})]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">clean</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">bayesian_attack_graph</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">nodes</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;phish&quot;</span><span class="p">:</span> <span class="mf">0.3</span><span class="p">,</span> <span class="s2">&quot;vpn&quot;</span><span class="p">:</span> <span class="mf">0.1</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;shell@ws.test&quot;</span><span class="p">:</span> <span class="kc">False</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">clean</span><span class="o">.</span><span class="n">posterior</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+<span class="go">{&#39;phish&#39;: 0.1463, &#39;vpn&#39;: 0.0217, &#39;shell@ws.test&#39;: 0.0, &#39;db.test&#39;: 0.0}</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The database is reachable only through the workstation shell, so a clean
+workstation makes its risk zero. The phishing and VPN attempts become less
+likely, but not impossible: an attempt can fail to give a shell.</p>
+</div>
+</details></section>
+<section id="breach-sizes-how-much-data-does-the-test-need">
+<h2>16. Breach sizes: how much data does the test need?<a class="headerlink" href="#breach-sizes-how-much-data-does-the-test-need" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/economics/plot_06_breach_sizes.html"><span class="doc">Heavy-tailed breach sizes (Edwards, Hofmeyr and Forrest, 2016)</span></a>. Draw only 20
+lognormal breaches. Which distribution does the test prefer, and is the
+preference significant? When does the p-value drop below 0.01?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">sizes</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">synthetic_breach_sizes</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">mu</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">sigma</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">fit</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">breach_size_fit</span><span class="p">(</span><span class="n">sizes</span><span class="p">,</span> <span class="n">xmin</span><span class="o">=</span><span class="mf">1_000.0</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">fit</span><span class="o">.</span><span class="n">preferred</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">fit</span><span class="o">.</span><span class="n">p_value</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="go">20 lognormal 0.343</span>
+<span class="go">30 lognormal 0.059</span>
+<span class="go">40 lognormal 0.005</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With 20 breaches the lognormal fits a little better, but a p-value of 0.34
+means the difference could be chance. About 40 breaches are needed for a
+significant answer. Edwards, Hofmeyr and Forrest had thousands; studies
+that argued from a handful of record breaches could not tell a trend from
+a heavy tail.</p>
+</div>
+</details></section>
+<section id="epss-a-higher-threshold">
+<h2>17. EPSS: a higher threshold<a class="headerlink" href="#epss-a-higher-threshold" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/risk/vulnerabilities/plot_03_epss.html"><span class="doc">Exploit prediction (EPSS, Jacobs et al., 2019)</span></a>. Raise the EPSS
+threshold from 0.1 to 0.3. How do coverage and efficiency trade against each
+other?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">vulns</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">synthetic_vulnerabilities</span><span class="p">(</span><span class="mi">2_000</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">threshold</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">risk</span><span class="o">.</span><span class="n">epss</span><span class="p">(</span><span class="n">vulns</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="n">threshold</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">threshold</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">coverage</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">efficiency</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="go">0.1 0.73 0.28</span>
+<span class="go">0.3 0.58 0.38</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Flagging fewer vulnerabilities makes each flag more likely to be right
+(efficiency rises from 0.28 to 0.38), but more exploited ones are missed
+(coverage falls from 0.73 to 0.58). The threshold is a policy choice about
+how much patching effort a team can afford, not a property of the model.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -541,11 +934,11 @@
       </div>
     </a>
     <a class="right-next"
-       href="../scope.html"
+       href="../api/index.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Scope and model boundaries</p>
+        <p class="prev-next-title">API reference</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -556,9 +949,37 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fault-trees-a-third-power-feed">1. Fault trees: a third power feed</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ale-is-the-sprinkler-worth-it">2. ALE: is the sprinkler worth it?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#attack-trees-the-door-or-the-combination">3. Attack trees: the door or the combination?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#windows-of-vulnerability-a-later-script">4. Windows of vulnerability: a later script</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#attack-graphs-a-new-exploit">5. Attack graphs: a new exploit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gordon-loeb-more-productive-security-spending">6. Gordon-Loeb: more productive security spending</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interdependent-security-stronger-contagion">7. Interdependent security: stronger contagion</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#free-riding-one-careless-user">8. Free riding: one careless user</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cvss-a-medium-network-bug">9. CVSS: a Medium network bug</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cyber-insurance-how-much-correlation-can-a-market-bear">10. Cyber-insurance: how much correlation can a market bear?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fair-the-effect-of-awareness-training">11. FAIR: the effect of awareness training</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#armor-a-second-patrol">12. ARMOR: a second patrol</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rejecting-advice-a-smaller-audience">13. Rejecting advice: a smaller audience</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kill-chain-where-to-put-a-detector">14. Kill chain: where to put a detector</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bayesian-attack-graphs-a-clean-workstation">15. Bayesian attack graphs: a clean workstation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#breach-sizes-how-much-data-does-the-test-need">16. Breach sizes: how much data does the test need?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#epss-a-higher-threshold">17. EPSS: a higher threshold</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1003,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1024,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1038,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

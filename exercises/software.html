@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/software.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.software, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.software, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.software &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/software';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Exercises: cybersecuritykit.sidechannel" href="sidechannel.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.access" href="access.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -445,7 +422,7 @@
 <li class="toctree-l1"><a class="reference internal" href="protocols.html">Exercises: cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="auth.html">Exercises: cybersecuritykit.auth</a></li>
 <li class="toctree-l1"><a class="reference internal" href="access.html">Exercises: cybersecuritykit.access</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.software</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.software</a></li>
 <li class="toctree-l1"><a class="reference internal" href="sidechannel.html">Exercises: cybersecuritykit.sidechannel</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware.html">Exercises: cybersecuritykit.malware</a></li>
 <li class="toctree-l1"><a class="reference internal" href="network.html">Exercises: cybersecuritykit.network</a></li>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,444 @@
                   
   <section id="exercises-cybersecuritykit-software">
 <h1>Exercises: cybersecuritykit.software<a class="headerlink" href="#exercises-cybersecuritykit-software" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/software.html#module-cybersecuritykit.software" title="cybersecuritykit.software"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.software</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work. The problems
+follow the order of <a class="reference internal" href="../history/software_breakthroughs.html"><span class="doc">the history page</span></a>.
+In the solutions, <code class="docutils literal notranslate"><span class="pre">sw</span></code> is <a class="reference internal" href="../api/software.html#module-cybersecuritykit.software" title="cybersecuritykit.software"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.software</span></code></a> and <code class="docutils literal notranslate"><span class="pre">M</span></code> its
+<a class="reference internal" href="../api/software.html#cybersecuritykit.software.core.base.Mitigations" title="cybersecuritykit.software.core.base.Mitigations"><code class="xref py py-class docutils literal notranslate"><span class="pre">Mitigations</span></code></a>.</p>
+<section id="anderson-the-shortest-overflow">
+<h2>1. Anderson: the shortest overflow<a class="headerlink" href="#anderson-the-shortest-overflow" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/overflows/plot_01_anderson_overflow.html"><span class="doc">Anderson’s unchecked-length overflow (Anderson, 1972)</span></a>. Find
+the shortest input that still sets the flag, and show that any nonzero ninth
+byte works. What does a length byte of 255 do to the monitor?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">monitor</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">monitor_target</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">sw</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">monitor</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">([</span><span class="mi">9</span><span class="p">])</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">&quot;A&quot;</span> <span class="o">*</span> <span class="mi">8</span> <span class="o">+</span> <span class="nb">bytes</span><span class="p">([</span><span class="n">b</span><span class="p">]))</span><span class="o">.</span><span class="n">shell_command</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">255</span><span class="p">)]</span>
+<span class="go">[b&#39;supervisor&#39;, b&#39;supervisor&#39;, b&#39;supervisor&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">monitor</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">([</span><span class="mi">9</span><span class="p">])</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">&quot;A&quot;</span> <span class="o">*</span> <span class="mi">8</span> <span class="o">+</span> <span class="nb">bytes</span><span class="p">([</span><span class="mi">0</span><span class="p">]))</span><span class="o">.</span><span class="n">outcome</span>
+<span class="go">&#39;exit&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">monitor</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">([</span><span class="mi">255</span><span class="p">])</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">&quot;A&quot;</span> <span class="o">*</span> <span class="mi">255</span><span class="p">)</span><span class="o">.</span><span class="n">reason</span>
+<span class="go">&#39;segmentation fault: write at 0x3024&#39;</span>
+</pre></div>
 </div>
+<p class="sd-card-text">The shortest attack is ten bytes: the length 9, eight bytes of padding and
+one byte for <code class="docutils literal notranslate"><span class="pre">privileged</span></code>. The monitor tests the flag for zero, so any
+other value grants the privilege, and a zero ninth byte leaves it clear. A
+length of 255 makes the monitor write far past its data: here it runs off
+the end of the mapped data region and faults, and on Anderson’s machine it
+would have overwritten whatever lay beyond.</p>
+</div>
+</details></section>
+<section id="king-a-sum-that-crashes">
+<h2>2. King: a sum that crashes<a class="headerlink" href="#king-a-sum-that-crashes" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/bug_finding/plot_02_king_symbolic_execution.html"><span class="doc">King’s symbolic execution (King, 1976)</span></a>.
+Write a toy program that aborts when <code class="docutils literal notranslate"><span class="pre">in[0]</span> <span class="pre">+</span> <span class="pre">in[1]</span> <span class="pre">==</span> <span class="pre">300</span></code>, find the
+crashing input with symbolic execution, and count the byte pairs that
+satisfy the condition.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">program</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">assemble</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;</span>
+<span class="gp">... </span><span class="s1">main:</span>
+<span class="gp">... </span><span class="s1">    MOVI r0, xy</span>
+<span class="gp">... </span><span class="s1">    MOVI r1, 2</span>
+<span class="gp">... </span><span class="s1">    READ r0, r1</span>
+<span class="gp">... </span><span class="s1">    MOVI r0, xy</span>
+<span class="gp">... </span><span class="s1">    LDB r1, r0</span>
+<span class="gp">... </span><span class="s1">    MOVI r2, 1</span>
+<span class="gp">... </span><span class="s1">    ADD r0, r2</span>
+<span class="gp">... </span><span class="s1">    LDB r2, r0</span>
+<span class="gp">... </span><span class="s1">    ADD r1, r2</span>
+<span class="gp">... </span><span class="s1">    MOVI r0, 300</span>
+<span class="gp">... </span><span class="s1">    SUB r1, r0</span>
+<span class="gp">... </span><span class="s1">    JNZ r1, done</span>
+<span class="gp">... </span><span class="s1">    ABORT</span>
+<span class="gp">... </span><span class="s1">done:</span>
+<span class="gp">... </span><span class="s1">    HALT</span>
+<span class="gp">... </span><span class="s1">.data</span>
+<span class="gp">... </span><span class="s1">xy: .zero 2</span>
+<span class="gp">... </span><span class="s1">&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">p</span><span class="o">.</span><span class="n">outcome</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">example</span><span class="p">))</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">sw</span><span class="o">.</span><span class="n">symbolic_execute</span><span class="p">(</span><span class="n">program</span><span class="p">,</span> <span class="mi">2</span><span class="p">)]</span>
+<span class="go">[(&#39;abort&#39;, [45, 255]), (&#39;exit&#39;, [0, 0])]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="mi">1</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">)</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">)</span> <span class="k">if</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span> <span class="o">==</span> <span class="mi">300</span><span class="p">)</span>
+<span class="go">211</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The program has two paths, and the solver returns one input for each.
+<span class="math notranslate nohighlight">\(a + b = 300\)</span> with bytes <span class="math notranslate nohighlight">\(a, b \le 255\)</span> needs
+<span class="math notranslate nohighlight">\(a \ge 45\)</span>, and each <span class="math notranslate nohighlight">\(a\)</span> in <span class="math notranslate nohighlight">\(45, \dots, 255\)</span> fixes
+<span class="math notranslate nohighlight">\(b\)</span>, so 211 of the 65,536 pairs crash: about one random input in
+311, but a single solver call.</p>
+</div>
+</details></section>
+<section id="morris-an-inexact-return-address">
+<h2>3. Morris: an inexact return address<a class="headerlink" href="#morris-an-inexact-return-address" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/overflows/plot_03_morris_worm_fingerd.html"><span class="doc">The Morris worm’s fingerd overflow (Spafford, 1989)</span></a>.
+Change the return address by up to 2 bytes either way. Which shifts still
+reach <code class="docutils literal notranslate"><span class="pre">SHELL</span></code>, and why does a NOP sled make the attack tolerant of such
+errors?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">size</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">FINGERD_BUFFER</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">buffer</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">STACK_TOP</span> <span class="o">-</span> <span class="mi">6</span> <span class="o">-</span> <span class="n">size</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">code</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">shellcode</span><span class="p">(</span><span class="n">size</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">request</span> <span class="o">=</span> <span class="n">code</span><span class="o">.</span><span class="n">ljust</span><span class="p">(</span><span class="n">size</span> <span class="o">+</span> <span class="mi">2</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;A&quot;</span><span class="p">)</span> <span class="o">+</span> <span class="p">(</span><span class="n">buffer</span> <span class="o">+</span> <span class="n">d</span><span class="p">)</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;little&quot;</span><span class="p">)</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span>
+<span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">fingerd_target</span><span class="p">(),</span> <span class="n">request</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">outcome</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">shell_command</span><span class="p">)</span>
+<span class="go">-2 fault None</span>
+<span class="go">-1 fault None</span>
+<span class="go">1 fault None</span>
+<span class="go">2 shell b&#39;&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Landing before the code or inside an instruction decodes garbage and the
+VM faults with an illegal instruction. A shift of 2 lands on the next
+whole instruction, skipping the <code class="docutils literal notranslate"><span class="pre">GETSP</span></code> that finds the string, so
+<code class="docutils literal notranslate"><span class="pre">SHELL</span></code> runs on the wrong address and records an empty command. The
+worm had to know the exact address. A sled of <span class="math notranslate nohighlight">\(s\)</span> one-byte NOPs in
+front of the code turns every landing point in the sled into a correct
+start, so the guess may be off by up to <span class="math notranslate nohighlight">\(s\)</span> bytes.</p>
+</div>
+</details></section>
+<section id="miller-how-often-random-input-crashes-fingerd">
+<h2>4. Miller: how often random input crashes fingerd<a class="headerlink" href="#miller-how-often-random-input-crashes-fingerd" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/bug_finding/plot_04_miller_random_fuzzing.html"><span class="doc">Miller’s random fuzzing (Miller, Fredriksen and So, 1990)</span></a>.
+Estimate <span class="math notranslate nohighlight">\(p\)</span> for the toy fingerd when inputs have uniform length in
+<code class="docutils literal notranslate"><span class="pre">1..100</span></code>, compare it with the observed rate, and find how many random
+inputs give a 99% chance of at least one crash.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">T</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">101</span><span class="p">)</span> <span class="k">if</span> <span class="n">sw</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">fingerd_target</span><span class="p">(),</span> <span class="sa">b</span><span class="s2">&quot;A&quot;</span> <span class="o">*</span> <span class="n">n</span><span class="p">)</span><span class="o">.</span><span class="n">crashed</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">T</span>
+<span class="go">35</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="p">(</span><span class="mi">100</span> <span class="o">-</span> <span class="n">T</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="mi">255</span> <span class="o">/</span> <span class="mi">256</span><span class="p">)</span> <span class="o">**</span> <span class="n">T</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">0.576</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">random_fuzz</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">fingerd_target</span><span class="p">(),</span> <span class="n">trials</span><span class="o">=</span><span class="mi">1000</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">crashes</span>
+<span class="go">557</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">math</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="mf">0.01</span><span class="p">)</span> <span class="o">/</span> <span class="n">math</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="p">))</span>
+<span class="go">6</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The daemon crashes once a line of at least 35 bytes reaches the return
+address, which 66 of the 100 lengths do; but <code class="docutils literal notranslate"><span class="pre">GETS</span></code> stops at the first
+newline, and each random byte is one with probability <span class="math notranslate nohighlight">\(1/256\)</span>, so
+the line must also avoid <code class="docutils literal notranslate"><span class="pre">\n</span></code> in its first 35 bytes. That gives
+<span class="math notranslate nohighlight">\(p \approx 0.58\)</span>, against 0.557 observed in 1,000 runs. Then
+<span class="math notranslate nohighlight">\(1 - (1 - p)^N \ge 0.99\)</span> needs <span class="math notranslate nohighlight">\(N = 6\)</span> inputs: bugs like
+fingerd’s are exactly the ones Miller’s fuzz found at once.</p>
+</div>
+</details></section>
+<section id="aleph-one-the-longest-sled">
+<h2>5. Aleph One: the longest sled<a class="headerlink" href="#aleph-one-the-longest-sled" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/overflows/plot_05_aleph_one_stack_smashing.html"><span class="doc">Aleph One’s stack smashing (Aleph One, 1996)</span></a>.
+The toy buffer holds 64 bytes and the shellcode with its string takes 19.
+What is the longest possible sled, and what jitter can it absorb with
+certainty?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">s</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">SMASH_BUFFER</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">shellcode</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">SMASH_BUFFER</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">s</span>
+<span class="go">45</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">stack_smash</span><span class="p">(</span><span class="n">sled_length</span><span class="o">=</span><span class="n">s</span><span class="p">,</span> <span class="n">jitter</span><span class="o">=</span><span class="n">s</span><span class="p">,</span> <span class="n">trials</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1996</span><span class="p">)</span><span class="o">.</span><span class="n">success_rate</span>
+<span class="go">1.0</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">r</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">stack_smash</span><span class="p">(</span><span class="n">sled_length</span><span class="o">=</span><span class="n">s</span><span class="p">,</span> <span class="n">jitter</span><span class="o">=</span><span class="n">s</span> <span class="o">+</span> <span class="mi">8</span><span class="p">,</span> <span class="n">trials</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1996</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">r</span><span class="o">.</span><span class="n">success_rate</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">expected_rate</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">(0.84, 0.852)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The sled can fill every byte the shellcode leaves: <span class="math notranslate nohighlight">\(64 - 19 = 45\)</span>.
+Aiming at its first byte, any shift <span class="math notranslate nohighlight">\(d \le 45\)</span> still lands in the
+sled, so a jitter of up to 45 bytes always succeeds, and beyond that the
+rate falls as <span class="math notranslate nohighlight">\((s + 1)/(J + 1)\)</span>. Real exploits put the sled in an
+environment variable instead, where it can be thousands of bytes long.</p>
+</div>
+</details></section>
+<section id="solar-designer-what-stops-return-into-libc">
+<h2>6. Solar Designer: what stops return-into-libc<a class="headerlink" href="#solar-designer-what-stops-return-into-libc" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/code_reuse/plot_06_return_into_libc.html"><span class="doc">Return-into-libc (Solar Designer, 1997)</span></a>. Which
+mitigation stops the attack, and at which instruction?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">m</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">&quot;canary&quot;</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">canary</span><span class="o">=</span><span class="kc">True</span><span class="p">)),</span> <span class="p">(</span><span class="s2">&quot;W^X&quot;</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">wx</span><span class="o">=</span><span class="kc">True</span><span class="p">)),</span> <span class="p">(</span><span class="s2">&quot;CFI&quot;</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">cfi</span><span class="o">=</span><span class="kc">True</span><span class="p">))]:</span>
+<span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">return_into_libc</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">outcome</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">reason</span><span class="p">)</span>
+<span class="go">canary fault stack smashing detected: the canary changed</span>
+<span class="go">W^X shell SHELL ran b&#39;/bin/sh&#39;</span>
+<span class="go">CFI fault CFI: return to 0x4006 does not match the shadow stack</span>
+</pre></div>
+</div>
+<p class="sd-card-text">W^X does not help: the attack runs only code that is already executable.
+The canary stops it at <code class="docutils literal notranslate"><span class="pre">main</span></code>’s <code class="docutils literal notranslate"><span class="pre">CHECK</span></code>, before the <code class="docutils literal notranslate"><span class="pre">RET</span></code>, because
+the overflow had to cross the canary slot. CFI stops it at the <code class="docutils literal notranslate"><span class="pre">RET</span></code>
+itself, which returns to <code class="docutils literal notranslate"><span class="pre">system</span></code> instead of the address the shadow
+stack recorded. ASLR stops it only probabilistically; see exercise 11.</p>
+</div>
+</details></section>
+<section id="stackguard-attacks-that-never-touch-the-canary">
+<h2>7. StackGuard: attacks that never touch the canary<a class="headerlink" href="#stackguard-attacks-that-never-touch-the-canary" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/defences/plot_07_stackguard_canaries.html"><span class="doc">StackGuard canaries (Cowan et al., 1998)</span></a>.
+Which of the package’s attacks never touch the canary slot, and so succeed
+with canaries on?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">function_pointer_attack</span><span class="p">(</span><span class="s2">&quot;system&quot;</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">canary</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">shell_command</span>
+<span class="go">b&#39;/bin/sh&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">format_string_write</span><span class="p">(</span><span class="n">M</span><span class="p">(</span><span class="n">canary</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">shell_command</span>
+<span class="go">b&#39;admin&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The function-pointer attack overflows a name buffer into the <code class="docutils literal notranslate"><span class="pre">handler</span></code>
+pointer next to it, so control is hijacked by a <code class="docutils literal notranslate"><span class="pre">CALLR</span></code> before any
+return. The format-string write uses <code class="docutils literal notranslate"><span class="pre">%n</span></code> to change data directly
+through a planted address. Anderson’s monitor and Heartbleed’s over-read
+do not touch a return address either. Canaries guard one word; data next
+to a buffer is unprotected.</p>
+</div>
+</details></section>
+<section id="rain-forest-puppy-logging-in-as-bob">
+<h2>8. rain.forest.puppy: logging in as bob<a class="headerlink" href="#rain-forest-puppy-logging-in-as-bob" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/web/plot_08_sql_injection.html"><span class="doc">SQL injection (rain.forest.puppy, 1998)</span></a>. Without knowing
+any password, log in as <code class="docutils literal notranslate"><span class="pre">bob</span></code>: write a password field that selects only
+bob’s row from the vulnerable page.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">login</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="s2">&quot;&#39; OR name = &#39;bob&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span><span class="o">.</span><span class="n">sql</span>
+<span class="go">&quot;SELECT name, role FROM users WHERE name = &#39;x&#39; AND password = &#39;&#39; OR name = &#39;bob&#39;&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span><span class="o">.</span><span class="n">user</span><span class="p">,</span> <span class="n">attack</span><span class="o">.</span><span class="n">rows</span>
+<span class="go">(&#39;bob&#39;, ((&#39;bob&#39;, &#39;user&#39;),))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">login</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="s2">&quot;&#39; OR name = &#39;bob&quot;</span><span class="p">,</span> <span class="n">parameterized</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">user</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">AND</span></code> binds tighter than <code class="docutils literal notranslate"><span class="pre">OR</span></code>, so the condition reads
+<span class="math notranslate nohighlight">\((\text{name} = x \wedge \text{password} = \text{''}) \vee
+\text{name} = \text{bob}\)</span>: the first part is false for every row and the
+second picks bob. The final quote of the page’s template closes the
+attacker’s <code class="docutils literal notranslate"><span class="pre">'bob</span></code> string, so no comment is needed. Bound parameters make
+the whole field one password string, which matches nobody.</p>
+</div>
+</details></section>
+<section id="newsham-defeating-canaries-and-aslr-at-once">
+<h2>9. Newsham: defeating canaries and ASLR at once<a class="headerlink" href="#newsham-defeating-canaries-and-aslr-at-once" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/leaks/plot_09_format_string_attacks.html"><span class="doc">Format-string attacks (Newsham, 2000)</span></a>. With
+the leaked canary and return address known, which parts of a
+return-into-libc request change and which stay the same?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">M</span><span class="p">(</span><span class="n">canary</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">aslr_bits</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">canary</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">format_string_leak</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">CANARY_SLOT</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="mi">2000</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">ret</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">format_string_leak</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">CANARY_SLOT</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="mi">2000</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">layout</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">format_string_target</span><span class="p">(),</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="mi">2000</span><span class="p">)</span><span class="o">.</span><span class="n">layout</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">canary</span> <span class="o">==</span> <span class="n">layout</span><span class="o">.</span><span class="n">canary</span><span class="p">,</span> <span class="nb">hex</span><span class="p">(</span><span class="n">ret</span><span class="p">),</span> <span class="nb">hex</span><span class="p">(</span><span class="n">layout</span><span class="o">.</span><span class="n">libc_base</span><span class="p">)</span>
+<span class="go">(True, &#39;0x4195&#39;, &#39;0x4190&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">slide</span> <span class="o">=</span> <span class="n">ret</span> <span class="o">-</span> <span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">LIBC_BASE</span> <span class="o">+</span> <span class="mi">5</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">toy_libc</span><span class="p">()</span><span class="o">.</span><span class="n">address</span><span class="p">(</span><span class="s2">&quot;system&quot;</span><span class="p">)</span> <span class="o">+</span> <span class="n">slide</span><span class="p">),</span> <span class="nb">hex</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">toy_libc</span><span class="p">()</span><span class="o">.</span><span class="n">address</span><span class="p">(</span><span class="s2">&quot;binsh&quot;</span><span class="p">)</span> <span class="o">+</span> <span class="n">slide</span><span class="p">)</span>
+<span class="go">(&#39;0x4196&#39;, &#39;0x41ae&#39;)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The return address points 5 bytes into <code class="docutils literal notranslate"><span class="pre">_start</span></code> in libc, so subtracting
+its unrandomized value gives the slide (here 0x190) that ASLR applied to
+all of libc. The attacker rebuilds the request with the slid addresses
+of <code class="docutils literal notranslate"><span class="pre">system</span></code> and <code class="docutils literal notranslate"><span class="pre">&quot;/bin/sh&quot;</span></code> and writes the leaked canary back into
+its slot, so <code class="docutils literal notranslate"><span class="pre">CHECK</span></code> passes. The padding and the layout of the request
+stay the same. The leak and the overflow must hit the same process: a
+server that re-randomizes per request, or a fresh canary per run, breaks
+the link.</p>
+</div>
+</details></section>
+<section id="cert-escaping-is-not-enough-everywhere">
+<h2>10. CERT: escaping is not enough everywhere<a class="headerlink" href="#cert-escaping-is-not-enough-everywhere" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/web/plot_10_cross_site_scripting.html"><span class="doc">Cross-site scripting (CERT CA-2000-02, 2000)</span></a>. Render
+<code class="docutils literal notranslate"><span class="pre">&lt;a</span> <span class="pre">href=&quot;{{</span> <span class="pre">url</span> <span class="pre">}}&quot;&gt;</span></code> with <code class="docutils literal notranslate"><span class="pre">autoescape=True</span></code> and the value
+<code class="docutils literal notranslate"><span class="pre">javascript:steal()</span></code>: does escaping stop it, and what check would?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">render</span><span class="p">(</span><span class="s1">&#39;&lt;a href=&quot;{{ url }}&quot;&gt;&#39;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;url&quot;</span><span class="p">:</span> <span class="s2">&quot;javascript:steal()&quot;</span><span class="p">},</span> <span class="n">autoescape</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="go">&#39;&lt;a href=&quot;javascript:steal()&quot;&gt;&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">No: the value contains none of the five escaped characters, so it passes
+through unchanged, and clicking the link runs the script. Escaping
+protects the HTML structure, not the meaning of a URL. A URL attribute
+needs its own check, an allow-list of schemes such as <code class="docutils literal notranslate"><span class="pre">https:</span></code> and
+<code class="docutils literal notranslate"><span class="pre">mailto:</span></code>, which is why template engines encode by context and why
+browsers added Content Security Policy.</p>
+</div>
+</details></section>
+<section id="shacham-brute-forcing-16-bits">
+<h2>11. Shacham: brute-forcing 16 bits<a class="headerlink" href="#shacham-brute-forcing-16-bits" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/defences/plot_11_pax_aslr.html"><span class="doc">PaX address-space layout randomization (PaX Team, 2001)</span></a>. With 16 bits of
+randomization and about 200 attempts per second, how long does a brute force
+take on average, and how many bits push the expected time past a year?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">expected_attempts</span><span class="p">(</span><span class="mi">16</span><span class="p">)</span> <span class="o">/</span> <span class="mi">200</span>
+<span class="go">163.8425</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">year</span> <span class="o">=</span> <span class="mi">365</span> <span class="o">*</span> <span class="mi">24</span> <span class="o">*</span> <span class="mi">3600</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">next</span><span class="p">(</span><span class="n">b</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="mi">64</span><span class="p">)</span> <span class="k">if</span> <span class="p">(</span><span class="mi">2</span><span class="o">**</span><span class="n">b</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span> <span class="o">/</span> <span class="mi">200</span> <span class="o">&gt;</span> <span class="n">year</span><span class="p">)</span>
+<span class="go">34</span>
+</pre></div>
+</div>
+<p class="sd-card-text">About 164 seconds; Shacham et al. measured 216 seconds on average against
+Apache, close to this estimate. Each extra bit doubles the time, and 34
+bits push the mean past a year at that rate, which 32-bit address spaces
+could not provide but 64-bit ones can.</p>
+</div>
+</details></section>
+<section id="w-x-code-reuse-and-jit-compilers">
+<h2>12. W^X: code reuse and JIT compilers<a class="headerlink" href="#w-x-code-reuse-and-jit-compilers" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/defences/plot_12_wx_non_executable_memory.html"><span class="doc">W^X: write or execute, never both (OpenBSD 3.3, 2003)</span></a>.
+Show that W^X stops code injection but not code reuse, and explain why a JIT
+compiler clashes with W^X.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">fingerd_attack</span><span class="p">(</span><span class="n">M</span><span class="p">(</span><span class="n">wx</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">mitigation</span>
+<span class="go">&#39;wx&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">rop_attack</span><span class="p">(</span><span class="n">M</span><span class="p">(</span><span class="n">wx</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">shell_command</span>
+<span class="go">b&#39;/bin/sh&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The fingerd shellcode lives on the stack, which W^X maps <code class="docutils literal notranslate"><span class="pre">rw-</span></code>, so
+fetching it faults. The ROP chain only writes addresses into the stack
+and executes bytes already in <code class="docutils literal notranslate"><span class="pre">r-x</span></code> libc, so W^X never sees an
+executable write. A JIT compiler writes machine code and then runs it,
+which needs a page that is writable and executable at once; JITs either
+flip permissions between the two phases or map the same memory twice,
+once writable and once executable.</p>
+</div>
+</details></section>
+<section id="cfi-the-fine-grained-rule">
+<h2>13. CFI: the fine-grained rule<a class="headerlink" href="#cfi-the-fine-grained-rule" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/defences/plot_13_control_flow_integrity.html"><span class="doc">Control-flow integrity (Abadi, Budiu, Erlingsson and Ligatti, 2005)</span></a>. A
+fine-grained CFI would allow <code class="docutils literal notranslate"><span class="pre">handler</span></code> to point only at functions with
+<code class="docutils literal notranslate"><span class="pre">greet</span></code>’s type. Why does that stop the call to <code class="docutils literal notranslate"><span class="pre">system</span></code>, and why do real
+deployments often settle for the coarse rule?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">function_pointer_attack</span><span class="p">(</span><span class="s2">&quot;system&quot;</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">cfi</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">shell_command</span>
+<span class="go">b&#39;/bin/sh&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">function_pointer_attack</span><span class="p">(</span><span class="s2">&quot;shell_call&quot;</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">cfi</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">mitigation</span>
+<span class="go">&#39;cfi&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Coarse CFI accepts any <code class="docutils literal notranslate"><span class="pre">ENTRY</span></code> label, and <code class="docutils literal notranslate"><span class="pre">system</span></code> has one, so the
+hijacked pointer passes. A rule keyed on the call site’s type would give
+<code class="docutils literal notranslate"><span class="pre">handler</span></code> only the functions with <code class="docutils literal notranslate"><span class="pre">greet</span></code>’s signature, and <code class="docutils literal notranslate"><span class="pre">system</span></code>
+is not one. Computing those sets needs the whole program’s types,
+including indirect calls through casts, shared libraries and callbacks,
+and a wrong set breaks working programs; coarse labels are cheap,
+compatible and still stop jumps into the middle of functions and gadgets.</p>
+</div>
+</details></section>
+<section id="dart-one-run-per-magic-byte">
+<h2>14. DART: one run per magic byte<a class="headerlink" href="#dart-one-run-per-magic-byte" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/bug_finding/plot_14_dart_concolic_testing.html"><span class="doc">DART’s directed automated random testing (Godefroid, Klarlund and Sen, 2005)</span></a>.
+Run concolic testing on <code class="docutils literal notranslate"><span class="pre">magic_target(b&quot;CSK!&quot;)</span></code> and count its runs. Why
+does it need exactly one run per magic byte plus one?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">concolic_test</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">magic_target</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;CSK!&quot;</span><span class="p">),</span> <span class="mi">4</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">inputs</span><span class="p">),</span> <span class="n">result</span><span class="o">.</span><span class="n">crash</span>
+<span class="go">(5, b&#39;CSK!&#39;)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The parser compares the bytes in order and stops at the first mismatch.
+The first random run almost surely fails at byte 0; negating that branch
+gives an input with the right first byte, which then fails at byte 1, and
+so on. Each run fixes one more byte, so four magic bytes need four solved
+runs after the random one: five runs, where random testing would need
+about <span class="math notranslate nohighlight">\(256^4\)</span> inputs.</p>
+</div>
+</details></section>
+<section id="shacham-a-shorter-chain">
+<h2>15. Shacham: a shorter chain<a class="headerlink" href="#shacham-a-shorter-chain" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/code_reuse/plot_15_return_oriented_programming.html"><span class="doc">Return-oriented programming (Shacham, 2007)</span></a>.
+Build a chain that reaches <code class="docutils literal notranslate"><span class="pre">SHELL</span></code> with <code class="docutils literal notranslate"><span class="pre">&quot;/bin/sh&quot;</span></code> using only
+<code class="docutils literal notranslate"><span class="pre">POP</span> <span class="pre">r0;</span> <span class="pre">RET</span></code> and <code class="docutils literal notranslate"><span class="pre">shell_call</span></code>, and test it against the toy fingerd.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">libc</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">toy_libc</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">pop_r0</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">address</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">sw</span><span class="o">.</span><span class="n">find_gadgets</span><span class="p">(</span><span class="n">libc</span><span class="p">)</span> <span class="k">if</span> <span class="n">g</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">&quot;POP r0; RET&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">pop_r0</span><span class="p">)</span>
+<span class="go">&#39;0x4017&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">words</span> <span class="o">=</span> <span class="p">(</span><span class="n">pop_r0</span><span class="p">,</span> <span class="n">libc</span><span class="o">.</span><span class="n">address</span><span class="p">(</span><span class="s2">&quot;binsh&quot;</span><span class="p">),</span> <span class="n">libc</span><span class="o">.</span><span class="n">address</span><span class="p">(</span><span class="s2">&quot;shell_call&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">chain</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">w</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;little&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="n">words</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">request</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;A&quot;</span> <span class="o">*</span> <span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">FINGERD_BUFFER</span> <span class="o">+</span> <span class="mi">2</span><span class="p">)</span> <span class="o">+</span> <span class="n">chain</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sw</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">fingerd_target</span><span class="p">(),</span> <span class="n">request</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">wx</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">shell_command</span>
+<span class="go">b&#39;/bin/sh&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">POP</span> <span class="pre">r0;</span> <span class="pre">RET</span></code> starts one byte into <code class="docutils literal notranslate"><span class="pre">pop_pop_ret</span></code>, an unintended
+gadget. It loads the next stack word, the address of <code class="docutils literal notranslate"><span class="pre">&quot;/bin/sh&quot;</span></code>, into
+<code class="docutils literal notranslate"><span class="pre">r0</span></code> and returns to <code class="docutils literal notranslate"><span class="pre">shell_call</span></code>, the <code class="docutils literal notranslate"><span class="pre">SHELL</span> <span class="pre">r0</span></code> inside <code class="docutils literal notranslate"><span class="pre">system</span></code>.
+Three words replace the five of the package’s chain, which builds the
+address with <code class="docutils literal notranslate"><span class="pre">ADD</span></code> instead of loading it; both run with W^X on.</p>
+</div>
+</details></section>
+<section id="afl-executions-against-magic-length">
+<h2>16. AFL: executions against magic length<a class="headerlink" href="#afl-executions-against-magic-length" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/bug_finding/plot_16_afl_coverage_fuzzing.html"><span class="doc">AFL’s coverage-guided fuzzing (Zalewski, 2013)</span></a>.
+Repeat the guided campaign for magic strings of 1 to 4 bytes. Is the growth
+in executions to the first crash closer to linear or to <span class="math notranslate nohighlight">\(256^k\)</span>?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">sw</span><span class="o">.</span><span class="n">coverage_fuzz</span><span class="p">(</span><span class="n">sw</span><span class="o">.</span><span class="n">magic_target</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;CSK!&quot;</span><span class="p">[:</span><span class="n">k</span><span class="p">]),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">first_crash_at</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">5</span><span class="p">)]</span>
+<span class="go">[26, 1142, 2688, 3564]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Roughly linear: each extra byte costs on the order of a thousand
+executions, the <span class="math notranslate nohighlight">\(256 \cdot m\)</span> of guessing one byte while the corpus
+keeps the earlier ones, where blind guessing would multiply the cost by
+256 per byte (<span class="math notranslate nohighlight">\(256^4 \approx 4.3 \times 10^9\)</span>). The first byte is
+cheap here because the seed input <code class="docutils literal notranslate"><span class="pre">AAAA</span></code> already differs from <code class="docutils literal notranslate"><span class="pre">C</span></code> by
+two bit flips.</p>
+</div>
+</details></section>
+<section id="heartbleed-reading-a-megabyte">
+<h2>17. Heartbleed: reading a megabyte<a class="headerlink" href="#heartbleed-reading-a-megabyte" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/software/leaks/plot_17_heartbleed.html"><span class="doc">Heartbleed (CVE-2014-0160, 2014)</span></a>. A real heartbeat
+could claim 65535 bytes. How many requests read 1 MiB of heap, and why did
+that make revoking certificates necessary?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">math</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="mi">2</span><span class="o">**</span><span class="mi">20</span> <span class="o">/</span> <span class="p">(</span><span class="mi">65535</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">17</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fixed</span> <span class="o">=</span> <span class="n">sw</span><span class="o">.</span><span class="n">heartbleed</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="n">sw</span><span class="o">.</span><span class="n">HEARTBLEED_MAX</span><span class="p">,</span> <span class="n">patched</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fixed</span><span class="o">.</span><span class="n">response</span>
+<span class="go">b&#39;&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">A 1-byte payload claiming 65535 leaks 65534 bytes, so 17 requests read
+a megabyte, and an attacker could repeat them freely because the
+over-read left no log entry. Each response holds whatever heap memory
+lay after the record, which on a long-running server included session
+cookies, passwords and, as the CloudFlare challenge showed, the server’s
+private RSA key. Since nobody could tell whether a key had leaked, every
+affected certificate had to be treated as compromised, revoked and
+reissued, not just the software patched.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -556,9 +966,37 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#anderson-the-shortest-overflow">1. Anderson: the shortest overflow</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#king-a-sum-that-crashes">2. King: a sum that crashes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#morris-an-inexact-return-address">3. Morris: an inexact return address</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#miller-how-often-random-input-crashes-fingerd">4. Miller: how often random input crashes fingerd</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aleph-one-the-longest-sled">5. Aleph One: the longest sled</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#solar-designer-what-stops-return-into-libc">6. Solar Designer: what stops return-into-libc</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#stackguard-attacks-that-never-touch-the-canary">7. StackGuard: attacks that never touch the canary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rain-forest-puppy-logging-in-as-bob">8. rain.forest.puppy: logging in as bob</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#newsham-defeating-canaries-and-aslr-at-once">9. Newsham: defeating canaries and ASLR at once</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cert-escaping-is-not-enough-everywhere">10. CERT: escaping is not enough everywhere</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shacham-brute-forcing-16-bits">11. Shacham: brute-forcing 16 bits</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#w-x-code-reuse-and-jit-compilers">12. W^X: code reuse and JIT compilers</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cfi-the-fine-grained-rule">13. CFI: the fine-grained rule</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dart-one-run-per-magic-byte">14. DART: one run per magic byte</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shacham-a-shorter-chain">15. Shacham: a shorter chain</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#afl-executions-against-magic-length">16. AFL: executions against magic length</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#heartbleed-reading-a-megabyte">17. Heartbleed: reading a megabyte</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1020,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1041,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1055,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

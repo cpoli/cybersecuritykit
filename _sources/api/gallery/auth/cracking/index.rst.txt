@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_auth_cracking:
+
+Password cracking
+-----------------
+
+Klein's mangled dictionaries, Oechslin's rainbow tables and Weir's probabilistic grammars, on synthetic password files.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Daniel Klein ran a dictionary against about 15,000 real password entries, and then the same dictionary transformed by simple rules: capitalized, reversed, doubled, with letters swapped for digits or a digit appended. The rules multiplied the dictionary by a small factor and recovered roughly a quarter of the accounts. Ordering the guesses rule by rule, cheapest first, keeps the attack&#x27;s success curve">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/cracking/images/thumb/sphx_glr_plot_04_klein_mangling_rules_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/cracking/plot_04_klein_mangling_rules`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Dictionary attacks with mangling rules (Klein, 1990)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Hellman&#x27;s 1980 time-memory trade-off stores only the two ends of long chains that alternate hashing with a reduction back into the password space. Philippe Oechslin used a different reduction R_i in every column,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/cracking/images/thumb/sphx_glr_plot_05_oechslin_rainbow_tables_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/cracking/plot_05_oechslin_rainbow_tables`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Rainbow tables (Oechslin, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Mangling rules are written by hand. Matt Weir and colleagues learned them from data instead: a password such as Kabo42! splits into runs of letters, digits and symbols, its base structure L_4 D_2 S_1, and a grammar trained on a corpus assigns">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/cracking/images/thumb/sphx_glr_plot_06_weir_pcfg_guessing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/cracking/plot_06_weir_pcfg_guessing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Probabilistic context-free grammars (Weir et al., 2009)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/auth/cracking/plot_04_klein_mangling_rules
+   /api/gallery/auth/cracking/plot_05_oechslin_rainbow_tables
+   /api/gallery/auth/cracking/plot_06_weir_pcfg_guessing
+

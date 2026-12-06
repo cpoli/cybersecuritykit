@@ -1,0 +1,104 @@
+
+
+.. _sphx_glr_api_gallery_sidechannel_timing:
+
+Timing and cache
+----------------
+
+Running times that depend on secret data, from Kocher's exponentiation timing to cache lookups and MAC padding.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Paul Kocher noticed that a smart card computing m^d \bmod n takes a slightly different time for every message, because some Montgomery products need an extra subtraction and some do not. Knowing the top bits of d, an attacker can replay the computation for every message she timed and predict whether the next operation would be slow under each guess for the next bit. Only the right guess splits the messages into a slow and a fast group whose mean times really differ.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/timing/images/thumb/sphx_glr_plot_01_kocher_timing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/timing/plot_01_kocher_timing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Kocher's timing attack on modular exponentiation (1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Kocher&#x27;s attack needs the exponent to be applied directly to the message. OpenSSL used the Chinese remainder theorem, so many thought timing attacks needed physical access. David Brumley and Dan Boneh showed otherwise: when the ciphertext&#x27;s residue modulo the prime q is tiny, the exponentiation needs fewer extra reductions. By choosing ciphertexts just below and just above guesses for q, an attacker on the network learns q one bit at a time.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/timing/images/thumb/sphx_glr_plot_02_brumley_boneh_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/timing/plot_02_brumley_boneh`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Brumley and Boneh's remote timing attack on RSA-CRT (2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Fast AES software looks up tables indexed by p_i \oplus k_i. Whether a lookup hits the cache depends on that index, so the encryption time depends on the key. Daniel Bernstein profiled a server he controlled with a known key, recording the mean time for every value of every plaintext byte, then collected the same profile from the target. The target&#x27;s profile is the reference one shifted by k_i \oplus k&#x27;_i, and correlating the two gives each key byte.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/timing/images/thumb/sphx_glr_plot_03_bernstein_cache_timing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/timing/plot_03_bernstein_cache_timing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Bernstein's AES cache-timing attack (2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="TLS with CBC mode checks the padding and then the MAC, and returns the same error either way. Nadhem AlFardan and Kenneth Paterson found that the MAC still runs over a different number of bytes: invalid padding is treated as one byte, so the MAC covers more data and can need one more SHA-1 compression. That extra time is a padding oracle. Thirteen, the length of the TLS header in the MAC, is what makes the boundary fall where an attacker can use it.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/timing/images/thumb/sphx_glr_plot_04_lucky_thirteen_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/timing/plot_04_lucky_thirteen`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Lucky Thirteen: a timing padding oracle in TLS (2013)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/sidechannel/timing/plot_01_kocher_timing
+   /api/gallery/sidechannel/timing/plot_02_brumley_boneh
+   /api/gallery/sidechannel/timing/plot_03_bernstein_cache_timing
+   /api/gallery/sidechannel/timing/plot_04_lucky_thirteen
+

@@ -1,0 +1,50 @@
+
+
+.. _sphx_glr_api_gallery_protocols_wireless:
+
+Wireless
+--------
+
+Key reinstallation in the WPA2 four-way handshake.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The WPA2 four-way handshake had a machine-checked proof, yet Mathy Vanhoef and Frank Piessens broke it. The proof covered the key&#x27;s secrecy, not the state machine around it: when message 3 is retransmitted the client reinstalls the key and resets the packet number, the nonce of the encryption protocol. An attacker who blocks message 4 and replays message 3 makes the client reuse keystreams, and two ciphertexts under one keystream XOR to the XOR of their plaintexts.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/wireless/images/thumb/sphx_glr_plot_01_krack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/wireless/plot_01_krack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Reinstalling a key in WPA2 (KRACK, 2017)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/protocols/wireless/plot_01_krack
+

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:08.073** total execution time for 2 files **from api/gallery/classical/substitution_solvers**:
+**00:04.351** total execution time for 2 files **from api/gallery/classical/substitution_solvers**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_classical_substitution_solvers_plot_02_zodiac_homophonic.py` (``plot_02_zodiac_homophonic.py``)
-     - 00:07.809
+     - 00:04.203
      - 0.0
    * - :ref:`sphx_glr_api_gallery_classical_substitution_solvers_plot_01_hill_climbing.py` (``plot_01_hill_climbing.py``)
-     - 00:00.264
+     - 00:00.149
      - 0.0

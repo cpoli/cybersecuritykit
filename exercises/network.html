@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/network.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.network, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.network, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.network &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/network';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Exercises: cybersecuritykit.detection" href="detection.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.malware" href="malware.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -448,7 +425,7 @@
 <li class="toctree-l1"><a class="reference internal" href="software.html">Exercises: cybersecuritykit.software</a></li>
 <li class="toctree-l1"><a class="reference internal" href="sidechannel.html">Exercises: cybersecuritykit.sidechannel</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware.html">Exercises: cybersecuritykit.malware</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.network</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.network</a></li>
 <li class="toctree-l1"><a class="reference internal" href="detection.html">Exercises: cybersecuritykit.detection</a></li>
 <li class="toctree-l1"><a class="reference internal" href="privacy.html">Exercises: cybersecuritykit.privacy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="risk.html">Exercises: cybersecuritykit.risk</a></li>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,473 @@
                   
   <section id="exercises-cybersecuritykit-network">
 <h1>Exercises: cybersecuritykit.network<a class="headerlink" href="#exercises-cybersecuritykit-network" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/network.html#module-cybersecuritykit.network" title="cybersecuritykit.network"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.network</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work.</p>
+<section id="arp-poisoning-how-often-must-the-attacker-lie">
+<h2>1. ARP poisoning: how often must the attacker lie?<a class="headerlink" href="#arp-poisoning-how-often-must-the-attacker-lie" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/spoofing/plot_01_arp_cache_poisoning.html"><span class="doc">ARP cache poisoning (RFC 826, 1982)</span></a>.
+Lengthen <code class="docutils literal notranslate"><span class="pre">poison_interval</span></code> towards <code class="docutils literal notranslate"><span class="pre">refresh_interval</span></code> and find where the
+intercepted fraction drops below one half. Explain why the answer depends on
+the ratio of the two intervals.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">intercepted</span><span class="p">(</span><span class="n">poison_interval</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">runs</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">arp_poison</span><span class="p">(</span><span class="n">duration</span><span class="o">=</span><span class="mi">3600</span><span class="p">,</span> <span class="n">poison_interval</span><span class="o">=</span><span class="n">poison_interval</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="p">]</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">round</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">run</span><span class="o">.</span><span class="n">fraction</span> <span class="k">for</span> <span class="n">run</span> <span class="ow">in</span> <span class="n">runs</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">runs</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">interval</span><span class="p">:</span> <span class="n">intercepted</span><span class="p">(</span><span class="n">interval</span><span class="p">)</span> <span class="k">for</span> <span class="n">interval</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">60</span><span class="p">)}</span>
+<span class="go">{10: 0.84, 20: 0.65, 30: 0.52, 40: 0.34, 60: 0.22}</span>
+</pre></div>
 </div>
+<p class="sd-card-text">The fraction crosses one half where the two intervals are equal, at 30
+seconds. Each genuine reply cleans the cache until the attacker’s next
+forgery, on average half a poison interval later, so for
+<span class="math notranslate nohighlight">\(\tau_a \le \tau_g\)</span> the victim is intercepted for about
+<span class="math notranslate nohighlight">\(1 - \tau_a / 2\tau_g\)</span> of the time; for <span class="math notranslate nohighlight">\(\tau_a &gt; \tau_g\)</span> each
+forgery lasts only until the next refresh, about <span class="math notranslate nohighlight">\(\tau_g / 2\tau_a\)</span>.
+Only the ratio enters, so a gateway that answers twice as often forces the
+attacker to lie twice as often, which costs it nothing.</p>
+</div>
+</details></section>
+<section id="morris-guessing-around-other-clients">
+<h2>2. Morris: guessing around other clients<a class="headerlink" href="#morris-guessing-around-other-clients" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/spoofing/plot_02_morris_sequence_prediction.html"><span class="doc">Morris’s sequence-number prediction (1985)</span></a>.
+The attacker’s probe and the forged SYN are one second and one connection
+apart. List the ISNs a 4.2BSD server could have chosen if up to two other
+clients connected in between, and say how many guesses that costs.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">initial_sequence_number</span><span class="p">(</span><span class="s2">&quot;bsd42&quot;</span><span class="p">,</span> <span class="n">time</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">connections</span><span class="o">=</span><span class="mi">1</span> <span class="o">+</span> <span class="n">others</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">others</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="go">[192, 256, 320]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Each extra connection adds 64, so the ISN is one of three values and the
+attacker needs three guesses: three forged ACKs, one per candidate. The
+clock part is the same for all of them, because the server ticks at a
+fixed rate. Under RFC 1948 the forged connection’s ISN depends on a keyed
+hash of its own four-tuple, and no number of probes narrows it.</p>
+</div>
+</details></section>
+<section id="bellovin-the-route-the-skeptic-let-through">
+<h2>3. Bellovin: the route the skeptic let through<a class="headerlink" href="#bellovin-the-route-the-skeptic-let-through" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/routing/plot_01_bellovin_rip_host_route.html"><span class="doc">A forged RIP host route (Bellovin, 1989)</span></a>.
+The skeptical router still accepted <code class="docutils literal notranslate"><span class="pre">198.51.100.128/25</span></code>. Which servers does
+that route steal, and what further check would refuse it?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">RoutingTable</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="p">(</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">Route</span><span class="p">(</span><span class="s2">&quot;192.0.2.0/24&quot;</span><span class="p">,</span> <span class="s2">&quot;192.0.2.1&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;connected&quot;</span><span class="p">),</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">Route</span><span class="p">(</span><span class="s2">&quot;203.0.113.0/24&quot;</span><span class="p">,</span> <span class="s2">&quot;198.51.100.1&quot;</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;rip&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attacker</span> <span class="o">=</span> <span class="s2">&quot;198.51.100.66&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">adverts</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">&quot;203.0.113.10/32&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;192.0.2.0/24&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;198.51.100.128/25&quot;</span><span class="p">,</span> <span class="mi">3</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">update</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">rip_update</span><span class="p">(</span><span class="n">table</span><span class="p">,</span> <span class="n">adverts</span><span class="p">,</span> <span class="n">sender</span><span class="o">=</span><span class="n">attacker</span><span class="p">,</span> <span class="n">skeptical</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">r</span><span class="o">.</span><span class="n">prefix</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">update</span><span class="o">.</span><span class="n">accepted</span><span class="p">]</span>
+<span class="go">[&#39;198.51.100.128/25&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">update</span><span class="o">.</span><span class="n">table</span><span class="o">.</span><span class="n">lookup</span><span class="p">(</span><span class="s2">&quot;198.51.100.200&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">next_hop</span> <span class="o">==</span> <span class="n">attacker</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">update</span><span class="o">.</span><span class="n">table</span><span class="o">.</span><span class="n">lookup</span><span class="p">(</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">next_hop</span>
+<span class="go">&#39;198.51.100.1&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The route captures the 128 addresses 198.51.100.128 to 198.51.100.255,
+the upper half of the attacker’s own neighbour network. It is not a host
+route and not a network the router is attached to, so Bellovin’s two tests
+pass it. Refusing it needs knowledge of who may announce what: a
+per-neighbour filter that accepts from each neighbour only the prefixes it
+is known to serve, the idea that RPKI later brought to BGP.</p>
+</div>
+</details></section>
+<section id="the-youtube-hijack-where-validation-is-deployed">
+<h2>4. The YouTube hijack: where validation is deployed<a class="headerlink" href="#the-youtube-hijack-where-validation-is-deployed" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/routing/plot_02_youtube_bgp_hijack.html"><span class="doc">The YouTube BGP hijack (24 February 2008)</span></a>. Make
+three ASes far from the attacker validators instead of its neighbours, and
+compare the hijacked fraction. Why does where validation is deployed matter
+as much as how much of it there is?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">graph</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">random_as_graph</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="n">extra_links</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">victim</span><span class="p">,</span> <span class="n">attacker</span> <span class="o">=</span> <span class="n">graph</span><span class="o">.</span><span class="n">asns</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">graph</span><span class="o">.</span><span class="n">asns</span><span class="p">[</span><span class="mi">7</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">distance</span><span class="p">,</span> <span class="n">frontier</span> <span class="o">=</span> <span class="p">{</span><span class="n">attacker</span><span class="p">:</span> <span class="mi">0</span><span class="p">},</span> <span class="p">[</span><span class="n">attacker</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">while</span> <span class="n">frontier</span><span class="p">:</span>
+<span class="gp">... </span>    <span class="n">nxt</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">asn</span> <span class="ow">in</span> <span class="n">frontier</span><span class="p">:</span>
+<span class="gp">... </span>        <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">graph</span><span class="o">.</span><span class="n">neighbours</span><span class="p">(</span><span class="n">asn</span><span class="p">):</span>
+<span class="gp">... </span>            <span class="k">if</span> <span class="n">n</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">:</span>
+<span class="gp">... </span>                <span class="n">distance</span><span class="p">[</span><span class="n">n</span><span class="p">]</span> <span class="o">=</span> <span class="n">distance</span><span class="p">[</span><span class="n">asn</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="gp">... </span>                <span class="n">nxt</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">frontier</span> <span class="o">=</span> <span class="n">nxt</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">others</span> <span class="o">=</span> <span class="p">[</span><span class="n">asn</span> <span class="k">for</span> <span class="n">asn</span> <span class="ow">in</span> <span class="n">graph</span><span class="o">.</span><span class="n">asns</span> <span class="k">if</span> <span class="n">asn</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="n">victim</span><span class="p">,</span> <span class="n">attacker</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">far</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">others</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">asn</span><span class="p">:</span> <span class="o">-</span><span class="n">distance</span><span class="p">[</span><span class="n">asn</span><span class="p">])[:</span><span class="mi">3</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">distance</span><span class="p">[</span><span class="n">asn</span><span class="p">]</span> <span class="k">for</span> <span class="n">asn</span> <span class="ow">in</span> <span class="n">far</span><span class="p">]</span>
+<span class="go">[4, 3, 2]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">hijacked</span><span class="p">(</span><span class="n">validators</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">network</span><span class="o">.</span><span class="n">bgp_hijack</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">graph</span><span class="p">,</span> <span class="n">victim</span><span class="o">=</span><span class="n">victim</span><span class="p">,</span> <span class="n">attacker</span><span class="o">=</span><span class="n">attacker</span><span class="p">,</span> <span class="n">more_specific</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+<span class="gp">... </span>        <span class="n">validators</span><span class="o">=</span><span class="n">validators</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="p">)</span><span class="o">.</span><span class="n">fraction</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">hijacked</span><span class="p">(</span><span class="n">far</span><span class="p">),</span> <span class="n">hijacked</span><span class="p">(</span><span class="n">graph</span><span class="o">.</span><span class="n">neighbours</span><span class="p">(</span><span class="n">attacker</span><span class="p">))</span>
+<span class="go">(0.7, 0.0)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Three validators at the attacker’s neighbours stop the hijack outright,
+because every route out of the attacker passes through one of them. Three
+at the edge protect only themselves and anyone who reaches the victim
+through them, and 70% of the graph still follows the bogus /25. A
+validator filters for everyone behind it, so deployment at large transit
+providers, which sit between most attackers and most of the Internet, is
+worth far more than the same count at stub networks.</p>
+</div>
+</details></section>
+<section id="packet-filters-a-udp-reply">
+<h2>5. Packet filters: a UDP reply<a class="headerlink" href="#packet-filters-a-udp-reply" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/firewalls/plot_01_packet_filters.html"><span class="doc">Stateless and stateful packet filters (Cheswick and Bellovin, 1994)</span></a>. Add a UDP
+DNS reply from <code class="docutils literal notranslate"><span class="pre">203.0.113.53</span></code> port 53 to the client. Which filter admits
+it, which rule decides, and why does “established” not help?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">inside</span> <span class="o">=</span> <span class="s2">&quot;192.0.2.0/24&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rules</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">FirewallRule</span><span class="p">(</span><span class="s2">&quot;allow&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="n">src</span><span class="o">=</span><span class="n">inside</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;outbound&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">FirewallRule</span><span class="p">(</span><span class="s2">&quot;allow&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="n">dst</span><span class="o">=</span><span class="n">inside</span><span class="p">,</span> <span class="n">established</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;replies&quot;</span><span class="p">),</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">reply</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">Packet</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">&quot;203.0.113.53&quot;</span><span class="p">,</span> <span class="s2">&quot;192.0.2.10&quot;</span><span class="p">,</span> <span class="s2">&quot;udp&quot;</span><span class="p">,</span> <span class="mi">53</span><span class="p">,</span> <span class="mi">40000</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">stateful</span> <span class="ow">in</span> <span class="p">(</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">filter_packets</span><span class="p">(</span><span class="n">rules</span><span class="p">,</span> <span class="p">[</span><span class="n">reply</span><span class="p">],</span> <span class="n">stateful</span><span class="o">=</span><span class="n">stateful</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">decisions</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">matched</span><span class="p">)</span>
+<span class="go">(&#39;deny&#39;,) (None,)</span>
+<span class="go">(&#39;deny&#39;,) (None,)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Neither filter admits it, and no rule decides: both rules are for TCP, so
+the default deny applies. “Established” is a test of TCP’s ACK bit, and
+UDP has no handshake, no ACK and no connection to remember. To let DNS
+replies in, a stateless filter must allow inbound UDP from port 53, which
+anyone can forge, and a stateful filter must track UDP “pseudo-connections”
+by their addresses and ports with a timeout, as later firewalls did.</p>
+</div>
+</details></section>
+<section id="rule-anomalies-removing-the-shadow">
+<h2>6. Rule anomalies: removing the shadow<a class="headerlink" href="#rule-anomalies-removing-the-shadow" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/firewalls/plot_02_rule_anomalies.html"><span class="doc">Firewall rule-set anomalies (Al-Shaer and Hamed, 2004)</span></a>. Reorder
+the rules so that no shadowing remains while every packet still gets the
+decision the administrator meant. Check with
+<a class="reference internal" href="../api/network.html#cybersecuritykit.network.systems.anomalies.rule_anomalies" title="cybersecuritykit.network.systems.anomalies.rule_anomalies"><code class="xref py py-func docutils literal notranslate"><span class="pre">rule_anomalies()</span></code></a>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Rule</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">FirewallRule</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rules</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">Rule</span><span class="p">(</span><span class="s2">&quot;allow&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="n">src</span><span class="o">=</span><span class="s2">&quot;198.51.100.7/32&quot;</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;partner&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">Rule</span><span class="p">(</span><span class="s2">&quot;deny&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="n">src</span><span class="o">=</span><span class="s2">&quot;198.51.100.0/24&quot;</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;block-net&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">Rule</span><span class="p">(</span><span class="s2">&quot;allow&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="n">dport</span><span class="o">=</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">80</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;web&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">Rule</span><span class="p">(</span><span class="s2">&quot;allow&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="n">dst</span><span class="o">=</span><span class="s2">&quot;192.0.2.80/32&quot;</span><span class="p">,</span> <span class="n">dport</span><span class="o">=</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">80</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;web-server&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">Rule</span><span class="p">(</span><span class="s2">&quot;deny&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="n">dport</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1023</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;low-ports&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">Rule</span><span class="p">(</span><span class="s2">&quot;allow&quot;</span><span class="p">,</span> <span class="s2">&quot;udp&quot;</span><span class="p">,</span> <span class="n">dport</span><span class="o">=</span><span class="p">(</span><span class="mi">53</span><span class="p">,</span> <span class="mi">53</span><span class="p">),</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;dns&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">Rule</span><span class="p">(</span><span class="s2">&quot;allow&quot;</span><span class="p">,</span> <span class="s2">&quot;udp&quot;</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;udp&quot;</span><span class="p">),</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">found</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">rule_anomalies</span><span class="p">(</span><span class="n">rules</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="s2">&quot;shadowing&quot;</span> <span class="ow">in</span> <span class="p">{</span><span class="n">anomaly</span><span class="o">.</span><span class="n">kind</span> <span class="k">for</span> <span class="n">anomaly</span> <span class="ow">in</span> <span class="n">found</span><span class="p">}</span>
+<span class="go">False</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">a</span><span class="o">.</span><span class="n">kind</span><span class="p">,</span> <span class="n">rules</span><span class="p">[</span><span class="n">a</span><span class="o">.</span><span class="n">first</span><span class="p">]</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">rules</span><span class="p">[</span><span class="n">a</span><span class="o">.</span><span class="n">second</span><span class="p">]</span><span class="o">.</span><span class="n">name</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">found</span><span class="p">][:</span><span class="mi">1</span><span class="p">]</span>
+<span class="go">[(&#39;generalization&#39;, &#39;partner&#39;, &#39;block-net&#39;)]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The partner rule was meant as an exception to the blocked network, so it
+must come first. The pair becomes a <em>generalization</em>, which Al-Shaer and
+Hamed treat as a warning rather than an error: an exception above a broad
+rule is the usual way to write “everyone in this network except one host”.
+The correlations, redundancies and other generalizations remain; deleting
+the redundant <code class="docutils literal notranslate"><span class="pre">web-server</span></code> and <code class="docutils literal notranslate"><span class="pre">dns</span></code> rules would clear two more
+without changing any decision.</p>
+</div>
+</details></section>
+<section id="syn-cookies-how-long-a-cookie-lives">
+<h2>7. SYN cookies: how long a cookie lives<a class="headerlink" href="#syn-cookies-how-long-a-cookie-lives" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/flooding/plot_01_syn_cookies.html"><span class="doc">SYN flooding and SYN cookies (Bernstein, 1996)</span></a>. The timestamp
+field is 5 bits of 64-second periods. How old can an ACK be before
+<a class="reference internal" href="../api/network.html#cybersecuritykit.network.systems.synflood.check_syn_cookie" title="cybersecuritykit.network.systems.synflood.check_syn_cookie"><code class="xref py py-func docutils literal notranslate"><span class="pre">check_syn_cookie()</span></code></a> must reject it, and what
+does the wrap-around at 32 periods let an attacker do?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">secret</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;demo secret&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">four_tuple</span> <span class="o">=</span> <span class="p">(</span><span class="s2">&quot;192.0.2.10&quot;</span><span class="p">,</span> <span class="mi">40000</span><span class="p">,</span> <span class="s2">&quot;203.0.113.10&quot;</span><span class="p">,</span> <span class="mi">80</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">cookie</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">syn_cookie</span><span class="p">(</span><span class="n">secret</span><span class="p">,</span> <span class="n">four_tuple</span><span class="p">,</span> <span class="n">mss</span><span class="o">=</span><span class="mi">1460</span><span class="p">,</span> <span class="n">time</span><span class="o">=</span><span class="mf">10.0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">check_syn_cookie</span><span class="p">(</span><span class="n">secret</span><span class="p">,</span> <span class="n">four_tuple</span><span class="p">,</span> <span class="n">cookie</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">time</span><span class="o">=</span><span class="n">t</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">127.0</span><span class="p">,</span> <span class="mf">128.0</span><span class="p">)]</span>
+<span class="go">[1460, None]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">check_syn_cookie</span><span class="p">(</span><span class="n">secret</span><span class="p">,</span> <span class="n">four_tuple</span><span class="p">,</span> <span class="n">cookie</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">time</span><span class="o">=</span><span class="mf">10.0</span> <span class="o">+</span> <span class="mi">32</span> <span class="o">*</span> <span class="mi">64</span><span class="p">))</span>
+<span class="go">None</span>
+</pre></div>
+</div>
+<p class="sd-card-text">A cookie is good in the period it was made and the next one, so an ACK is
+accepted for between 64 and 128 seconds depending on when in its period
+the SYN arrived; this one, made at 10 s, expires at 128 s. After 32 periods
+(2048 s) the 5-bit field reads the same again, but the wrap-around gives
+the attacker nothing: the field only tells the server <em>which</em> counter to
+check, and the keyed hash covers the full counter, so an old cookie
+replayed 2048 s later fails the hash.</p>
+</div>
+</details></section>
+<section id="smurf-amplification-is-a-head-count">
+<h2>8. Smurf: amplification is a head count<a class="headerlink" href="#smurf-amplification-is-a-head-count" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/flooding/plot_02_smurf.html"><span class="doc">The Smurf attack (CERT CA-1998-01)</span></a>. Show that the
+amplification equals the mean number of hosts that answer, then find the
+bandwidth that reaches a victim if the attacker sends 1 Mbit/s through five
+such networks.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">smurf_attack</span><span class="p">(</span><span class="n">hosts</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span> <span class="n">respond</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span><span class="o">.</span><span class="n">reply_bytes</span> <span class="o">/</span> <span class="n">attack</span><span class="o">.</span><span class="n">request_bytes</span> <span class="o">==</span> <span class="n">attack</span><span class="o">.</span><span class="n">replies</span> <span class="o">/</span> <span class="n">attack</span><span class="o">.</span><span class="n">requests</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span><span class="o">.</span><span class="n">amplification</span><span class="p">,</span> <span class="mi">100</span> <span class="o">*</span> <span class="mf">0.9</span>
+<span class="go">(89.02, 90.0)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">attack</span><span class="o">.</span><span class="n">amplification</span> <span class="o">*</span> <span class="mf">1e6</span> <span class="o">/</span> <span class="mf">1e6</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># Mbit/s at the victim</span>
+<span class="go">89.0</span>
+</pre></div>
+</div>
+<p class="sd-card-text">An echo reply carries the request’s payload back, so each reply is the
+size of the request and the byte ratio is the reply count per request:
+89.02 here, against the 90 expected from 100 hosts answering with
+probability 0.9. Bandwidth scales the same way, so 1 Mbit/s spread over
+five such networks delivers about 89 Mbit/s to the victim; spreading only
+keeps each amplifier’s uplink below saturation. Sending 1 Mbit/s to <em>each</em>
+of the five would deliver about 445 Mbit/s.</p>
+</div>
+</details></section>
+<section id="amplification-can-dns-beat-chargen">
+<h2>9. Amplification: can DNS beat CharGen?<a class="headerlink" href="#amplification-can-dns-beat-chargen" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/flooding/plot_03_rossow_amplification.html"><span class="doc">Amplification hell (Rossow, 2014)</span></a>. How
+many records must the DNS response carry for its BAF to pass that of
+CharGen? Use <a class="reference internal" href="../api/network.html#cybersecuritykit.network.systems.amplification.dns_amplification" title="cybersecuritykit.network.systems.amplification.dns_amplification"><code class="xref py py-func docutils literal notranslate"><span class="pre">dns_amplification()</span></code></a> and check
+the answer against the 512-byte limit of classic DNS over UDP.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">chargen</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">AMPLIFICATION_FACTORS</span><span class="p">[</span><span class="s2">&quot;chargen&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">chargen</span>
+<span class="go">358.8</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">dns_amplification</span><span class="p">(</span><span class="n">records</span><span class="o">=</span><span class="n">n</span><span class="p">)</span><span class="o">.</span><span class="n">response_bytes</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">29</span><span class="p">,</span> <span class="mi">30</span><span class="p">)]</span>
+<span class="go">[50, 66, 498, 514]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">dns_amplification</span><span class="p">(</span><span class="n">records</span><span class="o">=</span><span class="mi">255</span><span class="p">)</span><span class="o">.</span><span class="n">factor</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="go">121.0</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">(</span><span class="n">chargen</span> <span class="o">*</span> <span class="mi">34</span> <span class="o">-</span> <span class="mi">34</span><span class="p">)</span> <span class="o">/</span> <span class="mi">16</span>
+<span class="go">760.325</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Each record adds 16 bytes to a 34-byte response, so the factor is
+<span class="math notranslate nohighlight">\((34 + 16n)/34\)</span> and passes CharGen only for <span class="math notranslate nohighlight">\(n \ge 761\)</span>
+records, beyond the 255 the model allows and far beyond the 29 that fit in
+512 bytes, where the factor is only 14.6. Real DNS amplification relies on
+EDNS0, which raises the UDP limit to 4096 bytes, and on large records such
+as DNSSEC signatures and <code class="docutils literal notranslate"><span class="pre">ANY</span></code> answers; Rossow’s 28.7 is a measured mean
+over open resolvers, not the best case.</p>
+</div>
+</details></section>
+<section id="dyn-capacity-without-retries">
+<h2>10. Dyn: capacity without retries<a class="headerlink" href="#dyn-capacity-without-retries" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/flooding/plot_04_dyn_ddos_capacity.html"><span class="doc">The Dyn DDoS (21 October 2016)</span></a>. With
+retries switched off, the fraction answered has a closed form. Derive it and
+check it against <a class="reference internal" href="../api/network.html#cybersecuritykit.network.systems.ddos.ddos_capacity" title="cybersecuritykit.network.systems.ddos.ddos_capacity"><code class="xref py py-func docutils literal notranslate"><span class="pre">ddos_capacity()</span></code></a> for the
+default loads.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">ddos_capacity</span><span class="p">(</span><span class="n">retries</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">capacity</span><span class="p">,</span> <span class="n">attack</span><span class="p">,</span> <span class="n">legit</span> <span class="o">=</span> <span class="mi">5</span> <span class="o">*</span> <span class="mf">200_000.0</span><span class="p">,</span> <span class="mi">100_000</span> <span class="o">*</span> <span class="mf">20.0</span><span class="p">,</span> <span class="mf">200_000.0</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">abs</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">served</span> <span class="o">-</span> <span class="nb">min</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">capacity</span> <span class="o">/</span> <span class="p">(</span><span class="n">attack</span> <span class="o">+</span> <span class="n">legit</span><span class="p">)))</span> <span class="o">&lt;</span> <span class="mf">1e-10</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">served</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">resolved</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="go">(0.4545, 0.4545)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With <span class="math notranslate nohighlight">\(r = 0\)</span> the sum over retries has one term, so
+<span class="math notranslate nohighlight">\(s = \min(1, mc / (A + L))\)</span>: one million queries a second of
+capacity against 2.2 million offered, or 0.4545. With no second attempt a
+lookup resolves only if its one query is answered, so <code class="docutils literal notranslate"><span class="pre">resolved</span></code> equals
+<code class="docutils literal notranslate"><span class="pre">served</span></code>. Retries raise <code class="docutils literal notranslate"><span class="pre">resolved</span></code> at the price of more load, which
+is why the fixed point with retries needs iteration.</p>
+</div>
+</details></section>
+<section id="port-scans-telling-windows-apart">
+<h2>11. Port scans: telling Windows apart<a class="headerlink" href="#port-scans-telling-windows-apart" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/scanning/plot_01_nmap_scan_types.html"><span class="doc">Nmap’s scan types (Fyodor, Phrack 51, 1997)</span></a>. Combine
+the FIN scan and the SYN scan of the Windows host to tell it apart from an
+RFC 793 host. Which ports give the answer away?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">ports</span> <span class="o">=</span> <span class="p">[</span><span class="mi">21</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">80</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">hosts</span> <span class="o">=</span> <span class="p">{</span>
+<span class="gp">... </span>    <span class="s2">&quot;windows&quot;</span><span class="p">:</span> <span class="n">network</span><span class="o">.</span><span class="n">HostStack</span><span class="p">(</span><span class="s2">&quot;203.0.113.21&quot;</span><span class="p">,</span> <span class="n">open_ports</span><span class="o">=</span><span class="p">(</span><span class="mi">22</span><span class="p">,</span> <span class="mi">80</span><span class="p">),</span> <span class="n">style</span><span class="o">=</span><span class="s2">&quot;windows&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="s2">&quot;rfc793&quot;</span><span class="p">:</span> <span class="n">network</span><span class="o">.</span><span class="n">HostStack</span><span class="p">(</span><span class="s2">&quot;203.0.113.20&quot;</span><span class="p">,</span> <span class="n">open_ports</span><span class="o">=</span><span class="p">(</span><span class="mi">22</span><span class="p">,</span> <span class="mi">80</span><span class="p">)),</span>
+<span class="gp">... </span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">host</span> <span class="ow">in</span> <span class="n">hosts</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+<span class="gp">... </span>    <span class="n">fin</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">port_scan</span><span class="p">(</span><span class="n">host</span><span class="p">,</span> <span class="n">ports</span><span class="p">,</span> <span class="n">kind</span><span class="o">=</span><span class="s2">&quot;fin&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">states</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">syn</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">port_scan</span><span class="p">(</span><span class="n">host</span><span class="p">,</span> <span class="n">ports</span><span class="p">,</span> <span class="n">kind</span><span class="o">=</span><span class="s2">&quot;syn&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">states</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="p">[</span><span class="n">p</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">ports</span> <span class="k">if</span> <span class="n">fin</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;closed&quot;</span> <span class="ow">and</span> <span class="n">syn</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;open&quot;</span><span class="p">])</span>
+<span class="go">windows [22, 80]</span>
+<span class="go">rfc793 []</span>
+</pre></div>
+</div>
+<p class="sd-card-text">An RFC 793 port cannot be closed to a FIN and open to a SYN, so any port
+that is gives the stack away. The open ports 22 and 80 do it; the closed
+port 21 looks the same on both hosts. Fyodor used exactly such
+disagreements between probes to fingerprint operating systems in Nmap.</p>
+</div>
+</details></section>
+<section id="zmap-primitive-roots">
+<h2>12. ZMap: primitive roots<a class="headerlink" href="#zmap-primitive-roots" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/scanning/plot_02_zmap.html"><span class="doc">ZMap: Internet-wide scanning in under an hour (2013)</span></a>. The order needs only
+<span class="math notranslate nohighlight">\(g\)</span>, <span class="math notranslate nohighlight">\(x_0\)</span> and the current element. Show that <span class="math notranslate nohighlight">\(g = 3\)</span> is a
+primitive root mod 257 and count the primitive roots a seed can choose from.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="nb">pow</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="mi">257</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">))</span> <span class="o">==</span> <span class="nb">list</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">257</span><span class="p">))</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="nb">len</span><span class="p">({</span><span class="nb">pow</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="mi">257</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">)})</span> <span class="o">==</span> <span class="mi">256</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">257</span><span class="p">))</span>
+<span class="go">128</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The powers of 3 visit all 256 nonzero residues, so 3 generates the group.
+A cyclic group of order <span class="math notranslate nohighlight">\(n\)</span> has <span class="math notranslate nohighlight">\(\varphi(n)\)</span> generators, and
+<span class="math notranslate nohighlight">\(\varphi(256) = 128\)</span>: every odd power of 3. Since 257 is a Fermat
+prime, a residue is a primitive root exactly when it is not a square, so
+half of them qualify. For ZMap’s <span class="math notranslate nohighlight">\(p = 2^{32} + 15\)</span> the group order is
+<span class="math notranslate nohighlight">\(2^{32} + 14\)</span>, with about <span class="math notranslate nohighlight">\(10^9\)</span> generators to choose from.</p>
+</div>
+</details></section>
+<section id="packet-marking-the-best-marking-probability">
+<h2>13. Packet marking: the best marking probability<a class="headerlink" href="#packet-marking-the-best-marking-probability" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/traceback/plot_01_packet_marking.html"><span class="doc">Probabilistic packet marking (Savage et al., SIGCOMM 2000)</span></a>. For a
+25-hop path, find the <span class="math notranslate nohighlight">\(p\)</span> that minimizes
+<a class="reference internal" href="../api/network.html#cybersecuritykit.network.systems.marking.marking_bound" title="cybersecuritykit.network.systems.marking.marking_bound"><code class="xref py py-func docutils literal notranslate"><span class="pre">marking_bound()</span></code></a>, and compare it with
+<span class="math notranslate nohighlight">\(1/d\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">bound</span><span class="p">,</span> <span class="n">p</span> <span class="o">=</span> <span class="nb">min</span><span class="p">((</span><span class="n">network</span><span class="o">.</span><span class="n">marking_bound</span><span class="p">(</span><span class="mi">25</span><span class="p">,</span> <span class="n">k</span> <span class="o">/</span> <span class="mi">1000</span><span class="p">),</span> <span class="n">k</span> <span class="o">/</span> <span class="mi">1000</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">200</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">bound</span><span class="p">)</span>
+<span class="go">(0.04, 214)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The bound is smallest where <span class="math notranslate nohighlight">\(p(1-p)^{d-1}\)</span> is largest. Setting its
+derivative to zero gives <span class="math notranslate nohighlight">\((1-p)^{d-2}(1 - dp) = 0\)</span>, so
+<span class="math notranslate nohighlight">\(p = 1/d = 0.04\)</span>, the farthest router’s best chance of having its
+mark survive. Savage et al. chose <span class="math notranslate nohighlight">\(p = 1/25\)</span> for this reason:
+few attack paths are longer than 25 hops.</p>
+</div>
+</details></section>
+<section id="backscatter-the-spread-of-a-small-telescope">
+<h2>14. Backscatter: the spread of a small telescope<a class="headerlink" href="#backscatter-the-spread-of-a-small-telescope" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/traceback/plot_02_backscatter.html"><span class="doc">Backscatter analysis (Moore, Voelker and Savage, 2001)</span></a>. The count a
+telescope sees is binomial. Work out the standard deviation of the estimate
+for a /16 telescope and a 60-second, 1000-pps attack, and check it against
+the simulation.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sent</span><span class="p">,</span> <span class="n">q</span> <span class="o">=</span> <span class="mi">60_000</span><span class="p">,</span> <span class="mf">2.0</span><span class="o">**-</span><span class="mi">16</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">sent</span> <span class="o">*</span> <span class="n">q</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">0.916</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">theory</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="p">(</span><span class="n">q</span> <span class="o">*</span> <span class="mi">60</span><span class="p">))</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">sent</span> <span class="o">*</span> <span class="n">q</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">q</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">theory</span><span class="p">)</span>
+<span class="go">1045</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rates</span> <span class="o">=</span> <span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">backscatter</span><span class="p">(</span><span class="n">telescope_bits</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">)</span><span class="o">.</span><span class="n">estimated_rate</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">200</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mean</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">rates</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">rates</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">spread</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="nb">sum</span><span class="p">((</span><span class="n">r</span> <span class="o">-</span> <span class="n">mean</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">rates</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">rates</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="mf">0.8</span> <span class="o">&lt;</span> <span class="n">spread</span> <span class="o">/</span> <span class="n">theory</span> <span class="o">&lt;</span> <span class="mf">1.2</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">A /16 sees each reply with probability <span class="math notranslate nohighlight">\(q = 2^{-16}\)</span>, so the count
+is binomial with mean <span class="math notranslate nohighlight">\(nq \approx 0.92\)</span> and standard deviation
+<span class="math notranslate nohighlight">\(\sqrt{nq(1-q)}\)</span>. Scaling by <span class="math notranslate nohighlight">\(1/(qT)\)</span> gives an estimate whose
+standard deviation, about 1045 pps, exceeds the true rate: most runs see
+zero or one packet. A /16 telescope can say that an attack is large but
+not how large, which is why Moore, Voelker and Savage used a /8.</p>
+</div>
+</details></section>
+<section id="kaminsky-buying-back-the-hour">
+<h2>15. Kaminsky: buying back the hour<a class="headerlink" href="#kaminsky-buying-back-the-hour" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/dns/plot_01_kaminsky.html"><span class="doc">Kaminsky’s DNS cache poisoning (2008)</span></a>. With random source
+ports, how many forged answers per race would bring Kaminsky’s expected time
+back down to one hour at ten queries a second? Is that rate plausible?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">space</span> <span class="o">=</span> <span class="mi">2</span><span class="o">**</span><span class="mi">16</span> <span class="o">*</span> <span class="mi">64512</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">races</span> <span class="o">=</span> <span class="mi">3600</span> <span class="o">*</span> <span class="mi">10</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">space</span> <span class="o">/</span> <span class="n">races</span>
+<span class="go">117440.512</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">dns_cache_poisoning</span><span class="p">(</span><span class="n">randomize_ports</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">spoofs</span><span class="o">=</span><span class="mi">117441</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span><span class="o">.</span><span class="n">expected_races</span> <span class="o">&lt;</span> <span class="n">races</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Random ports multiply the space by 64512, so an hour of ten races a second
+needs about 117,441 forged answers per race, over a million packets a
+second at 0.1 s per race. That is a gigabit-scale flood, sustained for an
+hour, aimed at one resolver, which notices: port randomization did not
+make poisoning impossible, it made it loud. DNSSEC is what removes the
+race.</p>
+</div>
+</details></section>
+<section id="dns-over-https-shared-hosting">
+<h2>16. DNS over HTTPS: shared hosting<a class="headerlink" href="#dns-over-https-shared-hosting" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/network/dns/plot_02_doh.html"><span class="doc">DNS over HTTPS (RFC 8484, 2018)</span></a>. Keep ECH, put two names on
+each address, and drop <code class="docutils literal notranslate"><span class="pre">chat</span></code> from the visits. How many names does the
+observer learn, which ones, and why?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">labels</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;news&quot;</span><span class="p">,</span> <span class="s2">&quot;mail&quot;</span><span class="p">,</span> <span class="s2">&quot;shop&quot;</span><span class="p">,</span> <span class="s2">&quot;bank&quot;</span><span class="p">,</span> <span class="s2">&quot;video&quot;</span><span class="p">,</span> <span class="s2">&quot;maps&quot;</span><span class="p">,</span> <span class="s2">&quot;docs&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">names</span> <span class="o">=</span> <span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">host_name</span><span class="p">(</span><span class="n">label</span><span class="p">)</span> <span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="n">labels</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">view</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">doh_observer</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">transport</span><span class="o">=</span><span class="s2">&quot;doh&quot;</span><span class="p">,</span> <span class="n">ech</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">hosts_per_address</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">view</span><span class="o">.</span><span class="n">identified</span>
+<span class="go">(&#39;docs.example.test&#39;,)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With ECH neither the lookup nor the handshake names the site, so only the
+destination address can. Two names share each address, and the seven
+visits fill three addresses with pairs; <code class="docutils literal notranslate"><span class="pre">docs</span></code> was paired with
+<code class="docutils literal notranslate"><span class="pre">chat</span></code>, which was not visited, so it is alone among the visits on its
+address and the observer learns it. Shared hosting hides a site only
+behind other sites the user also visits, which is why large CDNs, where
+thousands of names share an address, give ECH its strength.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -556,9 +995,36 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#arp-poisoning-how-often-must-the-attacker-lie">1. ARP poisoning: how often must the attacker lie?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#morris-guessing-around-other-clients">2. Morris: guessing around other clients</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bellovin-the-route-the-skeptic-let-through">3. Bellovin: the route the skeptic let through</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-youtube-hijack-where-validation-is-deployed">4. The YouTube hijack: where validation is deployed</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#packet-filters-a-udp-reply">5. Packet filters: a UDP reply</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rule-anomalies-removing-the-shadow">6. Rule anomalies: removing the shadow</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#syn-cookies-how-long-a-cookie-lives">7. SYN cookies: how long a cookie lives</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#smurf-amplification-is-a-head-count">8. Smurf: amplification is a head count</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#amplification-can-dns-beat-chargen">9. Amplification: can DNS beat CharGen?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dyn-capacity-without-retries">10. Dyn: capacity without retries</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#port-scans-telling-windows-apart">11. Port scans: telling Windows apart</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zmap-primitive-roots">12. ZMap: primitive roots</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#packet-marking-the-best-marking-probability">13. Packet marking: the best marking probability</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#backscatter-the-spread-of-a-small-telescope">14. Backscatter: the spread of a small telescope</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kaminsky-buying-back-the-hour">15. Kaminsky: buying back the hour</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dns-over-https-shared-hosting">16. DNS over HTTPS: shared hosting</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1048,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1069,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1083,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

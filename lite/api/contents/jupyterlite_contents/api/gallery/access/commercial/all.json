@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.963284Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.963284Z",
+      "mimetype": null,
+      "name": "plot_11_clark_wilson.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/commercial/plot_11_clark_wilson.ipynb",
+      "size": 6231,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.963437Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.963437Z",
+      "mimetype": null,
+      "name": "plot_13_brewer_nash_chinese_wall.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/commercial/plot_13_brewer_nash_chinese_wall.ipynb",
+      "size": 4550,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.986827Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.987240Z",
+  "mimetype": null,
+  "name": "commercial",
+  "path": "jupyterlite_contents/api/gallery/access/commercial",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

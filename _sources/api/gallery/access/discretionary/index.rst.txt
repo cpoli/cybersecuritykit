@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_api_gallery_access_discretionary:
+
+Discretionary access control
+----------------------------
+
+Capabilities, Lampson's access matrix and the confused deputy: who holds a
+right, and on whose behalf it is used.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A process in Dennis and Van Horn&#x27;s supervisor runs inside a sphere of protection: its C-list of capabilities, each naming one object and the rights it grants. The process names an object only by its index in its own C-list, so an object that is not in the list cannot be named at all. A capability can be passed on with fewer rights, never with more:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/discretionary/images/thumb/sphx_glr_plot_01_dennis_van_horn_capabilities_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/discretionary/plot_01_dennis_van_horn_capabilities`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Capabilities (Dennis and Van Horn, 1966)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Lampson described the protection state of any system as one matrix A, with a row per subject and a column per object. Each entry lists what the subject may do to the object:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/discretionary/images/thumb/sphx_glr_plot_02_lampson_access_matrix_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/discretionary/plot_02_lampson_access_matrix`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The access matrix (Lampson, 1971)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="At Tymshare, a compiler ran with a &quot;home files&quot; licence so that it could write a statistics file in its own directory, SYSX. A user asked it to write debugging output to SYSX/BILL, the billing file, and it did. The compiler held one bag of authority and served two masters. Under access control lists the deputy checks its own rights; with capabilities it uses the caller&#x27;s:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/discretionary/images/thumb/sphx_glr_plot_12_hardy_confused_deputy_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/discretionary/plot_12_hardy_confused_deputy`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The confused deputy (Hardy, 1988)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/access/discretionary/plot_01_dennis_van_horn_capabilities
+   /api/gallery/access/discretionary/plot_02_lampson_access_matrix
+   /api/gallery/access/discretionary/plot_12_hardy_confused_deputy
+

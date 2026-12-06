@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.987018Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.987018Z",
+      "mimetype": null,
+      "name": "plot_01_kocher_timing.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/timing/plot_01_kocher_timing.ipynb",
+      "size": 3551,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.987135Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.987135Z",
+      "mimetype": null,
+      "name": "plot_02_brumley_boneh.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/timing/plot_02_brumley_boneh.ipynb",
+      "size": 3431,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.987402Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.987402Z",
+      "mimetype": null,
+      "name": "plot_04_lucky_thirteen.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/timing/plot_04_lucky_thirteen.ipynb",
+      "size": 3704,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.987250Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.987250Z",
+      "mimetype": null,
+      "name": "plot_03_bernstein_cache_timing.ipynb",
+      "path": "jupyterlite_contents/api/gallery/sidechannel/timing/plot_03_bernstein_cache_timing.ipynb",
+      "size": 3465,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.033199Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.033867Z",
+  "mimetype": null,
+  "name": "timing",
+  "path": "jupyterlite_contents/api/gallery/sidechannel/timing",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

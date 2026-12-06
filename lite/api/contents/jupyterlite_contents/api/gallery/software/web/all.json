@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.990378Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.990378Z",
+      "mimetype": null,
+      "name": "plot_10_cross_site_scripting.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/web/plot_10_cross_site_scripting.ipynb",
+      "size": 4511,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.990199Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.990199Z",
+      "mimetype": null,
+      "name": "plot_08_sql_injection.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/web/plot_08_sql_injection.ipynb",
+      "size": 4828,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.038210Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.038586Z",
+  "mimetype": null,
+  "name": "web",
+  "path": "jupyterlite_contents/api/gallery/software/web",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

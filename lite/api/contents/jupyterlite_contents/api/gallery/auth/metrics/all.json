@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.966877Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.966877Z",
+      "mimetype": null,
+      "name": "plot_09_wang_zipf_law.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/metrics/plot_09_wang_zipf_law.ipynb",
+      "size": 3406,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.966776Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.966776Z",
+      "mimetype": null,
+      "name": "plot_08_bonneau_guessing_metrics.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/metrics/plot_08_bonneau_guessing_metrics.ipynb",
+      "size": 3804,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.966669Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.966669Z",
+      "mimetype": null,
+      "name": "plot_07_komanduri_composition_policies.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/metrics/plot_07_komanduri_composition_policies.ipynb",
+      "size": 3810,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.993940Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.994437Z",
+  "mimetype": null,
+  "name": "metrics",
+  "path": "jupyterlite_contents/api/gallery/auth/metrics",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

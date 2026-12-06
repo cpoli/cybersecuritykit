@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.988591Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.988591Z",
+      "mimetype": null,
+      "name": "plot_15_return_oriented_programming.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/code_reuse/plot_15_return_oriented_programming.ipynb",
+      "size": 4349,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.988399Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.988399Z",
+      "mimetype": null,
+      "name": "plot_06_return_into_libc.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/code_reuse/plot_06_return_into_libc.ipynb",
+      "size": 4235,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.035260Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.035574Z",
+  "mimetype": null,
+  "name": "code_reuse",
+  "path": "jupyterlite_contents/api/gallery/software/code_reuse",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

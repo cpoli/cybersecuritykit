@@ -28,6 +28,452 @@ it in the browser with JupyterLite.
 
     </div>
 
+Attack graphs and the kill chain
+--------------------------------
+
+Multi-step intrusions on simulated ``.test`` networks: attack graphs by model
+checking, the intrusion kill chain, and Bayesian attack graphs.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Sheyner, Haines, Jha, Lippmann and Wing wrote each exploit on a network as a rule: if the attacker holds its preconditions, he gains its postconditions. A model checker then enumerates every state the attacker can reach, and the smallest sets of exploits whose removal cuts every path to the goal tell the defender what to fix first.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/attack_graphs/images/thumb/sphx_glr_plot_01_attack_graphs_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/attack_graphs/plot_01_attack_graphs`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Attack graphs by model checking (Sheyner et al., 2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Hutchins, Cloppert and Amin of Lockheed Martin observed that an intrusion must complete seven phases in order, from reconnaissance to actions on objectives, and that the defender wins by breaking any one of them. Detections at several phases multiply the attacker&#x27;s chance of failure: defence in depth in numbers.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/attack_graphs/images/thumb/sphx_glr_plot_02_kill_chain_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/attack_graphs/plot_02_kill_chain`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The intrusion kill chain (Hutchins, Cloppert and Amin, 2011)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Poolsappasit, Dewri and Ray turned the attack graph into a Bayesian network. Each node is an attacker state that holds with some probability: an AND node needs all its parents and their exploits, an OR node any one of them. The defender gets the unconditional risk of every state and, when an intrusion detector reports one state, the updated risk of all the others.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/attack_graphs/images/thumb/sphx_glr_plot_03_bayesian_attack_graph_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/attack_graphs/plot_03_bayesian_attack_graph`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Bayesian attack graphs (Poolsappasit, Dewri and Ray, 2012)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Economics of security
+---------------------
+
+How much to invest, why protection is a shared problem, when insurance
+markets fail, why users ignore advice, and what breach sizes look like.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Lawrence Gordon and Martin Loeb asked how much a firm should spend to protect an information set facing a loss L with breach probability v. For two broad classes of breach probability functions the optimal investment never exceeds vL/e, about 37% of the expected loss, and it does not always rise with the vulnerability.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_01_gordon_loeb_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_01_gordon_loeb`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Gordon-Loeb investment model (2002)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Howard Kunreuther and Geoffrey Heal studied risks that spread between agents, such as a bomb in luggage transferred from one airline to another. Protecting yourself does not protect you from your neighbour&#x27;s failure, so the value of investing depends on whether the others invest. For some costs both &quot;everyone invests&quot; and &quot;nobody invests&quot; are equilibria, and the agents can be stuck in the worse one.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_02_interdependent_security_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_02_interdependent_security`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Interdependent security (Kunreuther and Heal, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Hal Varian, following Ross Anderson&#x27;s argument that security failures are often economic ones, asked how a system&#x27;s security depends on its users&#x27; efforts. If it depends on the sum of efforts (total effort) or the best one (best shot), all but the user who values it most free ride; if it depends on the weakest link, everyone does the same, too little.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_03_free_riding_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_03_free_riding`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Weakest link, total effort and best shot (Varian, 2004)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Rainer Böhme argued that a monoculture of software makes cyber risks correlated: one exploit hits many insured firms in the same year. The number of claims is then beta-binomial with a fat right tail, the insurer must charge for the bad years, and once the premium exceeds what risk-averse firms will pay for cover, the market does not exist.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_04_cyber_insurance_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_04_cyber_insurance`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Cyber-insurance and correlated risk (Böhme, 2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Cormac Herley pointed out that security advice costs every user a little time every day, while the losses it prevents fall on few users. Valuing an hour at twice the US minimum wage, one minute a day from 180 million online adults costs about 16 billion dollars a year, more than the direct losses most advice prevents. Ignoring the advice is then the rational choice.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_05_rejecting_advice_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_05_rejecting_advice`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The rational rejection of security advice (Herley, 2009)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Edwards, Hofmeyr and Forrest fitted ten years of reported data breaches and found that their sizes follow a lognormal distribution rather than a power law, and that once the heavy tail is accounted for, breaches were not growing in size or frequency. A few huge breaches are what heavy-tailed data looks like, not a trend.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/economics/images/thumb/sphx_glr_plot_06_breach_sizes_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/economics/plot_06_breach_sizes`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Heavy-tailed breach sizes (Edwards, Hofmeyr and Forrest, 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Security games
+--------------
+
+Stackelberg games, in which the defender commits to a randomized schedule
+and the attacker observes it before striking.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In 2007 Los Angeles International Airport began scheduling its checkpoints and canine patrols with ARMOR, built by Milind Tambe&#x27;s group. The defender commits to a randomized coverage of the targets; the attacker watches long enough to learn the coverage probabilities and then attacks his best target. The strong Stackelberg equilibrium does better than any predictable schedule and better than spreading the guards evenly.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/games/images/thumb/sphx_glr_plot_01_armor_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/games/plot_01_armor`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Stackelberg security games and ARMOR (Pita et al., 2008)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Expected loss
+-------------
+
+From FIPS 65's annualized loss expectancy to FAIR's simulated loss
+exceedance curves.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="FIPS PUB 65, the US National Bureau of Standards&#x27; guideline for risk analysis in data processing installations, priced each threat as a loss per incident times the number of incidents per year. A safeguard is worth buying when it lowers that annual figure by more than it costs.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/loss/images/thumb/sphx_glr_plot_01_annual_loss_expectancy_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/loss/plot_01_annual_loss_expectancy`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Annualized loss expectancy (FIPS 65, 1979)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Jack Jones&#x27;s Factor Analysis of Information Risk replaces single-point guesses with ranges. Loss event frequency is threat event frequency times vulnerability, each a calibrated (minimum, most likely, maximum) estimate, and a Monte Carlo simulation turns them into a distribution of annual loss. The answer is a loss exceedance curve: the chance that a year&#x27;s losses exceed any given amount.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/loss/images/thumb/sphx_glr_plot_02_fair_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/loss/plot_02_fair`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">FAIR quantitative risk (Jones, 2006)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Fault trees and attack trees
+----------------------------
+
+Bell Labs' fault trees and Schneier's attack trees: AND/OR gates over basic
+events, cut sets, and the cheapest way in.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="H. A. Watson&#x27;s fault tree, built for the Minuteman launch-control system, writes an unwanted top event as AND and OR gates over basic failures. Its minimal cut sets are the smallest groups of failures that cause the top event on their own, and with independent failures the tree gives the top event&#x27;s probability.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/trees/images/thumb/sphx_glr_plot_01_fault_tree_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/trees/plot_01_fault_tree`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Fault-tree analysis (Watson, Bell Labs, 1961)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Bruce Schneier&#x27;s attack trees turn the fault tree on the attacker: the root is the attacker&#x27;s goal, OR nodes are alternatives and AND nodes are steps that must all succeed. Putting a cost on every leaf and taking the minimum over the alternatives gives the cheapest attack, and marking leaves impossible shows what a defence buys.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/trees/images/thumb/sphx_glr_plot_02_attack_trees_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/trees/plot_02_attack_trees`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Attack trees (Schneier, 1999)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Vulnerabilities
+---------------
+
+The life cycle of a vulnerability, scoring its severity with CVSS, and
+predicting its exploitation with EPSS.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Arbaugh, Fithen and McHugh traced vulnerabilities through CERT&#x27;s incident reports and found that intrusions peak not at disclosure but after the patch is out, once someone scripts the attack and anyone can run it. Hosts patch slowly, so the window stays open long after the fix exists.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/vulnerabilities/images/thumb/sphx_glr_plot_01_windows_of_vulnerability_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/vulnerabilities/plot_01_windows_of_vulnerability`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Windows of vulnerability (Arbaugh, Fithen and McHugh, 2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="CVSS, designed for the US National Infrastructure Advisory Council and handed to FIRST in 2005, gave vendors and defenders one open formula for a vulnerability&#x27;s severity. Its base score combines exploitability (how the attacker gets in) with impact (what breaks), on a 0-10 scale. This example uses the version 3.1 equations.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/vulnerabilities/images/thumb/sphx_glr_plot_02_cvss_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/vulnerabilities/plot_02_cvss`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Common Vulnerability Scoring System (CVSS, 2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Jay Jacobs, Sasha Romanosky and colleagues showed that patching by CVSS severity wastes effort: most high-severity vulnerabilities are never exploited in the wild. Their Exploit Prediction Scoring System fits a logistic regression on features such as published exploit code and ranks by the predicted probability of exploitation, measured by coverage (exploited bugs caught) and efficiency (patches that mattered).">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/vulnerabilities/images/thumb/sphx_glr_plot_03_epss_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/vulnerabilities/plot_03_epss`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Exploit prediction (EPSS, Jacobs et al., 2019)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/risk/attack_graphs/index.rst
+   /api/gallery/risk/economics/index.rst
+   /api/gallery/risk/games/index.rst
+   /api/gallery/risk/loss/index.rst
+   /api/gallery/risk/trees/index.rst
+   /api/gallery/risk/vulnerabilities/index.rst
+
 
 .. only:: html
 
@@ -36,6 +482,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: risk_python.zip </api/gallery/risk/risk_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: risk_jupyter.zip </api/gallery/risk/risk_jupyter.zip>`
 
 
 .. only:: html

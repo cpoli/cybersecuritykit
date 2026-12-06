@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.989441Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.989441Z",
+      "mimetype": null,
+      "name": "plot_09_format_string_attacks.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/leaks/plot_09_format_string_attacks.ipynb",
+      "size": 4505,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.989595Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.989595Z",
+      "mimetype": null,
+      "name": "plot_17_heartbleed.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/leaks/plot_17_heartbleed.ipynb",
+      "size": 4535,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.036786Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.037100Z",
+  "mimetype": null,
+  "name": "leaks",
+  "path": "jupyterlite_contents/api/gallery/software/leaks",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

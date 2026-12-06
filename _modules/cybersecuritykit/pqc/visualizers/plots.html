@@ -698,16 +698,7 @@
     <span class="n">ax</span> <span class="o">=</span> <span class="n">_axes</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
     <span class="n">seen</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">measurements</span><span class="p">)</span>
     <span class="n">colors</span> <span class="o">=</span> <span class="p">[</span><span class="n">_HIGHLIGHT</span> <span class="k">if</span> <span class="n">y</span> <span class="ow">in</span> <span class="n">seen</span> <span class="k">else</span> <span class="n">_OBSERVED</span> <span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">distribution</span><span class="p">))]</span>
-    <span class="c1"># An edge in the bar's own colour keeps one-unit bars visible when</span>
-    <span class="c1"># hundreds of outcomes share the axis.</span>
-    <span class="n">ax</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span>
-        <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">distribution</span><span class="p">)),</span>
-        <span class="n">result</span><span class="o">.</span><span class="n">distribution</span><span class="p">,</span>
-        <span class="n">width</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span>
-        <span class="n">color</span><span class="o">=</span><span class="n">colors</span><span class="p">,</span>
-        <span class="n">edgecolor</span><span class="o">=</span><span class="n">colors</span><span class="p">,</span>
-        <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span>
-    <span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">distribution</span><span class="p">)),</span> <span class="n">result</span><span class="o">.</span><span class="n">distribution</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">colors</span><span class="p">)</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"measured $y$"</span><span class="p">)</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"probability"</span><span class="p">)</span>
     <span class="n">period</span> <span class="o">=</span> <span class="s2">"missed"</span> <span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">period</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">period</span><span class="p">)</span>

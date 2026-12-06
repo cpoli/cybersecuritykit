@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.970028Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.970028Z",
+      "mimetype": null,
+      "name": "plot_02_forrest_ngrams.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/anomaly/plot_02_forrest_ngrams.ipynb",
+      "size": 4094,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.969885Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.969885Z",
+      "mimetype": null,
+      "name": "plot_01_denning.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/anomaly/plot_01_denning.ipynb",
+      "size": 4217,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.970143Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.970143Z",
+      "mimetype": null,
+      "name": "plot_03_isolation_forest.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/anomaly/plot_03_isolation_forest.ipynb",
+      "size": 4191,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.000475Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.001218Z",
+  "mimetype": null,
+  "name": "anomaly",
+  "path": "jupyterlite_contents/api/gallery/detection/anomaly",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

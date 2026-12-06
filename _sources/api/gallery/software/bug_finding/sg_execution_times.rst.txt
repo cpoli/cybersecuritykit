@@ -1,0 +1,46 @@
+
+:orphan:
+
+.. _sphx_glr_api_gallery_software_bug_finding_sg_execution_times:
+
+
+Computation times
+=================
+**00:06.926** total execution time for 4 files **from api/gallery/software/bug_finding**:
+
+.. container::
+
+  .. raw:: html
+
+    <style scoped>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" rel="stylesheet" />
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script type="text/javascript" class="init">
+    $(document).ready( function () {
+        $('table.sg-datatable').DataTable({order: [[1, 'desc']]});
+    } );
+    </script>
+
+  .. list-table::
+   :header-rows: 1
+   :class: table table-striped sg-datatable
+
+   * - Example
+     - Time
+     - Mem (MB)
+   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_14_dart_concolic_testing.py` (``plot_14_dart_concolic_testing.py``)
+     - 00:06.321
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_16_afl_coverage_fuzzing.py` (``plot_16_afl_coverage_fuzzing.py``)
+     - 00:00.390
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_04_miller_random_fuzzing.py` (``plot_04_miller_random_fuzzing.py``)
+     - 00:00.152
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_02_king_symbolic_execution.py` (``plot_02_king_symbolic_execution.py``)
+     - 00:00.063
+     - 0.0

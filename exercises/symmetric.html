@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/symmetric.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.symmetric, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.symmetric, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.symmetric &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/symmetric';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Exercises: cybersecuritykit.pqc" href="pqc.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.classical" href="classical.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -440,7 +417,7 @@
   <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
   <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="classical.html">Exercises: cybersecuritykit.classical</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.symmetric</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.symmetric</a></li>
 <li class="toctree-l1"><a class="reference internal" href="pqc.html">Exercises: cybersecuritykit.pqc</a></li>
 <li class="toctree-l1"><a class="reference internal" href="protocols.html">Exercises: cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="auth.html">Exercises: cybersecuritykit.auth</a></li>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,532 @@
                   
   <section id="exercises-cybersecuritykit-symmetric">
 <h1>Exercises: cybersecuritykit.symmetric<a class="headerlink" href="#exercises-cybersecuritykit-symmetric" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/symmetric.html#module-cybersecuritykit.symmetric" title="cybersecuritykit.symmetric"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.symmetric</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work. The problems
+follow the order of <a class="reference internal" href="../history/symmetric_breakthroughs.html"><span class="doc">the history page</span></a>.</p>
+<section id="shannon-diffusion-needs-the-permutation">
+<h2>1. Shannon: diffusion needs the permutation<a class="headerlink" href="#shannon-diffusion-needs-the-permutation" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/foundations/plot_01_shannon_spn.html"><span class="doc">Confusion and diffusion (Shannon, 1949)</span></a>. Replace
+the bit permutation by the identity, keeping only S-boxes and key XORs.
+Explain why the avalanche then stays at the one-round level however many
+rounds you add.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sym</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">symmetric</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">spn_round_keys</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">no_permutation</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">keys</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]:</span>
+<span class="gp">... </span>        <span class="n">x</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">spn_substitute</span><span class="p">(</span><span class="n">x</span> <span class="o">^</span> <span class="n">k</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">x</span> <span class="o">^</span> <span class="n">keys</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">no_permutation</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">^</span> <span class="n">no_permutation</span><span class="p">(</span><span class="n">x</span> <span class="o">^</span> <span class="mi">1</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">16</span><span class="p">)}</span> <span class="o">&lt;=</span> <span class="nb">set</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+<span class="go">True</span>
+</pre></div>
 </div>
+<p class="sd-card-text">Each 4-bit S-box acts on its own nibble and a key XOR changes no
+difference, so a difference that starts in one nibble stays in that
+nibble for every round: after eight rounds a flipped low bit still only
+changes the low four bits. The cipher is four independent 4-bit ciphers,
+each open to a 16-entry codebook. The permutation is what carries the
+output bits of one S-box into four different S-boxes of the next round.</p>
+</div>
+</details></section>
+<section id="berlekamp-massey-the-complexity-of-a-sum-of-lfsrs">
+<h2>2. Berlekamp-Massey: the complexity of a sum of LFSRs<a class="headerlink" href="#berlekamp-massey-the-complexity-of-a-sum-of-lfsrs" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/foundations/plot_02_lfsr_berlekamp_massey.html"><span class="doc">Shift-register synthesis (Berlekamp and Massey, 1969)</span></a>.
+Combine two registers of lengths 5 and 7 by XOR. Predict the linear
+complexity of the sum, and confirm it with <code class="docutils literal notranslate"><span class="pre">berlekamp_massey</span></code>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">lfsr_sequence</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="mi">200</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">lfsr_sequence</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="mi">200</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">sym</span><span class="o">.</span><span class="n">berlekamp_massey</span><span class="p">(</span><span class="n">s</span><span class="p">)</span><span class="o">.</span><span class="n">linear_complexity</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)]</span>
+<span class="go">[5, 7]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sym</span><span class="o">.</span><span class="n">berlekamp_massey</span><span class="p">([</span><span class="n">x</span> <span class="o">^</span> <span class="n">y</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)])</span><span class="o">.</span><span class="n">linear_complexity</span>
+<span class="go">12</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The sum satisfies the recurrence whose characteristic polynomial is the
+product of the two, of degree <span class="math notranslate nohighlight">\(5 + 7 = 12\)</span>, and when the two
+polynomials are coprime (here both are primitive, of periods 31 and 127)
+no shorter register exists. XOR is linear, so combining registers linearly
+only adds their complexities; nonlinear combiners and filters are needed
+to push the complexity towards the length of the sequence.</p>
+</div>
+</details></section>
+<section id="feistel-decryption-for-any-round-function">
+<h2>3. Feistel: decryption for any round function<a class="headerlink" href="#feistel-decryption-for-any-round-function" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/foundations/plot_03_feistel_network.html"><span class="doc">The Feistel network (Feistel, 1973)</span></a>. Write
+out two Feistel rounds by hand and show that decrypting with the keys in
+reverse order recovers <span class="math notranslate nohighlight">\((L_0, R_0)\)</span> for any function <span class="math notranslate nohighlight">\(F\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Encryption gives <span class="math notranslate nohighlight">\(L_1 = R_0\)</span>, <span class="math notranslate nohighlight">\(R_1 = L_0 \oplus F(R_0, K_1)\)</span>,
+then <span class="math notranslate nohighlight">\(L_2 = R_1\)</span>, <span class="math notranslate nohighlight">\(R_2 = R_0 \oplus F(R_1, K_2)\)</span>. Decryption
+computes the same round on the swapped halves with <span class="math notranslate nohighlight">\(K_2\)</span> first:
+<span class="math notranslate nohighlight">\(R_2 \oplus F(L_2, K_2) = R_0 \oplus F(R_1, K_2) \oplus F(R_1, K_2) = R_0\)</span>,
+and then <span class="math notranslate nohighlight">\(L_2 \oplus F(R_0, K_1) = L_0\)</span>. Only <span class="math notranslate nohighlight">\(F\)</span> is
+recomputed, never inverted, so it may be any function, even a constant:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">F</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span> <span class="o">+</span> <span class="n">k</span><span class="p">)</span> <span class="o">%</span> <span class="mi">256</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">rounds</span><span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">,</span> <span class="n">keys</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">keys</span><span class="p">:</span>
+<span class="gp">... </span>        <span class="n">left</span><span class="p">,</span> <span class="n">right</span> <span class="o">=</span> <span class="n">right</span><span class="p">,</span> <span class="n">left</span> <span class="o">^</span> <span class="n">F</span><span class="p">(</span><span class="n">right</span><span class="p">,</span> <span class="n">k</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">right</span><span class="p">,</span> <span class="n">left</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rounds</span><span class="p">(</span><span class="o">*</span><span class="n">rounds</span><span class="p">(</span><span class="mh">0x12</span><span class="p">,</span> <span class="mh">0x5A</span><span class="p">,</span> <span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">99</span><span class="p">)),</span> <span class="p">(</span><span class="mi">99</span><span class="p">,</span> <span class="mi">7</span><span class="p">))</span>
+<span class="go">(18, 90)</span>
+</pre></div>
+</div>
+<p class="sd-card-text"><code class="docutils literal notranslate"><span class="pre">rounds</span></code> ends with the half swap that makes encryption and decryption
+the same function; <a class="reference internal" href="../api/symmetric.html#cybersecuritykit.symmetric.systems.feistel.feistel_decrypt" title="cybersecuritykit.symmetric.systems.feistel.feistel_decrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">feistel_decrypt()</span></code></a>
+does the same.</p>
+</div>
+</details></section>
+<section id="des-the-complementation-property">
+<h2>4. DES: the complementation property<a class="headerlink" href="#des-the-complementation-property" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/standards/plot_04_des.html"><span class="doc">The Data Encryption Standard (NBS, 1977)</span></a>. Use the
+complementation property to test two keys, <span class="math notranslate nohighlight">\(K\)</span> and <span class="math notranslate nohighlight">\(\bar K\)</span>, with
+a single encryption from one chosen-plaintext pair <span class="math notranslate nohighlight">\((P, C_1)\)</span>,
+<span class="math notranslate nohighlight">\((\bar P, C_2)\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">mask</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">64</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">secret</span><span class="p">,</span> <span class="n">P</span> <span class="o">=</span> <span class="mh">0x133457799BBCDFF1</span> <span class="o">^</span> <span class="n">mask</span><span class="p">,</span> <span class="mh">0x0123456789ABCDEF</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">C1</span><span class="p">,</span> <span class="n">C2</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">des_encrypt</span><span class="p">(</span><span class="n">P</span><span class="p">,</span> <span class="n">secret</span><span class="p">),</span> <span class="n">sym</span><span class="o">.</span><span class="n">des_encrypt</span><span class="p">(</span><span class="n">P</span> <span class="o">^</span> <span class="n">mask</span><span class="p">,</span> <span class="n">secret</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">test</span><span class="p">(</span><span class="n">K</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">C</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">des_encrypt</span><span class="p">(</span><span class="n">P</span><span class="p">,</span> <span class="n">K</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">C</span> <span class="o">==</span> <span class="n">C1</span><span class="p">,</span> <span class="n">C</span> <span class="o">==</span> <span class="n">C2</span> <span class="o">^</span> <span class="n">mask</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">test</span><span class="p">(</span><span class="mh">0x133457799BBCDFF1</span><span class="p">)</span>
+<span class="go">(False, True)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Since <span class="math notranslate nohighlight">\(E_{\bar K}(\bar P) = \overline{E_K(P)}\)</span>, one encryption
+<span class="math notranslate nohighlight">\(C = E_K(P)\)</span> answers two questions: <span class="math notranslate nohighlight">\(C = C_1\)</span> means the key is
+<span class="math notranslate nohighlight">\(K\)</span>, and <span class="math notranslate nohighlight">\(C = \bar C_2\)</span> means <span class="math notranslate nohighlight">\(E_{\bar K}(P) = C_1\)</span>, so
+the key is <span class="math notranslate nohighlight">\(\bar K\)</span>. Searching only keys with the first bit clear
+halves exhaustive search to <span class="math notranslate nohighlight">\(2^{55}\)</span> encryptions.</p>
+</div>
+</details></section>
+<section id="hellman-more-tables">
+<h2>5. Hellman: more tables<a class="headerlink" href="#hellman-more-tables" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/generic/plot_05_hellman_tradeoff.html"><span class="doc">Hellman’s time-memory trade-off (Hellman, 1980)</span></a>. Double
+the number of tables while keeping the chains fixed. How do the coverage,
+the memory and the online work change? Compare with <span class="math notranslate nohighlight">\(T M^2 = N^2\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">one</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">hellman_tables</span><span class="p">(</span><span class="n">key_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">chains</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">chain_length</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">tables</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">two</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">hellman_tables</span><span class="p">(</span><span class="n">key_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">chains</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">chain_length</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">tables</span><span class="o">=</span><span class="mi">32</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">one</span><span class="o">.</span><span class="n">coverage</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">two</span><span class="o">.</span><span class="n">coverage</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">one</span><span class="o">.</span><span class="n">coverage</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">(0.57, 0.82, 0.82)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The tables use independent reductions, so a key missed by one half is
+missed by the other with the same probability, and the coverage rises
+from <span class="math notranslate nohighlight">\(c\)</span> to <span class="math notranslate nohighlight">\(1 - (1 - c)^2\)</span>. Memory <span class="math notranslate nohighlight">\(M = mr\)</span> and online
+work <span class="math notranslate nohighlight">\(T = tr\)</span> both double. On the trade-off curve the attack is
+meant to cover the space, with <span class="math notranslate nohighlight">\(r \approx t\)</span>, where
+<span class="math notranslate nohighlight">\(TM^2 = N^2\)</span>; here the tables are still filling it, and each
+doubling buys less.</p>
+</div>
+</details></section>
+<section id="meet-in-the-middle-against-triple-encryption">
+<h2>6. Meet in the middle against triple encryption<a class="headerlink" href="#meet-in-the-middle-against-triple-encryption" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/generic/plot_06_meet_in_the_middle.html"><span class="doc">Meet-in-the-middle against double encryption (Merkle and Hellman, 1981)</span></a>. Triple
+encryption <span class="math notranslate nohighlight">\(E_{K_3}(D_{K_2}(E_{K_1}(P)))\)</span> resists this attack only up
+to <span class="math notranslate nohighlight">\(2^{2k}\)</span> work. Describe the meet-in-the-middle split that achieves
+it.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Split after the first layer: <span class="math notranslate nohighlight">\(E_{K_1}(P) = E_{K_2}(D_{K_3}(C))\)</span>.
+Tabulate the left side for all <span class="math notranslate nohighlight">\(2^k\)</span> keys <span class="math notranslate nohighlight">\(K_1\)</span>, then for all
+<span class="math notranslate nohighlight">\(2^{2k}\)</span> pairs <span class="math notranslate nohighlight">\((K_2, K_3)\)</span> compute the right side and look it
+up, for about <span class="math notranslate nohighlight">\(2^{2k}\)</span> work and <span class="math notranslate nohighlight">\(2^k\)</span> memory:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">k</span> <span class="o">=</span> <span class="mi">56</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">(</span><span class="mi">2</span> <span class="o">**</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">k</span><span class="p">)</span> <span class="o">+</span> <span class="mi">2</span> <span class="o">**</span> <span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">k</span>
+<span class="go">(112, 56)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">So three-key Triple DES gives 112 bits of security, not 168, against
+<span class="math notranslate nohighlight">\(2^{56}\)</span> memory. Two-key Triple DES (<span class="math notranslate nohighlight">\(K_3 = K_1\)</span>) does no
+better than 112 bits either, and falls to chosen-plaintext attacks by
+Merkle and Hellman (1981) and van Oorschot and Wiener (1990) with less
+time and more data.</p>
+</div>
+</details></section>
+<section id="fips-81-error-propagation-in-the-modes">
+<h2>7. FIPS 81: error propagation in the modes<a class="headerlink" href="#fips-81-error-propagation-in-the-modes" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/modes/plot_07_modes_ecb_penguin.html"><span class="doc">Modes of operation and the ECB penguin (FIPS 81, 1980)</span></a>. A bit
+error in one CBC ciphertext block garbles how many plaintext blocks on
+decryption, and which bits of them? Answer for CFB and OFB as well, and check
+with <a class="reference internal" href="../api/symmetric.html#cybersecuritykit.symmetric.systems.modes.cbc_decrypt" title="cybersecuritykit.symmetric.systems.modes.cbc_decrypt"><code class="xref py py-func docutils literal notranslate"><span class="pre">cbc_decrypt()</span></code></a>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span><span class="p">,</span> <span class="n">iv</span><span class="p">,</span> <span class="n">P</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x133457799BBCDFF1</span><span class="p">),</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">damaged</span><span class="p">(</span><span class="n">encrypt</span><span class="p">,</span> <span class="n">decrypt</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">C</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">(</span><span class="n">encrypt</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">iv</span><span class="p">,</span> <span class="n">P</span><span class="p">))</span>
+<span class="gp">... </span>    <span class="n">C</span><span class="p">[</span><span class="mi">9</span><span class="p">]</span> <span class="o">^=</span> <span class="mi">1</span>
+<span class="gp">... </span>    <span class="n">Q</span> <span class="o">=</span> <span class="n">decrypt</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">iv</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">C</span><span class="p">))</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="p">[</span><span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">32</span><span class="p">)</span> <span class="k">if</span> <span class="n">P</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">!=</span> <span class="n">Q</span><span class="p">[</span><span class="n">i</span><span class="p">]]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">damaged</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">cbc_encrypt</span><span class="p">,</span> <span class="n">sym</span><span class="o">.</span><span class="n">cbc_decrypt</span><span class="p">)</span>
+<span class="go">[8, 9, 10, 11, 12, 13, 14, 15, 17]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">damaged</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">cfb_encrypt</span><span class="p">,</span> <span class="n">sym</span><span class="o">.</span><span class="n">cfb_decrypt</span><span class="p">)</span>
+<span class="go">[9, 16, 17, 18, 19, 20, 21, 22, 23]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">damaged</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">ofb_encrypt</span><span class="p">,</span> <span class="n">sym</span><span class="o">.</span><span class="n">ofb_decrypt</span><span class="p">)</span>
+<span class="go">[9]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">In CBC the damaged block <span class="math notranslate nohighlight">\(C_1\)</span> decrypts to garbage, all of
+<span class="math notranslate nohighlight">\(P_1\)</span>, and the same flipped bit appears in <span class="math notranslate nohighlight">\(P_2\)</span> because
+<span class="math notranslate nohighlight">\(P_2 = D_K(C_2) \oplus C_1\)</span>; then the chain recovers. CFB is the
+mirror image: the flipped bit appears in <span class="math notranslate nohighlight">\(P_1\)</span> and all of
+<span class="math notranslate nohighlight">\(P_2\)</span> is garbled. OFB never feeds ciphertext back, so only the one
+bit flips. That is also why OFB and CTR let an attacker flip chosen
+plaintext bits: none of the modes is integrity protection.</p>
+</div>
+</details></section>
+<section id="luby-rackoff-three-rounds-against-inverse-queries">
+<h2>8. Luby-Rackoff: three rounds against inverse queries<a class="headerlink" href="#luby-rackoff-three-rounds-against-inverse-queries" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/foundations/plot_08_luby_rackoff.html"><span class="doc">Pseudorandom permutations from Feistel rounds (Luby and Rackoff, 1988)</span></a>. Three
+rounds resist chosen plaintexts but not chosen ciphertexts. Find a
+distinguisher for three rounds that also queries the inverse permutation.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Encrypt <span class="math notranslate nohighlight">\((L_1, R)\)</span> to <span class="math notranslate nohighlight">\((S_1, T_1)\)</span> and <span class="math notranslate nohighlight">\((L_2, R)\)</span> to
+<span class="math notranslate nohighlight">\((S_2, T_2)\)</span>, then decrypt
+<span class="math notranslate nohighlight">\((S_2, T_2 \oplus L_1 \oplus L_2)\)</span> to <span class="math notranslate nohighlight">\((L_3, R_3)\)</span>. Following
+the halves through the rounds, the second-round inputs cancel and
+<span class="math notranslate nohighlight">\(R_3 = S_1 \oplus S_2 \oplus R\)</span> holds always, whatever the round
+functions, where a random permutation satisfies it with probability
+<span class="math notranslate nohighlight">\(2^{-h}\)</span>:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="p">(</span><span class="mh">0x3A</span><span class="p">,</span> <span class="mh">0xC5</span><span class="p">,</span> <span class="mh">0x17</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">E</span><span class="p">(</span><span class="n">L</span><span class="p">,</span> <span class="n">R</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">divmod</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">feistel_encrypt</span><span class="p">(</span><span class="n">L</span> <span class="o">&lt;&lt;</span> <span class="mi">8</span> <span class="o">|</span> <span class="n">R</span><span class="p">,</span> <span class="n">keys</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="mi">256</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">D</span><span class="p">(</span><span class="n">L</span><span class="p">,</span> <span class="n">R</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">divmod</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">feistel_decrypt</span><span class="p">(</span><span class="n">L</span> <span class="o">&lt;&lt;</span> <span class="mi">8</span> <span class="o">|</span> <span class="n">R</span><span class="p">,</span> <span class="n">keys</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="mi">256</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">L1</span><span class="p">,</span> <span class="n">L2</span><span class="p">,</span> <span class="n">R</span> <span class="o">=</span> <span class="mh">0x11</span><span class="p">,</span> <span class="mh">0x22</span><span class="p">,</span> <span class="mh">0x5C</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">(</span><span class="n">S1</span><span class="p">,</span> <span class="n">T1</span><span class="p">),</span> <span class="p">(</span><span class="n">S2</span><span class="p">,</span> <span class="n">T2</span><span class="p">)</span> <span class="o">=</span> <span class="n">E</span><span class="p">(</span><span class="n">L1</span><span class="p">,</span> <span class="n">R</span><span class="p">),</span> <span class="n">E</span><span class="p">(</span><span class="n">L2</span><span class="p">,</span> <span class="n">R</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">L3</span><span class="p">,</span> <span class="n">R3</span> <span class="o">=</span> <span class="n">D</span><span class="p">(</span><span class="n">S2</span><span class="p">,</span> <span class="n">T2</span> <span class="o">^</span> <span class="n">L1</span> <span class="o">^</span> <span class="n">L2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">R3</span> <span class="o">==</span> <span class="n">S1</span> <span class="o">^</span> <span class="n">S2</span> <span class="o">^</span> <span class="n">R</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">This is why Luby and Rackoff needed four rounds for a <em>strong</em>
+pseudorandom permutation, and why block ciphers, which are used to
+decrypt, have at least that many.</p>
+</div>
+</details></section>
+<section id="differential-cryptanalysis-another-characteristic">
+<h2>9. Differential cryptanalysis: another characteristic<a class="headerlink" href="#differential-cryptanalysis-another-characteristic" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/cryptanalysis/plot_09_differential_cryptanalysis.html"><span class="doc">Differential cryptanalysis (Biham and Shamir, 1990)</span></a>.
+Find another three-round characteristic in the table and compute its
+probability. Would it need more or fewer pairs than the one used here?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">fractions</span><span class="w"> </span><span class="kn">import</span> <span class="n">Fraction</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">ddt</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">difference_distribution_table</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">HEYS_SBOX</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">ddt</span><span class="p">[</span><span class="mh">0xB</span><span class="p">][</span><span class="mh">0x2</span><span class="p">],</span> <span class="n">ddt</span><span class="p">[</span><span class="mh">0x2</span><span class="p">][</span><span class="mh">0x5</span><span class="p">],</span> <span class="n">ddt</span><span class="p">[</span><span class="mh">0xF</span><span class="p">][</span><span class="mh">0x4</span><span class="p">],</span> <span class="n">ddt</span><span class="p">[</span><span class="mh">0x4</span><span class="p">][</span><span class="mh">0x6</span><span class="p">]</span>
+<span class="go">(8, 6, 6, 6)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">hex</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">spn_permute</span><span class="p">(</span><span class="n">v</span><span class="p">))</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="p">(</span><span class="mh">0x0020</span><span class="p">,</span> <span class="mh">0x0050</span><span class="p">,</span> <span class="mh">0x0505</span><span class="p">)]</span>
+<span class="go">[&#39;0x20&#39;, &#39;0x202&#39;, &#39;0x505&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Fraction</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">16</span><span class="p">)</span> <span class="o">*</span> <span class="n">Fraction</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">16</span><span class="p">)</span> <span class="o">*</span> <span class="n">Fraction</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">16</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span>
+<span class="go">Fraction(27, 1024)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">hex</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">spn_permute</span><span class="p">(</span><span class="n">v</span><span class="p">))</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="p">(</span><span class="mh">0x0400</span><span class="p">,</span> <span class="mh">0x0600</span><span class="p">,</span> <span class="mh">0x0660</span><span class="p">)]</span>
+<span class="go">[&#39;0x400&#39;, &#39;0x440&#39;, &#39;0x660&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Fraction</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">16</span><span class="p">)</span> <span class="o">**</span> <span class="mi">4</span>
+<span class="go">Fraction(81, 4096)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Shifting Heys’s characteristic one S-box to the right gives
+<span class="math notranslate nohighlight">\(\Delta P = \mathtt{00B0}\)</span>: <span class="math notranslate nohighlight">\(S_{13}\)</span> sends B to 2
+(<span class="math notranslate nohighlight">\(8/16\)</span>) and the permutation leaves <span class="math notranslate nohighlight">\(\mathtt{0020}\)</span> in place;
+<span class="math notranslate nohighlight">\(S_{23}\)</span> sends 2 to 5 (<span class="math notranslate nohighlight">\(6/16\)</span>), giving <span class="math notranslate nohighlight">\(\mathtt{0202}\)</span>;
+two more 2-to-5 transitions in round 3 reach
+<span class="math notranslate nohighlight">\(\Delta U_4 = \mathtt{0505}\)</span>. The probability is again
+<span class="math notranslate nohighlight">\(27/1024\)</span>, so it needs the same number of pairs, and it targets
+S-boxes <span class="math notranslate nohighlight">\(S_{42}\)</span> and <span class="math notranslate nohighlight">\(S_{44}\)</span>, the other two nibbles of the
+last round key. Starting from <span class="math notranslate nohighlight">\(\mathtt{0F00}\)</span> instead,
+<span class="math notranslate nohighlight">\(S_{12}\)</span> sends F to 4 and three more 4-to-6 transitions follow, all
+with probability <span class="math notranslate nohighlight">\(6/16\)</span>, for <span class="math notranslate nohighlight">\(81/4096\)</span>, about 25% lower; the
+number of pairs needed grows as <span class="math notranslate nohighlight">\(1/p\)</span>, so it needs about
+<span class="math notranslate nohighlight">\(4/3\)</span> as many.</p>
+</div>
+</details></section>
+<section id="linear-cryptanalysis-how-much-data">
+<h2>10. Linear cryptanalysis: how much data<a class="headerlink" href="#linear-cryptanalysis-how-much-data" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/cryptanalysis/plot_10_linear_cryptanalysis.html"><span class="doc">Linear cryptanalysis (Matsui, 1993)</span></a>.
+Rerun the attack with 200, 500 and 2000 known plaintexts and find roughly
+where it starts to succeed. Compare with <span class="math notranslate nohighlight">\(1/\varepsilon^2\)</span>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">successes</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">keys</span> <span class="o">=</span> <span class="p">[</span><span class="n">sym</span><span class="o">.</span><span class="n">spn_round_keys</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">)]</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">sym</span><span class="o">.</span><span class="n">linear_attack</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">i</span><span class="p">)</span><span class="o">.</span><span class="n">partial_key</span> <span class="o">==</span> <span class="n">k</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span> <span class="o">&amp;</span> <span class="mh">0x0F0F</span>
+<span class="gp">... </span>               <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">keys</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">successes</span><span class="p">(</span><span class="n">n</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">500</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="mi">4000</span><span class="p">,</span> <span class="mi">8000</span><span class="p">)]</span>
+<span class="go">[0, 3, 7, 11, 15]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With <span class="math notranslate nohighlight">\(\varepsilon = 1/32\)</span>, <span class="math notranslate nohighlight">\(1/\varepsilon^2 = 1024\)</span> is where
+the right key’s bias first rises above the noise of <span class="math notranslate nohighlight">\(2^8\)</span> wrong
+guesses, and the attack succeeds only occasionally; it is reliable over
+20 keys only at several times that, as Heys’s estimate of about
+<span class="math notranslate nohighlight">\(8/\varepsilon^2\)</span> and Matsui’s success tables predict. The exact
+threshold depends on the key, because the biases of the rounds do not
+combine exactly as the piling-up lemma assumes.</p>
+</div>
+</details></section>
+<section id="cbc-mac-a-forgery-from-one-message">
+<h2>11. CBC-MAC: a forgery from one message<a class="headerlink" href="#cbc-mac-a-forgery-from-one-message" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/modes/plot_11_cbc_mac_forgery.html"><span class="doc">CBC-MAC and its variable-length forgery (Bellare, Kilian and Rogaway, 1994)</span></a>. Show that
+raw CBC-MAC also allows a forgery from a single one-block message <span class="math notranslate nohighlight">\(M\)</span>
+with tag <span class="math notranslate nohighlight">\(T\)</span>: find the tag of the two-block message
+<span class="math notranslate nohighlight">\(M \| (M \oplus T)\)</span> without querying it.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">The tag is <span class="math notranslate nohighlight">\(E_K(E_K(M) \oplus M \oplus T) = E_K(T \oplus M \oplus T) = E_K(M) = T\)</span>:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x133457799BBCDFF1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">M</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;transfer&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">T</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">M</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sym</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">M</span> <span class="o">+</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">m</span> <span class="o">^</span> <span class="n">t</span> <span class="k">for</span> <span class="n">m</span><span class="p">,</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">M</span><span class="p">,</span> <span class="n">T</span><span class="p">)))</span> <span class="o">==</span> <span class="n">T</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sym</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">M</span><span class="p">,</span> <span class="n">length_prefix</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">==</span> <span class="n">sym</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">cipher</span><span class="p">,</span> <span class="n">M</span> <span class="o">+</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">m</span> <span class="o">^</span> <span class="n">t</span> <span class="k">for</span> <span class="n">m</span><span class="p">,</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">M</span><span class="p">,</span> <span class="n">T</span><span class="p">)),</span> <span class="n">length_prefix</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="go">False</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The two-block message has the same tag as the one-block one, which is the
+extension forgery of the example with <span class="math notranslate nohighlight">\(M_2 = M\)</span>. A length prefix
+makes no valid message a prefix of another, and the forgery fails.</p>
+</div>
+</details></section>
+<section id="square-why-the-property-stops-at-three-rounds">
+<h2>12. Square: why the property stops at three rounds<a class="headerlink" href="#square-why-the-property-stops-at-three-rounds" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/cryptanalysis/plot_12_square_attack.html"><span class="doc">The Square (integral) attack on reduced AES (Daemen, Knudsen and Rijmen, 1997)</span></a>. Why
+does the property fail after four rounds? Follow one delta-set through
+SubBytes, ShiftRows and MixColumns, marking each byte as constant,
+all-different or balanced.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Start with one all-different byte (A) and fifteen constants (C). SubBytes
+and AddRoundKey keep each byte’s mark; ShiftRows moves bytes. Round 1’s
+MixColumns turns the column holding A into four A bytes; round 2’s
+ShiftRows spreads them over four columns and MixColumns makes all sixteen
+bytes A. Round 3’s MixColumns mixes four A bytes into a byte that is no
+longer all-different but still <em>balanced</em> (B), since a XOR of linear maps
+of all-different bytes sums to zero over the set. Round 4’s SubBytes is
+nonlinear, and a nonlinear map of a balanced byte is not balanced, so
+nothing is left to test unless the attacker undoes the last SubBytes by
+guessing a key byte, which is the attack:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;2b7e151628aed2a6abf7158809cf4f3c&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">sums</span><span class="p">(</span><span class="n">rounds</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">sym</span><span class="o">.</span><span class="n">integral_sums</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="p">[</span><span class="n">sym</span><span class="o">.</span><span class="n">aes_encrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="p">([</span><span class="n">i</span><span class="p">])</span> <span class="o">+</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">15</span><span class="p">),</span> <span class="n">key</span><span class="p">,</span> <span class="n">rounds</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sums</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="n">sums</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span> <span class="o">==</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">)</span>
+<span class="go">(True, False)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The reduced cipher omits MixColumns in its last round, as AES does, which
+does not affect balance.</p>
+</div>
+</details></section>
+<section id="slide-attacks-how-many-plaintexts">
+<h2>13. Slide attacks: how many plaintexts<a class="headerlink" href="#slide-attacks-how-many-plaintexts" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/cryptanalysis/plot_13_slide_attack.html"><span class="doc">The slide attack (Biryukov and Wagner, 1999)</span></a>. Why
+does about <span class="math notranslate nohighlight">\(2^{n/2}\)</span> known plaintexts give one slid pair? Count the
+pairs and the probability that a given pair slides.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">With <span class="math notranslate nohighlight">\(m\)</span> plaintexts there are about <span class="math notranslate nohighlight">\(m^2\)</span> ordered pairs
+<span class="math notranslate nohighlight">\((P, P')\)</span>, and a given pair slides, <span class="math notranslate nohighlight">\(P' = F_K(P)\)</span>, with
+probability <span class="math notranslate nohighlight">\(2^{-n}\)</span> because <span class="math notranslate nohighlight">\(F_K(P)\)</span> is one of <span class="math notranslate nohighlight">\(2^n\)</span>
+blocks. The expected number of slid pairs is <span class="math notranslate nohighlight">\(m^2 2^{-n}\)</span>, which
+is 1 at <span class="math notranslate nohighlight">\(m = 2^{n/2}\)</span>:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">n</span> <span class="o">=</span> <span class="mi">16</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">**</span> <span class="p">(</span><span class="n">n</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">*</span> <span class="n">m</span> <span class="o">/</span> <span class="mi">2</span><span class="o">**</span><span class="n">n</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
+<p class="sd-card-text">For a Feistel cipher, choosing plaintexts with <span class="math notranslate nohighlight">\(L' = R\)</span> makes
+half the condition hold for free, and about <span class="math notranslate nohighlight">\(2^{n/4}\)</span> chosen
+plaintexts suffice; the attack’s cost never depends on the number of
+rounds.</p>
+</div>
+</details></section>
+<section id="aes-inverting-the-key-schedule">
+<h2>14. AES: inverting the key schedule<a class="headerlink" href="#aes-inverting-the-key-schedule" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/standards/plot_14_aes.html"><span class="doc">The Advanced Encryption Standard (Daemen and Rijmen, 2001)</span></a>. Show that the AES
+key schedule is invertible: from the last round key alone rebuild the master
+key, and check your answer with
+<a class="reference internal" href="../api/symmetric.html#cybersecuritykit.symmetric.systems.aes.aes_master_key" title="cybersecuritykit.symmetric.systems.aes.aes_master_key"><code class="xref py py-func docutils literal notranslate"><span class="pre">aes_master_key()</span></code></a>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">For AES-128 the words satisfy
+<span class="math notranslate nohighlight">\(w_i = w_{i-4} \oplus g(w_{i-1})\)</span>, where <span class="math notranslate nohighlight">\(g\)</span> is the identity
+except at multiples of 4, where it rotates, substitutes and adds a round
+constant. Rewritten as <span class="math notranslate nohighlight">\(w_{i-4} = w_i \oplus g(w_{i-1})\)</span>, every
+earlier word follows from the four after it, so the last round key
+determines all of them:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;000102030405060708090a0b0c0d0e0f&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rk</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">aes_key_expansion</span><span class="p">(</span><span class="n">key</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">g</span><span class="p">(</span><span class="n">word</span><span class="p">,</span> <span class="n">i</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">if</span> <span class="n">i</span> <span class="o">%</span> <span class="mi">4</span><span class="p">:</span>
+<span class="gp">... </span>        <span class="k">return</span> <span class="n">word</span>
+<span class="gp">... </span>    <span class="n">w</span> <span class="o">=</span> <span class="p">[</span><span class="n">sym</span><span class="o">.</span><span class="n">AES_SBOX</span><span class="p">[</span><span class="n">b</span><span class="p">]</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">word</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="o">+</span> <span class="n">word</span><span class="p">[:</span><span class="mi">1</span><span class="p">]]</span>
+<span class="gp">... </span>    <span class="n">w</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">^=</span> <span class="p">(</span><span class="mh">0x01</span><span class="p">,</span> <span class="mh">0x02</span><span class="p">,</span> <span class="mh">0x04</span><span class="p">,</span> <span class="mh">0x08</span><span class="p">,</span> <span class="mh">0x10</span><span class="p">,</span> <span class="mh">0x20</span><span class="p">,</span> <span class="mh">0x40</span><span class="p">,</span> <span class="mh">0x80</span><span class="p">,</span> <span class="mh">0x1B</span><span class="p">,</span> <span class="mh">0x36</span><span class="p">)[</span><span class="n">i</span> <span class="o">//</span> <span class="mi">4</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">w</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">words</span> <span class="o">=</span> <span class="p">[</span><span class="n">rk</span><span class="p">[</span><span class="mi">10</span><span class="p">][</span><span class="n">j</span><span class="p">:</span><span class="n">j</span> <span class="o">+</span> <span class="mi">4</span><span class="p">]</span> <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">4</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">43</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">words</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">a</span> <span class="o">^</span> <span class="n">b</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">words</span><span class="p">[</span><span class="mi">3</span><span class="p">],</span> <span class="n">g</span><span class="p">(</span><span class="n">words</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">i</span><span class="p">))))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">words</span><span class="p">[:</span><span class="mi">4</span><span class="p">])</span> <span class="o">==</span> <span class="n">key</span> <span class="o">==</span> <span class="n">sym</span><span class="o">.</span><span class="n">aes_master_key</span><span class="p">(</span><span class="n">rk</span><span class="p">[</span><span class="mi">10</span><span class="p">],</span> <span class="mi">10</span><span class="p">)</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">This is why the Square attack and the side-channel attacks that recover
+only the last round key recover the cipher key too.</p>
+</div>
+</details></section>
+<section id="fms-why-the-key-bytes-come-in-order">
+<h2>15. FMS: why the key bytes come in order<a class="headerlink" href="#fms-why-the-key-bytes-come-in-order" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/cryptanalysis/plot_15_fms_wep.html"><span class="doc">Fluhrer, Mantin and Shamir on RC4 and WEP (2001)</span></a>. Why does
+the attack need the key bytes in order? What happens to the votes for
+<span class="math notranslate nohighlight">\(K[1]\)</span> if <span class="math notranslate nohighlight">\(K[0]\)</span> is guessed wrong?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">The vote for <span class="math notranslate nohighlight">\(K[A]\)</span> simulates the first <span class="math notranslate nohighlight">\(A + 3\)</span> steps of the
+key schedule, which use the three IV bytes and <span class="math notranslate nohighlight">\(K[0], \dots, K[A-1]\)</span>;
+only then are <span class="math notranslate nohighlight">\(j_{A+2}\)</span> and <span class="math notranslate nohighlight">\(S_{A+2}\)</span> known. With a wrong
+<span class="math notranslate nohighlight">\(K[0]\)</span>, the simulated state for <span class="math notranslate nohighlight">\(K[1]\)</span> is wrong, the formula
+returns unrelated values, and the votes spread almost uniformly over 256
+candidates, so the correct byte no longer stands out. A correct vote
+succeeds only about 5% of the time, so the right byte needs many weak IVs
+to lead, and an early error ruins every later byte. In practice an
+attacker keeps the few best candidates for each byte and backtracks,
+checking a full key against a captured packet. With every earlier byte
+right, a single packet per weak IV is enough here:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">secret</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;</span><span class="se">\x0b\xad</span><span class="s2">&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">packets</span> <span class="o">=</span> <span class="p">[</span><span class="n">sym</span><span class="o">.</span><span class="n">wep_encrypt</span><span class="p">(</span><span class="n">iv</span><span class="p">,</span> <span class="n">secret</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;</span><span class="se">\xaa</span><span class="s2">&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">iv</span> <span class="ow">in</span> <span class="n">sym</span><span class="o">.</span><span class="n">fms_weak_ivs</span><span class="p">(</span><span class="mi">2</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">fms_attack</span><span class="p">(</span><span class="n">packets</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="n">secret</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">packets</span><span class="p">)</span> <span class="o">==</span> <span class="n">result</span><span class="o">.</span><span class="n">packets</span>
+<span class="go">(True, True)</span>
+</pre></div>
+</div>
+</div>
+</details></section>
+<section id="padding-oracle-encrypt-then-mac">
+<h2>16. Padding oracle: encrypt-then-MAC<a class="headerlink" href="#padding-oracle-encrypt-then-mac" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/modes/plot_16_padding_oracle.html"><span class="doc">Vaudenay’s padding oracle (Vaudenay, 2002)</span></a>.
+Encrypt-then-MAC stops this attack. Explain why, and why MAC-then-encrypt,
+as in SSL 3.0 and early TLS, does not.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">With encrypt-then-MAC the receiver checks a MAC over the IV and
+ciphertext before decrypting. Every forged ciphertext fails that check,
+so the receiver answers “invalid” the same way whatever the padding would
+have been, and the oracle gives the attacker nothing:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">hmac</span><span class="o">,</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mac_key</span><span class="p">,</span> <span class="n">cipher</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;k&quot;</span> <span class="o">*</span> <span class="mi">16</span><span class="p">,</span> <span class="n">sym</span><span class="o">.</span><span class="n">aes_cipher</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">iv</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">C</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">cbc_encrypt</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">iv</span><span class="p">,</span> <span class="n">sym</span><span class="o">.</span><span class="n">pkcs7_pad</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;attack at dawn&quot;</span><span class="p">,</span> <span class="mi">16</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">tag</span> <span class="o">=</span> <span class="n">hmac</span><span class="o">.</span><span class="n">new</span><span class="p">(</span><span class="n">mac_key</span><span class="p">,</span> <span class="n">iv</span> <span class="o">+</span> <span class="n">C</span><span class="p">,</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">)</span><span class="o">.</span><span class="n">digest</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">forged</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">([</span><span class="n">C</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">^</span> <span class="mi">1</span><span class="p">])</span> <span class="o">+</span> <span class="n">C</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">hmac</span><span class="o">.</span><span class="n">compare_digest</span><span class="p">(</span><span class="n">hmac</span><span class="o">.</span><span class="n">new</span><span class="p">(</span><span class="n">mac_key</span><span class="p">,</span> <span class="n">iv</span> <span class="o">+</span> <span class="n">forged</span><span class="p">,</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">)</span><span class="o">.</span><span class="n">digest</span><span class="p">(),</span> <span class="n">tag</span><span class="p">)</span>
+<span class="go">False</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With MAC-then-encrypt the MAC is inside the ciphertext, so the receiver
+must decrypt and remove the padding before it can find and check the MAC.
+Padding errors and MAC errors then happen at different points, and even
+when both return the same message, the time taken differs, as Lucky
+Thirteen (2013) measured. POODLE (2014) exploited SSL 3.0, whose padding
+bytes are not checked at all.</p>
+</div>
+</details></section>
+<section id="gcm-how-many-hash-keys">
+<h2>17. GCM: how many hash keys<a class="headerlink" href="#gcm-how-many-hash-keys" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/modes/plot_17_gcm_forbidden_attack.html"><span class="doc">Joux’s forbidden attack on GCM nonce reuse (Joux, 2006)</span></a>. Write
+<span class="math notranslate nohighlight">\(T_1 \oplus T_2\)</span> for two one-block messages under one nonce and show
+that it is a polynomial of degree 2 in <span class="math notranslate nohighlight">\(H\)</span>. How many candidate hash
+keys can it have, and how does a third message narrow them?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Both tags have the form <span class="math notranslate nohighlight">\(T_i = C_i H^2 \oplus L H \oplus E_K(J_0)\)</span>
+with the same <span class="math notranslate nohighlight">\(L\)</span> and <span class="math notranslate nohighlight">\(E_K(J_0)\)</span>, so</p>
+<div class="math notranslate nohighlight">
+\[T_1 \oplus T_2 = (C_1 \oplus C_2) H^2 ,\]</div>
+<p class="sd-card-text">a polynomial of degree 2 in <span class="math notranslate nohighlight">\(\mathrm{GF}(2^{128})\)</span>. With
+different message lengths the <span class="math notranslate nohighlight">\(L\)</span> terms differ too and the
+polynomial is a general quadratic. A nonzero polynomial of degree
+<span class="math notranslate nohighlight">\(d\)</span> over a field has at most <span class="math notranslate nohighlight">\(d\)</span> roots, so at most two
+candidates remain. Here the polynomial is <span class="math notranslate nohighlight">\(a H^2\)</span> with
+<span class="math notranslate nohighlight">\(a = C_1 \oplus C_2\)</span>, and squaring is a bijection in
+characteristic 2, so the root is unique: divide by <span class="math notranslate nohighlight">\(a\)</span> (its inverse
+is <span class="math notranslate nohighlight">\(a^{2^{128} - 2}\)</span>) and take the square root
+<span class="math notranslate nohighlight">\(y^{2^{127}}\)</span>:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">mul</span> <span class="o">=</span> <span class="n">sym</span><span class="o">.</span><span class="n">gf128_multiply</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">power</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">e</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">r</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">127</span>
+<span class="gp">... </span>    <span class="k">while</span> <span class="n">e</span><span class="p">:</span>
+<span class="gp">... </span>        <span class="k">if</span> <span class="n">e</span> <span class="o">&amp;</span> <span class="mi">1</span><span class="p">:</span>
+<span class="gp">... </span>            <span class="n">r</span> <span class="o">=</span> <span class="n">mul</span><span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="n">x</span><span class="p">,</span> <span class="n">e</span> <span class="o">=</span> <span class="n">mul</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="p">),</span> <span class="n">e</span> <span class="o">&gt;&gt;</span> <span class="mi">1</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">r</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">H</span> <span class="o">=</span> <span class="mh">0x66E94BD4EF8A2C3B884CFA59CA342B2E</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="mh">0x0388DACE60B6A392F328C2B971B2FE78</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">difference</span> <span class="o">=</span> <span class="n">mul</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">mul</span><span class="p">(</span><span class="n">H</span><span class="p">,</span> <span class="n">H</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">power</span><span class="p">(</span><span class="n">mul</span><span class="p">(</span><span class="n">difference</span><span class="p">,</span> <span class="n">power</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mi">2</span><span class="o">**</span><span class="mi">128</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)),</span> <span class="mi">2</span><span class="o">**</span><span class="mi">127</span><span class="p">)</span> <span class="o">==</span> <span class="n">H</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">In GCM’s bit order the field’s 1 is the integer <span class="math notranslate nohighlight">\(2^{127}\)</span>.
+A third message under the same nonce gives another polynomial, and the
+true <span class="math notranslate nohighlight">\(H\)</span> is a common root: taking the greatest common divisor, or
+testing each candidate’s forged tag against the third pair, leaves one.</p>
+</div>
+</details></section>
+<section id="sweet32-when-to-rekey">
+<h2>18. Sweet32: when to rekey<a class="headerlink" href="#sweet32-when-to-rekey" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/symmetric/modes/plot_18_sweet32.html"><span class="doc">Sweet32: birthday attacks on 64-bit blocks (Bhargavan and Leurent, 2016)</span></a>. How many 64-bit
+blocks, and how many gigabytes, give one expected collision? How often must
+a TLS connection using a 64-bit cipher rekey to keep the probability of any
+collision below <span class="math notranslate nohighlight">\(2^{-20}\)</span>?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Among <span class="math notranslate nohighlight">\(N\)</span> blocks the expected number of colliding pairs is about
+<span class="math notranslate nohighlight">\(N^2 / 2^{65}\)</span>, which is 1 at <span class="math notranslate nohighlight">\(N = 2^{32.5}\)</span>, and a collision
+is likely from <span class="math notranslate nohighlight">\(N = 2^{32}\)</span> blocks:</p>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="mi">2</span><span class="o">**</span><span class="mi">32</span> <span class="o">*</span> <span class="mi">8</span> <span class="o">/</span> <span class="mi">2</span><span class="o">**</span><span class="mi">30</span>
+<span class="go">32.0</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">blocks</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">isqrt</span><span class="p">(</span><span class="mi">2</span> <span class="o">**</span> <span class="p">(</span><span class="mi">65</span> <span class="o">-</span> <span class="mi">20</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">blocks</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">blocks</span> <span class="o">*</span> <span class="mi">8</span> <span class="o">/</span> <span class="mi">2</span><span class="o">**</span><span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="go">(5931641, 45.3)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">So 32 GiB of traffic under one key make a collision likely, and keeping
+the probability below <span class="math notranslate nohighlight">\(2^{-20}\)</span> allows only <span class="math notranslate nohighlight">\(2^{22.5}\)</span> blocks,
+about 45 MiB, before rekeying. That is why the Sweet32 authors and NIST
+(SP 800-67 Rev. 2) cap 3DES at <span class="math notranslate nohighlight">\(2^{20}\)</span> blocks per key, and why
+browsers simply dropped 64-bit ciphers.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -556,9 +1054,38 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shannon-diffusion-needs-the-permutation">1. Shannon: diffusion needs the permutation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#berlekamp-massey-the-complexity-of-a-sum-of-lfsrs">2. Berlekamp-Massey: the complexity of a sum of LFSRs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#feistel-decryption-for-any-round-function">3. Feistel: decryption for any round function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#des-the-complementation-property">4. DES: the complementation property</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hellman-more-tables">5. Hellman: more tables</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#meet-in-the-middle-against-triple-encryption">6. Meet in the middle against triple encryption</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fips-81-error-propagation-in-the-modes">7. FIPS 81: error propagation in the modes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#luby-rackoff-three-rounds-against-inverse-queries">8. Luby-Rackoff: three rounds against inverse queries</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#differential-cryptanalysis-another-characteristic">9. Differential cryptanalysis: another characteristic</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#linear-cryptanalysis-how-much-data">10. Linear cryptanalysis: how much data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cbc-mac-a-forgery-from-one-message">11. CBC-MAC: a forgery from one message</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#square-why-the-property-stops-at-three-rounds">12. Square: why the property stops at three rounds</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#slide-attacks-how-many-plaintexts">13. Slide attacks: how many plaintexts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aes-inverting-the-key-schedule">14. AES: inverting the key schedule</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fms-why-the-key-bytes-come-in-order">15. FMS: why the key bytes come in order</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#padding-oracle-encrypt-then-mac">16. Padding oracle: encrypt-then-MAC</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gcm-how-many-hash-keys">17. GCM: how many hash keys</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sweet32-when-to-rekey">18. Sweet32: when to rekey</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1109,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1130,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1144,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

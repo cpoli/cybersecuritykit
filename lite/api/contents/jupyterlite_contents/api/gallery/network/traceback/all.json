@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975998Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975998Z",
+      "mimetype": null,
+      "name": "plot_01_packet_marking.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/traceback/plot_01_packet_marking.ipynb",
+      "size": 3943,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.976102Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.976102Z",
+      "mimetype": null,
+      "name": "plot_02_backscatter.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/traceback/plot_02_backscatter.ipynb",
+      "size": 3348,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.011843Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.012095Z",
+  "mimetype": null,
+  "name": "traceback",
+  "path": "jupyterlite_contents/api/gallery/network/traceback",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

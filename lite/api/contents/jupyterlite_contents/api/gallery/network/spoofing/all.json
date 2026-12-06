@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975892Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975892Z",
+      "mimetype": null,
+      "name": "plot_02_morris_sequence_prediction.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/spoofing/plot_02_morris_sequence_prediction.ipynb",
+      "size": 3947,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975787Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975787Z",
+      "mimetype": null,
+      "name": "plot_01_arp_cache_poisoning.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/spoofing/plot_01_arp_cache_poisoning.ipynb",
+      "size": 3881,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.011399Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.011645Z",
+  "mimetype": null,
+  "name": "spoofing",
+  "path": "jupyterlite_contents/api/gallery/network/spoofing",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

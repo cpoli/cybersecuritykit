@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_network_routing:
+
+Routing
+-------
+
+Forged RIP host routes and BGP prefix hijacking.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="RIP (RFC 1058) believes every response it hears: it adds one hop to the advertised metric and installs the route if it is new or shorter. Steven Bellovin pointed out that an attacker on any attached network can advertise a host route, a /32, to one server. Longest-prefix match then sends that server&#x27;s traffic to the attacker while every other address in the network still routes normally, so nobody else notices.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/routing/images/thumb/sphx_glr_plot_01_bellovin_rip_host_route_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/routing/plot_01_bellovin_rip_host_route`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A forged RIP host route (Bellovin, 1989)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Any autonomous system can originate any prefix, and BGP routers pass the announcement on. Routers prefer the shorter AS path for the same prefix, but forward along the longest matching prefix whatever its path. Pakistan Telecom, meaning to block YouTube at home, announced a /24 inside YouTube&#x27;s /22; its upstream passed it on, and most of the Internet sent YouTube&#x27;s traffic to Pakistan for about two hours. Route origin validation (RPKI, RFC 6811) lets an AS drop announcements from the wrong origin.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/routing/images/thumb/sphx_glr_plot_02_youtube_bgp_hijack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/routing/plot_02_youtube_bgp_hijack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The YouTube BGP hijack (24 February 2008)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/network/routing/plot_01_bellovin_rip_host_route
+   /api/gallery/network/routing/plot_02_youtube_bgp_hijack
+

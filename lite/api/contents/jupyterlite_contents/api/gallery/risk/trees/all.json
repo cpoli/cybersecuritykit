@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.984915Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.984915Z",
+      "mimetype": null,
+      "name": "plot_02_attack_trees.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/trees/plot_02_attack_trees.ipynb",
+      "size": 3690,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.984779Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.984779Z",
+      "mimetype": null,
+      "name": "plot_01_fault_tree.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/trees/plot_01_fault_tree.ipynb",
+      "size": 4373,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.029125Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.029502Z",
+  "mimetype": null,
+  "name": "trees",
+  "path": "jupyterlite_contents/api/gallery/risk/trees",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

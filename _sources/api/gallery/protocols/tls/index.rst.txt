@@ -1,0 +1,122 @@
+
+
+.. _sphx_glr_api_gallery_protocols_tls:
+
+TLS
+---
+
+Twenty years of attacks on SSL and TLS, from cipher-suite downgrade to the TLS 1.3 redesign.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In SSL 2.0 the client&#x27;s list of cipher suites travelled in the clear and nothing checked it later. An attacker on the path could strike every strong suite, and client and server would agree on 40-bit export encryption without noticing. Paul Kocher, Alan Freier and Phil Karlton&#x27;s SSL 3.0 ends the handshake with Finished messages that MAC the entire transcript under the new master secret, so a tampered hello is detected before any data flows.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_01_ssl3_downgrade_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_01_ssl3_downgrade`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Authenticating the negotiation (SSL 3.0, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="SSL servers decrypted the client&#x27;s RSA-encrypted premaster secret and replied with a different error when the PKCS #1 v1.5 padding was wrong. Daniel Bleichenbacher turned that one bit into a decryption oracle. RSA is multiplicative, so the attacker sends c \cdot s^e, which decrypts to m s; each &quot;padding is valid&quot; answer tells her that m s \bmod n starts with the bytes 00 02, and the possible values of m shrink to a single interval and then a single number.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_02_bleichenbacher_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_02_bleichenbacher`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A padding oracle against RSA (Bleichenbacher, 1998)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="TLS let a server start a new handshake inside a connection, for instance to ask for a client certificate once it saw which page was requested, and it treated the data before and after as one stream. Marsh Ray and Steve Dispensa saw that nothing tied the second handshake to the first. Mallory opens a connection, sends a prefix, then forwards the victim&#x27;s handshake through her tunnel; the server sees a renegotiation and credits Mallory&#x27;s prefix to the victim. RFC 5746 binds every renegotiation to the previous handshake&#x27;s Finished data.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_03_renegotiation_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_03_renegotiation`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Splicing a request by renegotiation (Ray and Dispensa, 2009)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="1990s export rules limited key exchange to 512 bits, and the export cipher suites stayed in servers long after the rules lapsed. In 2015 the FREAK (RSA) and Logjam (Diffie-Hellman) teams showed that a man in the middle could ask a server for an export suite on the client&#x27;s behalf, solve the small discrete logarithm, and forge the Finished messages, because TLS 1.2 did not sign the chosen suite. Most export servers shared a few primes, so one precomputation broke them all.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_04_logjam_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_04_logjam`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Export-grade Diffie-Hellman (FREAK and Logjam, 2015)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="TLS 1.3 (RFC 8446) removed what twenty years of attacks had exploited: renegotiation, RSA key transport, static and export Diffie-Hellman, and unauthenticated negotiation. Every key is ephemeral, every secret is derived through HKDF from the transcript hash, the server signs the whole transcript in CertificateVerify, and a server pushed down to TLS 1.2 writes a sentinel into its random that a TLS 1.3 client checks. The design was analysed with Tamarin, ProVerif and computational proofs before it was standardized.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_05_tls13_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_05_tls13`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A handshake designed with its proofs (TLS 1.3, 2018)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/protocols/tls/plot_01_ssl3_downgrade
+   /api/gallery/protocols/tls/plot_02_bleichenbacher
+   /api/gallery/protocols/tls/plot_03_renegotiation
+   /api/gallery/protocols/tls/plot_04_logjam
+   /api/gallery/protocols/tls/plot_05_tls13
+

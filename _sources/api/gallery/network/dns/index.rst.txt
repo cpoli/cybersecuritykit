@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_network_dns:
+
+DNS
+---
+
+Kaminsky's cache poisoning and what DNS over HTTPS hides.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A caching resolver takes the first answer that matches its query&#x27;s name, 16-bit transaction ID and source port. An off-path attacker who triggers a lookup and floods forged answers wins each race with probability s/S. Before 2008 a lost race cost a TTL: the real answer was cached. Dan Kaminsky asked for names that do not exist, each a fresh race, and put the poison in the authority section, handing the attacker the whole zone. The July 2008 fix randomized source ports (RFC 5452), multiplying S by about 2^{16}.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/dns/images/thumb/sphx_glr_plot_01_kaminsky_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/dns/plot_01_kaminsky`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Kaminsky's DNS cache poisoning (2008)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Classic DNS sends every query in the clear over UDP port 53, so anyone on the path reads the name of every site a user visits. DNS over HTTPS (DoH), standardized in October 2018, carries the same messages inside HTTPS to a resolver. The lookup is hidden, but the visit is not: the TLS handshake names the site in its Server Name Indication unless Encrypted Client Hello (ECH) hides it, and the destination address names it whenever that address serves no other site the user visits.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/dns/images/thumb/sphx_glr_plot_02_doh_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/dns/plot_02_doh`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">DNS over HTTPS (RFC 8484, 2018)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/network/dns/plot_01_kaminsky
+   /api/gallery/network/dns/plot_02_doh
+

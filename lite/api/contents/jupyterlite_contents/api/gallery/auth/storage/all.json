@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.967464Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.967464Z",
+      "mimetype": null,
+      "name": "plot_02_bcrypt_adaptive_cost.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/storage/plot_02_bcrypt_adaptive_cost.ipynb",
+      "size": 3564,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.967690Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.967690Z",
+      "mimetype": null,
+      "name": "plot_10_wilkes_one_way_storage.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/storage/plot_10_wilkes_one_way_storage.ipynb",
+      "size": 4949,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.967572Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.967572Z",
+      "mimetype": null,
+      "name": "plot_03_argon2_memory_hardness.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/storage/plot_03_argon2_memory_hardness.ipynb",
+      "size": 3605,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.967361Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.967361Z",
+      "mimetype": null,
+      "name": "plot_01_salted_password_file.ipynb",
+      "path": "jupyterlite_contents/api/gallery/auth/storage/plot_01_salted_password_file.ipynb",
+      "size": 4079,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.995315Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.995993Z",
+  "mimetype": null,
+  "name": "storage",
+  "path": "jupyterlite_contents/api/gallery/auth/storage",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

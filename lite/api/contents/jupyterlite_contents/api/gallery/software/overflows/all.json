@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.989751Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.989751Z",
+      "mimetype": null,
+      "name": "plot_01_anderson_overflow.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/overflows/plot_01_anderson_overflow.ipynb",
+      "size": 4583,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.990049Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.990049Z",
+      "mimetype": null,
+      "name": "plot_05_aleph_one_stack_smashing.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/overflows/plot_05_aleph_one_stack_smashing.ipynb",
+      "size": 3656,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.989906Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.989906Z",
+      "mimetype": null,
+      "name": "plot_03_morris_worm_fingerd.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/overflows/plot_03_morris_worm_fingerd.ipynb",
+      "size": 4515,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.037328Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.037981Z",
+  "mimetype": null,
+  "name": "overflows",
+  "path": "jupyterlite_contents/api/gallery/software/overflows",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

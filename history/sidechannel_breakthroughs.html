@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/history/sidechannel_breakthroughs.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="cybersecuritykit.sidechannel hub · History · Examples · API reference Side channels: timing, power and cache leakage from simulated devices. This page walks through the field’s breakthroughs in his..." />
+<meta property="og:description" content="cybersecuritykit.sidechannel hub · History · Examples · API reference “Cryptosystems often take slightly different amounts of time to process different inputs.” – Paul Kocher, “Timing attacks on im..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="cybersecuritykit.sidechannel hub · History · Examples · API reference Side channels: timing, power and cache leakage from simulated devices. This page walks through the field’s breakthroughs in his..." />
+<meta name="description" content="cybersecuritykit.sidechannel hub · History · Examples · API reference “Cryptosystems often take slightly different amounts of time to process different inputs.” – Paul Kocher, “Timing attacks on im..." />
 
     <title>Side channels: breakthroughs &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'history/sidechannel_breakthroughs';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Malware as epidemics: breakthroughs" href="malware_breakthroughs.html" />
     <link rel="prev" title="Software security: breakthroughs" href="software_breakthroughs.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -446,7 +423,7 @@
 <li class="toctree-l1"><a class="reference internal" href="auth_breakthroughs.html">Authentication: breakthroughs</a></li>
 <li class="toctree-l1"><a class="reference internal" href="access_breakthroughs.html">Access control: breakthroughs</a></li>
 <li class="toctree-l1"><a class="reference internal" href="software_breakthroughs.html">Software security: breakthroughs</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Side channels: breakthroughs</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Side channels: breakthroughs</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware_breakthroughs.html">Malware as epidemics: breakthroughs</a></li>
 <li class="toctree-l1"><a class="reference internal" href="network_breakthroughs.html">Network security: breakthroughs</a></li>
 <li class="toctree-l1"><a class="reference internal" href="detection_breakthroughs.html">Intrusion detection: breakthroughs</a></li>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -517,12 +494,525 @@
 <div class="subpkg-nav docutils container">
 <p><a class="reference internal" href="../_generated/subpackages/sidechannel.html"><span class="doc">cybersecuritykit.sidechannel hub</span></a> · <a class="reference internal" href="#"><span class="doc">History</span></a> · <a class="reference internal" href="../api/gallery/sidechannel/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="../api/sidechannel.html"><span class="doc">API reference</span></a></p>
 </div>
-<p>Side channels: timing, power and cache leakage from simulated devices. This page walks through the field’s breakthroughs in historical order;
-each entry links to the code and the gallery example that reproduce it.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>This page is being written. See <code class="docutils literal notranslate"><span class="pre">PLAN.md</span></code> for the planned breakthroughs.</p>
-</div>
+<blockquote class="epigraph">
+<div><p>“Cryptosystems often take slightly different amounts of time to process
+different inputs.”
+– Paul Kocher, “Timing attacks on implementations of Diffie-Hellman, RSA,
+DSS, and other systems” (1996)</p>
+</div></blockquote>
+<p>A cipher is a mathematical function, but a device that computes it is a
+physical object. It takes time, draws current, radiates, makes sounds and
+sometimes computes wrongly, and each of these depends on the data it handles.
+A side-channel attack ignores the mathematics and reads the key from that
+physics. The breakthroughs on this page are of three kinds: new channels
+(time, power, electromagnetic radiation, sound, faults, the cache), new
+statistics that pull a key out of a noisy channel (difference of means,
+correlation, templates, higher order), and the countermeasures and tests
+that answer them (masking, the probing model, leakage assessment).</p>
+<p>This chronology traces the ideas behind <a class="reference internal" href="../api/sidechannel.html#module-cybersecuritykit.sidechannel" title="cybersecuritykit.sidechannel"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel</span></code></a>,
+from van Eck’s monitor in 1985 to acoustic cryptanalysis in 2014. Every
+device is simulated: a timing is a count of Montgomery products and extra
+reductions plus seeded Gaussian noise, a power trace is Hamming weights plus
+noise, and a fault is a bit flip chosen by a seeded generator. Nothing reads
+a timer, a sensor or real hardware. The targets are the toy AES of
+<a class="reference internal" href="../api/symmetric.html#module-cybersecuritykit.symmetric" title="cybersecuritykit.symmetric"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.symmetric</span></code></a> and the toy RSA of
+<a class="reference internal" href="../api/protocols.html#module-cybersecuritykit.protocols" title="cybersecuritykit.protocols"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.protocols</span></code></a>, with keys of 32 to 128 bits. The
+mathematics of RSA is taught in <a class="reference external" href="https://cpoli.github.io/blockchainkit/history/crypto_breakthroughs.html#rsa-and-the-public-trapdoor">blockchainkit’s RSA entry</a>
+and only summarized here.</p>
+<nav class="contents local" id="timeline">
+<p class="topic-title">Timeline</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#van-eck-s-electromagnetic-eavesdropping-on-video-displays" id="id1">1985 – Van Eck’s electromagnetic eavesdropping on video displays</a></p></li>
+<li><p><a class="reference internal" href="#kocher-s-timing-attack-on-modular-exponentiation" id="id2">1996 – Kocher’s timing attack on modular exponentiation</a></p></li>
+<li><p><a class="reference internal" href="#boneh-demillo-and-lipton-s-fault-attack-on-rsa-crt" id="id3">1997 – Boneh, DeMillo and Lipton’s fault attack on RSA-CRT</a></p></li>
+<li><p><a class="reference internal" href="#biham-and-shamir-s-differential-fault-analysis" id="id4">1997 – Biham and Shamir’s differential fault analysis</a></p></li>
+<li><p><a class="reference internal" href="#kocher-jaffe-and-jun-s-simple-and-differential-power-analysis" id="id5">1999 – Kocher, Jaffe and Jun’s simple and differential power analysis</a></p></li>
+<li><p><a class="reference internal" href="#masking-splitting-secrets-into-random-shares" id="id6">1999 – Masking: splitting secrets into random shares</a></p></li>
+<li><p><a class="reference internal" href="#song-wagner-and-tian-s-keystroke-timing-attack-on-ssh" id="id7">2001 – Song, Wagner and Tian’s keystroke timing attack on SSH</a></p></li>
+<li><p><a class="reference internal" href="#chari-rao-and-rohatgi-s-template-attacks" id="id8">2002 – Chari, Rao and Rohatgi’s template attacks</a></p></li>
+<li><p><a class="reference internal" href="#brumley-and-boneh-s-remote-timing-attack" id="id9">2003 – Brumley and Boneh’s remote timing attack</a></p></li>
+<li><p><a class="reference internal" href="#ishai-sahai-and-wagner-s-probing-model" id="id10">2003 – Ishai, Sahai and Wagner’s probing model</a></p></li>
+<li><p><a class="reference internal" href="#brier-clavier-and-olivier-s-correlation-power-analysis" id="id11">2004 – Brier, Clavier and Olivier’s correlation power analysis</a></p></li>
+<li><p><a class="reference internal" href="#bernstein-s-aes-cache-timing-attack" id="id12">2005 – Bernstein’s AES cache-timing attack</a></p></li>
+<li><p><a class="reference internal" href="#tvla-leakage-assessment-by-welch-s-t-test" id="id13">2011 – TVLA: leakage assessment by Welch’s t-test</a></p></li>
+<li><p><a class="reference internal" href="#lucky-thirteen-a-timing-padding-oracle-in-tls" id="id14">2013 – Lucky Thirteen: a timing padding oracle in TLS</a></p></li>
+<li><p><a class="reference internal" href="#genkin-shamir-and-tromer-s-acoustic-cryptanalysis" id="id15">2014 – Genkin, Shamir and Tromer’s acoustic cryptanalysis</a></p></li>
+</ul>
+</nav>
+<section id="van-eck-s-electromagnetic-eavesdropping-on-video-displays">
+<h2><a class="toc-backref" href="#id1" role="doc-backlink">1985 – Van Eck’s electromagnetic eavesdropping on video displays</a><a class="headerlink" href="#van-eck-s-electromagnetic-eavesdropping-on-video-displays" title="Link to this heading">#</a></h2>
+<p>Military agencies had known since the Second World War that electronic
+equipment leaks its signals as radio, and kept the subject secret under the
+codename TEMPEST. Wim van Eck, at the Dutch PTT, published the first open
+demonstration in 1985: a television set with a few extra parts received the
+image of a computer monitor from a distance. A cathode-ray monitor draws its
+picture line by line, so its video signal, and the radiation it causes, is a
+one-dimensional scan of the image with a fixed period. The receiver lacks
+the monitor’s synchronization pulses, but can find the line period
+<span class="math notranslate nohighlight">\(L\)</span> as the first strong peak of the autocorrelation</p>
+<div class="math notranslate nohighlight">
+\[R(\ell) = \sum_t x_t\, x_{t+\ell}, \qquad
+\hat L = \min\{\ell \ge \ell_0 : R(\ell) \ge 0.9 \max_{\ell' \ge \ell_0} R(\ell')\},\]</div>
+<p>and fold the signal into rows of <span class="math notranslate nohighlight">\(\hat L\)</span> samples. Averaging frames
+removes noise. Van Eck’s paper moved emission security from classified
+standards to the open literature, and its descendants read flat panels,
+keyboards and cables.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.emanation.raster_emanation" title="cybersecuritykit.sidechannel.systems.emanation.raster_emanation"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.emanation.raster_emanation()</span></code></a>
+turns a small bitmap into a raster signal with blanking intervals and
+Gaussian noise, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.emanation.van_eck_reconstruct" title="cybersecuritykit.sidechannel.systems.emanation.van_eck_reconstruct"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.emanation.van_eck_reconstruct()</span></code></a>
+finds the period and rebuilds the image. The signal is a clean sampled
+sequence with an integer line period; a real receiver must tune a carrier,
+recover a drifting pixel clock and fight multipath.</p>
+<p><em>References:</em> W. van Eck, “Electromagnetic radiation from video display
+units: an eavesdropping risk?”, <em>Computers &amp; Security</em> 4(4), 269–286 (1985).
+<a class="reference external" href="https://doi.org/10.1016/0167-4048(85)90046-X">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="A cathode-ray monitor draws the picture one line at a time, and its video signal radiates. Wim van Eck showed with cheap equipment that the radiation can be received at a distance and turned back into the picture. The receiver only has to find the line period, here from the autocorrelation of the signal, and stack the samples row by row."><img alt="" src="../_images/sphx_glr_plot_01_van_eck_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/emanations/plot_01_van_eck.html"><span class="doc">Van Eck’s electromagnetic eavesdropping on video displays (1985)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Van Eck's electromagnetic eavesdropping on video displays (1985)</div>
+</div></div></section>
+<section id="kocher-s-timing-attack-on-modular-exponentiation">
+<h2><a class="toc-backref" href="#id2" role="doc-backlink">1996 – Kocher’s timing attack on modular exponentiation</a><a class="headerlink" href="#kocher-s-timing-attack-on-modular-exponentiation" title="Link to this heading">#</a></h2>
+<p>Paul Kocher, then a 22-year-old consultant, showed that the time a device
+takes to compute <span class="math notranslate nohighlight">\(m^d \bmod n\)</span> reveals <span class="math notranslate nohighlight">\(d\)</span>. Square-and-multiply
+runs one multiplication per 1 bit of <span class="math notranslate nohighlight">\(d\)</span>, and with Montgomery
+multiplication each product sometimes needs an extra final subtraction,
+depending on its operands. The attacker times many messages and recovers
+<span class="math notranslate nohighlight">\(d\)</span> from the top bit down. Knowing the bits above position <span class="math notranslate nohighlight">\(i\)</span>,
+she can replay the computation for every message and predict, under each
+guess for bit <span class="math notranslate nohighlight">\(i\)</span>, whether the next square needs the extra
+reduction. Only the right guess predicts an operation that really happens,
+so only its split of the messages separates their mean times:</p>
+<div class="math notranslate nohighlight">
+\[\Delta_b = \overline{T}\,[\text{extra reduction predicted under } d_i = b]
+         - \overline{T}\,[\text{none predicted}], \qquad
+\hat d_i = \arg\max_b \Delta_b .\]</div>
+<p>The paper started the field of implementation attacks, and the standard
+defences, constant-time code and blinding the message with a random
+<span class="math notranslate nohighlight">\(r^e\)</span>, date from it.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.timing.modexp_timing_device" title="cybersecuritykit.sidechannel.systems.timing.modexp_timing_device"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.timing.modexp_timing_device()</span></code></a>
+counts Montgomery products and extra reductions on a toy RSA key and adds
+noise, and <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.timing.kocher_timing_attack" title="cybersecuritykit.sidechannel.systems.timing.kocher_timing_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.timing.kocher_timing_attack()</span></code></a>
+recovers the exponent with the partition of Dhem et al. (1998). The
+device’s time depends only on the exponentiation, with no other code,
+cache effects or interrupts, and keys have 32 to 48 bits.</p>
+<p><em>References:</em> P. C. Kocher, “Timing attacks on implementations of
+Diffie-Hellman, RSA, DSS, and other systems”, <em>CRYPTO ‘96</em>, LNCS 1109,
+104–113 (1996). <a class="reference external" href="https://doi.org/10.1007/3-540-68697-5_9">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Paul Kocher noticed that a smart card computing m^d \bmod n takes a slightly different time for every message, because some Montgomery products need an extra subtraction and some do not. Knowing the top bits of d, an attacker can replay the computation for every message she timed and predict whether the next operation would be slow under each guess for the next bit. Only the right guess splits the messages into a slow and a fast group whose mean times really differ."><img alt="" src="../_images/sphx_glr_plot_01_kocher_timing_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/timing/plot_01_kocher_timing.html"><span class="doc">Kocher’s timing attack on modular exponentiation (1996)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Kocher's timing attack on modular exponentiation (1996)</div>
+</div></div></section>
+<section id="boneh-demillo-and-lipton-s-fault-attack-on-rsa-crt">
+<h2><a class="toc-backref" href="#id3" role="doc-backlink">1997 – Boneh, DeMillo and Lipton’s fault attack on RSA-CRT</a><a class="headerlink" href="#boneh-demillo-and-lipton-s-fault-attack-on-rsa-crt" title="Link to this heading">#</a></h2>
+<p>Smart cards sign with the Chinese remainder theorem: they compute
+<span class="math notranslate nohighlight">\(s_p = m^{d_p} \bmod p\)</span> and <span class="math notranslate nohighlight">\(s_q = m^{d_q} \bmod q\)</span> and recombine
+them, four times faster than one exponentiation modulo <span class="math notranslate nohighlight">\(n\)</span>. Dan Boneh,
+Richard DeMillo and Richard Lipton, at Bellcore, asked what happens when the
+hardware makes one error, from a voltage glitch, heat or radiation. If the
+error hits only the mod-<span class="math notranslate nohighlight">\(q\)</span> half, the faulty signature <span class="math notranslate nohighlight">\(s'\)</span> is
+still right modulo <span class="math notranslate nohighlight">\(p\)</span> and wrong modulo <span class="math notranslate nohighlight">\(q\)</span>, so one faulty
+signature factors the modulus. Arjen Lenstra noticed that the correct
+signature is not even needed:</p>
+<div class="math notranslate nohighlight">
+\[p = \gcd(s - s', n) = \gcd(s'^{\,e} - m,\; n).\]</div>
+<p>The attack made physical fault injection a threat to every algorithm, and
+the countermeasure, verifying each signature before releasing it, is now
+standard in signing hardware.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.faults.faulty_crt_signer" title="cybersecuritykit.sidechannel.systems.faults.faulty_crt_signer"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.faults.faulty_crt_signer()</span></code></a>
+flips one random bit of <span class="math notranslate nohighlight">\(s_q\)</span> in every signature, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.faults.bdl_fault_attack" title="cybersecuritykit.sidechannel.systems.faults.bdl_fault_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.faults.bdl_fault_attack()</span></code></a> applies
+either gcd. The fault is an exact single bit flip chosen in software; real
+glitches are imprecise and the attacker may need many tries to hit the right
+moment.</p>
+<p><em>References:</em> D. Boneh, R. A. DeMillo and R. J. Lipton, “On the importance of
+checking cryptographic protocols for faults”, <em>EUROCRYPT ‘97</em>, LNCS 1233,
+37–51 (1997). <a class="reference external" href="https://doi.org/10.1007/3-540-69053-0_4">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="RSA signers use the Chinese remainder theorem to run four times faster: they sign modulo p and modulo q and recombine. Dan Boneh, Richard DeMillo and Richard Lipton, at Bellcore, noticed that one fault in either half breaks the key. A faulty signature s&#x27; is still right modulo p, so s&#x27;^e - m is a multiple of p but not of q, and a greatest common divisor gives the factor."><img alt="" src="../_images/sphx_glr_plot_01_bellcore_rsa_crt_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/faults/plot_01_bellcore_rsa_crt.html"><span class="doc">Boneh, DeMillo and Lipton’s fault attack on RSA-CRT (1997)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Boneh, DeMillo and Lipton's fault attack on RSA-CRT (1997)</div>
+</div></div></section>
+<section id="biham-and-shamir-s-differential-fault-analysis">
+<h2><a class="toc-backref" href="#id4" role="doc-backlink">1997 – Biham and Shamir’s differential fault analysis</a><a class="headerlink" href="#biham-and-shamir-s-differential-fault-analysis" title="Link to this heading">#</a></h2>
+<p>The Bellcore attack used the algebra of RSA. Weeks later, Eli Biham and Adi
+Shamir showed that symmetric ciphers fall to faults too, by combining fault
+injection with their own differential cryptanalysis. They broke DES from
+about 200 faulty ciphertexts. On AES the simplest version (Giraud, 2003)
+flips one bit of the state just before the final SubBytes. The last round has
+no MixColumns, so the fault changes one ciphertext byte, and every guess
+<span class="math notranslate nohighlight">\(k\)</span> for that byte of the last round key must explain a one-bit input
+difference:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{HW}\bigl(S^{-1}(C_j \oplus k) \oplus S^{-1}(C'_j \oplus k)\bigr) = 1 .\]</div>
+<p>Each faulty pair removes most wrong guesses, and a few pairs per byte leave
+one. Inverting the key schedule turns the last round key into the master
+key. Later variants (Piret and Quisquater, 2003; Tunstall, Mukhopadhyay and
+Ali, 2011) need only one or two faults on AES.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.faults.aes_fault_device" title="cybersecuritykit.sidechannel.systems.faults.aes_fault_device"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.faults.aes_fault_device()</span></code></a>
+returns a correct and a faulty ciphertext per plaintext, using the AES of
+<a class="reference internal" href="../api/symmetric.html#module-cybersecuritykit.symmetric" title="cybersecuritykit.symmetric"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.symmetric</span></code></a>, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.faults.dfa_attack" title="cybersecuritykit.sidechannel.systems.faults.dfa_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.faults.dfa_attack()</span></code></a> intersects the
+candidate sets. The fault model is Giraud’s exact single-bit model on AES
+rather than Biham and Shamir’s DES; real faults often flip several bits or
+whole bytes.</p>
+<p><em>References:</em> E. Biham and A. Shamir, “Differential fault analysis of secret
+key cryptosystems”, <em>CRYPTO ‘97</em>, LNCS 1294, 513–525 (1997). <a class="reference external" href="https://doi.org/10.1007/BFb0052259">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Within weeks of the Bellcore attack, Eli Biham and Adi Shamir showed that symmetric ciphers fall to faults too. Their target was DES; on AES the simplest version flips one bit just before the last S-box. For each faulty ciphertext byte only key guesses k with"><img alt="" src="../_images/sphx_glr_plot_02_differential_fault_analysis_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/faults/plot_02_differential_fault_analysis.html"><span class="doc">Biham and Shamir’s differential fault analysis (1997)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Biham and Shamir's differential fault analysis (1997)</div>
+</div></div></section>
+<section id="kocher-jaffe-and-jun-s-simple-and-differential-power-analysis">
+<h2><a class="toc-backref" href="#id5" role="doc-backlink">1999 – Kocher, Jaffe and Jun’s simple and differential power analysis</a><a class="headerlink" href="#kocher-jaffe-and-jun-s-simple-and-differential-power-analysis" title="Link to this heading">#</a></h2>
+<p>A smart card’s current consumption depends on what its transistors switch,
+and an oscilloscope across a small resistor records it. Paul Kocher, Joshua
+Jaffe and Benjamin Jun described two attacks. <em>Simple</em> power analysis reads
+one trace directly: in square-and-multiply, squares and multiplies have
+different shapes, so the sequence of operations, and the exponent, can be
+read off like a barcode. <em>Differential</em> power analysis needs no visible
+structure, only statistics. For each guess <span class="math notranslate nohighlight">\(k\)</span> of a key byte the
+attacker splits the traces by one bit of a predicted intermediate value,
+such as the first AES S-box output, and subtracts the means:</p>
+<div class="math notranslate nohighlight">
+\[D_k(t) = \overline{T(t)}\,\bigl[\,S(p \oplus k)_0 = 1\,\bigr]
+       - \overline{T(t)}\,\bigl[\,S(p \oplus k)_0 = 0\,\bigr].\]</div>
+<p>For wrong guesses the split is random and <span class="math notranslate nohighlight">\(D_k\)</span> is noise; for the
+right one it peaks where the device handles that bit. The paper, circulated
+in 1998, broke nearly every smart card on the market and created the
+industry of side-channel evaluation labs.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.modexp_power_trace" title="cybersecuritykit.sidechannel.systems.power.modexp_power_trace"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.power.modexp_power_trace()</span></code></a>
+and <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.spa_attack" title="cybersecuritykit.sidechannel.systems.power.spa_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.power.spa_attack()</span></code></a> read an RSA
+exponent from one trace;
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.aes_power_traces" title="cybersecuritykit.sidechannel.systems.power.aes_power_traces"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.power.aes_power_traces()</span></code></a> and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.dpa_attack" title="cybersecuritykit.sidechannel.systems.power.dpa_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.power.dpa_attack()</span></code></a> attack AES.
+Each sample is the Hamming weight of one intermediate value plus Gaussian
+noise, aligned to the same instant in every trace; real traces are noisy
+analogue signals that must be aligned first.</p>
+<p><em>References:</em> P. Kocher, J. Jaffe and B. Jun, “Differential power analysis”,
+<em>CRYPTO ‘99</em>, LNCS 1666, 388–397 (1999). <a class="reference external" href="https://doi.org/10.1007/3-540-48405-1_25">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="A smart card draws more current while it computes, and squaring and multiplying draw different amounts. Paul Kocher, Joshua Jaffe and Benjamin Jun showed that one power trace of a square-and-multiply exponentiation can be read like a barcode: a square followed by a multiply is a 1 bit, a square alone is a 0 bit."><img alt="" src="../_images/sphx_glr_plot_01_simple_power_analysis_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/power/plot_01_simple_power_analysis.html"><span class="doc">Kocher, Jaffe and Jun’s simple power analysis (1999)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Kocher, Jaffe and Jun's simple power analysis (1999)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Simple power analysis needs operations that look different. Differential power analysis needs only a statistic. For every guess k of a key byte, split the traces by one bit of S(p \oplus k), the first AES S-box output. The difference of the two mean traces is flat noise for wrong guesses, and shows a peak where the device handles that value for the right one."><img alt="" src="../_images/sphx_glr_plot_02_differential_power_analysis_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/power/plot_02_differential_power_analysis.html"><span class="doc">Kocher, Jaffe and Jun’s differential power analysis (1999)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Kocher, Jaffe and Jun's differential power analysis (1999)</div>
+</div></div></section>
+<section id="masking-splitting-secrets-into-random-shares">
+<h2><a class="toc-backref" href="#id6" role="doc-backlink">1999 – Masking: splitting secrets into random shares</a><a class="headerlink" href="#masking-splitting-secrets-into-random-shares" title="Link to this heading">#</a></h2>
+<p>The answer to DPA came the same year from two groups. Louis Goubin and
+Jacques Patarin proposed to duplicate every variable into random parts, and
+Suresh Chari, Charanjit Jutla, Josyula Rao and Pankaj Rohatgi gave the first
+analysis of why it works. A secret <span class="math notranslate nohighlight">\(x\)</span> is never computed directly; the
+device holds <span class="math notranslate nohighlight">\(d\)</span> shares with</p>
+<div class="math notranslate nohighlight">
+\[x = x_1 \oplus x_2 \oplus \cdots \oplus x_d ,\]</div>
+<p>any <span class="math notranslate nohighlight">\(d - 1\)</span> of them uniformly random. No single sample depends on
+<span class="math notranslate nohighlight">\(x\)</span>, so first-order DPA fails. Chari et al. showed that the number of
+traces an attacker needs grows exponentially with <span class="math notranslate nohighlight">\(d\)</span> when the
+leakage is noisy. A first-order masked AES still leaks through the pair
+(mask, masked value): Thomas Messerges showed in 2000 that combining the two
+samples, here the product of their centred values, brings the attack back.
+That second-order attack is why masking orders and noise are now chosen
+together.</p>
+<p><em>Implementation:</em> <code class="docutils literal notranslate"><span class="pre">aes_power_traces(...,</span> <span class="pre">masked=True)</span></code> in
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.aes_power_traces" title="cybersecuritykit.sidechannel.systems.power.aes_power_traces"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.power.aes_power_traces()</span></code></a> leaks a
+fresh mask and the masked S-box output on separate samples, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.masking.second_order_cpa" title="cybersecuritykit.sidechannel.systems.masking.second_order_cpa"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.masking.second_order_cpa()</span></code></a> breaks
+it. The device masks only the targeted S-box output, with one mask and no
+leakage of the mask’s own computation; real masked AES masks every round and
+leaks through glitches as well.</p>
+<p><em>References:</em> L. Goubin and J. Patarin, “DES and differential power
+analysis: the duplication method”, <em>CHES ‘99</em>, LNCS 1717, 158–172 (1999).
+<a class="reference external" href="https://doi.org/10.1007/3-540-48059-5_15">DOI</a>. S. Chari, C. S. Jutla,
+J. R. Rao and P. Rohatgi, “Towards sound approaches to counteract
+power-analysis attacks”, <em>CRYPTO ‘99</em>, LNCS 1666, 398–412 (1999). <a class="reference external" href="https://doi.org/10.1007/3-540-48405-1_26">DOI</a>. T. S. Messerges, “Using
+second-order power analysis to attack DPA resistant software”, <em>CHES 2000</em>,
+LNCS 1965, 238–251 (2000). <a class="reference external" href="https://doi.org/10.1007/3-540-44499-8_19">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Goubin and Patarin, and Chari, Jutla, Rao and Rohatgi, proposed to split every secret into random shares, so no single sample depends on it. A first-order masked device computes S(p \oplus k) \oplus r and leaks r and S(p \oplus k) \oplus r separately. Correlation on one sample fails, but combining the two samples, as Messerges showed in 2000, brings the leak back."><img alt="" src="../_images/sphx_glr_plot_01_masking_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/countermeasures/plot_01_masking.html"><span class="doc">Masking and second-order attacks (1999)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Masking and second-order attacks (1999)</div>
+</div></div></section>
+<section id="song-wagner-and-tian-s-keystroke-timing-attack-on-ssh">
+<h2><a class="toc-backref" href="#id7" role="doc-backlink">2001 – Song, Wagner and Tian’s keystroke timing attack on SSH</a><a class="headerlink" href="#song-wagner-and-tian-s-keystroke-timing-attack-on-ssh" title="Link to this heading">#</a></h2>
+<p>SSH encrypts everything a user types, but in interactive mode sends each
+keystroke in its own packet the moment it is pressed. Dawn Song, David Wagner
+and Xuqing Tian showed that the gaps between packets are the gaps between
+keystrokes, and those depend on which keys are pressed: two keys typed with
+alternate hands follow each other quickly, two with the same finger slowly.
+They modelled the latency of each key pair as a Gaussian learned from users,
+and ranked candidate passwords with a hidden Markov model:</p>
+<div class="math notranslate nohighlight">
+\[\Pr[w \mid \tau_1, \ldots, \tau_{n-1}] \propto
+\prod_{i=1}^{n-1} \mathcal{N}\bigl(\tau_i;\, \mu_{w_i w_{i+1}},\, \sigma_{w_i w_{i+1}}^2\bigr).\]</div>
+<p>The timings leaked about one bit per key pair, enough to cut a password
+search fifty-fold. The attack showed that traffic analysis defeats
+encryption when timing follows the user, and SSH added keystroke-timing
+obfuscation in 2023 in response to it and its successors.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.keystroke.keystroke_latencies" title="cybersecuritykit.sidechannel.systems.keystroke.keystroke_latencies"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.keystroke.keystroke_latencies()</span></code></a>
+draws latencies from <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.keystroke.KEY_PAIR_LATENCIES" title="cybersecuritykit.sidechannel.systems.keystroke.KEY_PAIR_LATENCIES"><code class="xref py py-data docutils literal notranslate"><span class="pre">KEY_PAIR_LATENCIES</span></code></a>,
+a model with one Gaussian per hand-and-finger class, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.keystroke.keystroke_attack" title="cybersecuritykit.sidechannel.systems.keystroke.keystroke_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.keystroke.keystroke_attack()</span></code></a> ranks
+a dictionary by likelihood. The typist is a synthetic model and the
+“packets” are numbers; the paper learned per-pair statistics from real users
+and used them on a real network trace.</p>
+<p><em>References:</em> D. X. Song, D. Wagner and X. Tian, “Timing analysis of
+keystrokes and timing attacks on SSH”, <em>10th USENIX Security Symposium</em>
+(2001). <a class="reference external" href="https://www.usenix.org/conference/10th-usenix-security-symposium/timing-analysis-keystrokes-and-timing-attacks-ssh">Paper</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="SSH encrypts every keystroke, but in interactive mode sends each one in its own packet as soon as it is typed. Dawn Song, David Wagner and Xuqing Tian showed that the gaps between packets reveal the gaps between keys, and those depend on the keys: two keys on alternate hands follow each other quickly, two on the same finger slowly. A hidden Markov model over key pairs ranks candidate passwords."><img alt="" src="../_images/sphx_glr_plot_02_keystroke_timing_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/emanations/plot_02_keystroke_timing.html"><span class="doc">Song, Wagner and Tian’s keystroke timing attack on SSH (2001)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Song, Wagner and Tian's keystroke timing attack on SSH (2001)</div>
+</div></div></section>
+<section id="chari-rao-and-rohatgi-s-template-attacks">
+<h2><a class="toc-backref" href="#id8" role="doc-backlink">2002 – Chari, Rao and Rohatgi’s template attacks</a><a class="headerlink" href="#chari-rao-and-rohatgi-s-template-attacks" title="Link to this heading">#</a></h2>
+<p>DPA needs many victim traces because it learns the leakage while attacking.
+Suresh Chari, Josyula Rao and Pankaj Rohatgi split the two steps. An
+attacker with a copy of the device first <em>profiles</em> it: for every value
+<span class="math notranslate nohighlight">\(v\)</span> of the targeted intermediate she fits a multivariate Gaussian
+template <span class="math notranslate nohighlight">\((\mu_v, \Sigma_v)\)</span> to the samples that leak it. Then a
+handful of victim traces is classified by maximum likelihood over the key
+guesses:</p>
+<div class="math notranslate nohighlight">
+\[\hat k = \arg\max_k \sum_{j} \log \mathcal{N}\bigl(\mathbf{t}_j;\,
+\mu_{p_j \oplus k},\, \Sigma_{p_j \oplus k}\bigr).\]</div>
+<p>Templates are the strongest attack in an information-theoretic sense, and
+they set the worst case evaluators assume. Their modern successors are
+neural-network classifiers trained on the profiling device.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.templates.build_templates" title="cybersecuritykit.sidechannel.systems.templates.build_templates"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.templates.build_templates()</span></code></a>
+fits one mean per value of the AddRoundKey output byte <span class="math notranslate nohighlight">\(p \oplus k\)</span>
+on the samples whose class means vary most, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.templates.template_attack" title="cybersecuritykit.sidechannel.systems.templates.template_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.templates.template_attack()</span></code></a>
+scores every guess. The templates share one covariance pooled over all 256
+classes and use two points of interest; the paper fitted a covariance per
+class over many points.</p>
+<p><em>References:</em> S. Chari, J. R. Rao and P. Rohatgi, “Template attacks”,
+<em>CHES 2002</em>, LNCS 2523, 13–28 (2003). <a class="reference external" href="https://doi.org/10.1007/3-540-36400-5_3">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="An attacker with a copy of the device can do better than statistics over many victim traces. Suresh Chari, Josyula Rao and Pankaj Rohatgi profiled the copy first: for every value of the targeted byte they fit a multivariate Gaussian, a template, to the samples that leak it. A few victim traces are then classified by maximum likelihood."><img alt="" src="../_images/sphx_glr_plot_03_template_attack_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/power/plot_03_template_attack.html"><span class="doc">Chari, Rao and Rohatgi’s template attack (2002)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Chari, Rao and Rohatgi's template attack (2002)</div>
+</div></div></section>
+<section id="brumley-and-boneh-s-remote-timing-attack">
+<h2><a class="toc-backref" href="#id9" role="doc-backlink">2003 – Brumley and Boneh’s remote timing attack</a><a class="headerlink" href="#brumley-and-boneh-s-remote-timing-attack" title="Link to this heading">#</a></h2>
+<p>Kocher’s attack timed a device on the attacker’s desk. OpenSSL decrypted with
+the Chinese remainder theorem and Montgomery multiplication, and the network
+added jitter far larger than the effect, so servers were believed safe.
+David Brumley and Dan Boneh extracted a 1024-bit key from an OpenSSL server
+on the same local network. Werner Schindler had shown (2000) that the number
+of extra reductions grows as the base modulo <span class="math notranslate nohighlight">\(q\)</span> approaches <span class="math notranslate nohighlight">\(q\)</span>
+from below, and falls once it passes. Knowing the top bits of <span class="math notranslate nohighlight">\(q\)</span> in a
+guess <span class="math notranslate nohighlight">\(g\)</span>, they set the next bit in <span class="math notranslate nohighlight">\(g_{hi}\)</span> and compared:</p>
+<div class="math notranslate nohighlight">
+\[q_i = 0 \iff g &lt; q \le g_{hi} \iff T(g) - T(g_{hi})\ \text{is large}.\]</div>
+<p>Averaging each query over a neighbourhood of consecutive values and repeated
+samples beat the network noise. OpenSSL turned blinding on by default, and
+the paper showed that timing attacks are a network threat.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.remote.crt_timing_server" title="cybersecuritykit.sidechannel.systems.remote.crt_timing_server"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.remote.crt_timing_server()</span></code></a>
+simulates the decryption time of a toy RSA-CRT server with network jitter,
+and <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.remote.brumley_boneh_attack" title="cybersecuritykit.sidechannel.systems.remote.brumley_boneh_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.remote.brumley_boneh_attack()</span></code></a>
+recovers the smaller prime bit by bit. The server’s time is the extra
+reduction count alone, without OpenSSL’s Karatsuba-versus-schoolbook effect,
+and the last few bits are found by trial division where the paper used
+Coppersmith’s method after half the bits.</p>
+<p><em>References:</em> D. Brumley and D. Boneh, “Remote timing attacks are
+practical”, <em>Computer Networks</em> 48(5), 701–716 (2005); first published at
+the 12th USENIX Security Symposium (2003). <a class="reference external" href="https://doi.org/10.1016/j.comnet.2005.01.010">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Kocher&#x27;s attack needs the exponent to be applied directly to the message. OpenSSL used the Chinese remainder theorem, so many thought timing attacks needed physical access. David Brumley and Dan Boneh showed otherwise: when the ciphertext&#x27;s residue modulo the prime q is tiny, the exponentiation needs fewer extra reductions. By choosing ciphertexts just below and just above guesses for q, an attacker on the network learns q one bit at a time."><img alt="" src="../_images/sphx_glr_plot_02_brumley_boneh_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/timing/plot_02_brumley_boneh.html"><span class="doc">Brumley and Boneh’s remote timing attack on RSA-CRT (2003)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Brumley and Boneh's remote timing attack on RSA-CRT (2003)</div>
+</div></div></section>
+<section id="ishai-sahai-and-wagner-s-probing-model">
+<h2><a class="toc-backref" href="#id10" role="doc-backlink">2003 – Ishai, Sahai and Wagner’s probing model</a><a class="headerlink" href="#ishai-sahai-and-wagner-s-probing-model" title="Link to this heading">#</a></h2>
+<p>Masking needed a way to prove that it works. Yuval Ishai, Amit Sahai and
+David Wagner modelled the attacker as a <em>t-probing</em> adversary who reads the
+values on any <span class="math notranslate nohighlight">\(t\)</span> wires of a circuit during one run. A circuit is
+secure if the joint distribution of every set of <span class="math notranslate nohighlight">\(t\)</span> probes is
+independent of the secret. Linear operations on shares are easy; the
+challenge is AND. Their gadget multiplies <span class="math notranslate nohighlight">\(d\)</span> shares of
+<span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> with fresh randomness <span class="math notranslate nohighlight">\(r_{ij}\)</span> for <span class="math notranslate nohighlight">\(i&lt;j\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[r_{ji} = (r_{ij} \oplus a_i b_j) \oplus a_j b_i, \qquad
+c_i = a_i b_i \oplus \bigoplus_{j \ne i} r_{ij}.\]</div>
+<p>ISW proved security against <span class="math notranslate nohighlight">\(t\)</span> probes with <span class="math notranslate nohighlight">\(d = 2t + 1\)</span> shares;
+Barthe et al. (2016) showed <span class="math notranslate nohighlight">\(d = t + 1\)</span> suffices for the gadget alone.
+Composing such gadgets gives any circuit <span class="math notranslate nohighlight">\(t\)</span>-probing security at a cost
+of <span class="math notranslate nohighlight">\(O(t^2)\)</span> per gate. Duc, Dziembowski and Faust proved in 2014 that
+probing security implies security against noisy leakage, which tied the
+model to the DPA of real devices.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.probing.boolean_shares" title="cybersecuritykit.sidechannel.systems.probing.boolean_shares"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.probing.boolean_shares()</span></code></a>
+splits a bit into shares, <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.probing.isw_and" title="cybersecuritykit.sidechannel.systems.probing.isw_and"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.probing.isw_and()</span></code></a>
+is the ISW gadget, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.probing.probing_check" title="cybersecuritykit.sidechannel.systems.probing.probing_check"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.probing.probing_check()</span></code></a> enumerates
+every probe set and every randomness value of the ISW and a naive gadget.
+Exhaustive checking only works for two or three shares; tools such as
+maskVerif prove larger gadgets symbolically.</p>
+<p><em>References:</em> Y. Ishai, A. Sahai and D. Wagner, “Private circuits: securing
+hardware against probing attacks”, <em>CRYPTO 2003</em>, LNCS 2729, 463–481
+(2003). <a class="reference external" href="https://doi.org/10.1007/978-3-540-45146-4_27">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Masking needed a proof. Yuval Ishai, Amit Sahai and David Wagner modelled the attacker as reading any t wires of a circuit, and gave an AND gadget on t + 1 shares in which every set of t probes is independent of the secret. A naive gadget that recombines shares fails at the first probe."><img alt="" src="../_images/sphx_glr_plot_02_isw_probing_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/countermeasures/plot_02_isw_probing.html"><span class="doc">Ishai, Sahai and Wagner’s probing model (2003)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Ishai, Sahai and Wagner's probing model (2003)</div>
+</div></div></section>
+<section id="brier-clavier-and-olivier-s-correlation-power-analysis">
+<h2><a class="toc-backref" href="#id11" role="doc-backlink">2004 – Brier, Clavier and Olivier’s correlation power analysis</a><a class="headerlink" href="#brier-clavier-and-olivier-s-correlation-power-analysis" title="Link to this heading">#</a></h2>
+<p>DPA uses one bit of the predicted intermediate and treats the rest as noise.
+Eric Brier, Christophe Clavier and Francis Olivier used a leakage model
+instead: CMOS power is roughly linear in the number of switching bits, so
+they correlated each sample with the predicted Hamming weight (or Hamming
+distance) for every key guess:</p>
+<div class="math notranslate nohighlight">
+\[\rho_k(t) = \frac{\operatorname{cov}\bigl(T(t),\, \mathrm{HW}(S(p \oplus k))\bigr)}
+{\sigma_{T(t)}\, \sigma_{\mathrm{HW}(S(p \oplus k))}}, \qquad
+\hat k = \arg\max_k \max_t |\rho_k(t)|.\]</div>
+<p>Using all eight bits needs far fewer traces than DPA, avoids DPA’s ghost
+peaks, and the size of the correlation predicts how many traces any attack
+needs. CPA became the workhorse of side-channel evaluation.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.cpa_attack" title="cybersecuritykit.sidechannel.systems.power.cpa_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.power.cpa_attack()</span></code></a>
+correlates every sample with the Hamming weight of
+<span class="math notranslate nohighlight">\(S(p_i \oplus k)\)</span> on the traces of
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.aes_power_traces" title="cybersecuritykit.sidechannel.systems.power.aes_power_traces"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.power.aes_power_traces()</span></code></a>. The
+simulated device leaks the Hamming weight exactly, so the model is perfect;
+real devices leak a mixture of weight and distance with unknown
+coefficients.</p>
+<p><em>References:</em> E. Brier, C. Clavier and F. Olivier, “Correlation power
+analysis with a leakage model”, <em>CHES 2004</em>, LNCS 3156, 16–29 (2004). <a class="reference external" href="https://doi.org/10.1007/978-3-540-28632-5_2">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="DPA splits traces on a single bit and throws the other seven away. Eric Brier, Christophe Clavier and Francis Olivier used a leakage model instead: the Pearson correlation between the traces and the predicted Hamming weight \mathrm{HW}(S(p \oplus k)) for each guess k. Using all eight bits, it needs far fewer traces."><img alt="" src="../_images/sphx_glr_plot_04_correlation_power_analysis_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/power/plot_04_correlation_power_analysis.html"><span class="doc">Brier, Clavier and Olivier’s correlation power analysis (2004)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Brier, Clavier and Olivier's correlation power analysis (2004)</div>
+</div></div></section>
+<section id="bernstein-s-aes-cache-timing-attack">
+<h2><a class="toc-backref" href="#id12" role="doc-backlink">2005 – Bernstein’s AES cache-timing attack</a><a class="headerlink" href="#bernstein-s-aes-cache-timing-attack" title="Link to this heading">#</a></h2>
+<p>Fast AES software uses lookup tables indexed by <span class="math notranslate nohighlight">\(p_i \oplus k_i\)</span> in the
+first round. Whether a lookup hits the cache depends on that index, so the
+encryption time depends on the key, even though the code has no branch on
+secret data. Daniel Bernstein profiled an identical server with a known key
+<span class="math notranslate nohighlight">\(k'\)</span>, recording the mean time <span class="math notranslate nohighlight">\(\bar t'_i(v)\)</span> for each value of
+each plaintext byte, then collected the same profile <span class="math notranslate nohighlight">\(\bar t_i(v)\)</span> from
+the target. The target’s profile is the reference shifted by
+<span class="math notranslate nohighlight">\(k_i \oplus k'_i\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\hat k_i = k'_i \oplus \arg\max_{\delta}
+\sum_v \bigl(\bar t_i(v) - \bar t_i\bigr)\bigl(\bar t'_i(v \oplus \delta) - \bar t'_i\bigr).\]</div>
+<p>He recovered a full AES key from an OpenSSL server across a network. The
+same year Dag Arne Osvik, Adi Shamir and Eran Tromer introduced
+<em>prime+probe</em>: an attacker on the same machine fills cache sets with her own
+data, lets the victim run, and times her own reloads to see which sets the
+victim touched. Yarom and Falkner’s <em>Flush+Reload</em> (2014) sharpened this to
+single cache lines of shared memory, and Kocher’s and Lipp’s <em>Spectre</em> and
+<em>Meltdown</em> (2018) used the same cache channel to read data the processor
+had touched only speculatively. Rowhammer (Kim et al., 2014) showed the
+reverse direction, memory accesses that cause faults rather than leak.
+Bernstein’s attack is why AES moved into constant-time instructions
+(AES-NI) and bitsliced software.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.cache.cache_timing_device" title="cybersecuritykit.sidechannel.systems.cache.cache_timing_device"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.cache.cache_timing_device()</span></code></a>
+simulates an AES server whose time depends on the cache lines and table
+entries its first-round lookups touch,
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.cache.timing_profile" title="cybersecuritykit.sidechannel.systems.cache.timing_profile"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.cache.timing_profile()</span></code></a> records the
+per-byte profile, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.cache.bernstein_attack" title="cybersecuritykit.sidechannel.systems.cache.bernstein_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.cache.bernstein_attack()</span></code></a> correlates
+profiles. Each machine draws fixed line and entry delays from its seed, plus noise;
+real cache behaviour involves associativity, prefetching and the operating
+system. Prime+probe, Flush+Reload, Rowhammer and Spectre are described here
+only.</p>
+<p><em>References:</em> D. J. Bernstein, “Cache-timing attacks on AES”, technical
+report (2005). <a class="reference external" href="https://cr.yp.to/antiforgery/cachetiming-20050414.pdf">Paper</a>.
+D. A. Osvik, A. Shamir and E. Tromer, “Cache attacks and countermeasures:
+the case of AES”, <em>CT-RSA 2006</em>, LNCS 3860, 1–20 (2006). <a class="reference external" href="https://doi.org/10.1007/11605805_1">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Fast AES software looks up tables indexed by p_i \oplus k_i. Whether a lookup hits the cache depends on that index, so the encryption time depends on the key. Daniel Bernstein profiled a server he controlled with a known key, recording the mean time for every value of every plaintext byte, then collected the same profile from the target. The target&#x27;s profile is the reference one shifted by k_i \oplus k&#x27;_i, and correlating the two gives each key byte."><img alt="" src="../_images/sphx_glr_plot_03_bernstein_cache_timing_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/timing/plot_03_bernstein_cache_timing.html"><span class="doc">Bernstein’s AES cache-timing attack (2005)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Bernstein's AES cache-timing attack (2005)</div>
+</div></div></section>
+<section id="tvla-leakage-assessment-by-welch-s-t-test">
+<h2><a class="toc-backref" href="#id13" role="doc-backlink">2011 – TVLA: leakage assessment by Welch’s t-test</a><a class="headerlink" href="#tvla-leakage-assessment-by-welch-s-t-test" title="Link to this heading">#</a></h2>
+<p>Certifying a device by running every known attack is slow and never
+complete. At NIST’s 2011 Non-Invasive Attack Testing workshop, Gilbert
+Goodwill, Benjamin Jun, Josh Jaffe and Pankaj Rohatgi of Cryptography
+Research proposed Test Vector Leakage Assessment. It asks only whether the
+power consumption depends on the data at all: record traces for one fixed
+input and for random inputs, interleaved, and compute Welch’s <span class="math notranslate nohighlight">\(t\)</span>
+statistic at every sample,</p>
+<div class="math notranslate nohighlight">
+\[t = \frac{\bar X_{\text{fixed}} - \bar X_{\text{random}}}
+{\sqrt{s^2_{\text{fixed}} / n_{\text{fixed}} + s^2_{\text{random}} / n_{\text{random}}}},
+\qquad |t| &gt; 4.5 \Rightarrow \text{leak}.\]</div>
+<p>The threshold 4.5 keeps the false-positive rate per sample near
+<span class="math notranslate nohighlight">\(10^{-5}\)</span>. A failed test does not give a key, but a passed test rules
+out a whole class of first-order attacks. TVLA became the basis of the ISO
+17825 testing standard; higher-order variants test masked devices.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.tvla.tvla" title="cybersecuritykit.sidechannel.systems.tvla.tvla"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.tvla.tvla()</span></code></a> runs
+the fixed-versus-random test on two sets of traces from
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.power.aes_power_traces" title="cybersecuritykit.sidechannel.systems.power.aes_power_traces"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.power.aes_power_traces()</span></code></a>, with
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.tvla.TVLA_THRESHOLD" title="cybersecuritykit.sidechannel.systems.tvla.TVLA_THRESHOLD"><code class="xref py py-data docutils literal notranslate"><span class="pre">TVLA_THRESHOLD</span></code></a> as the
+threshold. The test is first order and on one pair of sets; the methodology
+repeats it on two independent sets and on several specific intermediates.</p>
+<p><em>References:</em> G. Goodwill, B. Jun, J. Jaffe and P. Rohatgi, “A testing
+methodology for side-channel resistance validation”, <em>NIST Non-Invasive
+Attack Testing Workshop</em> (2011). <a class="reference external" href="https://csrc.nist.gov/csrc/media/events/non-invasive-attack-testing-workshop/documents/08_goodwill.pdf">Paper</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Running every known attack is no way to certify a device. Goodwill, Jun, Jaffe and Rohatgi proposed a test that needs no attack at all: record traces for a fixed plaintext and for random ones, and compute Welch&#x27;s t statistic at every sample. If any |t| exceeds 4.5, the device leaks."><img alt="" src="../_images/sphx_glr_plot_03_tvla_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/countermeasures/plot_03_tvla.html"><span class="doc">Test vector leakage assessment by Welch’s t-test (2011)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Test vector leakage assessment by Welch's t-test (2011)</div>
+</div></div></section>
+<section id="lucky-thirteen-a-timing-padding-oracle-in-tls">
+<h2><a class="toc-backref" href="#id14" role="doc-backlink">2013 – Lucky Thirteen: a timing padding oracle in TLS</a><a class="headerlink" href="#lucky-thirteen-a-timing-padding-oracle-in-tls" title="Link to this heading">#</a></h2>
+<p>Vaudenay’s 2002 padding oracle had been fixed in TLS by sending one error
+for bad padding and bad MACs, and by computing the MAC even when the padding
+was wrong. Nadhem AlFardan and Kenneth Paterson showed that the fix still
+leaked. With invalid padding the receiver assumes no padding, so the
+HMAC-SHA-1 runs over more bytes, and the number of compression functions,</p>
+<div class="math notranslate nohighlight">
+\[\text{compressions}(\ell) = \Bigl\lfloor \frac{64 + 13 + \ell + 9 + 63}{64} \Bigr\rfloor,
+\qquad \ell = \text{payload bytes after stripping the padding},\]</div>
+<p>can grow by one: about a microsecond, visible on a local network. The 13
+bytes of TLS header in the MAC are what put the boundary where the attacker
+can use it. By xoring guesses into the previous ciphertext block and timing
+the response, the attacker recovers plaintext bytes from the end of a block.
+Fixing it took constant-time MAC verification across every TLS library, and
+TLS 1.3 removed CBC mode altogether. HMAC itself is taught in <a class="reference external" href="https://cpoli.github.io/blockchainkit/history/crypto_breakthroughs.html#hmac-keyed-hashing-done-right">blockchainkit’s
+HMAC entry</a>.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.lucky13.tls_cbc_seal" title="cybersecuritykit.sidechannel.systems.lucky13.tls_cbc_seal"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.lucky13.tls_cbc_seal()</span></code></a>
+builds a MAC-then-encrypt record with the AES-CBC of
+<a class="reference internal" href="../api/symmetric.html#module-cybersecuritykit.symmetric" title="cybersecuritykit.symmetric"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.symmetric</span></code></a> and stdlib HMAC-SHA-1,
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.lucky13.lucky13_receiver" title="cybersecuritykit.sidechannel.systems.lucky13.lucky13_receiver"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.lucky13.lucky13_receiver()</span></code></a>
+reports the compression count plus noise, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.lucky13.lucky13_attack" title="cybersecuritykit.sidechannel.systems.lucky13.lucky13_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.lucky13.lucky13_attack()</span></code></a> recovers
+the trailing plaintext bytes of a block. Each guess is a fresh simulated record
+with no session to tear down; in real TLS every error ends the connection,
+so the attack needs a client that repeats its request.</p>
+<p><em>References:</em> N. J. AlFardan and K. G. Paterson, “Lucky Thirteen: breaking
+the TLS and DTLS record protocols”, <em>IEEE Symposium on Security and Privacy</em>,
+526–540 (2013). <a class="reference external" href="https://doi.org/10.1109/SP.2013.42">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="TLS with CBC mode checks the padding and then the MAC, and returns the same error either way. Nadhem AlFardan and Kenneth Paterson found that the MAC still runs over a different number of bytes: invalid padding is treated as one byte, so the MAC covers more data and can need one more SHA-1 compression. That extra time is a padding oracle. Thirteen, the length of the TLS header in the MAC, is what makes the boundary fall where an attacker can use it."><img alt="" src="../_images/sphx_glr_plot_04_lucky_thirteen_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/timing/plot_04_lucky_thirteen.html"><span class="doc">Lucky Thirteen: a timing padding oracle in TLS (2013)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Lucky Thirteen: a timing padding oracle in TLS (2013)</div>
+</div></div></section>
+<section id="genkin-shamir-and-tromer-s-acoustic-cryptanalysis">
+<h2><a class="toc-backref" href="#id15" role="doc-backlink">2014 – Genkin, Shamir and Tromer’s acoustic cryptanalysis</a><a class="headerlink" href="#genkin-shamir-and-tromer-s-acoustic-cryptanalysis" title="Link to this heading">#</a></h2>
+<p>Computers make high-pitched noise as their voltage regulators respond to
+the processor’s load. Daniel Genkin, Adi Shamir and Eran Tromer recorded a
+laptop decrypting with GnuPG, using a parabolic microphone from four metres
+and later a phone placed next to it, and extracted 4096-bit RSA keys in an
+hour. They chose ciphertexts so that, during the exponentiation modulo
+<span class="math notranslate nohighlight">\(q\)</span>, the operand has many zero limbs exactly when the next bit of
+<span class="math notranslate nohighlight">\(q\)</span> is set, which changes the processor’s load and shifts the
+spectrum. With the known top bits <span class="math notranslate nohighlight">\(q_{\text{top}}\)</span> they send</p>
+<div class="math notranslate nohighlight">
+\[c = (\text{known prefix} \,\|\, 0 \,\|\, 1 1 \cdots 1), \qquad
+q_i = 1 \iff c &lt; q \iff c \bmod q = c ,\]</div>
+<p>so when the bit is one the residue keeps all its ones, and the tone is
+distinctive. GnuPG added ciphertext blinding
+in response, and the authors went on to extract keys through the laptop’s
+ground potential and its electromagnetic field.</p>
+<p><em>Implementation:</em> <a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.acoustic.acoustic_decryption_device" title="cybersecuritykit.sidechannel.systems.acoustic.acoustic_decryption_device"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.acoustic.acoustic_decryption_device()</span></code></a>
+returns a tone frequency that falls with the Hamming weight of
+<span class="math notranslate nohighlight">\(c \bmod q\)</span>, and
+<a class="reference internal" href="../api/sidechannel.html#cybersecuritykit.sidechannel.systems.acoustic.acoustic_attack" title="cybersecuritykit.sidechannel.systems.acoustic.acoustic_attack"><code class="xref py py-func docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel.systems.acoustic.acoustic_attack()</span></code></a> recovers
+<span class="math notranslate nohighlight">\(q\)</span> bit by bit. The “sound” is one number per decryption; the real
+attack analyses spectrograms of audio recordings, and the leakage comes
+from GnuPG’s multiplication routine rather than a Hamming weight.</p>
+<p><em>References:</em> D. Genkin, A. Shamir and E. Tromer, “RSA key extraction via
+low-bandwidth acoustic cryptanalysis”, <em>CRYPTO 2014</em>, LNCS 8616, 444–461
+(2014). <a class="reference external" href="https://doi.org/10.1007/978-3-662-44371-2_25">DOI</a>.</p>
+<div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Laptops whine, and the pitch of the whine depends on what the processor computes. Daniel Genkin, Adi Shamir and Eran Tromer recorded a laptop running GnuPG and extracted 4096-bit RSA keys from the sound. They chose ciphertexts so that, during decryption modulo q, the residue&#x27;s bit pattern depends on one bit of q, and that changed the tone."><img alt="" src="../_images/sphx_glr_plot_03_acoustic_cryptanalysis_thumb.png" />
+<p><a class="reference internal" href="../api/gallery/sidechannel/emanations/plot_03_acoustic_cryptanalysis.html"><span class="doc">Genkin, Shamir and Tromer’s acoustic cryptanalysis of RSA (2014)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Genkin, Shamir and Tromer's acoustic cryptanalysis of RSA (2014)</div>
+</div></div></section>
 </section>
 
 
@@ -560,9 +1050,35 @@ each entry links to the code and the gallery example that reproduce it.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#van-eck-s-electromagnetic-eavesdropping-on-video-displays">1985 – Van Eck’s electromagnetic eavesdropping on video displays</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kocher-s-timing-attack-on-modular-exponentiation">1996 – Kocher’s timing attack on modular exponentiation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#boneh-demillo-and-lipton-s-fault-attack-on-rsa-crt">1997 – Boneh, DeMillo and Lipton’s fault attack on RSA-CRT</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#biham-and-shamir-s-differential-fault-analysis">1997 – Biham and Shamir’s differential fault analysis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kocher-jaffe-and-jun-s-simple-and-differential-power-analysis">1999 – Kocher, Jaffe and Jun’s simple and differential power analysis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#masking-splitting-secrets-into-random-shares">1999 – Masking: splitting secrets into random shares</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#song-wagner-and-tian-s-keystroke-timing-attack-on-ssh">2001 – Song, Wagner and Tian’s keystroke timing attack on SSH</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chari-rao-and-rohatgi-s-template-attacks">2002 – Chari, Rao and Rohatgi’s template attacks</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#brumley-and-boneh-s-remote-timing-attack">2003 – Brumley and Boneh’s remote timing attack</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ishai-sahai-and-wagner-s-probing-model">2003 – Ishai, Sahai and Wagner’s probing model</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#brier-clavier-and-olivier-s-correlation-power-analysis">2004 – Brier, Clavier and Olivier’s correlation power analysis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bernstein-s-aes-cache-timing-attack">2005 – Bernstein’s AES cache-timing attack</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tvla-leakage-assessment-by-welch-s-t-test">2011 – TVLA: leakage assessment by Welch’s t-test</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lucky-thirteen-a-timing-padding-oracle-in-tls">2013 – Lucky Thirteen: a timing padding oracle in TLS</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#genkin-shamir-and-tromer-s-acoustic-cryptanalysis">2014 – Genkin, Shamir and Tromer’s acoustic cryptanalysis</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -586,8 +1102,8 @@ each entry links to the code and the gallery example that reproduce it.</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -607,7 +1123,8 @@ each entry links to the code and the gallery example that reproduce it.</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -620,7 +1137,7 @@ each entry links to the code and the gallery example that reproduce it.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

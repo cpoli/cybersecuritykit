@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_api_gallery_software_overflows:
+
+Buffer overflows
+----------------
+
+Anderson's 1972 warning, the fingerd overflow of the Morris worm and Aleph One's
+stack smashing, all on the toy VM.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="James P. Anderson&#x27;s report for the US Air Force described the attack that would dominate software security for forty years: a supervisor routine that &quot;does not check the source and destination addresses properly&quot; lets a user write past a buffer and over data the supervisor trusts. The toy monitor reads a length byte and then that many bytes into an 8-byte buffer that sits right in front of a privileged flag. Asking for 9 bytes sets the flag:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/overflows/images/thumb/sphx_glr_plot_01_anderson_overflow_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/overflows/plot_01_anderson_overflow`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Anderson's unchecked-length overflow (Anderson, 1972)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="On 2 November 1988 Robert Morris&#x27;s worm reached about six thousand Unix hosts. One of its ways in was fingerd, which read the request line with gets(buf) into a 512-byte stack buffer. The worm sent 536 bytes: VAX code that ran execve(&quot;/bin/sh&quot;), followed by a return address pointing back into the buffer. When main returned, it returned into the attacker&#x27;s code:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/overflows/images/thumb/sphx_glr_plot_03_morris_worm_fingerd_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/overflows/plot_03_morris_worm_fingerd`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Morris worm's fingerd overflow (Spafford, 1989)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="&quot;Smashing the Stack for Fun and Profit&quot;, in Phrack 49, turned the fingerd trick into a recipe. The attacker cannot know the buffer&#x27;s address exactly: environment variables and arguments shift the stack by an unknown d bytes. So the payload starts with a NOP sled of s no-operation bytes and returns to the guessed address; any landing point in the sled slides into the shellcode. With d uniform on 0 \dots J,">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/overflows/images/thumb/sphx_glr_plot_05_aleph_one_stack_smashing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/overflows/plot_05_aleph_one_stack_smashing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Aleph One's stack smashing (Aleph One, 1996)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/software/overflows/plot_01_anderson_overflow
+   /api/gallery/software/overflows/plot_03_morris_worm_fingerd
+   /api/gallery/software/overflows/plot_05_aleph_one_stack_smashing
+

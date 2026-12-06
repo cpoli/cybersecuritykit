@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.981610Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.981610Z",
+      "mimetype": null,
+      "name": "plot_02_denning_sacco.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/authentication/plot_02_denning_sacco.ipynb",
+      "size": 3880,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.981851Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.981851Z",
+      "mimetype": null,
+      "name": "plot_04_bellare_rogaway.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/authentication/plot_04_bellare_rogaway.ipynb",
+      "size": 3645,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.981510Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.981510Z",
+      "mimetype": null,
+      "name": "plot_01_needham_schroeder.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/authentication/plot_01_needham_schroeder.ipynb",
+      "size": 3498,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.981721Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.981721Z",
+      "mimetype": null,
+      "name": "plot_03_kerberos.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/authentication/plot_03_kerberos.ipynb",
+      "size": 4703,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.021514Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.022356Z",
+  "mimetype": null,
+  "name": "authentication",
+  "path": "jupyterlite_contents/api/gallery/protocols/authentication",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_api_gallery_symmetric_standards:
+
+Standards
+---------
+
+The two federal block-cipher standards, DES and AES, checked against their
+published test vectors.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In 1977 the US National Bureau of Standards published DES, IBM&#x27;s 16-round Feistel cipher on 64-bit blocks with a 56-bit key. Its eight S-boxes were designed, it later emerged, to resist differential cryptanalysis, then known only inside IBM and the NSA. Two algebraic facts hold for every key:">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/standards/images/thumb/sphx_glr_plot_04_des_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/standards/plot_04_des`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Data Encryption Standard (NBS, 1977)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="NIST&#x27;s open competition for a DES successor ended in 2001 with Rijndael, by Joan Daemen and Vincent Rijmen, as FIPS 197. It is a substitution-permutation network on a 4 \times 4 byte state: SubBytes inverts in \mathrm{GF}(2^8) and applies an affine map, ShiftRows and MixColumns spread bytes so that two rounds already involve every input byte, and the wide trail design bounds every differential and linear trail. The S-box is">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/standards/images/thumb/sphx_glr_plot_14_aes_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/standards/plot_14_aes`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Advanced Encryption Standard (Daemen and Rijmen, 2001)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/symmetric/standards/plot_04_des
+   /api/gallery/symmetric/standards/plot_14_aes
+

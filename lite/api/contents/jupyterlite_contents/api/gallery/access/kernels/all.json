@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.964005Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.964005Z",
+      "mimetype": null,
+      "name": "plot_03_anderson_reference_monitor.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/kernels/plot_03_anderson_reference_monitor.ipynb",
+      "size": 4505,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.964135Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.964135Z",
+      "mimetype": null,
+      "name": "plot_05_saltzer_schroeder_least_privilege.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/kernels/plot_05_saltzer_schroeder_least_privilege.ipynb",
+      "size": 3944,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.964254Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.964254Z",
+      "mimetype": null,
+      "name": "plot_10_orange_book_tcsec.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/kernels/plot_10_orange_book_tcsec.ipynb",
+      "size": 4242,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.988348Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.989152Z",
+  "mimetype": null,
+  "name": "kernels",
+  "path": "jupyterlite_contents/api/gallery/access/kernels",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

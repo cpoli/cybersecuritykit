@@ -1,0 +1,105 @@
+
+
+.. _sphx_glr_api_gallery_access_policies:
+
+Roles, credentials, attributes and relationships
+------------------------------------------------
+
+Role-based access control, PolicyMaker trust management, XACML attribute-based
+access control and Zanzibar relation tuples.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Ferraiolo and Kuhn observed that in most organizations access follows the job, not the person. Permissions attach to roles, users are assigned roles, and an administrator maintains two small relations instead of one large matrix:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/policies/images/thumb/sphx_glr_plot_14_ferraiolo_kuhn_rbac_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/policies/plot_14_ferraiolo_kuhn_rbac`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Role-based access control (Ferraiolo and Kuhn, 1992)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="An access control list binds rights to names, so a server that receives a signed request must first find out whose key it is. Blaze, Feigenbaum and Lacy skipped that step. Local policy and signed credentials are both assertions of the form &quot;this authorizer trusts these keys for actions meeting these conditions&quot;, and a compliance checker asks whether the policy, through some chain of credentials, supports the request:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/policies/images/thumb/sphx_glr_plot_15_blaze_policymaker_trust_management_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/policies/plot_15_blaze_policymaker_trust_management`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Trust management with PolicyMaker (Blaze, Feigenbaum and Lacy, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="XACML 1.0, an OASIS standard of February 2003, decides each request from attributes of the subject, the resource, the action and the environment. A rule has a target, a set of attribute tests, and an effect, Permit or Deny. When rules disagree a combining algorithm settles it. Under deny-overrides,">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/policies/images/thumb/sphx_glr_plot_16_xacml_abac_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/policies/plot_16_xacml_abac`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">XACML and attribute-based access control (OASIS, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Google&#x27;s Zanzibar stores every access fact as a relation tuple object#relation@user, where the user may itself be a set of users such as group:eng#member. Each namespace rewrites a relation in terms of others, so that every editor is a viewer and the viewers of a folder view its documents. A check is a search of the tuple graph:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/policies/images/thumb/sphx_glr_plot_17_zanzibar_rebac_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/policies/plot_17_zanzibar_rebac`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Zanzibar and relationship-based access control (Pang et al., 2019)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/access/policies/plot_14_ferraiolo_kuhn_rbac
+   /api/gallery/access/policies/plot_15_blaze_policymaker_trust_management
+   /api/gallery/access/policies/plot_16_xacml_abac
+   /api/gallery/access/policies/plot_17_zanzibar_rebac
+

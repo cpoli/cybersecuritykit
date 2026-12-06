@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975679Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975679Z",
+      "mimetype": null,
+      "name": "plot_02_zmap.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/scanning/plot_02_zmap.ipynb",
+      "size": 3590,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.975572Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.975572Z",
+      "mimetype": null,
+      "name": "plot_01_nmap_scan_types.ipynb",
+      "path": "jupyterlite_contents/api/gallery/network/scanning/plot_01_nmap_scan_types.ipynb",
+      "size": 3780,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.010966Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.011224Z",
+  "mimetype": null,
+  "name": "scanning",
+  "path": "jupyterlite_contents/api/gallery/network/scanning",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

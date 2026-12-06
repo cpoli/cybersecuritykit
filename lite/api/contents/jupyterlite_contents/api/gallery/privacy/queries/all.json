@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.980747Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.980747Z",
+      "mimetype": null,
+      "name": "plot_04_census_reconstruction.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/queries/plot_04_census_reconstruction.ipynb",
+      "size": 5195,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.980496Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.980496Z",
+      "mimetype": null,
+      "name": "plot_02_tracker.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/queries/plot_02_tracker.ipynb",
+      "size": 5068,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.980621Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.980621Z",
+      "mimetype": null,
+      "name": "plot_03_dinur_nissim.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/queries/plot_03_dinur_nissim.ipynb",
+      "size": 3893,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.019438Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.019922Z",
+  "mimetype": null,
+  "name": "queries",
+  "path": "jupyterlite_contents/api/gallery/privacy/queries",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

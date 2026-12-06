@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.988755Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.988755Z",
+      "mimetype": null,
+      "name": "plot_07_stackguard_canaries.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/defences/plot_07_stackguard_canaries.ipynb",
+      "size": 4642,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.989291Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.989291Z",
+      "mimetype": null,
+      "name": "plot_13_control_flow_integrity.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/defences/plot_13_control_flow_integrity.ipynb",
+      "size": 4949,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.989021Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.989021Z",
+      "mimetype": null,
+      "name": "plot_11_pax_aslr.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/defences/plot_11_pax_aslr.ipynb",
+      "size": 4369,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.989159Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.989159Z",
+      "mimetype": null,
+      "name": "plot_12_wx_non_executable_memory.ipynb",
+      "path": "jupyterlite_contents/api/gallery/software/defences/plot_12_wx_non_executable_memory.ipynb",
+      "size": 3628,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.035783Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.036558Z",
+  "mimetype": null,
+  "name": "defences",
+  "path": "jupyterlite_contents/api/gallery/software/defences",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

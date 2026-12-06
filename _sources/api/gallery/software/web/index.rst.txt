@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_api_gallery_software_web:
+
+Injection on the web
+--------------------
+
+SQL injection and reflected cross-site scripting on a toy query language and a
+toy template engine.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In Phrack 54 (December 1998) rain.forest.puppy showed that web pages which paste form fields into SQL let the user write SQL. A login page that builds">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/web/images/thumb/sphx_glr_plot_08_sql_injection_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/web/plot_08_sql_injection`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">SQL injection (rain.forest.puppy, 1998)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="CERT advisory CA-2000-02 (February 2000), &quot;Malicious HTML Tags Embedded in Client Web Requests&quot;, described pages that echo a request&#x27;s text into the HTML they return. A link whose search term is a &lt;script&gt; element makes the trusted site serve the attacker&#x27;s script, which then runs with the site&#x27;s cookies; the advisory notes the problem &quot;has also been described as &#x27;cross-site&#x27; scripting&quot;. The fix is output encoding: every value is escaped before it enters the page, so the five characters that change HTML structure become entities,">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/web/images/thumb/sphx_glr_plot_10_cross_site_scripting_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/web/plot_10_cross_site_scripting`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Cross-site scripting (CERT CA-2000-02, 2000)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/software/web/plot_08_sql_injection
+   /api/gallery/software/web/plot_10_cross_site_scripting
+

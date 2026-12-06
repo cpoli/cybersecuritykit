@@ -7,6 +7,19 @@ Gallery examples for :mod:`cybersecuritykit.access`. Each one reproduces a break
 :doc:`the history page </history/access_breakthroughs>`, on toy keys, simulated
 systems or synthetic data.
 
+The examples are numbered in the order of the history page and grouped by family:
+
+- *Discretionary access control* (01, 02, 12): capabilities, the access matrix
+  and the confused deputy.
+- *Security kernels and evaluation* (03, 05, 10): the reference monitor, least
+  privilege and the Orange Book.
+- *Lattices and information flow* (04, 08, 09): Bell-LaPadula, Biba and
+  noninterference.
+- *The safety problem* (06, 07): HRU and take-grant.
+- *Commercial policies* (11, 13): Clark-Wilson and the Chinese wall.
+- *Roles, credentials, attributes and relationships* (14-17): RBAC,
+  PolicyMaker, XACML and Zanzibar.
+
 Each script is self-contained: download it as a Python file or a notebook, or run
 it in the browser with JupyterLite.
 
@@ -28,6 +41,451 @@ it in the browser with JupyterLite.
 
     </div>
 
+Commercial policies
+-------------------
+
+Clark-Wilson well-formed transactions and the Brewer-Nash Chinese wall.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Clark and Wilson argued that commercial integrity is not about levels. A bank cares that money moves only through well-formed transactions, and that no one person can both enter and approve a payment (separation of duty). Constrained data items (CDIs) change only through transformation procedures (TPs) certified to keep the state valid. A user may run a TP only on the CDIs a triple allows:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/commercial/images/thumb/sphx_glr_plot_11_clark_wilson_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/commercial/plot_11_clark_wilson`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Clark-Wilson integrity (Clark and Wilson, 1987)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A consultant may advise any company, but after seeing one bank&#x27;s data must not see a competing bank&#x27;s. Brewer and Nash formalized this rule from the City of London. Objects belong to company datasets, and companies to conflict-of-interest classes. A subject with access history H_s may read an object if it has already accessed that company, or no company in the same class:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/commercial/images/thumb/sphx_glr_plot_13_brewer_nash_chinese_wall_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/commercial/plot_13_brewer_nash_chinese_wall`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Chinese wall (Brewer and Nash, 1989)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Discretionary access control
+----------------------------
+
+Capabilities, Lampson's access matrix and the confused deputy: who holds a
+right, and on whose behalf it is used.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A process in Dennis and Van Horn&#x27;s supervisor runs inside a sphere of protection: its C-list of capabilities, each naming one object and the rights it grants. The process names an object only by its index in its own C-list, so an object that is not in the list cannot be named at all. A capability can be passed on with fewer rights, never with more:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/discretionary/images/thumb/sphx_glr_plot_01_dennis_van_horn_capabilities_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/discretionary/plot_01_dennis_van_horn_capabilities`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Capabilities (Dennis and Van Horn, 1966)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Lampson described the protection state of any system as one matrix A, with a row per subject and a column per object. Each entry lists what the subject may do to the object:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/discretionary/images/thumb/sphx_glr_plot_02_lampson_access_matrix_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/discretionary/plot_02_lampson_access_matrix`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The access matrix (Lampson, 1971)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="At Tymshare, a compiler ran with a &quot;home files&quot; licence so that it could write a statistics file in its own directory, SYSX. A user asked it to write debugging output to SYSX/BILL, the billing file, and it did. The compiler held one bag of authority and served two masters. Under access control lists the deputy checks its own rights; with capabilities it uses the caller&#x27;s:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/discretionary/images/thumb/sphx_glr_plot_12_hardy_confused_deputy_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/discretionary/plot_12_hardy_confused_deputy`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The confused deputy (Hardy, 1988)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Security kernels and evaluation
+-------------------------------
+
+Anderson's reference monitor, Saltzer and Schroeder's least privilege and the
+Orange Book classes that turned them into criteria.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Anderson&#x27;s planning study for the US Air Force asked that every reference from a subject to an object pass through one reference validation mechanism. That mechanism must be tamper-proof, always invoked, and small enough to verify. The middle requirement is complete mediation. On a trace of requests q_1, \dots, q_n the monitor is complete when">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/kernels/images/thumb/sphx_glr_plot_03_anderson_reference_monitor_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/kernels/plot_03_anderson_reference_monitor`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The reference monitor (Anderson, 1972)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Saltzer and Schroeder&#x27;s survey of protection set out eight design principles. Two of them can be measured on a protection state. Least privilege says every program should run with the fewest rights its job needs. Fail-safe defaults says access is refused unless it was granted. For a matrix A and a workload W, the excess is">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/kernels/images/thumb/sphx_glr_plot_05_saltzer_schroeder_least_privilege_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/kernels/plot_05_saltzer_schroeder_least_privilege`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Least privilege (Saltzer and Schroeder, 1975)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Trusted Computer System Evaluation Criteria turned the reference monitor and Bell-LaPadula into a procurement standard. Its seven classes run from D (minimal protection) through C1, C2, B1, B2 and B3 to A1 (verified design). Each class adds requirements to the one below, so a system&#x27;s rating is the highest class whose requirements, together with all the lower ones, it meets:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/kernels/images/thumb/sphx_glr_plot_10_orange_book_tcsec_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/kernels/plot_10_orange_book_tcsec`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Orange Book (US Department of Defense, 1985)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Lattices and information flow
+-----------------------------
+
+Bell-LaPadula confidentiality, Biba integrity and Goguen-Meseguer
+noninterference.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Bell and LaPadula gave each subject a clearance and each object a classification. Both are levels (r, C): a rank and a set of categories. One level dominates another when">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/lattices/images/thumb/sphx_glr_plot_04_bell_lapadula_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/lattices/plot_04_bell_lapadula`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Bell-LaPadula confidentiality (Bell and LaPadula, 1973)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Biba showed that integrity is the dual of confidentiality. A high-integrity subject must not be corrupted by low-integrity data. Biba&#x27;s strict integrity policy mirrors Bell-LaPadula: no read down, no write up.">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/lattices/images/thumb/sphx_glr_plot_08_biba_integrity_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/lattices/plot_08_biba_integrity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Biba integrity (Biba, 1977)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Access rules such as Bell-LaPadula say who may touch what, not what anyone can learn. Goguen and Meseguer stated the goal directly. High does not interfere with low if deleting (purging) every high command from any input sequence leaves low&#x27;s view unchanged:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/lattices/images/thumb/sphx_glr_plot_09_goguen_meseguer_noninterference_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/lattices/plot_09_goguen_meseguer_noninterference`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Noninterference (Goguen and Meseguer, 1982)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Roles, credentials, attributes and relationships
+------------------------------------------------
+
+Role-based access control, PolicyMaker trust management, XACML attribute-based
+access control and Zanzibar relation tuples.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Ferraiolo and Kuhn observed that in most organizations access follows the job, not the person. Permissions attach to roles, users are assigned roles, and an administrator maintains two small relations instead of one large matrix:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/policies/images/thumb/sphx_glr_plot_14_ferraiolo_kuhn_rbac_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/policies/plot_14_ferraiolo_kuhn_rbac`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Role-based access control (Ferraiolo and Kuhn, 1992)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="An access control list binds rights to names, so a server that receives a signed request must first find out whose key it is. Blaze, Feigenbaum and Lacy skipped that step. Local policy and signed credentials are both assertions of the form &quot;this authorizer trusts these keys for actions meeting these conditions&quot;, and a compliance checker asks whether the policy, through some chain of credentials, supports the request:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/policies/images/thumb/sphx_glr_plot_15_blaze_policymaker_trust_management_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/policies/plot_15_blaze_policymaker_trust_management`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Trust management with PolicyMaker (Blaze, Feigenbaum and Lacy, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="XACML 1.0, an OASIS standard of February 2003, decides each request from attributes of the subject, the resource, the action and the environment. A rule has a target, a set of attribute tests, and an effect, Permit or Deny. When rules disagree a combining algorithm settles it. Under deny-overrides,">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/policies/images/thumb/sphx_glr_plot_16_xacml_abac_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/policies/plot_16_xacml_abac`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">XACML and attribute-based access control (OASIS, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Google&#x27;s Zanzibar stores every access fact as a relation tuple object#relation@user, where the user may itself be a set of users such as group:eng#member. Each namespace rewrites a relation in terms of others, so that every editor is a viewer and the viewers of a folder view its documents. A check is a search of the tuple graph:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/policies/images/thumb/sphx_glr_plot_17_zanzibar_rebac_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/policies/plot_17_zanzibar_rebac`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Zanzibar and relationship-based access control (Pang et al., 2019)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+The safety problem
+------------------
+
+Harrison, Ruzzo and Ullman's undecidable safety question and the take-grant
+model, where it is decidable in linear time.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Harrison, Ruzzo and Ullman modelled a protection system as an access matrix plus a finite set of commands. Each command is a list of conditions r \in A[s, o] followed by primitive operations: enter, delete, create and destroy. The system is safe for a right r if no sequence of commands can enter r into a cell that did not already hold it:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/safety/images/thumb/sphx_glr_plot_06_harrison_ruzzo_ullman_safety_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/safety/plot_06_harrison_ruzzo_ullman_safety`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The safety problem (Harrison, Ruzzo and Ullman, 1976)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="HRU safety is undecidable because its commands are arbitrary. The take-grant model allows only four graph rewriting rules: take, grant, create and remove. With those rules safety becomes a graph property that can be decided in linear time. In a graph of subjects only, x can obtain \alpha over y exactly when">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/safety/images/thumb/sphx_glr_plot_07_take_grant_model_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/safety/plot_07_take_grant_model`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The take-grant model (Jones, Lipton and Snyder, 1976)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/access/commercial/index.rst
+   /api/gallery/access/discretionary/index.rst
+   /api/gallery/access/kernels/index.rst
+   /api/gallery/access/lattices/index.rst
+   /api/gallery/access/policies/index.rst
+   /api/gallery/access/safety/index.rst
+
 
 .. only:: html
 
@@ -36,6 +494,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: access_python.zip </api/gallery/access/access_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: access_jupyter.zip </api/gallery/access/access_jupyter.zip>`
 
 
 .. only:: html

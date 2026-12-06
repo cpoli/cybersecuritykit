@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_api_gallery_access_lattices:
+
+Lattices and information flow
+-----------------------------
+
+Bell-LaPadula confidentiality, Biba integrity and Goguen-Meseguer
+noninterference.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Bell and LaPadula gave each subject a clearance and each object a classification. Both are levels (r, C): a rank and a set of categories. One level dominates another when">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/lattices/images/thumb/sphx_glr_plot_04_bell_lapadula_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/lattices/plot_04_bell_lapadula`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Bell-LaPadula confidentiality (Bell and LaPadula, 1973)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Biba showed that integrity is the dual of confidentiality. A high-integrity subject must not be corrupted by low-integrity data. Biba&#x27;s strict integrity policy mirrors Bell-LaPadula: no read down, no write up.">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/lattices/images/thumb/sphx_glr_plot_08_biba_integrity_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/lattices/plot_08_biba_integrity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Biba integrity (Biba, 1977)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Access rules such as Bell-LaPadula say who may touch what, not what anyone can learn. Goguen and Meseguer stated the goal directly. High does not interfere with low if deleting (purging) every high command from any input sequence leaves low&#x27;s view unchanged:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/lattices/images/thumb/sphx_glr_plot_09_goguen_meseguer_noninterference_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/lattices/plot_09_goguen_meseguer_noninterference`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Noninterference (Goguen and Meseguer, 1982)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/access/lattices/plot_04_bell_lapadula
+   /api/gallery/access/lattices/plot_08_biba_integrity
+   /api/gallery/access/lattices/plot_09_goguen_meseguer_noninterference
+

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/sidechannel.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.sidechannel, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.sidechannel, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.sidechannel &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/sidechannel';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Exercises: cybersecuritykit.malware" href="malware.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.software" href="software.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -446,7 +423,7 @@
 <li class="toctree-l1"><a class="reference internal" href="auth.html">Exercises: cybersecuritykit.auth</a></li>
 <li class="toctree-l1"><a class="reference internal" href="access.html">Exercises: cybersecuritykit.access</a></li>
 <li class="toctree-l1"><a class="reference internal" href="software.html">Exercises: cybersecuritykit.software</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.sidechannel</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.sidechannel</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware.html">Exercises: cybersecuritykit.malware</a></li>
 <li class="toctree-l1"><a class="reference internal" href="network.html">Exercises: cybersecuritykit.network</a></li>
 <li class="toctree-l1"><a class="reference internal" href="detection.html">Exercises: cybersecuritykit.detection</a></li>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,469 @@
                   
   <section id="exercises-cybersecuritykit-sidechannel">
 <h1>Exercises: cybersecuritykit.sidechannel<a class="headerlink" href="#exercises-cybersecuritykit-sidechannel" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/sidechannel.html#module-cybersecuritykit.sidechannel" title="cybersecuritykit.sidechannel"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is run
+by the documentation build, so its code is known to work.</p>
+<section id="kocher-s-timing-attack-under-noise">
+<h2>1. Kocher’s timing attack under noise<a class="headerlink" href="#kocher-s-timing-attack-under-noise" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/timing/plot_01_kocher_timing.html"><span class="doc">Kocher’s timing attack on modular exponentiation (1996)</span></a>. Raise the
+device noise to 4 and lower the number of messages until the attack fails. How
+does the number of timings needed grow with the noise?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">48</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">device</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">modexp_timing_device</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="mf">4.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span>
+<span class="gp">... </span>    <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">kocher_timing_attack</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">device</span><span class="p">,</span> <span class="n">messages</span><span class="o">=</span><span class="n">m</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">success</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">2000</span><span class="p">,</span> <span class="mi">8000</span><span class="p">)</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="go">[False, True]</span>
+</pre></div>
 </div>
+<p class="sd-card-text">The 2000 timings that sufficed at noise 1 are no longer enough; 8000 are.
+Each bit decision compares two mean times whose difference is a fixed
+fraction of a time unit, and the standard error of a mean of <span class="math notranslate nohighlight">\(N\)</span>
+noisy timings is <span class="math notranslate nohighlight">\(\sigma/\sqrt{N}\)</span>. Keeping the decision equally
+reliable therefore needs <span class="math notranslate nohighlight">\(N \propto \sigma^2\)</span>: four times the noise
+costs about sixteen times the timings, though the data-dependent variance
+of the other operations keeps the growth below that bound here.</p>
+</div>
+</details></section>
+<section id="brumley-boneh-neighbourhood-against-repeats">
+<h2>2. Brumley-Boneh: neighbourhood against repeats<a class="headerlink" href="#brumley-boneh-neighbourhood-against-repeats" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/timing/plot_02_brumley_boneh.html"><span class="doc">Brumley and Boneh’s remote timing attack on RSA-CRT (2003)</span></a>. Shrink the
+neighbourhood to 8. Does the attack still succeed? Then raise <code class="docutils literal notranslate"><span class="pre">samples</span></code> to 8
+at the smaller neighbourhood: which costs fewer queries?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">neighborhood</span><span class="p">,</span> <span class="n">samples</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">server</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">crt_timing_server</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">r</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">brumley_boneh_attack</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">server</span><span class="p">,</span> <span class="n">neighborhood</span><span class="o">=</span><span class="n">neighborhood</span><span class="p">,</span> <span class="n">samples</span><span class="o">=</span><span class="n">samples</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">r</span><span class="o">.</span><span class="n">success</span><span class="p">,</span> <span class="n">r</span><span class="o">.</span><span class="n">queries</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">run</span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">run</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">run</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">8</span><span class="p">)</span>
+<span class="go">((True, 6656), (False, 880), (False, 7040))</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Neither small-neighbourhood variant succeeds, even though the one with
+repeated samples spends more queries than the full attack. Repeating a
+query only averages out the measurement noise. The larger source of
+variance is the data: the Montgomery reductions of each particular
+ciphertext. Only different ciphertexts, the neighbourhood, average that
+away.</p>
+</div>
+</details></section>
+<section id="bernstein-s-attack-on-a-different-machine">
+<h2>3. Bernstein’s attack on a different machine<a class="headerlink" href="#bernstein-s-attack-on-a-different-machine" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/timing/plot_03_bernstein_cache_timing.html"><span class="doc">Bernstein’s AES cache-timing attack (2005)</span></a>.
+Profile the reference on a different machine model (<code class="docutils literal notranslate"><span class="pre">machine=1</span></code>) from the
+target. What happens to the ranks, and why does the attack need an identical
+machine?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">secret</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;2b7e151628aed2a6abf7158809cf4f3c&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">reference</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">cache_timing_device</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="n">machine</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">target</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">cache_timing_device</span><span class="p">(</span><span class="n">secret</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">bernstein_attack</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">reference</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="n">target</span><span class="p">,</span> <span class="n">measurements</span><span class="o">=</span><span class="mi">8192</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">0</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="n">secret</span><span class="p">,</span> <span class="nb">sum</span><span class="p">(</span><span class="n">r</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">ranks</span><span class="p">(</span><span class="n">secret</span><span class="p">))</span>
+<span class="go">(False, 0)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">No byte is recovered, and the true bytes sit at scattered ranks. The
+attack correlates the target’s timing profile, indexed by
+<span class="math notranslate nohighlight">\(p_j\)</span>, with the reference’s, indexed by <span class="math notranslate nohighlight">\(p_j \oplus k_j\)</span>. That
+only works if both profiles share the same shape. The shape comes from
+which table lines collide in the cache of that particular machine, so a
+different machine has a different, unrelated profile.</p>
+</div>
+</details></section>
+<section id="lucky-thirteen-with-fewer-repeats">
+<h2>4. Lucky Thirteen with fewer repeats<a class="headerlink" href="#lucky-thirteen-with-fewer-repeats" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/timing/plot_04_lucky_thirteen.html"><span class="doc">Lucky Thirteen: a timing padding oracle in TLS (2013)</span></a>. Lower
+<code class="docutils literal notranslate"><span class="pre">repeats</span></code> to 1 and raise the receiver noise to 0.5. How many bytes are still
+right? How many repeats bring the attack back?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">enc_key</span><span class="p">,</span> <span class="n">mac_key</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)),</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="mi">32</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">record</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">tls_cbc_seal</span><span class="p">(</span><span class="n">enc_key</span><span class="p">,</span> <span class="n">mac_key</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;GET / HTTP/1.1</span><span class="se">\r\n</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">receive</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">lucky13_receiver</span><span class="p">(</span><span class="n">enc_key</span><span class="p">,</span> <span class="n">mac_key</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">attack</span><span class="p">(</span><span class="n">repeats</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">lucky13_attack</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">receive</span><span class="p">,</span> <span class="n">record</span><span class="p">[:</span><span class="mi">16</span><span class="p">],</span> <span class="n">record</span><span class="p">[</span><span class="mi">16</span><span class="p">:</span><span class="mi">32</span><span class="p">],</span> <span class="n">count</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">known</span><span class="o">=</span><span class="sa">b</span><span class="s2">&quot;</span><span class="se">\r\n</span><span class="s2">&quot;</span><span class="p">,</span>
+<span class="gp">... </span>        <span class="n">repeats</span><span class="o">=</span><span class="n">repeats</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="p">)</span><span class="o">.</span><span class="n">plaintext</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span><span class="p">(</span><span class="mi">1</span><span class="p">)[</span><span class="o">-</span><span class="mi">2</span><span class="p">:],</span> <span class="n">attack</span><span class="p">(</span><span class="mi">1</span><span class="p">)[:</span><span class="mi">4</span><span class="p">]</span> <span class="o">==</span> <span class="sa">b</span><span class="s2">&quot;/1.1&quot;</span>
+<span class="go">(b&#39;\r\n&#39;, False)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
+<span class="go">b&#39;/1.1\r\n&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With one timing per guess only the two bytes given as <code class="docutils literal notranslate"><span class="pre">known</span></code> survive.
+The timing gap is a single extra compression function, which is comparable
+to noise 0.5, so a lone measurement picks the wrong guess most of the time.
+Four repeats, averaged, recover every byte again.</p>
+</div>
+</details></section>
+<section id="the-noise-limit-of-simple-power-analysis">
+<h2>5. The noise limit of simple power analysis<a class="headerlink" href="#the-noise-limit-of-simple-power-analysis" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/power/plot_01_simple_power_analysis.html"><span class="doc">Kocher, Jaffe and Jun’s simple power analysis (1999)</span></a>.
+Raise the trace noise until the attack fails. What noise level does it
+tolerate, and why does the gap between the two burst heights decide it?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">works</span><span class="p">(</span><span class="n">noise</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">trace</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">modexp_power_trace</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="mi">42</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="n">noise</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">seed</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">spa_attack</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">trace</span><span class="p">)</span><span class="o">.</span><span class="n">success</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">works</span><span class="p">(</span><span class="mf">0.1</span><span class="p">),</span> <span class="p">[</span><span class="n">works</span><span class="p">(</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">)],</span> <span class="n">works</span><span class="p">(</span><span class="mf">0.2</span><span class="p">)</span>
+<span class="go">(True, [True, True, True, False, True], False)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">MULTIPLY_LEVEL</span> <span class="o">-</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">SQUARE_LEVEL</span>
+<span class="go">0.6000000000000001</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The attack is reliable at noise 0.1, works on most traces at 0.15 and fails
+from 0.2 on. It must label every one of the roughly hundred bursts
+correctly, and one wrong label ruins the exponent. The bursts are averaged
+only over their few samples, so their mean levels scatter around 1.0 and
+1.6. Once that scatter reaches a fraction of the 0.6 gap, some burst
+crosses the boundary between the two clusters.</p>
+</div>
+</details></section>
+<section id="dpa-on-another-bit">
+<h2>6. DPA on another bit<a class="headerlink" href="#dpa-on-another-bit" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/power/plot_02_differential_power_analysis.html"><span class="doc">Kocher, Jaffe and Jun’s differential power analysis (1999)</span></a>.
+Use <code class="docutils literal notranslate"><span class="pre">bit=3</span></code> instead of bit 0. Which bytes now fail at 600 traces, and which
+wrong guesses win? Compare them with the correct byte in binary.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;2b7e151628aed2a6abf7158809cf4f3c&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">traces</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_power_traces</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="mi">600</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">failing</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">bit</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="p">[</span><span class="n">b</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)</span> <span class="k">if</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">dpa_attack</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">bit</span><span class="o">=</span><span class="n">bit</span><span class="p">)</span><span class="o">.</span><span class="n">key_byte</span> <span class="o">!=</span> <span class="n">key</span><span class="p">[</span><span class="n">b</span><span class="p">]]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">failing</span><span class="p">(</span><span class="n">traces</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">[]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">failing</span><span class="p">(</span><span class="n">traces</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">300</span><span class="p">),</span> <span class="mi">0</span><span class="p">),</span> <span class="n">failing</span><span class="p">(</span><span class="n">traces</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">300</span><span class="p">),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">([0, 4, 6, 10, 12], [4, 5, 11, 12, 15])</span>
+</pre></div>
+</div>
+<p class="sd-card-text">At 600 traces bit 3 recovers every byte, just like bit 0. Halving the
+traces makes both fail on about five bytes, and on different bytes.
+Comparing the wrong winners with the right bytes in binary shows no
+pattern. A difference of means on one S-box output bit is a single bit of
+<span class="math notranslate nohighlight">\(\mathrm{HW}\)</span>, so every bit is an equally good selector. Through the
+S-box, nearby key guesses predict unrelated bits, so the wrong winners are
+effectively random.</p>
+</div>
+</details></section>
+<section id="templates-against-dpa-and-cpa">
+<h2>7. Templates against DPA and CPA<a class="headerlink" href="#templates-against-dpa-and-cpa" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/power/plot_03_template_attack.html"><span class="doc">Chari, Rao and Rohatgi’s template attack (2002)</span></a>. Find the
+fewest victim traces with which the template attack still wins, and compare it
+with the number DPA needs on the same byte.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">profiling</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_power_traces</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="mi">3000</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">templates</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">build_templates</span><span class="p">(</span><span class="n">profiling</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="mi">5</span><span class="p">,</span> <span class="n">points</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">victim</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_power_traces</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)),</span> <span class="mi">600</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">template_attack</span><span class="p">(</span><span class="n">templates</span><span class="p">,</span> <span class="n">victim</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="p">))</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)]</span>
+<span class="go">[2, 0, 0]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">counts</span> <span class="o">=</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">160</span><span class="p">,</span> <span class="mi">320</span><span class="p">,</span> <span class="mi">600</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">dpa_attack</span><span class="p">(</span><span class="n">victim</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">counts</span><span class="p">]</span>
+<span class="go">[84, 33, 78, 11, 1, 1, 0]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">cpa_attack</span><span class="p">(</span><span class="n">victim</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">counts</span><span class="p">[:</span><span class="mi">3</span><span class="p">]]</span>
+<span class="go">[10, 0, 0]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Two victim traces suffice for the templates; DPA needs all 600 and CPA
+about 20. The templates already know the full distribution of the
+leaking samples for every value, learned on a device the attacker
+controls. Each victim trace is then a likelihood test against those
+distributions, not one more sample towards a statistic estimated from
+scratch.</p>
+</div>
+</details></section>
+<section id="cpa-against-dpa-on-every-byte">
+<h2>8. CPA against DPA on every byte<a class="headerlink" href="#cpa-against-dpa-on-every-byte" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/power/plot_04_correlation_power_analysis.html"><span class="doc">Brier, Clavier and Olivier’s correlation power analysis (2004)</span></a>.
+Repeat the comparison for all 16 key bytes. On average how many traces does
+each attack need before every rank is 0?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;2b7e151628aed2a6abf7158809cf4f3c&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">traces</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_power_traces</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="mi">600</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">needed</span><span class="p">(</span><span class="n">attack</span><span class="p">,</span> <span class="n">byte</span><span class="p">,</span> <span class="n">counts</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">ranks</span> <span class="o">=</span> <span class="p">[</span><span class="n">attack</span><span class="p">(</span><span class="n">traces</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="p">),</span> <span class="n">byte</span><span class="p">)</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="n">key</span><span class="p">[</span><span class="n">byte</span><span class="p">])</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">counts</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">next</span><span class="p">(</span><span class="n">n</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">counts</span><span class="p">)</span> <span class="k">if</span> <span class="ow">not</span> <span class="nb">any</span><span class="p">(</span><span class="n">ranks</span><span class="p">[</span><span class="n">i</span><span class="p">:]))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">cpa</span> <span class="o">=</span> <span class="p">[</span><span class="n">needed</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">cpa_attack</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">80</span><span class="p">])</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">dpa</span> <span class="o">=</span> <span class="p">[</span><span class="n">needed</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">dpa_attack</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="p">[</span><span class="mi">80</span><span class="p">,</span> <span class="mi">160</span><span class="p">,</span> <span class="mi">320</span><span class="p">,</span> <span class="mi">600</span><span class="p">])</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="n">cpa</span><span class="p">)</span> <span class="o">/</span> <span class="mi">16</span><span class="p">,</span> <span class="nb">sum</span><span class="p">(</span><span class="n">dpa</span><span class="p">)</span> <span class="o">/</span> <span class="mi">16</span>
+<span class="go">(25.625, 362.5)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Counted as the first trace count from which the rank stays 0, CPA needs
+about 26 traces per byte and DPA about 360, more than ten times as many.
+(Each attack only scans counts near its own range, which keeps the run
+short; over the full range 10 to 600 the averages are the same.)
+DPA uses one bit of the predicted value and throws away the other seven.
+CPA correlates with the whole Hamming weight, which is what the device
+actually leaks.</p>
+</div>
+</details></section>
+<section id="verifying-rsa-crt-signatures">
+<h2>9. Verifying RSA-CRT signatures<a class="headerlink" href="#verifying-rsa-crt-signatures" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/faults/plot_01_bellcore_rsa_crt.html"><span class="doc">Boneh, DeMillo and Lipton’s fault attack on RSA-CRT (1997)</span></a>. The
+usual countermeasure is to verify each signature before releasing it. Write a
+signer that does so and show that the attack now returns <code class="docutils literal notranslate"><span class="pre">success=False</span></code>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">faulty</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">faulty_crt_signer</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">n</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="o">.</span><span class="n">e</span><span class="p">,</span> <span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="o">.</span><span class="n">d</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">verified</span><span class="p">(</span><span class="n">m</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">s</span> <span class="o">=</span> <span class="n">faulty</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">s</span> <span class="k">if</span> <span class="nb">pow</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span> <span class="o">==</span> <span class="n">m</span> <span class="k">else</span> <span class="nb">pow</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">s</span> <span class="o">=</span> <span class="n">verified</span><span class="p">(</span><span class="mi">1000</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">pow</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1000</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">bdl_fault_attack</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span><span class="o">.</span><span class="n">success</span>
+<span class="go">(True, False)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The verifying signer releases only correct signatures, recomputing
+without CRT when the check fails; a real device would rather refuse to
+answer. For a correct signature <span class="math notranslate nohighlight">\(s^e - m \equiv 0\)</span> modulo both
+primes, so <span class="math notranslate nohighlight">\(\gcd(s^e - m, n) = n\)</span> and the attack learns nothing.
+The check costs one public exponentiation, cheap with a small <span class="math notranslate nohighlight">\(e\)</span>.</p>
+</div>
+</details></section>
+<section id="faults-per-key-byte">
+<h2>10. Faults per key byte<a class="headerlink" href="#faults-per-key-byte" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/faults/plot_02_differential_fault_analysis.html"><span class="doc">Biham and Shamir’s differential fault analysis (1997)</span></a>.
+How many faults on average does each key byte need before one candidate is
+left? Measure it over several device seeds.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">faults_needed</span><span class="p">(</span><span class="n">seed</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">device</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_fault_device</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">seed</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">runs</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="gp">... </span>    <span class="k">while</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">dfa_attack</span><span class="p">(</span><span class="n">runs</span><span class="p">)</span><span class="o">.</span><span class="n">key</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<span class="gp">... </span>        <span class="n">runs</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">device</span><span class="p">(</span><span class="nb">bytes</span><span class="p">([</span><span class="nb">len</span><span class="p">(</span><span class="n">runs</span><span class="p">)</span> <span class="o">%</span> <span class="mi">256</span><span class="p">])</span> <span class="o">*</span> <span class="mi">16</span><span class="p">))</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="n">runs</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">needed</span> <span class="o">=</span> <span class="p">[</span><span class="n">faults_needed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span> <span class="k">for</span> <span class="n">seed</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">needed</span><span class="p">,</span> <span class="nb">sum</span><span class="p">(</span><span class="n">needed</span><span class="p">)</span> <span class="o">/</span> <span class="mi">5</span> <span class="o">/</span> <span class="mi">16</span>
+<span class="go">([95, 76, 109, 104, 100], 6.05)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">About 100 faults in total, six per byte. Each fault hits a random byte,
+so the last byte to reach a single candidate sets the total; that
+coupon-collector effect raises the count above the two or three faults
+one byte needs in isolation.</p>
+</div>
+</details></section>
+<section id="second-order-cpa-under-noise">
+<h2>11. Second-order CPA under noise<a class="headerlink" href="#second-order-cpa-under-noise" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/countermeasures/plot_01_masking.html"><span class="doc">Masking and second-order attacks (1999)</span></a>. Raise
+the noise to 1.0. How many more traces does the second-order attack need,
+compared with first-order CPA on the unmasked device?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">masked</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_power_traces</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="mi">200</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">masked</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">second_order_cpa</span><span class="p">(</span><span class="n">masked</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">200</span><span class="p">)]</span>
+<span class="go">[2, 0, 0]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">plain</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_power_traces</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">cpa_attack</span><span class="p">(</span><span class="n">plain</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">40</span><span class="p">)]</span>
+<span class="go">[126, 2, 0]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The second-order attack needs about 100 traces where first-order CPA on
+the unmasked device needs about 40. The product of two noisy samples has
+the noise variance squared in it, so the gap widens quickly with the
+noise; at noise 0.3 both attacks succeed within a few dozen traces.</p>
+</div>
+</details></section>
+<section id="the-leaking-probe-set-of-a-two-share-gadget">
+<h2>12. The leaking probe set of a two-share gadget<a class="headerlink" href="#the-leaking-probe-set-of-a-two-share-gadget" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/countermeasures/plot_02_isw_probing.html"><span class="doc">Ishai, Sahai and Wagner’s probing model (2003)</span></a>.
+Print the leaking probe set of the ISW gadget with two shares and two probes.
+Which secret does that pair of wires reveal, and why can no two-share gadget
+avoid it?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">probing_check</span><span class="p">(</span><span class="s2">&quot;isw&quot;</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">secure</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">leaking_set</span>
+<span class="go">(False, (&#39;a0&#39;, &#39;a1&#39;))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">boolean_shares</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">^</span> <span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+<span class="go">1</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The two probes read both shares of the input <span class="math notranslate nohighlight">\(a\)</span>, and their XOR is
+<span class="math notranslate nohighlight">\(a\)</span> itself; the product <span class="math notranslate nohighlight">\(a \wedge b\)</span> is not needed to break
+the gadget. With <span class="math notranslate nohighlight">\(d\)</span> shares, <span class="math notranslate nohighlight">\(d\)</span> probes can always land on
+every share of one input. A two-share gadget can therefore resist at most
+one probe, whatever it computes.</p>
+</div>
+</details></section>
+<section id="higher-order-leakage-assessment">
+<h2>13. Higher-order leakage assessment<a class="headerlink" href="#higher-order-leakage-assessment" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/countermeasures/plot_03_tvla.html"><span class="doc">Test vector leakage assessment by Welch’s t-test (2011)</span></a>. The masked
+device passes the first-order test but falls to second-order CPA. Square the
+centred traces sample by sample and run the test again, then multiply the
+centred mask and masked-value samples instead.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fixed</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_power_traces</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="n">fixed</span><span class="o">=</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="n">masked</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">random</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">aes_power_traces</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="n">masked</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">centred</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">means</span> <span class="o">=</span> <span class="p">[</span><span class="nb">sum</span><span class="p">(</span><span class="n">col</span><span class="p">)</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">count</span> <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="o">*</span><span class="n">t</span><span class="o">.</span><span class="n">traces</span><span class="p">)]</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="p">[[</span><span class="n">x</span> <span class="o">-</span> <span class="n">m</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">m</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">row</span><span class="p">,</span> <span class="n">means</span><span class="p">)]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">t</span><span class="o">.</span><span class="n">traces</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">combine</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">f</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">PowerTraces</span><span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">plaintexts</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="n">r</span><span class="p">))</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">centred</span><span class="p">(</span><span class="n">t</span><span class="p">)))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">square</span><span class="p">(</span><span class="n">r</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="p">[</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">r</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">product</span><span class="p">(</span><span class="n">r</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="p">[</span><span class="n">r</span><span class="p">[</span><span class="n">j</span><span class="p">]</span> <span class="o">*</span> <span class="n">r</span><span class="p">[</span><span class="mi">16</span> <span class="o">+</span> <span class="n">j</span><span class="p">]</span> <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">tvla</span><span class="p">(</span><span class="n">combine</span><span class="p">(</span><span class="n">fixed</span><span class="p">,</span> <span class="n">square</span><span class="p">),</span> <span class="n">combine</span><span class="p">(</span><span class="n">random</span><span class="p">,</span> <span class="n">square</span><span class="p">))</span><span class="o">.</span><span class="n">leaks</span>
+<span class="go">False</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">bivariate</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">tvla</span><span class="p">(</span><span class="n">combine</span><span class="p">(</span><span class="n">fixed</span><span class="p">,</span> <span class="n">product</span><span class="p">),</span> <span class="n">combine</span><span class="p">(</span><span class="n">random</span><span class="p">,</span> <span class="n">product</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">bivariate</span><span class="o">.</span><span class="n">leaks</span><span class="p">,</span> <span class="n">bivariate</span><span class="o">.</span><span class="n">max_abs_t</span> <span class="o">&gt;</span> <span class="mi">10</span>
+<span class="go">(True, True)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Squaring each sample finds nothing: every single sample holds one share,
+and a share’s distribution, and so its variance, is the same for fixed
+and random inputs. The secret lies only in the joint distribution of the
+mask and the masked value, so the test must combine the two samples where
+they leak. The centred product does so, and the fixed-versus-random test
+then exceeds the 4.5 threshold by far.</p>
+</div>
+</details></section>
+<section id="van-eck-how-many-frames">
+<h2>14. Van Eck: how many frames<a class="headerlink" href="#van-eck-how-many-frames" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/emanations/plot_01_van_eck.html"><span class="doc">Van Eck’s electromagnetic eavesdropping on video displays (1985)</span></a>. Average fewer
+frames. From how many frames on can you still read the letters, and when does
+the line period itself go wrong?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">glyphs</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="s2">&quot;..........................&quot;</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="s2">&quot;..#....#...######.........&quot;</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="s2">&quot;..#....#.....##...........&quot;</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="s2">&quot;..#....#.....##...........&quot;</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="s2">&quot;..######.....##...........&quot;</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="s2">&quot;..#....#.....##...........&quot;</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="s2">&quot;..#....#.....##...........&quot;</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="s2">&quot;..#....#...######.........&quot;</span><span class="p">,</span>
+<span class="gp">... </span>    <span class="s2">&quot;..........................&quot;</span><span class="p">,</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">image</span> <span class="o">=</span> <span class="p">[[</span><span class="nb">float</span><span class="p">(</span><span class="n">c</span> <span class="o">==</span> <span class="s2">&quot;#&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">row</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">glyphs</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">view</span><span class="p">(</span><span class="n">frames</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">signal</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">raster_emanation</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">image</span><span class="p">,</span> <span class="n">frames</span><span class="o">=</span><span class="n">frames</span><span class="p">,</span> <span class="n">blanking</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">van_eck_reconstruct</span><span class="p">(</span><span class="n">signal</span><span class="p">,</span> <span class="n">rows</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">image</span><span class="p">))</span>
+<span class="gp">... </span>    <span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">line_period</span> <span class="o">!=</span> <span class="mi">34</span><span class="p">:</span>
+<span class="gp">... </span>        <span class="k">return</span> <span class="n">result</span><span class="o">.</span><span class="n">line_period</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="p">(</span><span class="n">v</span> <span class="o">&gt;</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">!=</span> <span class="p">(</span><span class="n">w</span> <span class="o">==</span> <span class="mf">1.0</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="k">for</span> <span class="n">got</span><span class="p">,</span> <span class="n">want</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">image</span><span class="p">,</span> <span class="n">image</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="k">for</span> <span class="n">v</span><span class="p">,</span> <span class="n">w</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">got</span><span class="p">,</span> <span class="n">want</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">view</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="n">view</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
+<span class="go">(67, 46)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">view</span><span class="p">(</span><span class="n">f</span><span class="p">)</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">32</span><span class="p">)]</span>
+<span class="go">[8, 1, 0]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">view</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="gt">Traceback (most recent call last):</span>
+<span class="w">    </span><span class="o">...</span>
+<span class="gr">ValueError</span>: <span class="n">...</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With 2 or 4 frames the autocorrelation peaks at the wrong lag (67 and 46
+samples instead of 34), and the image is sheared beyond reading. A single
+frame cannot be analysed at all, since the period search needs a repeat.
+From 8 frames on the period is right and the letters are legible with 8
+wrong pixels, falling to 1 at 16 frames and none at 32. Averaging
+<span class="math notranslate nohighlight">\(F\)</span> frames cuts the noise by <span class="math notranslate nohighlight">\(\sqrt{F}\)</span>.</p>
+</div>
+</details></section>
+<section id="keystroke-timing-over-many-seeds">
+<h2>15. Keystroke timing over many seeds<a class="headerlink" href="#keystroke-timing-over-many-seeds" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/emanations/plot_02_keystroke_timing.html"><span class="doc">Song, Wagner and Tian’s keystroke timing attack on SSH (2001)</span></a>. Type
+each word with ten different seeds. How often does the typed word rank first,
+and which words are confused with each other?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">Counter</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">words</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;dragon&quot;</span><span class="p">,</span> <span class="s2">&quot;monkey&quot;</span><span class="p">,</span> <span class="s2">&quot;shadow&quot;</span><span class="p">,</span> <span class="s2">&quot;master&quot;</span><span class="p">,</span> <span class="s2">&quot;qwerty&quot;</span><span class="p">,</span> <span class="s2">&quot;sunset&quot;</span><span class="p">,</span> <span class="s2">&quot;freedom&quot;</span><span class="p">,</span> <span class="s2">&quot;summer&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">guesses</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="p">(</span><span class="n">w</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">keystroke_attack</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">keystroke_latencies</span><span class="p">(</span><span class="n">w</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">s</span><span class="p">),</span> <span class="n">words</span>
+<span class="gp">... </span>    <span class="p">)</span><span class="o">.</span><span class="n">candidates</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="n">words</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="n">w</span> <span class="o">==</span> <span class="n">g</span> <span class="k">for</span> <span class="n">w</span><span class="p">,</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">guesses</span><span class="p">)</span>
+<span class="go">48</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Counter</span><span class="p">((</span><span class="n">w</span><span class="p">,</span> <span class="n">g</span><span class="p">)</span> <span class="k">for</span> <span class="n">w</span><span class="p">,</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">guesses</span> <span class="k">if</span> <span class="n">w</span> <span class="o">!=</span> <span class="n">g</span><span class="p">)</span><span class="o">.</span><span class="n">most_common</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+<span class="go">[((&#39;dragon&#39;, &#39;monkey&#39;), 3), ((&#39;monkey&#39;, &#39;dragon&#39;), 3)]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The typed word comes first 48 times out of 80, against 10 for random
+guessing among eight words. The confusions are between words of the same
+length whose key pairs fall into similar classes, such as alternating
+hands: dragon and monkey swap most often, and master is read as shadow
+and summer as dragon.</p>
+</div>
+</details></section>
+<section id="acoustic-cryptanalysis-repeats-and-noise">
+<h2>16. Acoustic cryptanalysis: repeats and noise<a class="headerlink" href="#acoustic-cryptanalysis-repeats-and-noise" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/sidechannel/emanations/plot_03_acoustic_cryptanalysis.html"><span class="doc">Genkin, Shamir and Tromer’s acoustic cryptanalysis of RSA (2014)</span></a>.
+Lower <code class="docutils literal notranslate"><span class="pre">repeats</span></code> until the attack starts failing on some keys. How does the
+needed number of repeats change with the noise?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">successes</span><span class="p">(</span><span class="n">noise</span><span class="p">,</span> <span class="n">repeats</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">count</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">ks</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
+<span class="gp">... </span>        <span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">ks</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="n">device</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">acoustic_decryption_device</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="n">noise</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="n">count</span> <span class="o">+=</span> <span class="n">csk</span><span class="o">.</span><span class="n">sidechannel</span><span class="o">.</span><span class="n">acoustic_attack</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">device</span><span class="p">,</span> <span class="n">repeats</span><span class="o">=</span><span class="n">repeats</span><span class="p">)</span><span class="o">.</span><span class="n">success</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">count</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">successes</span><span class="p">(</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">r</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">)]</span>
+<span class="go">[0, 2, 5]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">successes</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">r</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">16</span><span class="p">)]</span>
+<span class="go">[1, 4]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Over five keys, noise 0.2 needs 4 repeats for every key. At noise 0.5
+even 16 repeats leave one key unbroken. Every bit of <span class="math notranslate nohighlight">\(q\)</span> is decided
+from the mean sound level of a decryption, and averaging <span class="math notranslate nohighlight">\(r\)</span>
+repeats shrinks its noise by <span class="math notranslate nohighlight">\(\sqrt{r}\)</span>. So at 2.5 times the noise,
+about six times the repeats are needed for the same margin.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -556,9 +991,36 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kocher-s-timing-attack-under-noise">1. Kocher’s timing attack under noise</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#brumley-boneh-neighbourhood-against-repeats">2. Brumley-Boneh: neighbourhood against repeats</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bernstein-s-attack-on-a-different-machine">3. Bernstein’s attack on a different machine</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lucky-thirteen-with-fewer-repeats">4. Lucky Thirteen with fewer repeats</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-noise-limit-of-simple-power-analysis">5. The noise limit of simple power analysis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dpa-on-another-bit">6. DPA on another bit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#templates-against-dpa-and-cpa">7. Templates against DPA and CPA</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cpa-against-dpa-on-every-byte">8. CPA against DPA on every byte</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#verifying-rsa-crt-signatures">9. Verifying RSA-CRT signatures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#faults-per-key-byte">10. Faults per key byte</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#second-order-cpa-under-noise">11. Second-order CPA under noise</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-leaking-probe-set-of-a-two-share-gadget">12. The leaking probe set of a two-share gadget</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#higher-order-leakage-assessment">13. Higher-order leakage assessment</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#van-eck-how-many-frames">14. Van Eck: how many frames</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keystroke-timing-over-many-seeds">15. Keystroke timing over many seeds</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acoustic-cryptanalysis-repeats-and-noise">16. Acoustic cryptanalysis: repeats and noise</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1044,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1065,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1079,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

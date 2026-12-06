@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.965484Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.965484Z",
+      "mimetype": null,
+      "name": "plot_07_take_grant_model.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/safety/plot_07_take_grant_model.ipynb",
+      "size": 4564,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.965343Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.965343Z",
+      "mimetype": null,
+      "name": "plot_06_harrison_ruzzo_ullman_safety.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/safety/plot_06_harrison_ruzzo_ullman_safety.ipynb",
+      "size": 5114,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.991669Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.991979Z",
+  "mimetype": null,
+  "name": "safety",
+  "path": "jupyterlite_contents/api/gallery/access/safety",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_network_scanning:
+
+Scanning
+--------
+
+Nmap's stealth scans and ZMap's Internet-wide scans.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Fyodor&#x27;s &quot;The Art of Port Scanning&quot; collected the ways a scanner reads a host&#x27;s ports from how its TCP stack answers, and released Nmap to run them. A connect scan completes the handshake, so the service may log it; a SYN scan resets after the SYN-ACK and the application never hears of it. The FIN, Xmas and null scans use a line of RFC 793: a closed port answers a segment without SYN, RST or ACK with RST, and an open port stays silent. Windows stacks ignored that line and answered RST everywhere.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/scanning/images/thumb/sphx_glr_plot_01_nmap_scan_types_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/scanning/plot_01_nmap_scan_types`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Nmap's scan types (Fyodor, Phrack 51, 1997)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Durumeric, Wustrow and Halderman&#x27;s ZMap sends one probe per target as fast as the link allows and keeps no per-target state. To spread the load it visits addresses in a pseudorandom order that needs two integers of state: it walks the cyclic group modulo a prime p just above the address space, x_{k+1} = g x_k \bmod p, with g a primitive root. At the gigabit line rate of about 1.49 million minimum-size frames a second, a scan of all of IPv4 takes about 48 minutes.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/scanning/images/thumb/sphx_glr_plot_02_zmap_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/scanning/plot_02_zmap`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">ZMap: Internet-wide scanning in under an hour (2013)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/network/scanning/plot_01_nmap_scan_types
+   /api/gallery/network/scanning/plot_02_zmap
+

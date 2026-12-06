@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_sidechannel_countermeasures:
+
+Countermeasures and evaluation
+------------------------------
+
+Masking, the probing model that proves it secure, and the t-test that certifies devices.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Goubin and Patarin, and Chari, Jutla, Rao and Rohatgi, proposed to split every secret into random shares, so no single sample depends on it. A first-order masked device computes S(p \oplus k) \oplus r and leaks r and S(p \oplus k) \oplus r separately. Correlation on one sample fails, but combining the two samples, as Messerges showed in 2000, brings the leak back.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/countermeasures/images/thumb/sphx_glr_plot_01_masking_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/countermeasures/plot_01_masking`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Masking and second-order attacks (1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Masking needed a proof. Yuval Ishai, Amit Sahai and David Wagner modelled the attacker as reading any t wires of a circuit, and gave an AND gadget on t + 1 shares in which every set of t probes is independent of the secret. A naive gadget that recombines shares fails at the first probe.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/countermeasures/images/thumb/sphx_glr_plot_02_isw_probing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/countermeasures/plot_02_isw_probing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Ishai, Sahai and Wagner's probing model (2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Running every known attack is no way to certify a device. Goodwill, Jun, Jaffe and Rohatgi proposed a test that needs no attack at all: record traces for a fixed plaintext and for random ones, and compute Welch&#x27;s t statistic at every sample. If any |t| exceeds 4.5, the device leaks.">
+
+.. only:: html
+
+  .. image:: /api/gallery/sidechannel/countermeasures/images/thumb/sphx_glr_plot_03_tvla_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/sidechannel/countermeasures/plot_03_tvla`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Test vector leakage assessment by Welch's t-test (2011)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/sidechannel/countermeasures/plot_01_masking
+   /api/gallery/sidechannel/countermeasures/plot_02_isw_probing
+   /api/gallery/sidechannel/countermeasures/plot_03_tvla
+

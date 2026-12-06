@@ -1,0 +1,104 @@
+
+
+.. _sphx_glr_api_gallery_auth_storage:
+
+Password storage
+----------------
+
+One-way password files, Morris and Thompson's salts, bcrypt's tunable cost and Argon2's memory hardness.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Early Unix kept each password encrypted in a world-readable file. Robert Morris and Ken Thompson saw that an attacker could hash a dictionary once and compare the result with every entry, in every file. Their fix stored &quot;the 12-bit random quantity (called the salt)&quot; next to each entry and mixed it into the hash, so a guess must be hashed again for every distinct salt:">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/storage/images/thumb/sphx_glr_plot_01_salted_password_file_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/storage/plot_01_salted_password_file`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Salted password files (Morris and Thompson, 1979)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A password hash that is cheap today is cheap squared tomorrow. Niels Provos and David Mazieres designed bcrypt around an &quot;expensive key schedule&quot; whose work doubles with every step of a cost parameter stored in the hash itself:">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/storage/images/thumb/sphx_glr_plot_02_bcrypt_adaptive_cost_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/storage/plot_02_bcrypt_adaptive_cost`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">bcrypt's adaptive cost (Provos and Mazieres, 1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A slow hash is still cheap on custom hardware that runs thousands of copies in parallel. Argon2, the winner of the 2015 Password Hashing Competition, also makes the attacker pay in memory: it fills m blocks, each depending on the previous block and an earlier one,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/storage/images/thumb/sphx_glr_plot_03_argon2_memory_hardness_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/storage/plot_03_argon2_memory_hardness`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Argon2 and memory hardness (Biryukov, Dinu and Khovratovich, 2015)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The first time-sharing systems kept passwords in a file the system read at every login, and a single mistake could print that file for everyone. Maurice Wilkes described the remedy Roger Needham had built into the Cambridge Titan system: store only a one-way function of each password,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/storage/images/thumb/sphx_glr_plot_10_wilkes_one_way_storage_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/storage/plot_10_wilkes_one_way_storage`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">One-way password storage (Wilkes, 1968)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/auth/storage/plot_01_salted_password_file
+   /api/gallery/auth/storage/plot_02_bcrypt_adaptive_cost
+   /api/gallery/auth/storage/plot_03_argon2_memory_hardness
+   /api/gallery/auth/storage/plot_10_wilkes_one_way_storage
+

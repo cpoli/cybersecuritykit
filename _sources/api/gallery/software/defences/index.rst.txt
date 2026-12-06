@@ -1,0 +1,105 @@
+
+
+.. _sphx_glr_api_gallery_software_defences:
+
+Defences
+--------
+
+Stack canaries, address-space layout randomization, W^X and control-flow
+integrity, each switched on in the toy VM against the attacks it was built for.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Crispin Cowan and colleagues made the compiler guard each return address. The function prologue pushes a canary word between the locals and the return address, and the epilogue checks it before returning. A linear overflow that reaches the return address must first overwrite the canary, and unless the attacker knows its value the check fails:">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/defences/images/thumb/sphx_glr_plot_07_stackguard_canaries_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/defences/plot_07_stackguard_canaries`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">StackGuard canaries (Cowan et al., 1998)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Return-into-libc needs the address of system. The PaX project&#x27;s ASLR loads libraries and the stack at a random offset each time a process starts, so the attacker must guess. Shacham et al. (2004) showed how little 16 bits of 32-bit randomization buy against a forking server: every child inherits the same layout, so the attacker tries the 2^b offsets in turn,">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/defences/images/thumb/sphx_glr_plot_11_pax_aslr_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/defences/plot_11_pax_aslr`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">PaX address-space layout randomization (PaX Team, 2001)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The 1988 and 1996 attacks run code from the stack, which only works because the stack is executable. OpenBSD 3.3 made W^X the default: a page may be writable or executable but not both, so injected bytes can be written but never run. With the NX bit that AMD and Intel added in 2003-2004 the check became cheap on every page. As a permission rule,">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/defences/images/thumb/sphx_glr_plot_12_wx_non_executable_memory_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/defences/plot_12_wx_non_executable_memory`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">W^X: write or execute, never both (OpenBSD 3.3, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Canaries, W^X and ASLR make attacks harder without saying what the program is allowed to do. Control-flow integrity does: compute the program&#x27;s control-flow graph ahead of time and check every indirect transfer against it at run time. An indirect jump from s to t is allowed only if">
+
+.. only:: html
+
+  .. image:: /api/gallery/software/defences/images/thumb/sphx_glr_plot_13_control_flow_integrity_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/software/defences/plot_13_control_flow_integrity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Control-flow integrity (Abadi, Budiu, Erlingsson and Ligatti, 2005)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/software/defences/plot_07_stackguard_canaries
+   /api/gallery/software/defences/plot_11_pax_aslr
+   /api/gallery/software/defences/plot_12_wx_non_executable_memory
+   /api/gallery/software/defences/plot_13_control_flow_integrity
+

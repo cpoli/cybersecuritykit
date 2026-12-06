@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_network_firewalls:
+
+Firewalls
+---------
+
+First-match packet filters and the anomalies of their rule sets.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A packet filter applies the first rule that matches and otherwise a default, which should be deny. A stateless filter cannot tell a reply from a forgery, so it admits inbound TCP with the ACK bit set, on the theory that such packets belong to connections opened from inside. Cheswick and Bellovin&#x27;s Firewalls and Internet Security explains this &quot;established&quot; test and its weakness: a lone forged ACK passes it too. A stateful filter remembers the SYNs it let out and admits only packets of those connections.">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/firewalls/images/thumb/sphx_glr_plot_01_packet_filters_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/firewalls/plot_01_packet_filters`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Stateless and stateful packet filters (Cheswick and Bellovin, 1994)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In a first-match list, a rule means what it means only given every rule above it. Al-Shaer and Hamed compared every pair of rules field by field and named four ways a pair goes wrong: shadowing (a later rule can never fire because an earlier one with the opposite action catches all its packets), redundancy (the same with the same action), generalization (an earlier exception to a wider later rule) and correlation (partial overlap with opposite actions, so order silently decides).">
+
+.. only:: html
+
+  .. image:: /api/gallery/network/firewalls/images/thumb/sphx_glr_plot_02_rule_anomalies_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/network/firewalls/plot_02_rule_anomalies`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Firewall rule-set anomalies (Al-Shaer and Hamed, 2004)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/network/firewalls/plot_01_packet_filters
+   /api/gallery/network/firewalls/plot_02_rule_anomalies
+

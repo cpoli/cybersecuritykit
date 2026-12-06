@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.985238Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.985238Z",
+      "mimetype": null,
+      "name": "plot_03_epss.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/vulnerabilities/plot_03_epss.ipynb",
+      "size": 3837,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.985127Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.985127Z",
+      "mimetype": null,
+      "name": "plot_02_cvss.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/vulnerabilities/plot_02_cvss.ipynb",
+      "size": 3869,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.985025Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.985025Z",
+      "mimetype": null,
+      "name": "plot_01_windows_of_vulnerability.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/vulnerabilities/plot_01_windows_of_vulnerability.ipynb",
+      "size": 3503,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.029715Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.030291Z",
+  "mimetype": null,
+  "name": "vulnerabilities",
+  "path": "jupyterlite_contents/api/gallery/risk/vulnerabilities",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

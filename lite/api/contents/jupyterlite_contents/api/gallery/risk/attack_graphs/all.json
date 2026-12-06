@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.983506Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.983506Z",
+      "mimetype": null,
+      "name": "plot_01_attack_graphs.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/attack_graphs/plot_01_attack_graphs.ipynb",
+      "size": 4097,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.983741Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.983741Z",
+      "mimetype": null,
+      "name": "plot_03_bayesian_attack_graph.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/attack_graphs/plot_03_bayesian_attack_graph.ipynb",
+      "size": 4002,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.983637Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.983637Z",
+      "mimetype": null,
+      "name": "plot_02_kill_chain.ipynb",
+      "path": "jupyterlite_contents/api/gallery/risk/attack_graphs/plot_02_kill_chain.ipynb",
+      "size": 3423,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.025940Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.026437Z",
+  "mimetype": null,
+  "name": "attack_graphs",
+  "path": "jupyterlite_contents/api/gallery/risk/attack_graphs",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

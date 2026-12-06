@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -34,41 +35,40 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../../../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../../../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/gallery/protocols/index';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
     <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/api/gallery/protocols/index.html" />
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
-    <link rel="next" title="cybersecuritykit.auth" href="../auth/index.html" />
+    <link rel="next" title="Authentication protocols" href="authentication/index.html" />
     <link rel="prev" title="Grover’s search (Grover, 1996)" href="../pqc/quantum/plot_03_grover_search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +118,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +192,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../../../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../../index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +210,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +221,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +266,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +275,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +289,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +341,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../../../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../../index.html">
     API reference
   </a>
@@ -383,15 +359,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +402,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -452,7 +428,14 @@
 <li class="toctree-l2"><a class="reference internal" href="../classical/vigenere_cryptanalysis/index.html">Breaking the Vigenere cipher</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../symmetric/index.html">cybersecuritykit.symmetric</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../symmetric/index.html">cybersecuritykit.symmetric</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../symmetric/cryptanalysis/index.html">Cryptanalysis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../symmetric/foundations/index.html">Foundations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../symmetric/generic/index.html">Generic attacks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../symmetric/modes/index.html">Modes and composition</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../symmetric/standards/index.html">Standards</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../pqc/index.html">cybersecuritykit.pqc</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../pqc/codes/index.html">Code-based cryptography</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../pqc/hash_signatures/index.html">Hash-based signatures</a></li>
@@ -463,16 +446,96 @@
 <li class="toctree-l2"><a class="reference internal" href="../pqc/quantum/index.html">Quantum algorithms</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">cybersecuritykit.protocols</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../auth/index.html">cybersecuritykit.auth</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../access/index.html">cybersecuritykit.access</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../software/index.html">cybersecuritykit.software</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../sidechannel/index.html">cybersecuritykit.sidechannel</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../malware/index.html">cybersecuritykit.malware</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../network/index.html">cybersecuritykit.network</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../detection/index.html">cybersecuritykit.detection</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../privacy/index.html">cybersecuritykit.privacy</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../risk/index.html">cybersecuritykit.risk</a></li>
+<li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">cybersecuritykit.protocols</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="authentication/index.html">Authentication protocols</a></li>
+<li class="toctree-l2"><a class="reference internal" href="formal_analysis/index.html">Formal analysis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="key_exchange/index.html">Key exchange</a></li>
+<li class="toctree-l2"><a class="reference internal" href="messaging/index.html">Secure messaging</a></li>
+<li class="toctree-l2"><a class="reference internal" href="passwords/index.html">Password protocols</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tls/index.html">TLS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="wireless/index.html">Wireless</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../auth/index.html">cybersecuritykit.auth</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../auth/biometrics/index.html">Biometrics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../auth/breach/index.html">Breach detection</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../auth/challenge/index.html">Challenge-response and origin binding</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../auth/cracking/index.html">Password cracking</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../auth/metrics/index.html">Measuring passwords</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../auth/otp/index.html">One-time passwords</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../auth/storage/index.html">Password storage</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../access/index.html">cybersecuritykit.access</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../access/commercial/index.html">Commercial policies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../access/discretionary/index.html">Discretionary access control</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../access/kernels/index.html">Security kernels and evaluation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../access/lattices/index.html">Lattices and information flow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../access/policies/index.html">Roles, credentials, attributes and relationships</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../access/safety/index.html">The safety problem</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../software/index.html">cybersecuritykit.software</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../software/bug_finding/index.html">Finding bugs automatically</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software/code_reuse/index.html">Code reuse</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software/defences/index.html">Defences</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software/leaks/index.html">Reading memory</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software/overflows/index.html">Buffer overflows</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../software/web/index.html">Injection on the web</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../sidechannel/index.html">cybersecuritykit.sidechannel</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../sidechannel/countermeasures/index.html">Countermeasures and evaluation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../sidechannel/emanations/index.html">Emanations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../sidechannel/faults/index.html">Fault attacks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../sidechannel/power/index.html">Power analysis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../sidechannel/timing/index.html">Timing and cache</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../malware/index.html">cybersecuritykit.malware</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../malware/botnets/index.html">Botnets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../malware/contact_worms/index.html">Contact worms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../malware/defence/index.html">Defences</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../malware/epidemics/index.html">Epidemic models</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../malware/scanning/index.html">Scanning worms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../malware/theory/index.html">Theory</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../network/index.html">cybersecuritykit.network</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../network/dns/index.html">DNS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../network/firewalls/index.html">Firewalls</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../network/flooding/index.html">Flooding</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../network/routing/index.html">Routing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../network/scanning/index.html">Scanning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../network/spoofing/index.html">Spoofing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../network/traceback/index.html">Traceback</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../detection/index.html">cybersecuritykit.detection</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../detection/anomaly/index.html">Anomaly detection</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../detection/evaluation/index.html">Evaluation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../detection/monitoring/index.html">Monitoring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../detection/signatures/index.html">Signatures</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../detection/statistics/index.html">Statistics</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../privacy/index.html">cybersecuritykit.privacy</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../privacy/anonymization/index.html">Anonymization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../privacy/differential/index.html">Differential privacy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../privacy/queries/index.html">Statistical queries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../privacy/reidentification/index.html">Re-identification</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../privacy/surveys/index.html">Surveys</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../risk/index.html">cybersecuritykit.risk</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../risk/attack_graphs/index.html">Attack graphs and the kill chain</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../risk/economics/index.html">Economics of security</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../risk/games/index.html">Security games</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../risk/loss/index.html">Expected loss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../risk/trees/index.html">Fault trees and attack trees</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../risk/vulnerabilities/index.html">Vulnerabilities</a></li>
+</ul>
+</details></li>
 </ul>
 </div>
 </nav></div>
@@ -510,7 +573,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -540,12 +603,99 @@
 systems or synthetic data.</p>
 <p>Each script is self-contained: download it as a Python file or a notebook, or run
 it in the browser with JupyterLite.</p>
-<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"></div><div class="sphx-glr-footer sphx-glr-footer-gallery docutils container">
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"></div><section id="authentication-protocols">
+<h2>Authentication protocols<a class="headerlink" href="#authentication-protocols" title="Link to this heading">#</a></h2>
+<p>Needham-Schroeder, replayed session keys, Kerberos tickets and provable matching conversations.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Roger Needham and Michael Schroeder asked how two computers that each share a long-term key only with a trusted server could obtain a fresh key for a conversation. Their symmetric-key protocol has five messages: Alice asks the server for a key, the server returns it sealed for Alice together with a ticket sealed for Bob, Alice forwards the ticket, and a nonce handshake confirms that both hold the key."><img alt="" src="../../../_images/sphx_glr_plot_01_needham_schroeder_thumb.png" />
+<p><a class="reference internal" href="authentication/plot_01_needham_schroeder.html"><span class="doc">A key server for a whole network (Needham-Schroeder, 1978)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">A key server for a whole network (Needham-Schroeder, 1978)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Dorothy Denning and Giovanni Sacco noticed that Bob, in Needham-Schroeder, accepts any ticket the server once sealed for him. An attacker who records a run and, perhaps years later, learns that run&#x27;s session key can replay the ticket and answer Bob&#x27;s nonce challenge herself. Bob then shares a &quot;fresh&quot; session with someone he believes is Alice."><img alt="" src="../../../_images/sphx_glr_plot_02_denning_sacco_thumb.png" />
+<p><a class="reference internal" href="authentication/plot_02_denning_sacco.html"><span class="doc">Replaying an old session key (Denning and Sacco, 1981)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Replaying an old session key (Denning and Sacco, 1981)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="MIT&#x27;s Project Athena built Kerberos on Needham-Schroeder with Denning and Sacco&#x27;s timestamps. A user types her password once: the authentication server (AS) issues a ticket-granting ticket (TGT), the ticket-granting server (TGS) exchanges it for a ticket to each service, and every request to a service carries a fresh authenticator, a timestamp sealed under the session key. Services reject tickets that have expired, authenticators outside the allowed clock skew, and authenticators they have seen before."><img alt="" src="../../../_images/sphx_glr_plot_03_kerberos_thumb.png" />
+<p><a class="reference internal" href="authentication/plot_03_kerberos.html"><span class="doc">Tickets, authenticators and clocks (Kerberos, 1988)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Tickets, authenticators and clocks (Kerberos, 1988)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Protocol flaws kept turning up after publication, so Mihir Bellare and Phillip Rogaway defined what a mutual authentication protocol must achieve: whenever a party accepts, its partner must have had a matching conversation, the same messages in the same order. Against that definition they proved a simple challenge-response protocol secure, provided each MAC names the party that sent it."><img alt="" src="../../../_images/sphx_glr_plot_04_bellare_rogaway_thumb.png" />
+<p><a class="reference internal" href="authentication/plot_04_bellare_rogaway.html"><span class="doc">Matching conversations (Bellare and Rogaway, 1993)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Matching conversations (Bellare and Rogaway, 1993)</div>
+</div></div></section>
+<section id="formal-analysis">
+<h2>Formal analysis<a class="headerlink" href="#formal-analysis" title="Link to this heading">#</a></h2>
+<p>The Dolev-Yao attacker, BAN logic, and model checking that found the attack on Needham-Schroeder.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Danny Dolev and Andrew Yao fixed the threat model that protocol analysis still uses: the attacker reads, blocks, reorders and forges every message, but treats cryptography as perfect. She can split pairs, build new ones, encrypt with any key she knows, and decrypt only with the matching key. A secret is safe if it is not in the closure of her knowledge under those rules."><img alt="" src="../../../_images/sphx_glr_plot_01_dolev_yao_thumb.png" />
+<p><a class="reference internal" href="formal_analysis/plot_01_dolev_yao.html"><span class="doc">The attacker who owns the network (Dolev and Yao, 1983)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">The attacker who owns the network (Dolev and Yao, 1983)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Michael Burrows, Martín Abadi and Roger Needham turned protocol analysis into proof. A protocol is idealized into formulas such as &quot;B sees \{T, K_{ab}\}_{K_{bs}}&quot;, the assumptions are written down, and a handful of rules (message meaning, nonce verification, jurisdiction) derive what each principal may believe. A goal that cannot be derived exposes a missing assumption."><img alt="" src="../../../_images/sphx_glr_plot_02_ban_logic_thumb.png" />
+<p><a class="reference internal" href="formal_analysis/plot_02_ban_logic.html"><span class="doc">A logic of belief for protocols (BAN logic, 1989)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">A logic of belief for protocols (BAN logic, 1989)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="The Needham-Schroeder public-key protocol had a BAN proof and seventeen years of use when Gavin Lowe encoded it in CSP and asked the FDR model checker whether Bob could finish a run with Alice when Alice had never run with Bob. FDR found a six-message trace: Alice talks to a dishonest I, who replays her messages to Bob as Alice. The fix, now called Needham-Schroeder-Lowe, adds Bob&#x27;s name to his reply."><img alt="" src="../../../_images/sphx_glr_plot_03_lowe_attack_thumb.png" />
+<p><a class="reference internal" href="formal_analysis/plot_03_lowe_attack.html"><span class="doc">Seventeen years to find a flaw (Lowe’s attack, 1995)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Seventeen years to find a flaw (Lowe's attack, 1995)</div>
+</div></div></section>
+<section id="key-exchange">
+<h2>Key exchange<a class="headerlink" href="#key-exchange" title="Link to this heading">#</a></h2>
+<p>Diffie-Hellman, the man in the middle, and identity binding in signed key exchange.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Whitfield Diffie and Martin Hellman showed that two parties who share no secret can agree on one over a channel everybody reads: each publishes g^x \bmod p and keeps x. An eavesdropper has to solve a discrete logarithm. An active attacker does not: she sits in the middle and runs one exchange with each side."><img alt="" src="../../../_images/sphx_glr_plot_01_diffie_hellman_mitm_thumb.png" />
+<p><a class="reference internal" href="key_exchange/plot_01_diffie_hellman_mitm.html"><span class="doc">Agreeing on a key in public (Diffie-Hellman, 1976)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Agreeing on a key in public (Diffie-Hellman, 1976)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="Signing the Diffie-Hellman values stops a man in the middle from changing them, but a signature alone does not say who the key is shared with. In the &quot;identity misbinding&quot; attack Mallory forwards Alice&#x27;s messages to Bob, but replaces Alice&#x27;s signature with her own. Bob ends up sharing a key with Alice while believing he talks to Mallory, so anything he credits to Mallory was in fact sent by Alice."><img alt="" src="../../../_images/sphx_glr_plot_02_sigma_thumb.png" />
+<p><a class="reference internal" href="key_exchange/plot_02_sigma.html"><span class="doc">Binding identities to keys (SIGMA, 2003)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Binding identities to keys (SIGMA, 2003)</div>
+</div></div></section>
+<section id="secure-messaging">
+<h2>Secure messaging<a class="headerlink" href="#secure-messaging" title="Link to this heading">#</a></h2>
+<p>The Signal protocol: X3DH key agreement and the double ratchet.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Moxie Marlinspike and Trevor Perrin&#x27;s Extended Triple Diffie-Hellman lets Alice send an encrypted first message to Bob while Bob&#x27;s phone is off. Bob has left a bundle on the server: a long-term identity key, a signed prekey and a stack of one-time prekeys. Alice combines three or four Diffie-Hellman results into one key; the identity keys authenticate both sides and the ephemeral and one-time keys give forward secrecy."><img alt="" src="../../../_images/sphx_glr_plot_01_x3dh_thumb.png" />
+<p><a class="reference internal" href="messaging/plot_01_x3dh.html"><span class="doc">Starting a conversation with someone offline (X3DH, 2016)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Starting a conversation with someone offline (X3DH, 2016)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="After X3DH, Signal&#x27;s double ratchet derives a new key for every message. A symmetric chain ratchet steps the chain key through HMAC, so stolen state cannot recompute earlier keys (forward secrecy). Each time the conversation changes direction the new sender draws a fresh Diffie-Hellman key and mixes the result into the root key, so an attacker who copied the state loses it at the next round trip (post-compromise security)."><img alt="" src="../../../_images/sphx_glr_plot_02_double_ratchet_thumb.png" />
+<p><a class="reference internal" href="messaging/plot_02_double_ratchet.html"><span class="doc">Keys that heal after a compromise (the double ratchet, 2016)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Keys that heal after a compromise (the double ratchet, 2016)</div>
+</div></div></section>
+<section id="password-protocols">
+<h2>Password protocols<a class="headerlink" href="#password-protocols" title="Link to this heading">#</a></h2>
+<p>Encrypted key exchange and why it resists offline dictionary attacks.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="A password has little entropy. If a protocol sends anything an eavesdropper can check a guess against, such as a challenge and its keyed response, she records one login and tries a dictionary at leisure. Steven Bellovin and Michael Merritt&#x27;s Encrypted Key Exchange encrypts ephemeral Diffie-Hellman values under the password instead. Every guess decrypts them to some plausible group element, so a recording rules out no candidate; an attacker has to guess online, one login attempt per password."><img alt="" src="../../../_images/sphx_glr_plot_01_eke_thumb.png" />
+<p><a class="reference internal" href="passwords/plot_01_eke.html"><span class="doc">Passwords that cannot be tested offline (EKE, 1992)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Passwords that cannot be tested offline (EKE, 1992)</div>
+</div></div></section>
+<section id="tls">
+<h2>TLS<a class="headerlink" href="#tls" title="Link to this heading">#</a></h2>
+<p>Twenty years of attacks on SSL and TLS, from cipher-suite downgrade to the TLS 1.3 redesign.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="In SSL 2.0 the client&#x27;s list of cipher suites travelled in the clear and nothing checked it later. An attacker on the path could strike every strong suite, and client and server would agree on 40-bit export encryption without noticing. Paul Kocher, Alan Freier and Phil Karlton&#x27;s SSL 3.0 ends the handshake with Finished messages that MAC the entire transcript under the new master secret, so a tampered hello is detected before any data flows."><img alt="" src="../../../_images/sphx_glr_plot_01_ssl3_downgrade_thumb.png" />
+<p><a class="reference internal" href="tls/plot_01_ssl3_downgrade.html"><span class="doc">Authenticating the negotiation (SSL 3.0, 1996)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Authenticating the negotiation (SSL 3.0, 1996)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="SSL servers decrypted the client&#x27;s RSA-encrypted premaster secret and replied with a different error when the PKCS #1 v1.5 padding was wrong. Daniel Bleichenbacher turned that one bit into a decryption oracle. RSA is multiplicative, so the attacker sends c \cdot s^e, which decrypts to m s; each &quot;padding is valid&quot; answer tells her that m s \bmod n starts with the bytes 00 02, and the possible values of m shrink to a single interval and then a single number."><img alt="" src="../../../_images/sphx_glr_plot_02_bleichenbacher_thumb.png" />
+<p><a class="reference internal" href="tls/plot_02_bleichenbacher.html"><span class="doc">A padding oracle against RSA (Bleichenbacher, 1998)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">A padding oracle against RSA (Bleichenbacher, 1998)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="TLS let a server start a new handshake inside a connection, for instance to ask for a client certificate once it saw which page was requested, and it treated the data before and after as one stream. Marsh Ray and Steve Dispensa saw that nothing tied the second handshake to the first. Mallory opens a connection, sends a prefix, then forwards the victim&#x27;s handshake through her tunnel; the server sees a renegotiation and credits Mallory&#x27;s prefix to the victim. RFC 5746 binds every renegotiation to the previous handshake&#x27;s Finished data."><img alt="" src="../../../_images/sphx_glr_plot_03_renegotiation_thumb.png" />
+<p><a class="reference internal" href="tls/plot_03_renegotiation.html"><span class="doc">Splicing a request by renegotiation (Ray and Dispensa, 2009)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Splicing a request by renegotiation (Ray and Dispensa, 2009)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="1990s export rules limited key exchange to 512 bits, and the export cipher suites stayed in servers long after the rules lapsed. In 2015 the FREAK (RSA) and Logjam (Diffie-Hellman) teams showed that a man in the middle could ask a server for an export suite on the client&#x27;s behalf, solve the small discrete logarithm, and forge the Finished messages, because TLS 1.2 did not sign the chosen suite. Most export servers shared a few primes, so one precomputation broke them all."><img alt="" src="../../../_images/sphx_glr_plot_04_logjam_thumb.png" />
+<p><a class="reference internal" href="tls/plot_04_logjam.html"><span class="doc">Export-grade Diffie-Hellman (FREAK and Logjam, 2015)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Export-grade Diffie-Hellman (FREAK and Logjam, 2015)</div>
+</div><div class="sphx-glr-thumbcontainer" tooltip="TLS 1.3 (RFC 8446) removed what twenty years of attacks had exploited: renegotiation, RSA key transport, static and export Diffie-Hellman, and unauthenticated negotiation. Every key is ephemeral, every secret is derived through HKDF from the transcript hash, the server signs the whole transcript in CertificateVerify, and a server pushed down to TLS 1.2 writes a sentinel into its random that a TLS 1.3 client checks. The design was analysed with Tamarin, ProVerif and computational proofs before it was standardized."><img alt="" src="../../../_images/sphx_glr_plot_05_tls13_thumb.png" />
+<p><a class="reference internal" href="tls/plot_05_tls13.html"><span class="doc">A handshake designed with its proofs (TLS 1.3, 2018)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">A handshake designed with its proofs (TLS 1.3, 2018)</div>
+</div></div></section>
+<section id="wireless">
+<h2>Wireless<a class="headerlink" href="#wireless" title="Link to this heading">#</a></h2>
+<p>Key reinstallation in the WPA2 four-way handshake.</p>
+<div id='sg-tag-list' class='sphx-glr-tag-list'></div><div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="The WPA2 four-way handshake had a machine-checked proof, yet Mathy Vanhoef and Frank Piessens broke it. The proof covered the key&#x27;s secrecy, not the state machine around it: when message 3 is retransmitted the client reinstalls the key and resets the packet number, the nonce of the encryption protocol. An attacker who blocks message 4 and replays message 3 makes the client reuse keystreams, and two ciphertexts under one keystream XOR to the XOR of their plaintexts."><img alt="" src="../../../_images/sphx_glr_plot_01_krack_thumb.png" />
+<p><a class="reference internal" href="wireless/plot_01_krack.html"><span class="doc">Reinstalling a key in WPA2 (KRACK, 2017)</span></a></p>
+  <div class="sphx-glr-thumbnail-title">Reinstalling a key in WPA2 (KRACK, 2017)</div>
+</div></div><div class="toctree-wrapper compound">
+</div>
+<div class="sphx-glr-footer sphx-glr-footer-gallery docutils container">
 <div class="sphx-glr-download sphx-glr-download-python docutils container">
 <p><a class="reference download internal" download="" href="../../../_downloads/e438c3bf0fa109fd490ca2bcc710ac78/protocols_python.zip"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">all</span> <span class="pre">examples</span> <span class="pre">in</span> <span class="pre">Python</span> <span class="pre">source</span> <span class="pre">code:</span> <span class="pre">protocols_python.zip</span></code></a></p>
 </div>
+<div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
+<p><a class="reference download internal" download="" href="../../../_downloads/debc029e1cf8905e031b7a617f032a77/protocols_jupyter.zip"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">all</span> <span class="pre">examples</span> <span class="pre">in</span> <span class="pre">Jupyter</span> <span class="pre">notebooks:</span> <span class="pre">protocols_jupyter.zip</span></code></a></p>
+</div>
 </div>
 <p class="sphx-glr-signature"><a class="reference external" href="https://sphinx-gallery.github.io">Gallery generated by Sphinx-Gallery</a></p>
+</section>
 </section>
 
 
@@ -568,11 +718,11 @@ it in the browser with JupyterLite.</p>
       </div>
     </a>
     <a class="right-next"
-       href="../auth/index.html"
+       href="authentication/index.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">cybersecuritykit.auth</p>
+        <p class="prev-next-title">Authentication protocols</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -583,9 +733,27 @@ it in the browser with JupyterLite.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#authentication-protocols">Authentication protocols</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#formal-analysis">Formal analysis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#key-exchange">Key exchange</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#secure-messaging">Secure messaging</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#password-protocols">Password protocols</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tls">TLS</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wireless">Wireless</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -609,8 +777,8 @@ it in the browser with JupyterLite.</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -630,7 +798,8 @@ it in the browser with JupyterLite.</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -643,7 +812,7 @@ it in the browser with JupyterLite.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

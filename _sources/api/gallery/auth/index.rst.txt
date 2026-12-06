@@ -28,6 +28,470 @@ it in the browser with JupyterLite.
 
     </div>
 
+Biometrics
+----------
+
+Daugman's iris codes and the trade-off between false accepts and false rejects.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A biometric never matches exactly, so it needs a threshold. John Daugman encoded an iris as a bit string and compared two codes by their fractional Hamming distance. Codes from different eyes disagree like independent coin flips, so with N effective degrees of freedom an impostor reaches a distance \tau or less with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/biometrics/images/thumb/sphx_glr_plot_17_daugman_iris_codes_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/biometrics/plot_17_daugman_iris_codes`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Iris codes and the FAR/FRR trade-off (Daugman, 1993)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Breach detection
+----------------
+
+Juels and Rivest's honeywords, which turn a cracked password file into an alarm.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Password files keep being stolen and cracked, often long before anyone notices. Ari Juels and Ronald Rivest proposed storing, for every account, k sweetwords: the real password and k - 1 honeywords that look like it. A separate honeychecker holds only the index of the real one. A thief who cracks every hash must still guess, and a honeyword login raises an alarm, so a single attempt is detected with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/breach/images/thumb/sphx_glr_plot_16_juels_rivest_honeywords_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/breach/plot_16_juels_rivest_honeywords`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Honeywords (Juels and Rivest, 2013)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Challenge-response and origin binding
+-------------------------------------
+
+CHAP's fresh challenges and WebAuthn's origin-bound credentials against an eavesdropper and a phishing page.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="PPP&#x27;s first authentication protocol sent the password in the clear. CHAP keeps the secret off the link: the server sends an identifier and a fresh random challenge, and the client answers">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/challenge/images/thumb/sphx_glr_plot_14_chap_challenge_response_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/challenge/plot_14_chap_challenge_response`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Challenge-response authentication (CHAP, RFC 1994, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="One-time codes stop replay a day later, not relay a second later: a phishing page that forwards the code at once logs in as the user. WebAuthn, a W3C Recommendation since March 2019, gives each site its own key pair scoped to a relying-party ID and has the browser, not the user, state where the request came from. The authenticator signs">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/challenge/images/thumb/sphx_glr_plot_15_webauthn_origin_binding_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/challenge/plot_15_webauthn_origin_binding`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">WebAuthn origin binding against phishing (W3C, 2019)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Password cracking
+-----------------
+
+Klein's mangled dictionaries, Oechslin's rainbow tables and Weir's probabilistic grammars, on synthetic password files.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Daniel Klein ran a dictionary against about 15,000 real password entries, and then the same dictionary transformed by simple rules: capitalized, reversed, doubled, with letters swapped for digits or a digit appended. The rules multiplied the dictionary by a small factor and recovered roughly a quarter of the accounts. Ordering the guesses rule by rule, cheapest first, keeps the attack&#x27;s success curve">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/cracking/images/thumb/sphx_glr_plot_04_klein_mangling_rules_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/cracking/plot_04_klein_mangling_rules`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Dictionary attacks with mangling rules (Klein, 1990)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Hellman&#x27;s 1980 time-memory trade-off stores only the two ends of long chains that alternate hashing with a reduction back into the password space. Philippe Oechslin used a different reduction R_i in every column,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/cracking/images/thumb/sphx_glr_plot_05_oechslin_rainbow_tables_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/cracking/plot_05_oechslin_rainbow_tables`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Rainbow tables (Oechslin, 2003)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Mangling rules are written by hand. Matt Weir and colleagues learned them from data instead: a password such as Kabo42! splits into runs of letters, digits and symbols, its base structure L_4 D_2 S_1, and a grammar trained on a corpus assigns">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/cracking/images/thumb/sphx_glr_plot_06_weir_pcfg_guessing_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/cracking/plot_06_weir_pcfg_guessing`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Probabilistic context-free grammars (Weir et al., 2009)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Measuring passwords
+-------------------
+
+Composition policies, Bonneau's partial guessing metrics and Zipf's law, on corpora drawn from a seeded model of user choice.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Sites demand eight characters, a digit, a capital and a symbol, on the theory that rules make passwords harder to guess. Saranga Komanduri and colleagues measured it: 12,000 participants created passwords under four policies, and the simple basic16 (sixteen characters, nothing else) beat the comprehensive8 rules on guessability while being easier to use. Plain entropy estimates such as">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/metrics/images/thumb/sphx_glr_plot_07_komanduri_composition_policies_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/metrics/plot_07_komanduri_composition_policies`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Password-composition policies (Komanduri et al., 2011)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Joseph Bonneau analysed 70 million anonymized Yahoo! passwords and argued that Shannon entropy is the wrong measure: an attacker guesses the most popular passwords first and stops when enough accounts fall. His \alpha-guesswork measures the expected work to break a fraction \alpha of accounts, converted to bits,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/metrics/images/thumb/sphx_glr_plot_08_bonneau_guessing_metrics_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/metrics/plot_08_bonneau_guessing_metrics`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Partial guessing metrics (Bonneau, 2012)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Ding Wang and colleagues fitted 14 large leaked corpora and found that the frequency of the password of rank r follows a Zipf law,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/metrics/images/thumb/sphx_glr_plot_09_wang_zipf_law_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/metrics/plot_09_wang_zipf_law`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Zipf's law in passwords (Wang et al., 2017)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+One-time passwords
+------------------
+
+Lamport's hash chains, HOTP counters and TOTP time steps with a drifting token clock.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A password sent over a line can be recorded and replayed. Leslie Lamport proposed passwords that are each used once, taken from a hash chain run backwards. The user computes x_i = H^i(s) from a secret s, the server stores only x_n, and the k-th login sends x_{n-k}, accepted when">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/otp/images/thumb/sphx_glr_plot_11_lamport_hash_chains_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/otp/plot_11_lamport_hash_chains`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hash-chain one-time passwords (Lamport, 1981)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A hash chain runs out. HOTP, written by the Initiative for Open Authentication and published as RFC 4226, keeps a shared key K and a counter C on both the token and the server instead, and shows">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/otp/images/thumb/sphx_glr_plot_12_hotp_counter_codes_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/otp/plot_12_hotp_counter_codes`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">HMAC-based one-time passwords (HOTP, RFC 4226, 2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="RFC 6238 replaces HOTP&#x27;s counter with the number of time steps since T_0,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/otp/images/thumb/sphx_glr_plot_13_totp_clock_drift_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/otp/plot_13_totp_clock_drift`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Time-based one-time passwords and clock drift (TOTP, RFC 6238, 2011)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Password storage
+----------------
+
+One-way password files, Morris and Thompson's salts, bcrypt's tunable cost and Argon2's memory hardness.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Early Unix kept each password encrypted in a world-readable file. Robert Morris and Ken Thompson saw that an attacker could hash a dictionary once and compare the result with every entry, in every file. Their fix stored &quot;the 12-bit random quantity (called the salt)&quot; next to each entry and mixed it into the hash, so a guess must be hashed again for every distinct salt:">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/storage/images/thumb/sphx_glr_plot_01_salted_password_file_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/storage/plot_01_salted_password_file`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Salted password files (Morris and Thompson, 1979)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A password hash that is cheap today is cheap squared tomorrow. Niels Provos and David Mazieres designed bcrypt around an &quot;expensive key schedule&quot; whose work doubles with every step of a cost parameter stored in the hash itself:">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/storage/images/thumb/sphx_glr_plot_02_bcrypt_adaptive_cost_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/storage/plot_02_bcrypt_adaptive_cost`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">bcrypt's adaptive cost (Provos and Mazieres, 1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A slow hash is still cheap on custom hardware that runs thousands of copies in parallel. Argon2, the winner of the 2015 Password Hashing Competition, also makes the attacker pay in memory: it fills m blocks, each depending on the previous block and an earlier one,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/storage/images/thumb/sphx_glr_plot_03_argon2_memory_hardness_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/storage/plot_03_argon2_memory_hardness`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Argon2 and memory hardness (Biryukov, Dinu and Khovratovich, 2015)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The first time-sharing systems kept passwords in a file the system read at every login, and a single mistake could print that file for everyone. Maurice Wilkes described the remedy Roger Needham had built into the Cambridge Titan system: store only a one-way function of each password,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/storage/images/thumb/sphx_glr_plot_10_wilkes_one_way_storage_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/storage/plot_10_wilkes_one_way_storage`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">One-way password storage (Wilkes, 1968)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/auth/biometrics/index.rst
+   /api/gallery/auth/breach/index.rst
+   /api/gallery/auth/challenge/index.rst
+   /api/gallery/auth/cracking/index.rst
+   /api/gallery/auth/metrics/index.rst
+   /api/gallery/auth/otp/index.rst
+   /api/gallery/auth/storage/index.rst
+
 
 .. only:: html
 
@@ -36,6 +500,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: auth_python.zip </api/gallery/auth/auth_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: auth_jupyter.zip </api/gallery/auth/auth_jupyter.zip>`
 
 
 .. only:: html

@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_api_gallery_risk_vulnerabilities:
+
+Vulnerabilities
+---------------
+
+The life cycle of a vulnerability, scoring its severity with CVSS, and
+predicting its exploitation with EPSS.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Arbaugh, Fithen and McHugh traced vulnerabilities through CERT&#x27;s incident reports and found that intrusions peak not at disclosure but after the patch is out, once someone scripts the attack and anyone can run it. Hosts patch slowly, so the window stays open long after the fix exists.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/vulnerabilities/images/thumb/sphx_glr_plot_01_windows_of_vulnerability_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/vulnerabilities/plot_01_windows_of_vulnerability`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Windows of vulnerability (Arbaugh, Fithen and McHugh, 2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="CVSS, designed for the US National Infrastructure Advisory Council and handed to FIRST in 2005, gave vendors and defenders one open formula for a vulnerability&#x27;s severity. Its base score combines exploitability (how the attacker gets in) with impact (what breaks), on a 0-10 scale. This example uses the version 3.1 equations.">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/vulnerabilities/images/thumb/sphx_glr_plot_02_cvss_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/vulnerabilities/plot_02_cvss`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Common Vulnerability Scoring System (CVSS, 2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Jay Jacobs, Sasha Romanosky and colleagues showed that patching by CVSS severity wastes effort: most high-severity vulnerabilities are never exploited in the wild. Their Exploit Prediction Scoring System fits a logistic regression on features such as published exploit code and ranks by the predicted probability of exploitation, measured by coverage (exploited bugs caught) and efficiency (patches that mattered).">
+
+.. only:: html
+
+  .. image:: /api/gallery/risk/vulnerabilities/images/thumb/sphx_glr_plot_03_epss_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/risk/vulnerabilities/plot_03_epss`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Exploit prediction (EPSS, Jacobs et al., 2019)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/risk/vulnerabilities/plot_01_windows_of_vulnerability
+   /api/gallery/risk/vulnerabilities/plot_02_cvss
+   /api/gallery/risk/vulnerabilities/plot_03_epss
+

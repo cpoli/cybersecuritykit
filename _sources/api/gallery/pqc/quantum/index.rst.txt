@@ -21,7 +21,7 @@ State-vector simulations of Shor's period finding and Grover's search, the two t
 
 .. raw:: html
 
-    <div class="sphx-glr-thumbcontainer" tooltip="Factoring N reduces to finding the order r of a base a modulo N, the smallest r with a^r \equiv 1. If r is even and a^{r/2} \not\equiv -1, then \gcd(a^{r/2} \pm 1, N) are factors. Finding r is the only hard step, and the only quantum one.">
+    <div class="sphx-glr-thumbcontainer" tooltip="Factoring N reduces to finding the order r of a random base a modulo N: if r is even and a^{r/2} \not\equiv -1, then \gcd(a^{r/2} \pm 1, N) are factors. Peter Shor&#x27;s quantum step puts a register of Q = 2^q values in superposition, computes a^x \bmod N, and applies the quantum Fourier transform. Measurement then lands near a multiple of Q / r:">
 
 .. only:: html
 

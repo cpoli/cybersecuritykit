@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/protocols.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.protocols, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.protocols, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.protocols &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/protocols';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Exercises: cybersecuritykit.auth" href="auth.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.pqc" href="pqc.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -442,7 +419,7 @@
 <li class="toctree-l1"><a class="reference internal" href="classical.html">Exercises: cybersecuritykit.classical</a></li>
 <li class="toctree-l1"><a class="reference internal" href="symmetric.html">Exercises: cybersecuritykit.symmetric</a></li>
 <li class="toctree-l1"><a class="reference internal" href="pqc.html">Exercises: cybersecuritykit.pqc</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.protocols</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="auth.html">Exercises: cybersecuritykit.auth</a></li>
 <li class="toctree-l1"><a class="reference internal" href="access.html">Exercises: cybersecuritykit.access</a></li>
 <li class="toctree-l1"><a class="reference internal" href="software.html">Exercises: cybersecuritykit.software</a></li>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,425 @@
                   
   <section id="exercises-cybersecuritykit-protocols">
 <h1>Exercises: cybersecuritykit.protocols<a class="headerlink" href="#exercises-cybersecuritykit-protocols" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/protocols.html#module-cybersecuritykit.protocols" title="cybersecuritykit.protocols"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.protocols</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work.</p>
+<section id="diffie-hellman-by-hand">
+<h2>1. Diffie-Hellman by hand<a class="headerlink" href="#diffie-hellman-by-hand" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/key_exchange/plot_01_diffie_hellman_mitm.html"><span class="doc">Agreeing on a key in public (Diffie-Hellman, 1976)</span></a>.
+With the toy group <code class="docutils literal notranslate"><span class="pre">DHGroup(23,</span> <span class="pre">11,</span> <span class="pre">5)</span></code>, Alice picks 6 and Bob picks 15.
+Compute the shared secret by hand and check it with
+<a class="reference internal" href="../api/protocols.html#cybersecuritykit.protocols.systems.diffie_hellman.dh_shared_secret" title="cybersecuritykit.protocols.systems.diffie_hellman.dh_shared_secret"><code class="xref py py-func docutils literal notranslate"><span class="pre">dh_shared_secret()</span></code></a>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">group</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">DHGroup</span><span class="p">(</span><span class="mi">23</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">alice</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">DHKeyPair</span><span class="p">(</span><span class="n">group</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="nb">pow</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">23</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">bob</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">DHKeyPair</span><span class="p">(</span><span class="n">group</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="nb">pow</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="mi">23</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">alice</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">bob</span><span class="o">.</span><span class="n">public</span>
+<span class="go">(8, 19)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">dh_shared_secret</span><span class="p">(</span><span class="n">alice</span><span class="p">,</span> <span class="n">bob</span><span class="o">.</span><span class="n">public</span><span class="p">)</span>
+<span class="go">2</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">dh_shared_secret</span><span class="p">(</span><span class="n">bob</span><span class="p">,</span> <span class="n">alice</span><span class="o">.</span><span class="n">public</span><span class="p">)</span>
+<span class="go">2</span>
+</pre></div>
 </div>
+<p class="sd-card-text">Alice publishes <span class="math notranslate nohighlight">\(5^6 \bmod 23 = 8\)</span> and Bob <span class="math notranslate nohighlight">\(5^{15} \bmod 23 =
+19\)</span>. Alice computes <span class="math notranslate nohighlight">\(19^6 \bmod 23\)</span> and Bob <span class="math notranslate nohighlight">\(8^{15} \bmod 23\)</span>;
+both equal <span class="math notranslate nohighlight">\(5^{90} \bmod 23 = 2\)</span>. With 23 elements an eavesdropper
+finds either exponent by trying them all, which is why real groups have
+thousands of bits.</p>
+</div>
+</details></section>
+<section id="sigma-honest-runs-cannot-tell-the-variants-apart">
+<h2>2. SIGMA: honest runs cannot tell the variants apart<a class="headerlink" href="#sigma-honest-runs-cannot-tell-the-variants-apart" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/key_exchange/plot_02_sigma.html"><span class="doc">Binding identities to keys (SIGMA, 2003)</span></a>. Compare the
+honest runs of both variants (<code class="docutils literal notranslate"><span class="pre">attacker=False</span></code>). Do they agree on the
+peers? What does that say about testing a protocol only against honest runs?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">sigma</span> <span class="ow">in</span> <span class="p">(</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">run</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">signed_dh</span><span class="p">(</span><span class="n">sigma</span><span class="o">=</span><span class="n">sigma</span><span class="p">,</span> <span class="n">attacker</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">sigma</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">alice_peer</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">bob_peer</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">keys_match</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">misbinding</span><span class="p">)</span>
+<span class="go">False B A True False</span>
+<span class="go">True B A True False</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Both variants agree: Alice thinks she talks to B, Bob to A, the keys match
+and nothing is misbound. The weakness of plain signed Diffie-Hellman only
+shows when an insider rewrites a message, so a test suite of honest runs
+would pass both. Protocol security is a statement about every attacker,
+which is why it needs an attacker model and a proof, not functional tests.</p>
+</div>
+</details></section>
+<section id="needham-schroeder-what-changes-between-runs">
+<h2>3. Needham-Schroeder: what changes between runs<a class="headerlink" href="#needham-schroeder-what-changes-between-runs" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/authentication/plot_01_needham_schroeder.html"><span class="doc">A key server for a whole network (Needham-Schroeder, 1978)</span></a>.
+Run the protocol with two different seeds. Which fields of the result
+change, and which messages in the transcript stay the same?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">one</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">needham_schroeder</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">two</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">needham_schroeder</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">m</span><span class="o">.</span><span class="n">label</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">one</span><span class="o">.</span><span class="n">transcript</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="n">m</span><span class="o">.</span><span class="n">label</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">two</span><span class="o">.</span><span class="n">transcript</span><span class="p">]</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">one</span><span class="o">.</span><span class="n">session_key</span> <span class="o">==</span> <span class="n">two</span><span class="o">.</span><span class="n">session_key</span>
+<span class="go">False</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The message <em>structure</em> is the same in every run: the same five steps,
+with the same senders and fields. What changes are the values, the nonces
+and above all the session key, which the server draws fresh each time.
+That structure is exactly what an attacker exploits: an old ticket looks
+like a new one, and Bob has nothing to tell them apart.</p>
+</div>
+</details></section>
+<section id="denning-sacco-a-ten-second-window">
+<h2>4. Denning-Sacco: a ten-second window<a class="headerlink" href="#denning-sacco-a-ten-second-window" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/authentication/plot_02_denning_sacco.html"><span class="doc">Replaying an old session key (Denning and Sacco, 1981)</span></a>.
+Shrink the window to 10 seconds. What is the last delay at which the replay
+still succeeds, and what does a small window demand of the clocks?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">stamped</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">needham_schroeder</span><span class="p">(</span><span class="n">timestamps</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">denning_sacco_replay</span><span class="p">(</span><span class="n">stamped</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="n">d</span><span class="p">,</span> <span class="n">window</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">accepted</span>
+<span class="gp">... </span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">11</span><span class="p">)]</span>
+<span class="go">[True, True, False]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">A replay is accepted up to a delay of 10 seconds and rejected from 11 on.
+A small window shrinks the time an attacker has to use a stolen key, but
+every honest message must also arrive within it, so the clocks of the
+server and of every principal must agree to within a few seconds. That
+is why Kerberos depends on synchronized clocks, and why clock attacks are
+a real concern for it.</p>
+</div>
+</details></section>
+<section id="kerberos-guessing-passwords-from-the-as-reply">
+<h2>5. Kerberos: guessing passwords from the AS reply<a class="headerlink" href="#kerberos-guessing-passwords-from-the-as-reply" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/authentication/plot_03_kerberos.html"><span class="doc">Tickets, authenticators and clocks (Kerberos, 1988)</span></a>. Kerberos
+4 derived the user’s key from the password alone. Why does that let an
+eavesdropper on the AS exchange guess passwords offline, and which example
+in this gallery shows a protocol that does not?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">words</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;password&quot;</span><span class="p">,</span> <span class="s2">&quot;letmein&quot;</span><span class="p">,</span> <span class="s2">&quot;correct horse&quot;</span><span class="p">,</span> <span class="s2">&quot;dragon&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">(</span><span class="n">words</span><span class="p">,</span> <span class="s2">&quot;correct horse&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">recovered</span>
+<span class="go">&#39;correct horse&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">(</span><span class="n">words</span><span class="p">,</span> <span class="s2">&quot;correct horse&quot;</span><span class="p">,</span> <span class="n">protocol</span><span class="o">=</span><span class="s2">&quot;eke&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">recovered</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The AS reply is sealed under <span class="math notranslate nohighlight">\(K_c = f(\text{password})\)</span> and has a
+known structure. An eavesdropper who records it derives <span class="math notranslate nohighlight">\(f(w)\)</span> for
+each dictionary word <span class="math notranslate nohighlight">\(w\)</span> and stops when the reply opens, with no
+further contact with the server. The challenge-response login in the
+first call fails the same way. The <a class="reference internal" href="../api/gallery/protocols/passwords/plot_01_eke.html"><span class="doc">EKE example</span></a> masks the exchange so
+that no guess can be checked offline: the second call is left with every
+candidate. Kerberos 5 added pre-authentication and, later, PAKE-based
+variants for the same reason.</p>
+</div>
+</details></section>
+<section id="bellare-rogaway-the-honest-run">
+<h2>6. Bellare-Rogaway: the honest run<a class="headerlink" href="#bellare-rogaway-the-honest-run" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/authentication/plot_04_bellare_rogaway.html"><span class="doc">Matching conversations (Bellare and Rogaway, 1993)</span></a>.
+Run the attack against the unbound protocol with <code class="docutils literal notranslate"><span class="pre">attacker=False</span></code>. Is the
+honest run a matching conversation? Explain why passing honest runs says
+nothing about the definition.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">honest</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">reflection_attack</span><span class="p">(</span><span class="n">attacker</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">honest</span><span class="o">.</span><span class="n">accepted</span><span class="p">,</span> <span class="n">honest</span><span class="o">.</span><span class="n">matching</span>
+<span class="go">(True, True)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The honest run is accepted and has a matching conversation with Bob, as
+the definition requires. But the definition quantifies over all
+attackers running any number of concurrent sessions; one honest run is a
+single case where the attacker does nothing. The reflection attack needs
+a second, concurrent session with Alice, which an honest test never opens.</p>
+</div>
+</details></section>
+<section id="dolev-yao-when-a-key-leaks">
+<h2>7. Dolev-Yao: when a key leaks<a class="headerlink" href="#dolev-yao-when-a-key-leaks" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/formal_analysis/plot_01_dolev_yao.html"><span class="doc">The attacker who owns the network (Dolev and Yao, 1983)</span></a>. Give
+the outsider Bob’s private key as well. Does she now derive <code class="docutils literal notranslate"><span class="pre">Na</span></code>? What
+does that say about the model’s assumption that keys stay secret?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Atom</span><span class="p">,</span> <span class="n">Enc</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">Atom</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">Encrypted</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Pk</span><span class="p">,</span> <span class="n">Sk</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">PublicKey</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">PrivateKey</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">seen</span> <span class="o">=</span> <span class="p">{</span><span class="n">Enc</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">pair</span><span class="p">(</span><span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;Na&quot;</span><span class="p">),</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">)),</span> <span class="n">Pk</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">)),</span> <span class="n">Pk</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">),</span> <span class="n">Sk</span><span class="p">(</span><span class="s2">&quot;I&quot;</span><span class="p">)}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">dolev_yao_derivable</span><span class="p">(</span><span class="n">seen</span> <span class="o">|</span> <span class="p">{</span><span class="n">Sk</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">)},</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;Na&quot;</span><span class="p">))</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With <span class="math notranslate nohighlight">\(sk(B)\)</span> the outsider decrypts the message and splits the pair,
+so <code class="docutils literal notranslate"><span class="pre">Na</span></code> is derivable. The Dolev-Yao model treats cryptography as perfect
+and keys of honest parties as secret; its guarantees say nothing once a
+key is stolen. Properties such as forward secrecy, in the Signal entries,
+are about exactly that case.</p>
+</div>
+</details></section>
+<section id="ban-logic-the-freshness-assumption">
+<h2>8. BAN logic: the freshness assumption<a class="headerlink" href="#ban-logic-the-freshness-assumption" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/formal_analysis/plot_02_ban_logic.html"><span class="doc">A logic of belief for protocols (BAN logic, 1989)</span></a>. Keep
+the timestamp in the ticket but drop the assumption that Bob believes <code class="docutils literal notranslate"><span class="pre">T</span></code>
+is fresh. Is the goal derived? Which real-world requirement does that
+assumption stand for?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">session</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_key</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;Kab&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">assumptions</span> <span class="o">=</span> <span class="p">[</span>
+<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_key</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;S&quot;</span><span class="p">,</span> <span class="s2">&quot;Kbs&quot;</span><span class="p">)),</span>
+<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_controls</span><span class="p">(</span><span class="s2">&quot;S&quot;</span><span class="p">,</span> <span class="n">session</span><span class="p">)),</span>
+<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_sees</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_encrypted</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">ban_and</span><span class="p">(</span><span class="s2">&quot;T&quot;</span><span class="p">,</span> <span class="n">session</span><span class="p">),</span> <span class="s2">&quot;Kbs&quot;</span><span class="p">)),</span>
+<span class="gp">... </span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span><span class="o">.</span><span class="n">ban_analyze</span><span class="p">(</span><span class="n">assumptions</span><span class="p">,</span> <span class="p">[</span><span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">session</span><span class="p">)])</span><span class="o">.</span><span class="n">achieved</span>
+<span class="go">(False,)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Without <span class="math notranslate nohighlight">\(B \mid\equiv \#(T)\)</span> Bob learns that S once said the key,
+but nonce verification cannot fire, so he cannot conclude that S
+believes it <em>now</em>. A timestamp is only as good as Bob’s reason to trust
+it is recent: the assumption stands for synchronized clocks and a check
+of <span class="math notranslate nohighlight">\(T\)</span> against Bob’s own clock.</p>
+</div>
+</details></section>
+<section id="lowe-s-attack-the-model-checker-s-shorter-trace">
+<h2>9. Lowe’s attack: the model checker’s shorter trace<a class="headerlink" href="#lowe-s-attack-the-model-checker-s-shorter-trace" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/formal_analysis/plot_03_lowe_attack.html"><span class="doc">Seventeen years to find a flaw (Lowe’s attack, 1995)</span></a>.
+Compare the trace the model checker found with the hand-written attack.
+Which messages are missing, and why does a shorter trace already break the
+protocol?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">model_check</span><span class="p">(</span><span class="s2">&quot;nspk&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">trace</span><span class="p">)</span>
+<span class="go">5</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">lowe_attack</span><span class="p">()</span><span class="o">.</span><span class="n">transcript</span><span class="p">)</span>
+<span class="go">6</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The checker stops as soon as its goal is violated: the intruder knows
+<span class="math notranslate nohighlight">\(N_b\)</span>, a nonce Bob believes he shares only with Alice. That happens
+after Alice decrypts message 2 and sends <span class="math notranslate nohighlight">\(\{N_b\}_{pk(I)}\)</span>, before
+I re-encrypts it for Bob. The sixth message, which completes Bob’s run,
+is needed for Bob to be fooled about his peer, but the secrecy of
+<span class="math notranslate nohighlight">\(N_b\)</span> is already gone. Breadth-first search finds the shortest
+violating trace.</p>
+</div>
+</details></section>
+<section id="eke-a-password-outside-the-dictionary">
+<h2>10. EKE: a password outside the dictionary<a class="headerlink" href="#eke-a-password-outside-the-dictionary" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/passwords/plot_01_eke.html"><span class="doc">Passwords that cannot be tested offline (EKE, 1992)</span></a>. Put a password that
+is not in the dictionary on the challenge-response login. What does the
+attack return, and what does that tell the attacker?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">([</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">],</span> <span class="s2">&quot;zzz&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">candidates</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">recovered</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">tested</span>
+<span class="go">((), None, 2)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">No word survives and nothing is recovered. Against challenge-response
+that is still information: the attacker knows for certain that the
+password is not in the dictionary and can move to a larger one, all
+offline. Against EKE every word survives, so the attacker learns nothing.</p>
+</div>
+</details></section>
+<section id="ssl-3-0-a-server-with-only-export-suites">
+<h2>11. SSL 3.0: a server with only export suites<a class="headerlink" href="#ssl-3-0-a-server-with-only-export-suites" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/tls/plot_01_ssl3_downgrade.html"><span class="doc">Authenticating the negotiation (SSL 3.0, 1996)</span></a>. Configure a
+server that supports only export suites and run an honest SSL 3.0 handshake.
+Which suite is chosen, and is anything detected? What does that say about
+what Finished protects?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">run</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">ssl_negotiate</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">server_suites</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;DHE_RSA_EXPORT_DES40_SHA&quot;</span><span class="p">,</span> <span class="s2">&quot;RSA_EXPORT_RC4_40_MD5&quot;</span><span class="p">],</span>
+<span class="gp">... </span>    <span class="n">attacker</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">run</span><span class="o">.</span><span class="n">chosen</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">downgraded</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">detected</span>
+<span class="go">(&#39;DHE_RSA_EXPORT_DES40_SHA&#39;, False, False)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The handshake settles on a 40-bit export suite and nothing is detected,
+because nothing was tampered with: both sides saw the same messages.
+Finished protects the <em>integrity</em> of the negotiation, not its outcome. If
+the configuration itself allows weak suites, they are chosen. The real fix
+for FREAK and Logjam was to remove the export suites from servers.</p>
+</div>
+</details></section>
+<section id="bleichenbacher-randomized-padding">
+<h2>12. Bleichenbacher: randomized padding<a class="headerlink" href="#bleichenbacher-randomized-padding" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/tls/plot_02_bleichenbacher.html"><span class="doc">A padding oracle against RSA (Bleichenbacher, 1998)</span></a>. Encrypt the
+same message twice with different padding seeds. Do the ciphertexts differ?
+Does the attack still recover the message from either?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c1</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;4711&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c2</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;4711&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c1</span> <span class="o">==</span> <span class="n">c2</span>
+<span class="go">False</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">oracle</span><span class="p">(</span><span class="n">c</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_conforming</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">bleichenbacher_attack</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">oracle</span><span class="p">)</span><span class="o">.</span><span class="n">message</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="p">(</span><span class="n">c1</span><span class="p">,</span> <span class="n">c2</span><span class="p">)]</span>
+<span class="go">[b&#39;4711&#39;, b&#39;4711&#39;]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">PKCS #1 v1.5 puts random non-zero bytes before the message, so the same
+message gives different ciphertexts, which stops an eavesdropper from
+recognizing repeats. It does nothing against the oracle: the attack
+recovers the whole padded block, random bytes included, and strips the
+padding at the end. Randomized padding is not chosen-ciphertext security.</p>
+</div>
+</details></section>
+<section id="renegotiation-the-patch-and-the-honest-client">
+<h2>13. Renegotiation: the patch and the honest client<a class="headerlink" href="#renegotiation-the-patch-and-the-honest-client" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/tls/plot_03_renegotiation.html"><span class="doc">Splicing a request by renegotiation (Ray and Dispensa, 2009)</span></a>. Run the patched
+protocol with no attacker. Does the honest client still connect, and what
+does the server receive?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">run</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">tls_renegotiation</span><span class="p">(</span><span class="n">secure_renegotiation</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">attacker</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">run</span><span class="o">.</span><span class="n">aborted</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">injected</span>
+<span class="go">(False, False)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">run</span><span class="o">.</span><span class="n">server_stream</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;GET /transfer?to=bob&quot;</span><span class="p">)</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The honest client connects and the server receives exactly the victim’s
+request. On a first handshake the client’s <code class="docutils literal notranslate"><span class="pre">renegotiation_info</span></code> is empty,
+which is what the server expects on a new connection. A patch that also
+broke honest clients could not have been deployed, and RFC 5746 was
+designed to keep backward compatibility.</p>
+</div>
+</details></section>
+<section id="logjam-extrapolating-to-512-bits">
+<h2>14. Logjam: extrapolating to 512 bits<a class="headerlink" href="#logjam-extrapolating-to-512-bits" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/tls/plot_04_logjam.html"><span class="doc">Export-grade Diffie-Hellman (FREAK and Logjam, 2015)</span></a>. Extrapolate the steps
+at 32 bits to a 512-bit export group, assuming the cost grows as
+<span class="math notranslate nohighlight">\(2^{b/2}\)</span>. Why did the real attack need a number field sieve
+precomputation instead?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">steps_32</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">logjam_attack</span><span class="p">(</span><span class="n">export_bits</span><span class="o">=</span><span class="mi">32</span><span class="p">)</span><span class="o">.</span><span class="n">dlog</span><span class="o">.</span><span class="n">steps</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">steps_32</span>
+<span class="go">70104</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">steps_32</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">**</span><span class="w"> </span><span class="p">((</span><span class="mi">512</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">32</span><span class="p">)</span><span class="w"> </span><span class="o">//</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">:</span><span class="s2">.1e</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;1.2e+77&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Baby-step giant-step at 512 bits would take about <span class="math notranslate nohighlight">\(10^{77}\)</span> steps,
+far beyond any computer. The number field sieve is sub-exponential, and
+most of its work depends only on the prime <span class="math notranslate nohighlight">\(p\)</span>. Because most servers
+used one of a few standard 512-bit primes, Adrian et al. precomputed for
+those primes once, in about a week, and then solved each individual
+logarithm in about a minute, quickly enough to forge a live handshake.</p>
+</div>
+</details></section>
+<section id="tls-1-3-fresh-secrets-per-handshake">
+<h2>15. TLS 1.3: fresh secrets per handshake<a class="headerlink" href="#tls-1-3-fresh-secrets-per-handshake" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/tls/plot_05_tls13.html"><span class="doc">A handshake designed with its proofs (TLS 1.3, 2018)</span></a>. Run the clean handshake
+with two seeds. Are the application secrets different? Which TLS 1.3
+property does that reflect?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">one</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">tls13_handshake</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">two</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">tls13_handshake</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">one</span><span class="o">.</span><span class="n">client_secret</span> <span class="o">==</span> <span class="n">two</span><span class="o">.</span><span class="n">client_secret</span>
+<span class="go">False</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Every TLS 1.3 handshake runs an ephemeral Diffie-Hellman exchange, so each
+session’s secrets come from new random exponents. Stealing the server’s
+long-term signing key later does not reveal past sessions: TLS 1.3 has
+forward secrecy by default, where TLS 1.2 allowed static RSA key transport.</p>
+</div>
+</details></section>
+<section id="x3dh-without-a-one-time-prekey">
+<h2>16. X3DH without a one-time prekey<a class="headerlink" href="#x3dh-without-a-one-time-prekey" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/messaging/plot_01_x3dh.html"><span class="doc">Starting a conversation with someone offline (X3DH, 2016)</span></a>. Run X3DH twice
+without a one-time prekey, with the same seed. Do you get the same key? Why
+do real servers hand out each one-time prekey only once?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">x3dh</span><span class="p">(</span><span class="n">one_time_prekey</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">x3dh</span><span class="p">(</span><span class="n">one_time_prekey</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span><span class="o">.</span><span class="n">alice_key</span> <span class="o">==</span> <span class="n">b</span><span class="o">.</span><span class="n">alice_key</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Here the same seed fixes every key, including Alice’s ephemeral one, so
+the result repeats. In real use Alice’s ephemeral key is new each time, but
+Bob’s signed prekey is shared by every session that starts while it is
+current. A one-time prekey adds a fourth Diffie-Hellman value that is used
+by one session and then deleted. That limits replays of Alice’s first
+message and gives that session forward secrecy even if the signed prekey
+leaks later.</p>
+</div>
+</details></section>
+<section id="double-ratchet-where-a-compromise-hurts-most">
+<h2>17. Double ratchet: where a compromise hurts most<a class="headerlink" href="#double-ratchet-where-a-compromise-hurts-most" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/messaging/plot_02_double_ratchet.html"><span class="doc">Keys that heal after a compromise (the double ratchet, 2016)</span></a>. For the
+conversation <code class="docutils literal notranslate"><span class="pre">&quot;AABBBAAB&quot;</span></code> count the readable messages for every compromise
+point. Where does a compromise do the most damage, and why?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">sum</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">ratchet_compromise</span><span class="p">(</span><span class="s2">&quot;AABBBAAB&quot;</span><span class="p">,</span> <span class="n">i</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">decryptable</span><span class="p">)</span>
+<span class="gp">... </span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">8</span><span class="p">)]</span>
+<span class="go">[0, 4, 3, 2, 1, 0, 2, 1]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">A compromise at message 1 reveals the most, four messages: the rest of
+Alice’s sending chain and Bob’s following chain, which still depends on
+the stolen root state until Alice’s next Diffie-Hellman step. A compromise
+right after a change of direction, at messages 0 and 5, reveals nothing,
+because the new key pair is not yet in the state the attacker copies.
+Each Diffie-Hellman step heals the session, so the damage is bounded by
+the length of the current run of messages in one direction.</p>
+</div>
+</details></section>
+<section id="krack-reinstalling-after-one-frame">
+<h2>18. KRACK: reinstalling after one frame<a class="headerlink" href="#krack-reinstalling-after-one-frame" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/protocols/wireless/plot_01_krack.html"><span class="doc">Reinstalling a key in WPA2 (KRACK, 2017)</span></a>. Replay message 3
+after only one frame (<code class="docutils literal notranslate"><span class="pre">reinstall_after=1</span></code>). Which frames share a keystream,
+and can the attacker still use the known first frame?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">protocols</span><span class="o">.</span><span class="n">krack_attack</span><span class="p">(</span><span class="n">reinstall_after</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">nonces</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">reused</span>
+<span class="go">((1, 1, 2, 3), ((0, 1),))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">recovered</span>
+<span class="go">b&#39;user=alice&amp;pin=4711&amp;action=unlock-door-3&#39;</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Only frames 0 and 1 share packet number 1. The known first frame is in that
+pair, so the attacker XORs the two ciphertexts with it and reads frame 1,
+the door PIN. Each reinstallation resets the counter once, so the number
+of reused pairs depends on how many frames went out before it. A real
+attacker can block message 4 again and trigger as many resets as needed.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -556,9 +947,38 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diffie-hellman-by-hand">1. Diffie-Hellman by hand</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sigma-honest-runs-cannot-tell-the-variants-apart">2. SIGMA: honest runs cannot tell the variants apart</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#needham-schroeder-what-changes-between-runs">3. Needham-Schroeder: what changes between runs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#denning-sacco-a-ten-second-window">4. Denning-Sacco: a ten-second window</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kerberos-guessing-passwords-from-the-as-reply">5. Kerberos: guessing passwords from the AS reply</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bellare-rogaway-the-honest-run">6. Bellare-Rogaway: the honest run</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dolev-yao-when-a-key-leaks">7. Dolev-Yao: when a key leaks</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ban-logic-the-freshness-assumption">8. BAN logic: the freshness assumption</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lowe-s-attack-the-model-checker-s-shorter-trace">9. Lowe’s attack: the model checker’s shorter trace</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eke-a-password-outside-the-dictionary">10. EKE: a password outside the dictionary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ssl-3-0-a-server-with-only-export-suites">11. SSL 3.0: a server with only export suites</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bleichenbacher-randomized-padding">12. Bleichenbacher: randomized padding</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#renegotiation-the-patch-and-the-honest-client">13. Renegotiation: the patch and the honest client</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#logjam-extrapolating-to-512-bits">14. Logjam: extrapolating to 512 bits</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tls-1-3-fresh-secrets-per-handshake">15. TLS 1.3: fresh secrets per handshake</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#x3dh-without-a-one-time-prekey">16. X3DH without a one-time prekey</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#double-ratchet-where-a-compromise-hurts-most">17. Double ratchet: where a compromise hurts most</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#krack-reinstalling-after-one-frame">18. KRACK: reinstalling after one frame</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1002,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1023,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1037,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

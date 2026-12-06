@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.access.core.base &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/access/core/base';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/access/core/base.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.access.core.base</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.access.core.base</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Frozen result dataclasses for :mod:`cybersecuritykit.access`.</span>
+
+<span class="sd">Subjects, objects, rights, roles and attributes are plain strings, so one</span>
+<span class="sd">scenario can be written once and checked against every model on the page.</span>
+<span class="sd">Mappings held by these dataclasses are read-only views.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Callable</span><span class="p">,</span> <span class="n">Hashable</span><span class="p">,</span> <span class="n">Mapping</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"ABACCondition"</span><span class="p">,</span>
+    <span class="s2">"ABACDecision"</span><span class="p">,</span>
+    <span class="s2">"ABACPolicy"</span><span class="p">,</span>
+    <span class="s2">"ABACRule"</span><span class="p">,</span>
+    <span class="s2">"AccessMatrix"</span><span class="p">,</span>
+    <span class="s2">"AccessRequest"</span><span class="p">,</span>
+    <span class="s2">"Assertion"</span><span class="p">,</span>
+    <span class="s2">"Capability"</span><span class="p">,</span>
+    <span class="s2">"ChineseWallResult"</span><span class="p">,</span>
+    <span class="s2">"ClarkWilsonDecision"</span><span class="p">,</span>
+    <span class="s2">"ClarkWilsonPolicy"</span><span class="p">,</span>
+    <span class="s2">"ClarkWilsonRun"</span><span class="p">,</span>
+    <span class="s2">"ComplianceResult"</span><span class="p">,</span>
+    <span class="s2">"DeputyResult"</span><span class="p">,</span>
+    <span class="s2">"HRUCommand"</span><span class="p">,</span>
+    <span class="s2">"HRUStep"</span><span class="p">,</span>
+    <span class="s2">"HRUSystem"</span><span class="p">,</span>
+    <span class="s2">"MediationResult"</span><span class="p">,</span>
+    <span class="s2">"NoninterferenceResult"</span><span class="p">,</span>
+    <span class="s2">"PrivilegeAudit"</span><span class="p">,</span>
+    <span class="s2">"RBACPolicy"</span><span class="p">,</span>
+    <span class="s2">"RBACSize"</span><span class="p">,</span>
+    <span class="s2">"RelationTuple"</span><span class="p">,</span>
+    <span class="s2">"SafetyResult"</span><span class="p">,</span>
+    <span class="s2">"SecurityLevel"</span><span class="p">,</span>
+    <span class="s2">"StateMachine"</span><span class="p">,</span>
+    <span class="s2">"TCSECRating"</span><span class="p">,</span>
+    <span class="s2">"TakeGrantGraph"</span><span class="p">,</span>
+    <span class="s2">"TakeGrantResult"</span><span class="p">,</span>
+    <span class="s2">"TakeGrantStep"</span><span class="p">,</span>
+    <span class="s2">"ZanzibarCheck"</span><span class="p">,</span>
+<span class="p">]</span>
+
+
+<div class="viewcode-block" id="AccessMatrix">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.AccessMatrix">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">AccessMatrix</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Lampson's protection state: one row per subject, one column per object.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    subjects : tuple of str</span>
+<span class="sd">        Row names, sorted.</span>
+<span class="sd">    objects : tuple of str</span>
+<span class="sd">        Column names, sorted. In the HRU model every subject is also an object.</span>
+<span class="sd">    cells : mapping</span>
+<span class="sd">        ``(subject, object)`` to the non-empty frozenset of rights in that cell;</span>
+<span class="sd">        empty cells are absent.</span>
+<span class="sd">    """</span>
+
+    <span class="n">subjects</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">objects</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">cells</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span>
+
+<div class="viewcode-block" id="AccessMatrix.rights">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.AccessMatrix.rights">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">rights</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">subject</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">obj</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Rights in cell ``(subject, obj)``, empty if none."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">cells</span><span class="o">.</span><span class="n">get</span><span class="p">((</span><span class="n">subject</span><span class="p">,</span> <span class="n">obj</span><span class="p">),</span> <span class="nb">frozenset</span><span class="p">())</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="Capability">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.Capability">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Capability</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An unforgeable ticket naming one object and the rights it conveys.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    obj : str</span>
+<span class="sd">        The object, a segment or file in Dennis and Van Horn's terms.</span>
+<span class="sd">    rights : frozenset of str</span>
+<span class="sd">        What the holder may do with it.</span>
+<span class="sd">    """</span>
+
+    <span class="n">obj</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">rights</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="AccessRequest">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.AccessRequest">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">AccessRequest</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One attempt by a subject to use a right on an object.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    subject : str</span>
+<span class="sd">    obj : str</span>
+<span class="sd">    right : str</span>
+<span class="sd">    path : str</span>
+<span class="sd">        The route the request takes into the system, such as ``"syscall"``; a</span>
+<span class="sd">        reference monitor only sees the paths it mediates.</span>
+<span class="sd">    """</span>
+
+    <span class="n">subject</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">obj</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">right</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"syscall"</span></div>
+
+
+
+<div class="viewcode-block" id="MediationResult">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.MediationResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MediationResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What a reference monitor decided over a trace of requests.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    decisions : tuple of bool</span>
+<span class="sd">        Whether each request went through, mediated or not.</span>
+<span class="sd">    audit : tuple of AccessRequest</span>
+<span class="sd">        The requests the monitor saw, in order: its audit trail.</span>
+<span class="sd">    bypassed : int</span>
+<span class="sd">        Requests on unmediated paths, which went through unchecked.</span>
+<span class="sd">    violations : int</span>
+<span class="sd">        Requests that went through although the policy forbids them.</span>
+<span class="sd">    """</span>
+
+    <span class="n">decisions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">audit</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">AccessRequest</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">bypassed</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">violations</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="SecurityLevel">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.SecurityLevel">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SecurityLevel</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A point in the lattice of levels: a rank and a set of categories.</span>
+
+<span class="sd">    Used for Bell-LaPadula clearances and classifications and for Biba</span>
+<span class="sd">    integrity levels. ``a`` dominates ``b`` when ``a.rank &gt;= b.rank`` and</span>
+<span class="sd">    ``a.categories`` contains ``b.categories``.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    rank : int</span>
+<span class="sd">        Hierarchical level, 0 lowest.</span>
+<span class="sd">    categories : frozenset of str</span>
+<span class="sd">        Compartments, such as ``{"NUCLEAR", "NATO"}``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">rank</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">categories</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">()</span></div>
+
+
+
+<div class="viewcode-block" id="PrivilegeAudit">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.PrivilegeAudit">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PrivilegeAudit</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""How far a protection state is from least privilege on a workload.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    granted : int</span>
+<span class="sd">        ``(subject, object, right)`` triples the matrix grants.</span>
+<span class="sd">    used : int</span>
+<span class="sd">        Granted triples the workload exercised.</span>
+<span class="sd">    excess : AccessMatrix</span>
+<span class="sd">        Granted rights never used: what least privilege would remove.</span>
+<span class="sd">    denied : tuple of AccessRequest</span>
+<span class="sd">        Requests the matrix refused: fail-safe defaults at work.</span>
+<span class="sd">    """</span>
+
+    <span class="n">granted</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">used</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">excess</span><span class="p">:</span> <span class="n">AccessMatrix</span>
+    <span class="n">denied</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">AccessRequest</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="HRUCommand">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.HRUCommand">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HRUCommand</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Harrison-Ruzzo-Ullman command: conditions, then primitive operations.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    name : str</span>
+<span class="sd">    parameters : tuple of str</span>
+<span class="sd">        Formal parameters, bound to subjects or objects when the command runs.</span>
+<span class="sd">    conditions : tuple of tuple of str</span>
+<span class="sd">        ``(right, subject_parameter, object_parameter)`` triples that must all</span>
+<span class="sd">        hold before any operation runs.</span>
+<span class="sd">    operations : tuple of tuple of str</span>
+<span class="sd">        Primitive operations in order: ``("enter", right, s, o)``,</span>
+<span class="sd">        ``("delete", right, s, o)``, ``("create_subject", s)``,</span>
+<span class="sd">        ``("create_object", o)``, ``("destroy_subject", s)`` and</span>
+<span class="sd">        ``("destroy_object", o)``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">parameters</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">conditions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">operations</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="HRUStep">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.HRUStep">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HRUStep</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One command run with actual arguments.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    command : str</span>
+<span class="sd">    arguments : tuple of str</span>
+<span class="sd">    """</span>
+
+    <span class="n">command</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">arguments</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="HRUSystem">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.HRUSystem">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HRUSystem</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An HRU protection system: an initial matrix and its commands.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    matrix : AccessMatrix</span>
+<span class="sd">    commands : tuple of HRUCommand</span>
+<span class="sd">    """</span>
+
+    <span class="n">matrix</span><span class="p">:</span> <span class="n">AccessMatrix</span>
+    <span class="n">commands</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">HRUCommand</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="SafetyResult">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.SafetyResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SafetyResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of a bounded search for a leak of one right.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    leaked : bool</span>
+<span class="sd">        A reachable state holds the right in a cell that lacked it initially.</span>
+<span class="sd">    witness : tuple of HRUStep</span>
+<span class="sd">        The commands that produce the leak, shortest first found; empty if none.</span>
+<span class="sd">    states : int</span>
+<span class="sd">        Distinct protection states visited, the cost of the search.</span>
+<span class="sd">    depth : int</span>
+<span class="sd">        Length of the longest command sequence explored.</span>
+<span class="sd">    exhausted : bool</span>
+<span class="sd">        Every state within the bounds was explored. ``False`` with no leak</span>
+<span class="sd">        means the answer is unknown: the search stopped at its depth bound.</span>
+<span class="sd">    final : AccessMatrix or None</span>
+<span class="sd">        The leaking state, or ``None``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">leaked</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">witness</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">HRUStep</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">states</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">depth</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">exhausted</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">final</span><span class="p">:</span> <span class="n">AccessMatrix</span> <span class="o">|</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="TakeGrantGraph">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.TakeGrantGraph">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">TakeGrantGraph</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A take-grant protection graph.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    subjects : frozenset of str</span>
+<span class="sd">        Vertices that can act.</span>
+<span class="sd">    objects : frozenset of str</span>
+<span class="sd">        Passive vertices.</span>
+<span class="sd">    edges : frozenset of tuple of str</span>
+<span class="sd">        ``(source, target, right)``: the source holds ``right`` over the target.</span>
+<span class="sd">        ``"t"`` is take and ``"g"`` is grant.</span>
+<span class="sd">    """</span>
+
+    <span class="n">subjects</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+    <span class="n">objects</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+    <span class="n">edges</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span></div>
+
+
+
+<div class="viewcode-block" id="TakeGrantStep">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.TakeGrantStep">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">TakeGrantStep</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One rule application in a take-grant derivation.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    rule : str</span>
+<span class="sd">        ``"take"``, ``"grant"`` or ``"create"``.</span>
+<span class="sd">    actor : str</span>
+<span class="sd">        The subject applying the rule.</span>
+<span class="sd">    via : str</span>
+<span class="sd">        For take, the vertex taken from; for grant, the vertex granted to; for</span>
+<span class="sd">        create, the new vertex.</span>
+<span class="sd">    edge : tuple of str</span>
+<span class="sd">        The ``(source, target, right)`` edge the step adds.</span>
+<span class="sd">    """</span>
+
+    <span class="n">rule</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">actor</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">via</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">edge</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="TakeGrantResult">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.TakeGrantResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">TakeGrantResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of a take-grant sharing search.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    shared : bool</span>
+<span class="sd">        ``x`` can acquire the right over ``y``.</span>
+<span class="sd">    derivation : tuple of TakeGrantStep</span>
+<span class="sd">        Only the steps the final edge depends on, in an order that runs.</span>
+<span class="sd">    rule_applications : int</span>
+<span class="sd">        Edges the saturation added in total, the cost of the search.</span>
+<span class="sd">    created : int</span>
+<span class="sd">        Fresh vertices the derivation uses.</span>
+<span class="sd">    """</span>
+
+    <span class="n">shared</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">derivation</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">TakeGrantStep</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">rule_applications</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">created</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="StateMachine">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.StateMachine">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">StateMachine</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A deterministic system with users at security levels (Goguen-Meseguer).</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    initial : hashable</span>
+<span class="sd">        The start state.</span>
+<span class="sd">    step : callable</span>
+<span class="sd">        ``step(state, user, command)`` returns the next state.</span>
+<span class="sd">    observe : callable</span>
+<span class="sd">        ``observe(state, user)`` returns what ``user`` can see.</span>
+<span class="sd">    levels : mapping</span>
+<span class="sd">        User to level; a user may be influenced only by users at or below it.</span>
+<span class="sd">    """</span>
+
+    <span class="n">initial</span><span class="p">:</span> <span class="n">Hashable</span>
+    <span class="n">step</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Hashable</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">Hashable</span><span class="p">]</span>
+    <span class="n">observe</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Hashable</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">Hashable</span><span class="p">]</span>
+    <span class="n">levels</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="NoninterferenceResult">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.NoninterferenceResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NoninterferenceResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outcome of an exhaustive noninterference check up to a length.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    holds : bool</span>
+<span class="sd">        Purging higher users' commands never changed what the observer saw.</span>
+<span class="sd">    counterexample : tuple of tuple of str or None</span>
+<span class="sd">        A shortest ``(user, command)`` sequence that interferes, or ``None``.</span>
+<span class="sd">    sequences : int</span>
+<span class="sd">        Input sequences checked.</span>
+<span class="sd">    observed : hashable</span>
+<span class="sd">        The observer's view after the counterexample, or ``None``.</span>
+<span class="sd">    purged : hashable</span>
+<span class="sd">        Its view after the purged counterexample, or ``None``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">holds</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">counterexample</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">sequences</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">observed</span><span class="p">:</span> <span class="n">Hashable</span>
+    <span class="n">purged</span><span class="p">:</span> <span class="n">Hashable</span></div>
+
+
+
+<div class="viewcode-block" id="TCSECRating">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.TCSECRating">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">TCSECRating</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An Orange Book evaluation class from a set of system features.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    rating : str</span>
+<span class="sd">        ``"D"``, ``"C1"``, ``"C2"``, ``"B1"``, ``"B2"``, ``"B3"`` or ``"A1"``.</span>
+<span class="sd">    satisfied : tuple of str</span>
+<span class="sd">        The features that count towards the rating.</span>
+<span class="sd">    missing : tuple of str</span>
+<span class="sd">        Features the next class adds, empty at A1.</span>
+<span class="sd">    next_class : str or None</span>
+<span class="sd">        The class above ``rating``, ``None`` at A1.</span>
+<span class="sd">    """</span>
+
+    <span class="n">rating</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">satisfied</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">missing</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">next_class</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="ClarkWilsonPolicy">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ClarkWilsonPolicy">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ClarkWilsonPolicy</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The Clark-Wilson certification and enforcement relations.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    certified : frozenset of tuple of str</span>
+<span class="sd">        ``(tp, cdi)`` pairs: the transformation procedure is certified to keep</span>
+<span class="sd">        that constrained data item valid (rule C2).</span>
+<span class="sd">    authorized : frozenset of tuple</span>
+<span class="sd">        ``(user, tp, cdis)`` triples, ``cdis`` a frozenset: who may run which</span>
+<span class="sd">        procedure on which items (rule E2).</span>
+<span class="sd">    """</span>
+
+    <span class="n">certified</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+    <span class="n">authorized</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]]]</span></div>
+
+
+
+<div class="viewcode-block" id="ClarkWilsonDecision">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ClarkWilsonDecision">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ClarkWilsonDecision</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Whether one transformation request may run.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    allowed : bool</span>
+<span class="sd">    reason : str</span>
+<span class="sd">        ``"ok"``, ``"uncertified"`` (rule E1) or ``"unauthorized"`` (rule E2).</span>
+<span class="sd">    user : str</span>
+<span class="sd">    tp : str</span>
+<span class="sd">    """</span>
+
+    <span class="n">allowed</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">reason</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">user</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">tp</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="ClarkWilsonRun">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ClarkWilsonRun">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ClarkWilsonRun</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A sequence of requests run against a Clark-Wilson ledger.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    state : mapping</span>
+<span class="sd">        Constrained data items to their final values.</span>
+<span class="sd">    log : tuple of ClarkWilsonDecision</span>
+<span class="sd">        Every decision, the append-only log of rule C4.</span>
+<span class="sd">    valid : tuple of bool</span>
+<span class="sd">        The integrity verification procedure after each request.</span>
+<span class="sd">    """</span>
+
+    <span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+    <span class="n">log</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">ClarkWilsonDecision</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">valid</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="DeputyResult">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.DeputyResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DeputyResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What a privileged program did on a caller's behalf.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    written : bool</span>
+<span class="sd">        The deputy wrote the file the caller named.</span>
+<span class="sd">    target : str</span>
+<span class="sd">    authority : str</span>
+<span class="sd">        Whose authority the write used: ``"deputy"`` (ambient, ACL style) or</span>
+<span class="sd">        ``"caller"`` (a capability the caller passed).</span>
+<span class="sd">    misused : bool</span>
+<span class="sd">        The write succeeded although the caller itself could not write the target.</span>
+<span class="sd">    """</span>
+
+    <span class="n">written</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">target</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">authority</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">misused</span><span class="p">:</span> <span class="nb">bool</span></div>
+
+
+
+<div class="viewcode-block" id="ChineseWallResult">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ChineseWallResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ChineseWallResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Decisions of a Brewer-Nash Chinese wall over a trace.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    decisions : tuple of bool</span>
+<span class="sd">    accessed : mapping</span>
+<span class="sd">        Subject to the company datasets it has read, in order of first access.</span>
+<span class="sd">    """</span>
+
+    <span class="n">decisions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">accessed</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span></div>
+
+
+
+<div class="viewcode-block" id="RBACPolicy">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.RBACPolicy">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RBACPolicy</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An RBAC96 policy with a role hierarchy and separation of duty.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    user_roles : frozenset of tuple of str</span>
+<span class="sd">        ``(user, role)`` assignments.</span>
+<span class="sd">    role_permissions : frozenset of tuple</span>
+<span class="sd">        ``(role, (object, right))`` assignments.</span>
+<span class="sd">    hierarchy : frozenset of tuple of str</span>
+<span class="sd">        ``(senior, junior)``: the senior role inherits the junior's permissions.</span>
+<span class="sd">    ssd : tuple of tuple</span>
+<span class="sd">        Static separation of duty: ``(roles, n)`` means no user is assigned</span>
+<span class="sd">        ``n`` or more of ``roles``, counting inherited roles.</span>
+<span class="sd">    dsd : tuple of tuple</span>
+<span class="sd">        Dynamic separation of duty: the same limit on the roles active in one</span>
+<span class="sd">        session.</span>
+<span class="sd">    """</span>
+
+    <span class="n">user_roles</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+    <span class="n">role_permissions</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]]</span>
+    <span class="n">hierarchy</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+    <span class="n">ssd</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">dsd</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="RBACSize">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.RBACSize">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RBACSize</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Administrative size of the same policy as RBAC and as a matrix.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    user_roles : int</span>
+<span class="sd">    role_permissions : int</span>
+<span class="sd">    hierarchy : int</span>
+<span class="sd">    matrix_entries : int</span>
+<span class="sd">        ``(user, object, right)`` triples the policy grants.</span>
+<span class="sd">    """</span>
+
+    <span class="n">user_roles</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">role_permissions</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">hierarchy</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">matrix_entries</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="Assertion">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.Assertion">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Assertion</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A trust-management assertion: a policy or a credential.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    authorizer : str</span>
+<span class="sd">        ``"POLICY"`` for the local policy, otherwise the key that issued it.</span>
+<span class="sd">    licensees : tuple of str</span>
+<span class="sd">        Keys the assertion delegates to.</span>
+<span class="sd">    threshold : int</span>
+<span class="sd">        How many licensees must support the request, 1 for "any of".</span>
+<span class="sd">    conditions : mapping</span>
+<span class="sd">        Action attribute to its allowed values; all must match.</span>
+<span class="sd">    """</span>
+
+    <span class="n">authorizer</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">licensees</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">threshold</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">conditions</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span></div>
+
+
+
+<div class="viewcode-block" id="ComplianceResult">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ComplianceResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ComplianceResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Answer of a compliance checker.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    complies : bool</span>
+<span class="sd">        The local policy supports the request.</span>
+<span class="sd">    used : tuple of int</span>
+<span class="sd">        Indices of the assertions that fired, in firing order.</span>
+<span class="sd">    supporters : frozenset of str</span>
+<span class="sd">        Keys and ``"POLICY"`` that end up supporting the request.</span>
+<span class="sd">    rounds : int</span>
+<span class="sd">        Passes over the assertions until nothing changed.</span>
+<span class="sd">    """</span>
+
+    <span class="n">complies</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">used</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">supporters</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+    <span class="n">rounds</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="ABACCondition">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ABACCondition">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ABACCondition</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One attribute test of an ABAC rule target.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    attribute : str</span>
+<span class="sd">        Such as ``"subject.role"`` or ``"environment.hour"``.</span>
+<span class="sd">    operator : str</span>
+<span class="sd">        ``"=="``, ``"!="``, ``"in"``, ``"&gt;="`` or ``"&lt;="``.</span>
+<span class="sd">    value : str, int or frozenset</span>
+<span class="sd">        The value compared with; a frozenset for ``"in"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">attribute</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">operator</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">value</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="nb">int</span> <span class="o">|</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span> <span class="o">|</span> <span class="nb">int</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="ABACRule">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ABACRule">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ABACRule</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A rule: if every condition matches, the effect applies.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    effect : str</span>
+<span class="sd">        ``"Permit"`` or ``"Deny"``.</span>
+<span class="sd">    conditions : tuple of ABACCondition</span>
+<span class="sd">    """</span>
+
+    <span class="n">effect</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">conditions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">ABACCondition</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="ABACPolicy">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ABACPolicy">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ABACPolicy</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Rules and the algorithm that combines their effects.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    rules : tuple of ABACRule</span>
+<span class="sd">    combining : str</span>
+<span class="sd">        ``"deny-overrides"``, ``"permit-overrides"`` or ``"first-applicable"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">rules</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">ABACRule</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">combining</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="ABACDecision">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ABACDecision">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ABACDecision</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A policy decision point's answer.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    decision : str</span>
+<span class="sd">        ``"Permit"``, ``"Deny"`` or ``"NotApplicable"``.</span>
+<span class="sd">    rule : int or None</span>
+<span class="sd">        Index of the rule that decided, ``None`` if no rule applied.</span>
+<span class="sd">    evaluated : int</span>
+<span class="sd">        Rules whose conditions were evaluated.</span>
+<span class="sd">    """</span>
+
+    <span class="n">decision</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">rule</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">evaluated</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="RelationTuple">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.RelationTuple">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RelationTuple</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A Zanzibar relation tuple ``object#relation@user``.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    obj : str</span>
+<span class="sd">        ``namespace:id``, such as ``"doc:readme"``.</span>
+<span class="sd">    relation : str</span>
+<span class="sd">    user : str</span>
+<span class="sd">        A user id such as ``"alice"``, or a userset ``"group:eng#member"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">obj</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">relation</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">user</span><span class="p">:</span> <span class="nb">str</span></div>
+
+
+
+<div class="viewcode-block" id="ZanzibarCheck">
+<a class="viewcode-back" href="../../../../api/access.html#cybersecuritykit.access.core.base.ZanzibarCheck">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ZanzibarCheck</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Answer of a Zanzibar check.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    allowed : bool</span>
+<span class="sd">    path : tuple of RelationTuple</span>
+<span class="sd">        The stored tuples that justify ``allowed``, empty if denied.</span>
+<span class="sd">    lookups : int</span>
+<span class="sd">        Tuple-store reads, the cost of the check.</span>
+<span class="sd">    """</span>
+
+    <span class="n">allowed</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">path</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">RelationTuple</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">lookups</span><span class="p">:</span> <span class="nb">int</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

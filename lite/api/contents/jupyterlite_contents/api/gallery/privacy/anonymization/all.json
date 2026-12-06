@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.979390Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.979390Z",
+      "mimetype": null,
+      "name": "plot_06_l_diversity.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/anonymization/plot_06_l_diversity.ipynb",
+      "size": 5760,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.979242Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.979242Z",
+      "mimetype": null,
+      "name": "plot_05_k_anonymity.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/anonymization/plot_05_k_anonymity.ipynb",
+      "size": 5225,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.979528Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.979528Z",
+      "mimetype": null,
+      "name": "plot_07_t_closeness.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/anonymization/plot_07_t_closeness.ipynb",
+      "size": 4817,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.017287Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.017877Z",
+  "mimetype": null,
+  "name": "anonymization",
+  "path": "jupyterlite_contents/api/gallery/privacy/anonymization",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

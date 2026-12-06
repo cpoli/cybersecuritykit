@@ -1,0 +1,105 @@
+
+
+.. _sphx_glr_api_gallery_privacy_reidentification:
+
+Re-identification
+-----------------
+
+Linking "anonymous" records back to people: Sweeney's linkage, sparse-data
+de-anonymization, genomic mixtures and membership inference.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Removing names does not anonymize a table. Latanya Sweeney bought the Cambridge, Massachusetts voter roll for twenty dollars and joined it to a &quot;de-identified&quot; state hospital release on the three fields they shared: five-digit ZIP code, sex and date of birth. The governor&#x27;s medical record came out by name. She later estimated that 87% of the US population is unique on that triple. The risk of a quasi-identifier Q is the share of people alone in their class,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/reidentification/images/thumb/sphx_glr_plot_10_sweeney_linkage_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/reidentification/plot_10_sweeney_linkage`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Linkage on ZIP code, sex and birth date (Sweeney, 1997-2000)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In 2006 Netflix released 100 million movie ratings with subscriber names replaced by numbers. Arvind Narayanan and Vitaly Shmatikov showed that the release was not anonymous: a few ratings known approximately, with their dates, single out one record. Their Scoreboard-RH scores every record r against the auxiliary information,">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/reidentification/images/thumb/sphx_glr_plot_11_netflix_deanonymization_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/reidentification/plot_11_netflix_deanonymization`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">De-anonymizing the Netflix Prize data (Narayanan and Shmatikov, 2008)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Genome-wide association studies used to publish the allele frequencies of their case pools, on the grounds that an average over hundreds of people reveals nobody. Nils Homer and colleagues showed otherwise. Given someone&#x27;s genotype Y_j at thousands of SNPs and the frequencies of a reference population Pop_j, the published pool frequencies M_j are slightly pulled towards each member, and the pull adds up:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/reidentification/images/thumb/sphx_glr_plot_12_homer_genomic_mixture_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/reidentification/plot_12_homer_genomic_mixture`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Detecting a person in a pooled DNA mixture (Homer et al., 2008)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A trained model is a summary of its training set, and a model that has memorised its data is more confident on the records it saw. Reza Shokri, Marco Stronati, Congzheng Song and Vitaly Shmatikov turned that into an attack with only query access. The attacker trains shadow models on data from the same distribution, where it knows who was in and who was out, learns how a member&#x27;s confidence looks, and applies the rule to the target:">
+
+.. only:: html
+
+  .. image:: /api/gallery/privacy/reidentification/images/thumb/sphx_glr_plot_13_membership_inference_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/privacy/reidentification/plot_13_membership_inference`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Membership inference with shadow models (Shokri et al., 2017)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/privacy/reidentification/plot_10_sweeney_linkage
+   /api/gallery/privacy/reidentification/plot_11_netflix_deanonymization
+   /api/gallery/privacy/reidentification/plot_12_homer_genomic_mixture
+   /api/gallery/privacy/reidentification/plot_13_membership_inference
+

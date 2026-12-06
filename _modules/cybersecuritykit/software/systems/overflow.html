@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.software.systems.overflow &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/software/systems/overflow';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/software/systems/overflow.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.software.systems.overflow</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.software.systems.overflow</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Buffer overflows on the toy VM, from Anderson's monitor to Aleph One's stack smash.</span>
+
+<span class="sd">Anderson's 1972 report for the US Air Force described a monitor that copied a</span>
+<span class="sd">user-supplied number of bytes without checking it, so a user program could</span>
+<span class="sd">overwrite the monitor's own state (Anderson, *Computer Security Technology</span>
+<span class="sd">Planning Study*, ESD-TR-73-51, 1972). The Morris worm used the same flaw in the</span>
+<span class="sd">``fingerd`` daemon in 1988: ``gets`` read a request into a 512-byte stack buffer,</span>
+<span class="sd">and an overlong one replaced the saved return address with the address of code</span>
+<span class="sd">carried in the request itself (Spafford, "The Internet Worm Program: An</span>
+<span class="sd">Analysis", *ACM SIGCOMM CCR* 19(1), 1989, doi:10.1145/66093.66095). Aleph One's</span>
+<span class="sd">"Smashing the Stack for Fun and Profit" (*Phrack* 49, file 14, 1996) made the</span>
+<span class="sd">technique routine: position-independent code, and a sled of no-ops in front of</span>
+<span class="sd">it so that a guessed return address need only land somewhere in the sled.</span>
+
+<span class="sd">Everything here runs on the package's toy VM: the "shellcode" is four toy</span>
+<span class="sd">instructions whose only effect is the VM's ``SHELL`` stand-in.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">_validation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">DEFAULT_SEED</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.software.core.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">Mitigations</span><span class="p">,</span> <span class="n">Program</span><span class="p">,</span> <span class="n">SmashResult</span><span class="p">,</span> <span class="n">VMResult</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.software.systems.vm</span><span class="w"> </span><span class="kn">import</span> <span class="n">STACK_TOP</span><span class="p">,</span> <span class="n">assemble</span><span class="p">,</span> <span class="n">run</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"FINGERD_BUFFER"</span><span class="p">,</span>
+    <span class="s2">"SMASH_BUFFER"</span><span class="p">,</span>
+    <span class="s2">"anderson_overflow"</span><span class="p">,</span>
+    <span class="s2">"fingerd_attack"</span><span class="p">,</span>
+    <span class="s2">"fingerd_target"</span><span class="p">,</span>
+    <span class="s2">"monitor_target"</span><span class="p">,</span>
+    <span class="s2">"shellcode"</span><span class="p">,</span>
+    <span class="s2">"smash_target"</span><span class="p">,</span>
+    <span class="s2">"stack_smash"</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">FINGERD_BUFFER</span> <span class="o">=</span> <span class="mi">32</span>
+<span class="sd">"""int: Size of the toy fingerd's request buffer (the real one held 512 bytes)."""</span>
+<span class="n">SMASH_BUFFER</span> <span class="o">=</span> <span class="mi">64</span>
+<span class="sd">"""int: Size of the buffer in :func:`smash_target`."""</span>
+
+<span class="n">_FRAME</span> <span class="o">=</span> <span class="mi">6</span>  <span class="c1"># argc slot, return address and canary slot above a buffer</span>
+<span class="n">_SHELLCODE</span> <span class="o">=</span> <span class="mi">11</span>
+<span class="n">_BINSH</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"/bin/sh</span><span class="se">\x00</span><span class="s2">"</span>
+<span class="n">_MAX_JITTER</span> <span class="o">=</span> <span class="mi">200</span>
+
+
+<div class="viewcode-block" id="monitor_target">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.systems.overflow.monitor_target">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">monitor_target</span><span class="p">(</span><span class="n">bounds_checked</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Program</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return Anderson's monitor: it copies as many bytes as the user asks for.</span>
+
+<span class="sd">    Input is one length byte followed by the data. The data lands in an 8-byte</span>
+<span class="sd">    buffer directly in front of a ``privileged`` flag; when the flag is set</span>
+<span class="sd">    afterwards, the monitor runs ``SHELL "supervisor"``.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    bounds_checked : bool, optional</span>
+<span class="sd">        Refuse lengths over 8, the fix Anderson called for.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    Program</span>
+<span class="sd">        The toy monitor.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import software</span>
+<span class="sd">    &gt;&gt;&gt; software.run(software.monitor_target(), bytes([2]) + b"hi").output</span>
+<span class="sd">    b'done\\n'</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">bounds_checked</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s2">"bounds_checked must be a bool"</span><span class="p">)</span>
+    <span class="n">check</span> <span class="o">=</span> <span class="p">(</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">    MOV r3, r1</span>
+<span class="sd">    MOVI r2, 9</span>
+<span class="sd">    LT r3, r2</span>
+<span class="sd">    JZ r3, refuse</span>
+<span class="sd">"""</span>
+        <span class="k">if</span> <span class="n">bounds_checked</span>
+        <span class="k">else</span> <span class="s2">""</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">assemble</span><span class="p">(</span>
+        <span class="sa">f</span><span class="s2">"""</span>
+<span class="s2">main:</span>
+<span class="s2">    MOVI r0, length</span>
+<span class="s2">    MOVI r1, 1</span>
+<span class="s2">    READ r0, r1</span>
+<span class="s2">    MOVI r0, length</span>
+<span class="s2">    LDB r1, r0</span>
+<span class="si">{</span><span class="n">check</span><span class="si">}</span>
+<span class="s2">    MOVI r0, buffer</span>
+<span class="s2">    READ r0, r1</span>
+<span class="s2">    MOVI r0, privileged</span>
+<span class="s2">    LDB r1, r0</span>
+<span class="s2">    JZ r1, done</span>
+<span class="s2">    MOVI r0, granted</span>
+<span class="s2">    SHELL r0</span>
+<span class="s2">done:</span>
+<span class="s2">    MOVI r0, done_msg</span>
+<span class="s2">    MOVI r1, 5</span>
+<span class="s2">    WRITE r0, r1</span>
+<span class="s2">    HALT</span>
+<span class="s2">refuse:</span>
+<span class="s2">    MOVI r0, refused_msg</span>
+<span class="s2">    MOVI r1, 8</span>
+<span class="s2">    WRITE r0, r1</span>
+<span class="s2">    HALT</span>
+<span class="s2">.data</span>
+<span class="s2">length: .byte 0</span>
+<span class="s2">buffer: .zero 8</span>
+<span class="s2">privileged: .byte 0</span>
+<span class="s2">granted: .string "supervisor"</span>
+<span class="s2">done_msg: .string "done</span><span class="se">\\</span><span class="s2">n"</span>
+<span class="s2">refused_msg: .string "refused</span><span class="se">\\</span><span class="s2">n"</span>
+<span class="s2">"""</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="anderson_overflow">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.systems.overflow.anderson_overflow">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">anderson_overflow</span><span class="p">(</span><span class="n">bounds_checked</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">VMResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Ask the monitor for 9 bytes so the ninth sets its privileged flag.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    bounds_checked : bool, optional</span>
+<span class="sd">        Attack the fixed monitor instead.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    VMResult</span>
+<span class="sd">        ``outcome == "shell"`` when the overflow worked.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import software</span>
+<span class="sd">    &gt;&gt;&gt; software.anderson_overflow().shell_command</span>
+<span class="sd">    b'supervisor'</span>
+<span class="sd">    &gt;&gt;&gt; software.anderson_overflow(bounds_checked=True).output</span>
+<span class="sd">    b'refused\\n'</span>
+<span class="sd">    """</span>
+    <span class="n">program</span> <span class="o">=</span> <span class="n">monitor_target</span><span class="p">(</span><span class="n">bounds_checked</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">run</span><span class="p">(</span><span class="n">program</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">([</span><span class="mi">9</span><span class="p">])</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">"A"</span> <span class="o">*</span> <span class="mi">8</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\x01</span><span class="s2">"</span><span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_echo_target</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">prefix</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Program</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">assemble</span><span class="p">(</span>
+        <span class="sa">f</span><span class="s2">"""</span>
+<span class="s2">main:</span>
+<span class="s2">    CANARY</span>
+<span class="s2">    ALLOC </span><span class="si">{</span><span class="n">size</span><span class="si">}</span>
+<span class="s2">    GETSP r0</span>
+<span class="s2">    GETS r0</span>
+<span class="s2">    GETSP r0</span>
+<span class="s2">    PUSH r0</span>
+<span class="s2">    MOVI r0, fmt</span>
+<span class="s2">    PRINTF r0</span>
+<span class="s2">    POP r0</span>
+<span class="s2">    FREE </span><span class="si">{</span><span class="n">size</span><span class="si">}</span>
+<span class="s2">    CHECK</span>
+<span class="s2">    RET</span>
+<span class="s2">.data</span>
+<span class="s2">fmt: .string "</span><span class="si">{</span><span class="n">prefix</span><span class="si">}</span><span class="s2">%s</span><span class="se">\\</span><span class="s2">n"</span>
+<span class="s2">"""</span>
+    <span class="p">)</span>
+
+
+<div class="viewcode-block" id="fingerd_target">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.systems.overflow.fingerd_target">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">fingerd_target</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Program</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return the toy finger daemon: it reads a request with ``GETS``.</span>
+
+<span class="sd">    ``main`` keeps a :data:`FINGERD_BUFFER`-byte buffer on its stack, below a</span>
+<span class="sd">    canary slot and the return address into libc, and answers</span>
+<span class="sd">    ``no such user: &lt;request&gt;``.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    Program</span>
+<span class="sd">        The vulnerable daemon.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import software</span>
+<span class="sd">    &gt;&gt;&gt; software.run(software.fingerd_target(), b"root\\n").output</span>
+<span class="sd">    b'no such user: root\\n'</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">_echo_target</span><span class="p">(</span><span class="n">FINGERD_BUFFER</span><span class="p">,</span> <span class="s2">"no such user: "</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="smash_target">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.systems.overflow.smash_target">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">smash_target</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Program</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return a toy utility with a :data:`SMASH_BUFFER`-byte ``GETS`` buffer.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    Program</span>
+<span class="sd">        The vulnerable utility; it echoes ``hello, &lt;line&gt;``.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import software</span>
+<span class="sd">    &gt;&gt;&gt; software.run(software.smash_target(), b"world\\n").output</span>
+<span class="sd">    b'hello, world\\n'</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">_echo_target</span><span class="p">(</span><span class="n">SMASH_BUFFER</span><span class="p">,</span> <span class="s2">"hello, "</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="shellcode">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.systems.overflow.shellcode">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">shellcode</span><span class="p">(</span><span class="n">buffer_size</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Position-independent toy shellcode that runs ``SHELL "/bin/sh"``.</span>
+
+<span class="sd">    After the hijacked ``RET`` the stack pointer sits just above the</span>
+<span class="sd">    overwritten return address, a fixed distance from the shellcode wherever</span>
+<span class="sd">    the stack is. The code reads it with ``GETSP`` and subtracts that distance</span>
+<span class="sd">    to find its own string, the toy version of Aleph One's ``jmp``/``call``</span>
+<span class="sd">    trick.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    buffer_size : int</span>
+<span class="sd">        Size of the buffer that will hold it.</span>
+<span class="sd">    offset : int</span>
+<span class="sd">        Where in the buffer it starts.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    bytes</span>
+<span class="sd">        19 bytes: ``GETSP r0; MOVI r1, d; SUB r0, r1; SHELL r0`` and the string.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import software</span>
+<span class="sd">    &gt;&gt;&gt; len(software.shellcode(64, 0))</span>
+<span class="sd">    19</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">buffer_size</span><span class="p">,</span> <span class="s2">"buffer_size"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">offset</span><span class="p">,</span> <span class="s2">"offset"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">offset</span> <span class="o">+</span> <span class="n">_SHELLCODE</span> <span class="o">+</span> <span class="nb">len</span><span class="p">(</span><span class="n">_BINSH</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">buffer_size</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"the shellcode does not fit in the buffer at that offset"</span><span class="p">)</span>
+    <span class="n">distance</span> <span class="o">=</span> <span class="n">buffer_size</span> <span class="o">+</span> <span class="mi">4</span> <span class="o">-</span> <span class="n">offset</span> <span class="o">-</span> <span class="n">_SHELLCODE</span>
+    <span class="k">return</span> <span class="p">(</span>
+        <span class="nb">bytes</span><span class="p">([</span><span class="mh">0x14</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mh">0x02</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
+        <span class="o">+</span> <span class="n">distance</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">"little"</span><span class="p">)</span>
+        <span class="o">+</span> <span class="nb">bytes</span><span class="p">([</span><span class="mh">0x05</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mh">0x1C</span><span class="p">,</span> <span class="mi">0</span><span class="p">])</span>
+        <span class="o">+</span> <span class="n">_BINSH</span>
+    <span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_buffer_address</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">STACK_TOP</span> <span class="o">-</span> <span class="n">_FRAME</span> <span class="o">-</span> <span class="n">size</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_smash_payload</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">sled</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+    <span class="n">body</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\x90</span><span class="s2">"</span> <span class="o">*</span> <span class="n">sled</span> <span class="o">+</span> <span class="n">shellcode</span><span class="p">(</span><span class="n">size</span><span class="p">,</span> <span class="n">sled</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">body</span><span class="o">.</span><span class="n">ljust</span><span class="p">(</span><span class="n">size</span> <span class="o">+</span> <span class="mi">2</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"A"</span><span class="p">)</span> <span class="o">+</span> <span class="n">target</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">"little"</span><span class="p">)</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span>
+
+
+<div class="viewcode-block" id="fingerd_attack">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.systems.overflow.fingerd_attack">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">fingerd_attack</span><span class="p">(</span><span class="n">mitigations</span><span class="p">:</span> <span class="n">Mitigations</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">VMResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Overflow the toy fingerd with code and a return address pointing at it.</span>
+
+<span class="sd">    The attacker computes the buffer's address on an identical machine with no</span>
+<span class="sd">    ASLR, as the 1988 worm did for the VAX ``fingerd``.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    mitigations : Mitigations, optional</span>
+<span class="sd">        Defences of the target; each of canary, W^X, CFI and ASLR stops it.</span>
+<span class="sd">    seed : int, optional</span>
+<span class="sd">        Seed of the target's canary and layout.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    VMResult</span>
+<span class="sd">        ``outcome == "shell"`` when the injected code ran.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import software</span>
+<span class="sd">    &gt;&gt;&gt; software.fingerd_attack().outcome</span>
+<span class="sd">    'shell'</span>
+<span class="sd">    &gt;&gt;&gt; software.fingerd_attack(software.Mitigations(wx=True)).mitigation</span>
+<span class="sd">    'wx'</span>
+<span class="sd">    """</span>
+    <span class="n">payload</span> <span class="o">=</span> <span class="n">_smash_payload</span><span class="p">(</span><span class="n">FINGERD_BUFFER</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">_buffer_address</span><span class="p">(</span><span class="n">FINGERD_BUFFER</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">run</span><span class="p">(</span><span class="n">fingerd_target</span><span class="p">(),</span> <span class="n">payload</span><span class="p">,</span> <span class="n">mitigations</span><span class="p">,</span> <span class="n">seed</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="stack_smash">
+<a class="viewcode-back" href="../../../../api/software.html#cybersecuritykit.software.systems.overflow.stack_smash">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">stack_smash</span><span class="p">(</span>
+    <span class="n">sled_length</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">16</span><span class="p">,</span> <span class="n">jitter</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">32</span><span class="p">,</span> <span class="n">trials</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">100</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">SmashResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Smash :func:`smash_target` repeatedly with a NOP sled and a fixed guess.</span>
+
+<span class="sd">    Each trial draws an environment size ``d`` uniformly from ``0..jitter``,</span>
+<span class="sd">    which moves the buffer down by ``d`` bytes. The return address is the</span>
+<span class="sd">    buffer's address for ``d = 0``, so it lands ``d`` bytes into the payload and</span>
+<span class="sd">    reaches ``SHELL "/bin/sh"`` exactly when ``d &lt;= sled_length``.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    sled_length : int, optional</span>
+<span class="sd">        NOPs before the shellcode, at most 45.</span>
+<span class="sd">    jitter : int, optional</span>
+<span class="sd">        Largest environment size, at most 200.</span>
+<span class="sd">    trials : int, optional</span>
+<span class="sd">        Number of attempts.</span>
+<span class="sd">    seed : int, optional</span>
+<span class="sd">        Seed of the environment sizes.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    SmashResult</span>
+<span class="sd">        Observed and expected success rates.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import software</span>
+<span class="sd">    &gt;&gt;&gt; result = software.stack_smash(sled_length=16, jitter=31, trials=50)</span>
+<span class="sd">    &gt;&gt;&gt; result.expected_rate</span>
+<span class="sd">    0.53125</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">sled_length</span><span class="p">,</span> <span class="s2">"sled_length"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">jitter</span><span class="p">,</span> <span class="s2">"jitter"</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">trials</span><span class="p">,</span> <span class="s2">"trials"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">longest</span> <span class="o">=</span> <span class="n">SMASH_BUFFER</span> <span class="o">-</span> <span class="n">_SHELLCODE</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">_BINSH</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">sled_length</span> <span class="o">&gt;</span> <span class="n">longest</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"sled_length must be at most </span><span class="si">{</span><span class="n">longest</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">jitter</span> <span class="o">&gt;</span> <span class="n">_MAX_JITTER</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"jitter must be at most </span><span class="si">{</span><span class="n">_MAX_JITTER</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">target</span> <span class="o">=</span> <span class="n">_buffer_address</span><span class="p">(</span><span class="n">SMASH_BUFFER</span><span class="p">)</span>
+    <span class="n">payload</span> <span class="o">=</span> <span class="n">_smash_payload</span><span class="p">(</span><span class="n">SMASH_BUFFER</span><span class="p">,</span> <span class="n">sled_length</span><span class="p">,</span> <span class="n">target</span><span class="p">)</span>
+    <span class="n">program</span> <span class="o">=</span> <span class="n">smash_target</span><span class="p">()</span>
+    <span class="n">sizes</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">jitter</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">trials</span><span class="p">))</span>
+    <span class="n">successes</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span>
+        <span class="n">run</span><span class="p">(</span><span class="n">program</span><span class="p">,</span> <span class="n">payload</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">seed</span><span class="p">,</span> <span class="n">environment</span><span class="o">=</span><span class="sa">b</span><span class="s2">"X"</span> <span class="o">*</span> <span class="n">d</span><span class="p">)</span><span class="o">.</span><span class="n">shell_command</span> <span class="o">==</span> <span class="n">_BINSH</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+        <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">sizes</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">SmashResult</span><span class="p">(</span>
+        <span class="n">sled_length</span><span class="o">=</span><span class="n">sled_length</span><span class="p">,</span>
+        <span class="n">jitter</span><span class="o">=</span><span class="n">jitter</span><span class="p">,</span>
+        <span class="n">trials</span><span class="o">=</span><span class="n">trials</span><span class="p">,</span>
+        <span class="n">successes</span><span class="o">=</span><span class="n">successes</span><span class="p">,</span>
+        <span class="n">success_rate</span><span class="o">=</span><span class="n">successes</span> <span class="o">/</span> <span class="n">trials</span><span class="p">,</span>
+        <span class="n">expected_rate</span><span class="o">=</span><span class="p">(</span><span class="nb">min</span><span class="p">(</span><span class="n">sled_length</span><span class="p">,</span> <span class="n">jitter</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">jitter</span> <span class="o">+</span> <span class="mi">1</span><span class="p">),</span>
+        <span class="n">environment_sizes</span><span class="o">=</span><span class="n">sizes</span><span class="p">,</span>
+        <span class="n">target_address</span><span class="o">=</span><span class="n">target</span><span class="p">,</span>
+    <span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

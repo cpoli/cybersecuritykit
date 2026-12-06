@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.971219Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.971219Z",
+      "mimetype": null,
+      "name": "plot_02_boyer_moore.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/signatures/plot_02_boyer_moore.ipynb",
+      "size": 4196,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.971364Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.971364Z",
+      "mimetype": null,
+      "name": "plot_03_snort_rules.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/signatures/plot_03_snort_rules.ipynb",
+      "size": 4444,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.971077Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.971077Z",
+      "mimetype": null,
+      "name": "plot_01_aho_corasick.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/signatures/plot_01_aho_corasick.ipynb",
+      "size": 4469,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.971512Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.971512Z",
+      "mimetype": null,
+      "name": "plot_04_polygraph.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/signatures/plot_04_polygraph.ipynb",
+      "size": 4555,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.003031Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.003772Z",
+  "mimetype": null,
+  "name": "signatures",
+  "path": "jupyterlite_contents/api/gallery/detection/signatures",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

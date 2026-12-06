@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_api_gallery_access_kernels:
+
+Security kernels and evaluation
+-------------------------------
+
+Anderson's reference monitor, Saltzer and Schroeder's least privilege and the
+Orange Book classes that turned them into criteria.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Anderson&#x27;s planning study for the US Air Force asked that every reference from a subject to an object pass through one reference validation mechanism. That mechanism must be tamper-proof, always invoked, and small enough to verify. The middle requirement is complete mediation. On a trace of requests q_1, \dots, q_n the monitor is complete when">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/kernels/images/thumb/sphx_glr_plot_03_anderson_reference_monitor_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/kernels/plot_03_anderson_reference_monitor`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The reference monitor (Anderson, 1972)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Saltzer and Schroeder&#x27;s survey of protection set out eight design principles. Two of them can be measured on a protection state. Least privilege says every program should run with the fewest rights its job needs. Fail-safe defaults says access is refused unless it was granted. For a matrix A and a workload W, the excess is">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/kernels/images/thumb/sphx_glr_plot_05_saltzer_schroeder_least_privilege_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/kernels/plot_05_saltzer_schroeder_least_privilege`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Least privilege (Saltzer and Schroeder, 1975)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Trusted Computer System Evaluation Criteria turned the reference monitor and Bell-LaPadula into a procurement standard. Its seven classes run from D (minimal protection) through C1, C2, B1, B2 and B3 to A1 (verified design). Each class adds requirements to the one below, so a system&#x27;s rating is the highest class whose requirements, together with all the lower ones, it meets:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/kernels/images/thumb/sphx_glr_plot_10_orange_book_tcsec_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/kernels/plot_10_orange_book_tcsec`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Orange Book (US Department of Defense, 1985)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/access/kernels/plot_03_anderson_reference_monitor
+   /api/gallery/access/kernels/plot_05_saltzer_schroeder_least_privilege
+   /api/gallery/access/kernels/plot_10_orange_book_tcsec
+

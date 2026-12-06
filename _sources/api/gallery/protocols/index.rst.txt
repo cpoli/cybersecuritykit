@@ -28,6 +28,487 @@ it in the browser with JupyterLite.
 
     </div>
 
+Authentication protocols
+------------------------
+
+Needham-Schroeder, replayed session keys, Kerberos tickets and provable matching conversations.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Roger Needham and Michael Schroeder asked how two computers that each share a long-term key only with a trusted server could obtain a fresh key for a conversation. Their symmetric-key protocol has five messages: Alice asks the server for a key, the server returns it sealed for Alice together with a ticket sealed for Bob, Alice forwards the ticket, and a nonce handshake confirms that both hold the key.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/authentication/images/thumb/sphx_glr_plot_01_needham_schroeder_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/authentication/plot_01_needham_schroeder`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A key server for a whole network (Needham-Schroeder, 1978)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Dorothy Denning and Giovanni Sacco noticed that Bob, in Needham-Schroeder, accepts any ticket the server once sealed for him. An attacker who records a run and, perhaps years later, learns that run&#x27;s session key can replay the ticket and answer Bob&#x27;s nonce challenge herself. Bob then shares a &quot;fresh&quot; session with someone he believes is Alice.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/authentication/images/thumb/sphx_glr_plot_02_denning_sacco_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/authentication/plot_02_denning_sacco`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Replaying an old session key (Denning and Sacco, 1981)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="MIT&#x27;s Project Athena built Kerberos on Needham-Schroeder with Denning and Sacco&#x27;s timestamps. A user types her password once: the authentication server (AS) issues a ticket-granting ticket (TGT), the ticket-granting server (TGS) exchanges it for a ticket to each service, and every request to a service carries a fresh authenticator, a timestamp sealed under the session key. Services reject tickets that have expired, authenticators outside the allowed clock skew, and authenticators they have seen before.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/authentication/images/thumb/sphx_glr_plot_03_kerberos_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/authentication/plot_03_kerberos`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Tickets, authenticators and clocks (Kerberos, 1988)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Protocol flaws kept turning up after publication, so Mihir Bellare and Phillip Rogaway defined what a mutual authentication protocol must achieve: whenever a party accepts, its partner must have had a matching conversation, the same messages in the same order. Against that definition they proved a simple challenge-response protocol secure, provided each MAC names the party that sent it.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/authentication/images/thumb/sphx_glr_plot_04_bellare_rogaway_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/authentication/plot_04_bellare_rogaway`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Matching conversations (Bellare and Rogaway, 1993)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Formal analysis
+---------------
+
+The Dolev-Yao attacker, BAN logic, and model checking that found the attack on Needham-Schroeder.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Danny Dolev and Andrew Yao fixed the threat model that protocol analysis still uses: the attacker reads, blocks, reorders and forges every message, but treats cryptography as perfect. She can split pairs, build new ones, encrypt with any key she knows, and decrypt only with the matching key. A secret is safe if it is not in the closure of her knowledge under those rules.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/formal_analysis/images/thumb/sphx_glr_plot_01_dolev_yao_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/formal_analysis/plot_01_dolev_yao`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The attacker who owns the network (Dolev and Yao, 1983)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Michael Burrows, Martín Abadi and Roger Needham turned protocol analysis into proof. A protocol is idealized into formulas such as &quot;B sees \{T, K_{ab}\}_{K_{bs}}&quot;, the assumptions are written down, and a handful of rules (message meaning, nonce verification, jurisdiction) derive what each principal may believe. A goal that cannot be derived exposes a missing assumption.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/formal_analysis/images/thumb/sphx_glr_plot_02_ban_logic_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/formal_analysis/plot_02_ban_logic`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A logic of belief for protocols (BAN logic, 1989)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Needham-Schroeder public-key protocol had a BAN proof and seventeen years of use when Gavin Lowe encoded it in CSP and asked the FDR model checker whether Bob could finish a run with Alice when Alice had never run with Bob. FDR found a six-message trace: Alice talks to a dishonest I, who replays her messages to Bob as Alice. The fix, now called Needham-Schroeder-Lowe, adds Bob&#x27;s name to his reply.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/formal_analysis/images/thumb/sphx_glr_plot_03_lowe_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/formal_analysis/plot_03_lowe_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Seventeen years to find a flaw (Lowe's attack, 1995)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Key exchange
+------------
+
+Diffie-Hellman, the man in the middle, and identity binding in signed key exchange.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Whitfield Diffie and Martin Hellman showed that two parties who share no secret can agree on one over a channel everybody reads: each publishes g^x \bmod p and keeps x. An eavesdropper has to solve a discrete logarithm. An active attacker does not: she sits in the middle and runs one exchange with each side.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/key_exchange/images/thumb/sphx_glr_plot_01_diffie_hellman_mitm_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/key_exchange/plot_01_diffie_hellman_mitm`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Agreeing on a key in public (Diffie-Hellman, 1976)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Signing the Diffie-Hellman values stops a man in the middle from changing them, but a signature alone does not say who the key is shared with. In the &quot;identity misbinding&quot; attack Mallory forwards Alice&#x27;s messages to Bob, but replaces Alice&#x27;s signature with her own. Bob ends up sharing a key with Alice while believing he talks to Mallory, so anything he credits to Mallory was in fact sent by Alice.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/key_exchange/images/thumb/sphx_glr_plot_02_sigma_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/key_exchange/plot_02_sigma`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Binding identities to keys (SIGMA, 2003)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Secure messaging
+----------------
+
+The Signal protocol: X3DH key agreement and the double ratchet.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Moxie Marlinspike and Trevor Perrin&#x27;s Extended Triple Diffie-Hellman lets Alice send an encrypted first message to Bob while Bob&#x27;s phone is off. Bob has left a bundle on the server: a long-term identity key, a signed prekey and a stack of one-time prekeys. Alice combines three or four Diffie-Hellman results into one key; the identity keys authenticate both sides and the ephemeral and one-time keys give forward secrecy.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/messaging/images/thumb/sphx_glr_plot_01_x3dh_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/messaging/plot_01_x3dh`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Starting a conversation with someone offline (X3DH, 2016)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="After X3DH, Signal&#x27;s double ratchet derives a new key for every message. A symmetric chain ratchet steps the chain key through HMAC, so stolen state cannot recompute earlier keys (forward secrecy). Each time the conversation changes direction the new sender draws a fresh Diffie-Hellman key and mixes the result into the root key, so an attacker who copied the state loses it at the next round trip (post-compromise security).">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/messaging/images/thumb/sphx_glr_plot_02_double_ratchet_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/messaging/plot_02_double_ratchet`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Keys that heal after a compromise (the double ratchet, 2016)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Password protocols
+------------------
+
+Encrypted key exchange and why it resists offline dictionary attacks.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A password has little entropy. If a protocol sends anything an eavesdropper can check a guess against, such as a challenge and its keyed response, she records one login and tries a dictionary at leisure. Steven Bellovin and Michael Merritt&#x27;s Encrypted Key Exchange encrypts ephemeral Diffie-Hellman values under the password instead. Every guess decrypts them to some plausible group element, so a recording rules out no candidate; an attacker has to guess online, one login attempt per password.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/passwords/images/thumb/sphx_glr_plot_01_eke_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/passwords/plot_01_eke`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Passwords that cannot be tested offline (EKE, 1992)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+TLS
+---
+
+Twenty years of attacks on SSL and TLS, from cipher-suite downgrade to the TLS 1.3 redesign.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In SSL 2.0 the client&#x27;s list of cipher suites travelled in the clear and nothing checked it later. An attacker on the path could strike every strong suite, and client and server would agree on 40-bit export encryption without noticing. Paul Kocher, Alan Freier and Phil Karlton&#x27;s SSL 3.0 ends the handshake with Finished messages that MAC the entire transcript under the new master secret, so a tampered hello is detected before any data flows.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_01_ssl3_downgrade_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_01_ssl3_downgrade`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Authenticating the negotiation (SSL 3.0, 1996)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="SSL servers decrypted the client&#x27;s RSA-encrypted premaster secret and replied with a different error when the PKCS #1 v1.5 padding was wrong. Daniel Bleichenbacher turned that one bit into a decryption oracle. RSA is multiplicative, so the attacker sends c \cdot s^e, which decrypts to m s; each &quot;padding is valid&quot; answer tells her that m s \bmod n starts with the bytes 00 02, and the possible values of m shrink to a single interval and then a single number.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_02_bleichenbacher_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_02_bleichenbacher`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A padding oracle against RSA (Bleichenbacher, 1998)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="TLS let a server start a new handshake inside a connection, for instance to ask for a client certificate once it saw which page was requested, and it treated the data before and after as one stream. Marsh Ray and Steve Dispensa saw that nothing tied the second handshake to the first. Mallory opens a connection, sends a prefix, then forwards the victim&#x27;s handshake through her tunnel; the server sees a renegotiation and credits Mallory&#x27;s prefix to the victim. RFC 5746 binds every renegotiation to the previous handshake&#x27;s Finished data.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_03_renegotiation_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_03_renegotiation`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Splicing a request by renegotiation (Ray and Dispensa, 2009)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="1990s export rules limited key exchange to 512 bits, and the export cipher suites stayed in servers long after the rules lapsed. In 2015 the FREAK (RSA) and Logjam (Diffie-Hellman) teams showed that a man in the middle could ask a server for an export suite on the client&#x27;s behalf, solve the small discrete logarithm, and forge the Finished messages, because TLS 1.2 did not sign the chosen suite. Most export servers shared a few primes, so one precomputation broke them all.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_04_logjam_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_04_logjam`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Export-grade Diffie-Hellman (FREAK and Logjam, 2015)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="TLS 1.3 (RFC 8446) removed what twenty years of attacks had exploited: renegotiation, RSA key transport, static and export Diffie-Hellman, and unauthenticated negotiation. Every key is ephemeral, every secret is derived through HKDF from the transcript hash, the server signs the whole transcript in CertificateVerify, and a server pushed down to TLS 1.2 writes a sentinel into its random that a TLS 1.3 client checks. The design was analysed with Tamarin, ProVerif and computational proofs before it was standardized.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/tls/images/thumb/sphx_glr_plot_05_tls13_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/tls/plot_05_tls13`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A handshake designed with its proofs (TLS 1.3, 2018)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Wireless
+--------
+
+Key reinstallation in the WPA2 four-way handshake.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The WPA2 four-way handshake had a machine-checked proof, yet Mathy Vanhoef and Frank Piessens broke it. The proof covered the key&#x27;s secrecy, not the state machine around it: when message 3 is retransmitted the client reinstalls the key and resets the packet number, the nonce of the encryption protocol. An attacker who blocks message 4 and replays message 3 makes the client reuse keystreams, and two ciphertexts under one keystream XOR to the XOR of their plaintexts.">
+
+.. only:: html
+
+  .. image:: /api/gallery/protocols/wireless/images/thumb/sphx_glr_plot_01_krack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/protocols/wireless/plot_01_krack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Reinstalling a key in WPA2 (KRACK, 2017)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /api/gallery/protocols/authentication/index.rst
+   /api/gallery/protocols/formal_analysis/index.rst
+   /api/gallery/protocols/key_exchange/index.rst
+   /api/gallery/protocols/messaging/index.rst
+   /api/gallery/protocols/passwords/index.rst
+   /api/gallery/protocols/tls/index.rst
+   /api/gallery/protocols/wireless/index.rst
+
 
 .. only:: html
 
@@ -36,6 +517,10 @@ it in the browser with JupyterLite.
     .. container:: sphx-glr-download sphx-glr-download-python
 
       :download:`Download all examples in Python source code: protocols_python.zip </api/gallery/protocols/protocols_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: protocols_jupyter.zip </api/gallery/protocols/protocols_jupyter.zip>`
 
 
 .. only:: html

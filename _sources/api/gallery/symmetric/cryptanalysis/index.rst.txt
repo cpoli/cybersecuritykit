@@ -1,0 +1,123 @@
+
+
+.. _sphx_glr_api_gallery_symmetric_cryptanalysis:
+
+Cryptanalysis
+-------------
+
+Attacks that exploit a cipher's structure: differential, linear, integral
+and slide attacks on reduced-round toy ciphers, and the FMS attack on RC4.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Eli Biham and Adi Shamir attacked DES by following how XOR differences propagate. Keys cancel in a difference, (x \oplus k) \oplus (x&#x27; \oplus k) = x \oplus x&#x27;, so only the S-boxes matter, and an S-box maps input difference \Delta x to output difference \Delta y with probability">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_09_differential_cryptanalysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_09_differential_cryptanalysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Differential cryptanalysis (Biham and Shamir, 1990)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Mitsuru Matsui broke DES with known plaintext alone by approximating it with a linear equation. An S-box satisfies a \cdot x = b \cdot S(x) for a fraction 1/2 + \varepsilon of inputs, and the piling-up lemma combines k approximations into one with bias">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_10_linear_cryptanalysis_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_10_linear_cryptanalysis`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Linear cryptanalysis (Matsui, 1993)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Joan Daemen, Lars Knudsen and Vincent Rijmen designed Square, AES&#x27;s predecessor, and its best attack alongside it. Take a delta-set: 256 plaintexts equal in 15 bytes and taking every value in the 16th. After three rounds every state byte is again balanced,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_12_square_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_12_square_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Square (integral) attack on reduced AES (Daemen, Knudsen and Rijmen, 1997)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Alex Biryukov and David Wagner attacked ciphers whose rounds are all the same, however many there are. If every round is F_K, a pair with P&#x27; = F_K(P) slides: then also">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_13_slide_attack_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_13_slide_attack`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The slide attack (Biryukov and Wagner, 1999)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="WEP encrypts each packet with RC4 under \mathrm{IV} \| K, with a 3-byte IV sent in the clear. Scott Fluhrer, Itsik Mantin and Adi Shamir showed that IVs of the form (A + 3, 255, X) leak secret byte K[A]: with probability about e^{-3} \approx 5\% the key scheduling leaves the first output byte z_1 determined by the state after step A + 3, so">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/cryptanalysis/images/thumb/sphx_glr_plot_15_fms_wep_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/cryptanalysis/plot_15_fms_wep`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Fluhrer, Mantin and Shamir on RC4 and WEP (2001)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/symmetric/cryptanalysis/plot_09_differential_cryptanalysis
+   /api/gallery/symmetric/cryptanalysis/plot_10_linear_cryptanalysis
+   /api/gallery/symmetric/cryptanalysis/plot_12_square_attack
+   /api/gallery/symmetric/cryptanalysis/plot_13_slide_attack
+   /api/gallery/symmetric/cryptanalysis/plot_15_fms_wep
+

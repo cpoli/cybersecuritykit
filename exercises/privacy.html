@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 
 
@@ -10,10 +11,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/exercises/privacy.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="Exercises with worked solutions for cybersecuritykit.privacy, written as doctests." />
+<meta property="og:description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="Exercises with worked solutions for cybersecuritykit.privacy, written as doctests." />
+<meta name="description" content="Each problem comes from the exercise at the end of a gallery example. Try it in the example’s notebook first, then open the solution. Every solution is run by the documentation build, so its code i..." />
 
     <title>Exercises: cybersecuritykit.privacy &#8212; cybersecuritykit</title>
   
@@ -34,31 +35,32 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
 
     <script src="../_static/documentation_options.js?v=38b66d78"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/privacy';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,7 +70,6 @@
     <link rel="next" title="Exercises: cybersecuritykit.risk" href="risk.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.detection" href="detection.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -118,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -192,30 +193,13 @@
   </a>
 </li>
 
-            <li class="nav-item dropdown">
-                <button class="btn dropdown-toggle nav-item" type="button"
-                data-bs-toggle="dropdown" aria-expanded="false"
-                aria-controls="pst-nav-more-links">
-                    More
-                </button>
-                <ul id="pst-nav-more-links" class="dropdown-menu">
-                    
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
 
-
-<li class=" ">
-  <a class="nav-link dropdown-item nav-internal" href="../api/index.html">
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
 </li>
 
-                </ul>
-            </li>
-            
   </ul>
 </nav></div>
       
@@ -227,7 +211,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -238,15 +222,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -283,7 +267,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -292,7 +276,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -306,7 +290,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -358,13 +342,6 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../scope.html">
-    Scope and model boundaries
-  </a>
-</li>
-
-
-<li class="nav-item ">
   <a class="nav-link nav-internal" href="../api/index.html">
     API reference
   </a>
@@ -383,15 +360,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -426,7 +403,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -450,7 +427,7 @@
 <li class="toctree-l1"><a class="reference internal" href="malware.html">Exercises: cybersecuritykit.malware</a></li>
 <li class="toctree-l1"><a class="reference internal" href="network.html">Exercises: cybersecuritykit.network</a></li>
 <li class="toctree-l1"><a class="reference internal" href="detection.html">Exercises: cybersecuritykit.detection</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.privacy</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.privacy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="risk.html">Exercises: cybersecuritykit.risk</a></li>
 </ul>
 </div>
@@ -489,7 +466,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-home"></i>
       </a>
     </li>
     
@@ -514,11 +491,515 @@
                   
   <section id="exercises-cybersecuritykit-privacy">
 <h1>Exercises: cybersecuritykit.privacy<a class="headerlink" href="#exercises-cybersecuritykit-privacy" title="Link to this heading">#</a></h1>
-<p>Exercises with worked solutions for <a class="reference internal" href="../api/privacy.html#module-cybersecuritykit.privacy" title="cybersecuritykit.privacy"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.privacy</span></code></a>, written as doctests.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>These exercises are being written.</p>
+<p>Each problem comes from the exercise at the end of a gallery example. Try it
+in the example’s notebook first, then open the solution. Every solution is
+run by the documentation build, so its code is known to work. The problems
+follow the order of <a class="reference internal" href="../history/privacy_breakthroughs.html"><span class="doc">the history page</span></a>.</p>
+<section id="warner-when-deniability-costs-as-much-as-sampling">
+<h2>1. Warner: when deniability costs as much as sampling<a class="headerlink" href="#warner-when-deniability-costs-as-much-as-sampling" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/surveys/plot_01_randomized_response.html"><span class="doc">Warner’s randomized response (Warner, 1965)</span></a>. For
+<span class="math notranslate nohighlight">\(\pi = 0.25\)</span> and <span class="math notranslate nohighlight">\(n = 2000\)</span>, find the <span class="math notranslate nohighlight">\(p\)</span> at which the
+deniability term of the variance equals the sampling term, and give the
+<span class="math notranslate nohighlight">\(\varepsilon\)</span> of that design.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">x</span> <span class="o">=</span> <span class="mf">0.25</span> <span class="o">*</span> <span class="mf">0.75</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="mi">4</span> <span class="o">*</span> <span class="mf">0.25</span> <span class="o">*</span> <span class="mf">0.75</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="mi">4</span> <span class="o">*</span> <span class="n">x</span><span class="p">))</span> <span class="o">/</span> <span class="mi">2</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">p</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="p">)),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">(0.878, 1.973)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sampling</span> <span class="o">=</span> <span class="mf">0.25</span> <span class="o">*</span> <span class="mf">0.75</span> <span class="o">/</span> <span class="mi">2000</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">abs</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">warner_variance</span><span class="p">(</span><span class="mf">0.25</span><span class="p">,</span> <span class="n">p</span><span class="p">,</span> <span class="mi">2000</span><span class="p">)</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">sampling</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">1e-12</span>
+<span class="go">True</span>
+</pre></div>
 </div>
+<p class="sd-card-text">Setting <span class="math notranslate nohighlight">\(p(1-p)/(2p-1)^2 = \pi(1-\pi)\)</span> and writing
+<span class="math notranslate nohighlight">\(x = p(1-p)\)</span>, so that <span class="math notranslate nohighlight">\((2p-1)^2 = 1 - 4x\)</span>, gives
+<span class="math notranslate nohighlight">\(x = \pi(1-\pi) / (1 + 4\pi(1-\pi))\)</span>. The design is
+<span class="math notranslate nohighlight">\(p \approx 0.878\)</span>, a spinner weighted about seven to one, with
+<span class="math notranslate nohighlight">\(\varepsilon \approx 1.97\)</span>. Any <span class="math notranslate nohighlight">\(p\)</span> closer to <span class="math notranslate nohighlight">\(1/2\)</span>
+buys more deniability, but then the randomization, not the sample,
+dominates the error. The balance point does not depend on <span class="math notranslate nohighlight">\(n\)</span>,
+since both terms scale as <span class="math notranslate nohighlight">\(1/n\)</span>.</p>
+</div>
+</details></section>
+<section id="the-tracker-how-large-a-size-control-can-be-beaten">
+<h2>2. The tracker: how large a size control can be beaten<a class="headerlink" href="#the-tracker-how-large-a-size-control-can-be-beaten" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/queries/plot_02_tracker.html"><span class="doc">The tracker against query-set-size control (Denning, Denning and Schwartz, 1979)</span></a>. The database raises
+<span class="math notranslate nohighlight">\(k\)</span> to 15. Is “is female” still a general tracker for these 40 people?
+Find the largest <span class="math notranslate nohighlight">\(k\)</span> for which some tracker of the form “age below
+<span class="math notranslate nohighlight">\(a\)</span>” exists.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">people</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_population</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1979</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">women</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">sex</span> <span class="o">==</span> <span class="s2">&quot;F&quot;</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">people</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">women</span><span class="p">,</span> <span class="mi">2</span> <span class="o">*</span> <span class="mi">15</span> <span class="o">&lt;=</span> <span class="n">women</span> <span class="o">&lt;=</span> <span class="mi">40</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="mi">15</span>
+<span class="go">(27, False)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">largest_k</span><span class="p">(</span><span class="n">a</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">size</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">age</span> <span class="o">&lt;</span> <span class="n">a</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">people</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">min</span><span class="p">(</span><span class="n">size</span><span class="p">,</span> <span class="mi">40</span> <span class="o">-</span> <span class="n">size</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">max</span><span class="p">(</span><span class="n">largest_k</span><span class="p">(</span><span class="n">a</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">120</span><span class="p">))</span>
+<span class="go">10</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">a</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">120</span><span class="p">)</span> <span class="k">if</span> <span class="n">largest_k</span><span class="p">(</span><span class="n">a</span><span class="p">)</span> <span class="o">==</span> <span class="mi">10</span><span class="p">]</span>
+<span class="go">[44, 45, 46]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">No. A general tracker needs <span class="math notranslate nohighlight">\(2k \le |T| \le n - 2k\)</span>, and with
+<span class="math notranslate nohighlight">\(k = 15\)</span> and <span class="math notranslate nohighlight">\(n = 40\)</span> that asks for
+<span class="math notranslate nohighlight">\(30 \le |T| \le 10\)</span>, which no formula meets. The largest workable
+size control is <span class="math notranslate nohighlight">\(k = 10\)</span>, met only by a tracker that splits the
+table exactly in half, such as “age below 44”. At that point the database
+already refuses every query on fewer than a quarter of its records, so
+the control blocks useful statistics long before it stops trackers.</p>
+</div>
+</details></section>
+<section id="sweeney-linking-on-the-birth-year">
+<h2>3. Sweeney: linking on the birth year<a class="headerlink" href="#sweeney-linking-on-the-birth-year" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/reidentification/plot_10_sweeney_linkage.html"><span class="doc">Linkage on ZIP code, sex and birth date (Sweeney, 1997-2000)</span></a>.
+Replace the birth date by the birth year (the <code class="docutils literal notranslate"><span class="pre">age</span></code> field). How many
+records can the attacker still link correctly, and why do some links now
+name the wrong person?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">people</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_population</span><span class="p">(</span><span class="mi">1000</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1997</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">voters</span> <span class="o">=</span> <span class="n">people</span><span class="p">[::</span><span class="mi">2</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">full</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">linkage_attack</span><span class="p">(</span><span class="n">people</span><span class="p">,</span> <span class="n">voters</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">full</span><span class="o">.</span><span class="n">linked</span><span class="p">,</span> <span class="n">full</span><span class="o">.</span><span class="n">correct</span>
+<span class="go">(502, 500)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">year</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">linkage_attack</span><span class="p">(</span><span class="n">people</span><span class="p">,</span> <span class="n">voters</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;zip_code&quot;</span><span class="p">,</span> <span class="s2">&quot;sex&quot;</span><span class="p">,</span> <span class="s2">&quot;age&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">year</span><span class="o">.</span><span class="n">linked</span><span class="p">,</span> <span class="n">year</span><span class="o">.</span><span class="n">correct</span>
+<span class="go">(391, 247)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With the full birth date, 500 of the 502 links are right. With the birth
+year, 247 records are still re-identified, about half of the voters, but
+144 of the 391 links are wrong. A link is made whenever exactly one
+<em>voter</em> matches the released triple. The roll lists only half the town,
+so a released record can have one matching voter while its real owner,
+who shares the same ZIP code, sex and age, is not on the roll. A coarser
+quasi-identifier makes those collisions common. That is no comfort to the
+people who are linked, and the wrong links are themselves a harm: the
+attacker cannot tell which links are right.</p>
+</div>
+</details></section>
+<section id="k-anonymity-the-price-of-5-year-age-bands">
+<h2>4. k-anonymity: the price of 5-year age bands<a class="headerlink" href="#k-anonymity-the-price-of-5-year-age-bands" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/anonymization/plot_05_k_anonymity.html"><span class="doc">k-anonymity by generalization and suppression (Sweeney and Samarati, 2002)</span></a>. Count, for
+<span class="math notranslate nohighlight">\(k = 2\)</span>, how many records the release must suppress to keep exact ZIP
+codes and 5-year age bands, levels <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">1,</span> <span class="pre">0)</span></code>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">people</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_population</span><span class="p">(</span><span class="mi">200</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2002</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">generalize</span><span class="p">(</span><span class="n">people</span><span class="p">,</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">classes</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">equivalence_classes</span><span class="p">(</span><span class="n">table</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sum</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">conditions</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">classes</span> <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">conditions</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">54</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">k_anonymize</span><span class="p">(</span><span class="n">people</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">max_suppressed</span><span class="o">=</span><span class="mi">54</span><span class="p">)</span><span class="o">.</span><span class="n">levels</span>
+<span class="go">(0, 1, 0)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Every record alone in its class must go: 54 of the 200, more than a
+quarter of the clinic. With a budget of 54 suppressions the search stops
+at exactly those levels. The example’s budget of 20 keeps the 5-year
+bands only by also dropping sex, levels <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">1,</span> <span class="pre">1)</span></code>. That is the usual
+trade: each column can be kept more precise only by dropping more of the
+people who make it unusual, and those are often the records an analyst
+most wants.</p>
+</div>
+</details></section>
+<section id="dinur-nissim-how-much-noise-a-few-queries-tolerate">
+<h2>5. Dinur-Nissim: how much noise a few queries tolerate<a class="headerlink" href="#dinur-nissim-how-much-noise-a-few-queries-tolerate" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/queries/plot_03_dinur_nissim.html"><span class="doc">Dinur-Nissim reconstruction from noisy answers (Dinur and Nissim, 2003)</span></a>. Repeat the
+attack with <code class="docutils literal notranslate"><span class="pre">count=200</span></code> random queries instead of all <span class="math notranslate nohighlight">\(2^{12}\)</span>. How
+large can <span class="math notranslate nohighlight">\(E\)</span> be before the candidate is no better than a coin flip
+per person?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">secret</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">errors</span><span class="p">(</span><span class="n">e</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">reconstruction_attack</span><span class="p">(</span><span class="n">secret</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">count</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2003</span><span class="p">)</span><span class="o">.</span><span class="n">errors</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">errors</span><span class="p">(</span><span class="n">e</span><span class="p">)</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">12</span><span class="p">)]</span>
+<span class="go">[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">next</span><span class="p">(</span><span class="n">e</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span> <span class="k">if</span> <span class="n">errors</span><span class="p">(</span><span class="n">e</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">24</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Two hundred random queries reconstruct all twelve bits exactly for every
+<span class="math notranslate nohighlight">\(E\)</span> up to 11, and the first noise level that gets half the bits
+wrong is <span class="math notranslate nohighlight">\(E = 24\)</span>, twice the size of the database. The reason is
+that the noise is uniform on <span class="math notranslate nohighlight">\([-E, E]\)</span>: with 200 draws some answers
+land on the edges, and an answer exactly <span class="math notranslate nohighlight">\(E\)</span> above the truth tells
+the attacker that the true sum is at least <span class="math notranslate nohighlight">\(a - E\)</span>. Bounded noise
+leaks through its bounds. This is one reason differential privacy uses
+unbounded noise such as the Laplace distribution, whose tails carry no
+such hard edge.</p>
+</div>
+</details></section>
+<section id="laplace-the-sensitivity-of-a-mean">
+<h2>6. Laplace: the sensitivity of a mean<a class="headerlink" href="#laplace-the-sensitivity-of-a-mean" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/differential/plot_20_laplace_mechanism.html"><span class="doc">The Laplace mechanism (Dwork, McSherry, Nissim and Smith, 2006)</span></a>. A
+query asks for the average age of the 200 patients, with ages clipped to
+<span class="math notranslate nohighlight">\([0, 100]\)</span>. What is its sensitivity, and what noise scale does
+<span class="math notranslate nohighlight">\(\varepsilon = 0.5\)</span> need? Compare the expected absolute error with the
+count above.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sensitivity</span> <span class="o">=</span> <span class="mi">100</span> <span class="o">/</span> <span class="mi">200</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mean_release</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">laplace_mechanism</span><span class="p">(</span><span class="mf">45.0</span><span class="p">,</span> <span class="n">sensitivity</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">count_release</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">laplace_mechanism</span><span class="p">(</span><span class="mf">42.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sensitivity</span><span class="p">,</span> <span class="n">mean_release</span><span class="o">.</span><span class="n">scale</span><span class="p">,</span> <span class="n">count_release</span><span class="o">.</span><span class="n">scale</span>
+<span class="go">(0.5, 1.0, 2.0)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With the number of patients public, changing one patient’s age moves the
+sum by at most 100 and the mean by at most <span class="math notranslate nohighlight">\(100 / 200 = 0.5\)</span>. The
+scale is <span class="math notranslate nohighlight">\(\Delta f / \varepsilon = 1\)</span>, and since the expected
+absolute value of a Laplace variable is its scale, the mean is off by 1
+year on average against 2 patients for the count. Relative to the
+answers, the mean is far more accurate: averages over many people have
+small sensitivity. Clipping is what makes the sensitivity finite. Without
+a bound on ages, one patient could move the mean arbitrarily far.</p>
+</div>
+</details></section>
+<section id="l-diversity-a-3-diverse-release">
+<h2>7. l-diversity: a 3-diverse release<a class="headerlink" href="#l-diversity-a-3-diverse-release" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/anonymization/plot_06_l_diversity.html"><span class="doc">l-diversity against the homogeneity attack (Machanavajjhala et al., 2006)</span></a>. Find the
+minimal 3-anonymous release that is 3-diverse. What are its levels and its
+entropy <span class="math notranslate nohighlight">\(l\)</span>, and is it entropy 2-diverse?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">season</span> <span class="o">=</span> <span class="p">(</span><span class="s2">&quot;flu&quot;</span><span class="p">,)</span> <span class="o">*</span> <span class="mi">5</span> <span class="o">+</span> <span class="p">(</span><span class="s2">&quot;asthma&quot;</span><span class="p">,</span> <span class="s2">&quot;heart disease&quot;</span><span class="p">,</span> <span class="s2">&quot;hypertension&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">people</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_population</span><span class="p">(</span><span class="mi">60</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2001</span><span class="p">,</span> <span class="n">conditions</span><span class="o">=</span><span class="n">season</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">k_anonymize</span><span class="p">(</span><span class="n">people</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">l</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span><span class="o">.</span><span class="n">levels</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">l_diversity</span><span class="p">(</span><span class="n">table</span><span class="p">)</span>
+<span class="go">((1, 4, 1), 3)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">entropy_l_diversity</span><span class="p">(</span><span class="n">table</span><span class="p">),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">1.763</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The search has to suppress the ages entirely, merge the sexes and cut the
+ZIP code to four digits, levels <code class="docutils literal notranslate"><span class="pre">(1,</span> <span class="pre">4,</span> <span class="pre">1)</span></code>, before every class holds
+three distinct diagnoses. Even then the entropy <span class="math notranslate nohighlight">\(l\)</span> is only 1.76:
+in the worst class flu is so common that the mix carries less
+uncertainty than two equally likely values would. The release is
+distinct 3-diverse but not entropy 2-diverse, and an attacker who guesses
+“flu” for everyone in that class is usually right. Distinct values say
+nothing about how often each occurs.</p>
+</div>
+</details></section>
+<section id="t-closeness-ordered-and-unordered-distances">
+<h2>8. t-closeness: ordered and unordered distances<a class="headerlink" href="#t-closeness-ordered-and-unordered-distances" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/anonymization/plot_07_t_closeness.html"><span class="doc">t-closeness and the similarity attack (Li, Li and Venkatasubramanian, 2007)</span></a>. Repeat
+the search with the unordered distance (<code class="docutils literal notranslate"><span class="pre">order=None</span></code>) and <span class="math notranslate nohighlight">\(t = 0.2\)</span>.
+Which levels does it return, and why does the unordered distance demand more
+generalization than the ordered one?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">people</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_population</span><span class="p">(</span><span class="mi">120</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2007</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">order</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">CONDITIONS</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">k_anonymize</span><span class="p">(</span><span class="n">people</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">l</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">t</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">order</span><span class="o">=</span><span class="n">order</span><span class="p">)</span><span class="o">.</span><span class="n">levels</span>
+<span class="go">(0, 4, 1)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">k_anonymize</span><span class="p">(</span><span class="n">people</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">l</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">t</span><span class="o">=</span><span class="mf">0.2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span><span class="o">.</span><span class="n">levels</span>
+<span class="go">(2, 4, 1)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">t_closeness</span><span class="p">(</span><span class="n">table</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">t_closeness</span><span class="p">(</span><span class="n">table</span><span class="p">,</span> <span class="n">order</span><span class="p">),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">(0.101, 0.032)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The unordered search returns <code class="docutils literal notranslate"><span class="pre">(2,</span> <span class="pre">4,</span> <span class="pre">1)</span></code>, two ZIP digits coarser than
+the ordered search’s <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">4,</span> <span class="pre">1)</span></code>. With no order, the distance is total
+variation: every unit of probability in the wrong diagnosis costs the
+same. The ordered Earth Mover’s Distance divides by <span class="math notranslate nohighlight">\(m - 1\)</span> and
+charges little for moving mass between neighbours such as heart disease
+and hypertension, so it is never larger than total variation. For the
+same <span class="math notranslate nohighlight">\(t\)</span>, the unordered bound is the stricter one, and on the
+release it chose the ordered distance is three times smaller. Choosing
+the ground distance is part of the privacy policy: it states which
+inferences count as disclosure.</p>
+</div>
+</details></section>
+<section id="the-exponential-mechanism-asthma-by-hand">
+<h2>9. The exponential mechanism: asthma by hand<a class="headerlink" href="#the-exponential-mechanism-asthma-by-hand" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/differential/plot_21_exponential_mechanism.html"><span class="doc">The exponential mechanism (McSherry and Talwar, 2007)</span></a>.
+Compute by hand the probability of choosing asthma (count 78) at
+<span class="math notranslate nohighlight">\(\varepsilon = 0.5\)</span>, and check it against <code class="docutils literal notranslate"><span class="pre">choice.probabilities</span></code>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">people</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_population</span><span class="p">(</span><span class="mi">500</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2007</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">counts</span> <span class="o">=</span> <span class="p">[</span><span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">condition</span> <span class="o">==</span> <span class="n">c</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">people</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">CONDITIONS</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">counts</span>
+<span class="go">[78, 92, 74, 76, 91, 89]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">weights</span> <span class="o">=</span> <span class="p">[</span><span class="n">math</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mf">0.5</span> <span class="o">*</span> <span class="n">c</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">counts</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">by_hand</span> <span class="o">=</span> <span class="n">weights</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">/</span> <span class="nb">sum</span><span class="p">(</span><span class="n">weights</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">by_hand</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.013068</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">choice</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">exponential_mechanism</span><span class="p">(</span>
+<span class="gp">... </span>    <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">CONDITIONS</span><span class="p">,</span> <span class="n">counts</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2007</span><span class="p">,</span> <span class="n">samples</span><span class="o">=</span><span class="mi">2000</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">abs</span><span class="p">(</span><span class="n">choice</span><span class="o">.</span><span class="n">probabilities</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">by_hand</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">1e-10</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Each weight is <span class="math notranslate nohighlight">\(\exp(\varepsilon u / 2\Delta u)\)</span> with
+<span class="math notranslate nohighlight">\(\Delta u = 1\)</span>, so asthma’s weight is <span class="math notranslate nohighlight">\(e^{19.5}\)</span> against
+<span class="math notranslate nohighlight">\(e^{23}\)</span> for diabetes. A gap of 14 patients becomes a factor
+<span class="math notranslate nohighlight">\(e^{3.5} \approx 33\)</span>, and asthma is chosen about 1.3% of the time.
+Only the differences between counts matter: adding the same constant to
+every utility cancels in the normalization.</p>
+</div>
+</details></section>
+<section id="narayanan-shmatikov-popular-films-only">
+<h2>10. Narayanan-Shmatikov: popular films only<a class="headerlink" href="#narayanan-shmatikov-popular-films-only" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/reidentification/plot_11_netflix_deanonymization.html"><span class="doc">De-anonymizing the Netflix Prize data (Narayanan and Shmatikov, 2008)</span></a>.
+Give the attacker only popular films: build an auxiliary list from the
+target’s ratings of the 50 most rated films. How many ratings does the attack
+now need to reach the eccentricity threshold?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">data</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_ratings</span><span class="p">(</span><span class="mi">500</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2008</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">support</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">item_support</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">top</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">1000</span><span class="p">),</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">i</span><span class="p">:</span> <span class="o">-</span><span class="n">support</span><span class="p">[</span><span class="n">i</span><span class="p">])[:</span><span class="mi">50</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">popular</span> <span class="o">=</span> <span class="p">[</span><span class="n">r</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">data</span><span class="o">.</span><span class="n">records</span><span class="p">[</span><span class="mi">42</span><span class="p">]</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">item</span> <span class="ow">in</span> <span class="n">top</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rare</span> <span class="o">=</span> <span class="p">[</span><span class="n">r</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">data</span><span class="o">.</span><span class="n">records</span><span class="p">[</span><span class="mi">42</span><span class="p">]</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">item</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">top</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">popular</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">rare</span><span class="p">)</span>
+<span class="go">(12, 8)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">needed</span><span class="p">(</span><span class="n">ratings</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">next</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">ratings</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="k">if</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">sparse_deanonymize</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">ratings</span><span class="p">[:</span><span class="n">c</span><span class="p">])</span><span class="o">.</span><span class="n">match</span> <span class="o">==</span> <span class="mi">42</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">needed</span><span class="p">(</span><span class="n">popular</span><span class="p">),</span> <span class="n">needed</span><span class="p">(</span><span class="n">rare</span><span class="p">)</span>
+<span class="go">(3, 2)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">Subscriber 42 rated 12 of the 50 most popular films. Taken in order,
+three of them single out the record, against two of the other films. The
+gap is small because these ratings are exact, but it shows the mechanism:
+the scoreboard weights each film by <span class="math notranslate nohighlight">\(1/\log(1 + |\mathrm{supp}|)\)</span>,
+so a film many people rated adds little to the score and matches many
+records at once. Knowing that someone liked a blockbuster says little;
+knowing they rated an obscure film says a lot.</p>
+</div>
+</details></section>
+<section id="homer-a-larger-pool">
+<h2>11. Homer: a larger pool<a class="headerlink" href="#homer-a-larger-pool" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/reidentification/plot_12_homer_genomic_mixture.html"><span class="doc">Detecting a person in a pooled DNA mixture (Homer et al., 2008)</span></a>.
+Grow the pool from 50 to 400 participants with the same 10,000 SNPs. How
+many members does the test still detect, and how many SNPs would restore the
+power you saw with 50?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">study</span><span class="p">(</span><span class="n">snps</span><span class="p">,</span> <span class="n">size</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">frequencies</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">population_frequencies</span><span class="p">(</span><span class="n">snps</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2008</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">pool</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">sample_genotypes</span><span class="p">(</span><span class="n">frequencies</span><span class="p">,</span> <span class="n">size</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">reference</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">pool_frequencies</span><span class="p">(</span>
+<span class="gp">... </span>        <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">sample_genotypes</span><span class="p">(</span><span class="n">frequencies</span><span class="p">,</span> <span class="mi">500</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="p">)</span>
+<span class="gp">... </span>    <span class="n">mixture</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">pool_frequencies</span><span class="p">(</span><span class="n">pool</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">t</span> <span class="o">=</span> <span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">homer_test</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">mixture</span><span class="p">,</span> <span class="n">reference</span><span class="p">)</span><span class="o">.</span><span class="n">t_statistic</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">pool</span><span class="p">]</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">x</span> <span class="o">&gt;</span> <span class="mi">3</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">t</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">study</span><span class="p">(</span><span class="mi">10000</span><span class="p">,</span> <span class="mi">50</span><span class="p">)</span>
+<span class="go">(50, 8.7)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">study</span><span class="p">(</span><span class="mi">10000</span><span class="p">,</span> <span class="mi">400</span><span class="p">)</span>
+<span class="go">(171, 2.9)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">study</span><span class="p">(</span><span class="mi">80000</span><span class="p">,</span> <span class="mi">400</span><span class="p">)</span>
+<span class="go">(400, 8.6)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With 400 participants only 171 are detected, and the mean statistic
+drops from 8.7 to 2.9, just under the threshold. Each member’s share of
+the pool frequencies falls like <span class="math notranslate nohighlight">\(1/n\)</span>, the noise in each
+<span class="math notranslate nohighlight">\(D_j\)</span> like <span class="math notranslate nohighlight">\(1/\sqrt n\)</span>, and averaging over <span class="math notranslate nohighlight">\(N\)</span> SNPs
+divides that noise by <span class="math notranslate nohighlight">\(\sqrt N\)</span>, so <span class="math notranslate nohighlight">\(T\)</span> scales roughly as
+<span class="math notranslate nohighlight">\(\sqrt{N / n}\)</span>. Eight times the pool therefore needs
+eight times the SNPs: 80,000 SNPs bring the mean back to 8.6 and detect
+every member. Genotyping arrays measure hundreds of thousands of SNPs,
+which is why large pools were not safe.</p>
+</div>
+</details></section>
+<section id="advanced-composition-the-crossover">
+<h2>12. Advanced composition: the crossover<a class="headerlink" href="#advanced-composition-the-crossover" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/differential/plot_22_advanced_composition.html"><span class="doc">Advanced composition (Dwork, Rothblum and Vadhan, 2010)</span></a>.
+Find the smallest number of queries <span class="math notranslate nohighlight">\(k\)</span> at <span class="math notranslate nohighlight">\(\varepsilon = 0.01\)</span>
+and <span class="math notranslate nohighlight">\(\delta' = 10^{-6}\)</span> for which advanced composition beats the basic
+sum.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">advanced</span><span class="p">(</span><span class="n">k</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">advanced_composition</span><span class="p">(</span><span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="mf">1e-6</span><span class="p">)</span><span class="o">.</span><span class="n">epsilon</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">k</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">k</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span> <span class="k">if</span> <span class="n">advanced</span><span class="p">(</span><span class="n">k</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.01</span> <span class="o">*</span> <span class="n">k</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">k</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">advanced</span><span class="p">(</span><span class="n">k</span><span class="p">),</span> <span class="mi">4</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="mf">0.01</span> <span class="o">*</span> <span class="n">k</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">(29, 0.286, 0.29)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The advanced bound is about <span class="math notranslate nohighlight">\(\sqrt{2k \ln(1/\delta')}\,\varepsilon\)</span>
+when <span class="math notranslate nohighlight">\(\varepsilon\)</span> is small, and it beats <span class="math notranslate nohighlight">\(k\varepsilon\)</span> once
+<span class="math notranslate nohighlight">\(k &gt; 2 \ln(1/\delta') \approx 27.6\)</span>, plus a little for the
+<span class="math notranslate nohighlight">\(k\varepsilon(e^\varepsilon - 1)\)</span> term: <span class="math notranslate nohighlight">\(k = 29\)</span>. The
+crossover depends on <span class="math notranslate nohighlight">\(\delta'\)</span> and hardly on <span class="math notranslate nohighlight">\(\varepsilon\)</span>.
+Advanced composition also pays <span class="math notranslate nohighlight">\(\delta' = 10^{-6}\)</span>, so for a few
+queries the basic sum is both tighter and pure.</p>
+</div>
+</details></section>
+<section id="rappor-one-hash-function">
+<h2>13. RAPPOR: one hash function<a class="headerlink" href="#rappor-one-hash-function" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/differential/plot_24_rappor.html"><span class="doc">RAPPOR: local differential privacy at scale (Erlingsson, Pihur and Korolova, 2014)</span></a>. Encode the same
+clients with <code class="docutils literal notranslate"><span class="pre">hashes=1</span></code>. What is <span class="math notranslate nohighlight">\(\varepsilon_\infty\)</span>, and how does
+the total error change?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">candidates</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">&quot;home</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">.test&quot;</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">6</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">truth</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">candidates</span><span class="p">,</span> <span class="p">(</span><span class="mi">4000</span><span class="p">,</span> <span class="mi">2500</span><span class="p">,</span> <span class="mi">1500</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mi">600</span><span class="p">,</span> <span class="mi">400</span><span class="p">)))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">values</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span><span class="p">,</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">truth</span><span class="o">.</span><span class="n">items</span><span class="p">()</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="mi">2014</span><span class="p">)</span><span class="o">.</span><span class="n">shuffle</span><span class="p">(</span><span class="n">values</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">total_error</span><span class="p">(</span><span class="n">hashes</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">reports</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">rappor_encode</span><span class="p">(</span><span class="n">values</span><span class="p">,</span> <span class="n">bits</span><span class="o">=</span><span class="mi">64</span><span class="p">,</span> <span class="n">hashes</span><span class="o">=</span><span class="n">hashes</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2014</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">estimate</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">rappor_decode</span><span class="p">(</span><span class="n">reports</span><span class="p">,</span> <span class="n">candidates</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">error</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">e</span> <span class="o">-</span> <span class="n">truth</span><span class="p">[</span><span class="n">c</span><span class="p">])</span> <span class="k">for</span> <span class="n">c</span><span class="p">,</span> <span class="n">e</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">candidates</span><span class="p">,</span> <span class="n">estimate</span><span class="o">.</span><span class="n">estimates</span><span class="p">))</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">reports</span><span class="o">.</span><span class="n">epsilon</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">error</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">epsilon</span><span class="p">,</span> <span class="n">error</span> <span class="o">=</span> <span class="n">total_error</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">abs</span><span class="p">(</span><span class="n">epsilon</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span> <span class="o">&lt;</span> <span class="mf">1e-10</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">epsilon</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">error</span>
+<span class="go">(True, 2.197, 2000)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">total_error</span><span class="p">(</span><span class="mi">2</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span>
+<span class="go">1884</span>
+</pre></div>
+</div>
+<p class="sd-card-text">With one hash function <span class="math notranslate nohighlight">\(\varepsilon_\infty = 2 \ln 3 \approx 2.20\)</span>,
+half the value for two: each client sets one bit instead of two, so the
+permanent randomization has half as much to hide. The total error grows
+only a little, from 1,884 to 2,000. With 64 bits and six candidates,
+one bit each still tells the candidates apart; with a large candidate
+list, a single hash would make collisions common and the regression
+ill-conditioned, which is why RAPPOR uses several.</p>
+</div>
+</details></section>
+<section id="dp-sgd-how-long-the-budget-lasts">
+<h2>14. DP-SGD: how long the budget lasts<a class="headerlink" href="#dp-sgd-how-long-the-budget-lasts" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/differential/plot_25_dp_sgd.html"><span class="doc">DP-SGD and the moments accountant (Abadi et al., 2016)</span></a>. Keep
+<span class="math notranslate nohighlight">\(q = 0.01\)</span> and <span class="math notranslate nohighlight">\(\sigma = 4\)</span>. How many steps can the training run
+before the moments accountant passes <span class="math notranslate nohighlight">\(\varepsilon = 2\)</span>?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">epsilon</span><span class="p">(</span><span class="n">steps</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">moments_accountant</span><span class="p">(</span><span class="mf">0.01</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">steps</span><span class="p">,</span> <span class="mf">1e-5</span><span class="p">)</span><span class="o">.</span><span class="n">epsilon</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">epsilon</span><span class="p">(</span><span class="mi">24644</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">2</span> <span class="o">&lt;</span> <span class="n">epsilon</span><span class="p">(</span><span class="mi">24645</span><span class="p">)</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The accountant allows 24,644 steps, about 246 epochs at <span class="math notranslate nohighlight">\(q = 0.01\)</span>.
+Raising the budget from the paper’s 1.26 to 2, less than 1.6 times as
+much, buys almost 2.5 times as many steps. The RDP of the subsampled
+Gaussian adds up linearly over steps, but the conversion term
+<span class="math notranslate nohighlight">\(\ln(1/\delta)/(\alpha - 1)\)</span> does not grow with them, so
+<span class="math notranslate nohighlight">\(\varepsilon\)</span> rises more slowly than the number of steps.</p>
+</div>
+</details></section>
+<section id="shokri-why-more-members-hide-each-other">
+<h2>15. Shokri: why more members hide each other<a class="headerlink" href="#shokri-why-more-members-hide-each-other" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/reidentification/plot_13_membership_inference.html"><span class="doc">Membership inference with shadow models (Shokri et al., 2017)</span></a>.
+Train the non-private model on 2,000 members instead of 200. Why does the
+advantage shrink even without noise?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">advantage</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">members</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_records</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2017</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">outsiders</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_records</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2018</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">model</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">train_histogram</span><span class="p">(</span><span class="n">members</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">attack</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">membership_inference</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">members</span><span class="p">,</span> <span class="n">outsiders</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">round</span><span class="p">(</span><span class="n">attack</span><span class="o">.</span><span class="n">advantage</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">advantage</span><span class="p">(</span><span class="mi">200</span><span class="p">),</span> <span class="n">advantage</span><span class="p">(</span><span class="mi">2000</span><span class="p">)</span>
+<span class="go">(0.49, 0.07)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">synthetic_records</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2017</span><span class="p">)</span><span class="o">.</span><span class="n">features</span><span class="p">))</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">200</span><span class="p">,</span> <span class="mi">2000</span><span class="p">)]</span>
+<span class="go">[140, 256]</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The model is a table over <span class="math notranslate nohighlight">\(2^8 = 256\)</span> feature cells. With 200
+members, 140 cells are occupied by one or two records, so each cell’s
+label frequencies are mostly one member’s label, and the model is
+confidently right on exactly the records it saw. With 2,000 members every
+cell holds about eight records, its frequencies reflect the distribution
+rather than any one person, and outsiders from the same distribution get
+the same confidence. Removing one record barely moves its cell, which is
+the intuition behind differential privacy itself. More data reduces
+overfitting and so the leak, but it gives no guarantee: rare records in
+sparse cells stay exposed.</p>
+</div>
+</details></section>
+<section id="renyi-dp-releases-within-a-budget">
+<h2>16. Rényi DP: releases within a budget<a class="headerlink" href="#renyi-dp-releases-within-a-budget" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/differential/plot_23_renyi_dp.html"><span class="doc">Rényi differential privacy (Mironov, 2017)</span></a>. How many
+Gaussian releases at <span class="math notranslate nohighlight">\(\sigma = 10\)</span> fit in a budget of
+<span class="math notranslate nohighlight">\(\varepsilon = 10\)</span> at <span class="math notranslate nohighlight">\(\delta = 10^{-5}\)</span> under the RDP
+accountant?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">alphas</span> <span class="o">=</span> <span class="p">[</span><span class="mf">1.5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">24</span><span class="p">,</span> <span class="mi">32</span><span class="p">,</span> <span class="mi">48</span><span class="p">,</span> <span class="mi">64</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">curve</span> <span class="o">=</span> <span class="p">[</span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">gaussian_rdp</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mf">10.0</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">alphas</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">epsilon</span><span class="p">(</span><span class="n">k</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">rdp_account</span><span class="p">(</span><span class="n">curve</span><span class="p">,</span> <span class="n">alphas</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="mf">1e-5</span><span class="p">)</span><span class="o">.</span><span class="n">epsilon</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">epsilon</span><span class="p">(</span><span class="mi">308</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">epsilon</span><span class="p">(</span><span class="mi">309</span><span class="p">),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">(9.998, 10.018)</span>
+</pre></div>
+</div>
+<p class="sd-card-text">308 releases fit; the 309th passes the budget. The total is
+<span class="math notranslate nohighlight">\(k\alpha/(2\sigma^2) + \ln(1/\delta)/(\alpha - 1)\)</span>, minimized over
+the orders in the grid. Over a continuous <span class="math notranslate nohighlight">\(\alpha\)</span> the optimum is
+<span class="math notranslate nohighlight">\(\varepsilon \approx k/200 + \sqrt{2k\ln(10^5)}/10\)</span>, which would
+allow two more releases; the coarse grid costs a little budget.</p>
+</div>
+</details></section>
+<section id="garfinkel-abowd-and-martindale-one-more-statistic">
+<h2>17. Garfinkel, Abowd and Martindale: one more statistic<a class="headerlink" href="#garfinkel-abowd-and-martindale-one-more-statistic" title="Link to this heading">#</a></h2>
+<p>From <a class="reference internal" href="../api/gallery/privacy/queries/plot_04_census_reconstruction.html"><span class="doc">Census block reconstruction (Garfinkel, Abowd and Martindale, 2018)</span></a>.
+Suppose the bureau also published the youngest age in each group. Filter
+<code class="docutils literal notranslate"><span class="pre">result.solutions</span></code> by the youngest Black man’s age and count how many
+blocks remain. What does that say about adding “harmless” statistics?</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">R</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">Resident</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">block</span> <span class="o">=</span> <span class="p">(</span>
+<span class="gp">... </span>    <span class="n">R</span><span class="p">(</span><span class="mi">66</span><span class="p">,</span> <span class="s2">&quot;F&quot;</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">),</span> <span class="n">R</span><span class="p">(</span><span class="mi">84</span><span class="p">,</span> <span class="s2">&quot;M&quot;</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">),</span> <span class="n">R</span><span class="p">(</span><span class="mi">30</span><span class="p">,</span> <span class="s2">&quot;M&quot;</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">),</span> <span class="n">R</span><span class="p">(</span><span class="mi">36</span><span class="p">,</span> <span class="s2">&quot;F&quot;</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="n">R</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="s2">&quot;F&quot;</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">),</span> <span class="n">R</span><span class="p">(</span><span class="mi">18</span><span class="p">,</span> <span class="s2">&quot;M&quot;</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">),</span> <span class="n">R</span><span class="p">(</span><span class="mi">24</span><span class="p">,</span> <span class="s2">&quot;F&quot;</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">),</span>
+<span class="gp">... </span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">census_reconstruct</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">privacy</span><span class="o">.</span><span class="n">census_tables</span><span class="p">(</span><span class="n">block</span><span class="p">),</span> <span class="n">max_age</span><span class="o">=</span><span class="mi">90</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">solutions</span><span class="p">)</span>
+<span class="go">19</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">youngest</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">min</span><span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">age</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">s</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">sex</span> <span class="o">==</span> <span class="s2">&quot;M&quot;</span> <span class="ow">and</span> <span class="n">r</span><span class="o">.</span><span class="n">race</span> <span class="o">==</span> <span class="s2">&quot;B&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">left</span> <span class="o">=</span> <span class="p">[</span><span class="n">s</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">solutions</span> <span class="k">if</span> <span class="n">youngest</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="o">==</span> <span class="mi">18</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">left</span> <span class="o">==</span> <span class="p">[</span><span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">block</span><span class="p">))]</span>
+<span class="go">True</span>
+</pre></div>
+</div>
+<p class="sd-card-text">The 19 blocks differ only in the two Black men, whose ages pair up as
+<span class="math notranslate nohighlight">\((12, 90), (13, 89), \dots, (30, 72)\)</span> to keep their mean of 51.
+Publishing one more number, the youngest age, leaves a single block: the
+true one, every resident recovered exactly. A statistic that looks
+harmless on its own can be the last equation a solver needs, which is why
+the Census Bureau moved to a mechanism whose guarantee covers every table
+it releases at once.</p>
+</div>
+</details></section>
 </section>
 
 
@@ -556,9 +1037,37 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#warner-when-deniability-costs-as-much-as-sampling">1. Warner: when deniability costs as much as sampling</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-tracker-how-large-a-size-control-can-be-beaten">2. The tracker: how large a size control can be beaten</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sweeney-linking-on-the-birth-year">3. Sweeney: linking on the birth year</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#k-anonymity-the-price-of-5-year-age-bands">4. k-anonymity: the price of 5-year age bands</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dinur-nissim-how-much-noise-a-few-queries-tolerate">5. Dinur-Nissim: how much noise a few queries tolerate</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#laplace-the-sensitivity-of-a-mean">6. Laplace: the sensitivity of a mean</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#l-diversity-a-3-diverse-release">7. l-diversity: a 3-diverse release</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#t-closeness-ordered-and-unordered-distances">8. t-closeness: ordered and unordered distances</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-exponential-mechanism-asthma-by-hand">9. The exponential mechanism: asthma by hand</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#narayanan-shmatikov-popular-films-only">10. Narayanan-Shmatikov: popular films only</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#homer-a-larger-pool">11. Homer: a larger pool</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-composition-the-crossover">12. Advanced composition: the crossover</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rappor-one-hash-function">13. RAPPOR: one hash function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dp-sgd-how-long-the-budget-lasts">14. DP-SGD: how long the budget lasts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shokri-why-more-members-hide-each-other">15. Shokri: why more members hide each other</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#renyi-dp-releases-within-a-budget">16. Rényi DP: releases within a budget</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#garfinkel-abowd-and-martindale-one-more-statistic">17. Garfinkel, Abowd and Martindale: one more statistic</a></li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
@@ -582,8 +1091,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -603,7 +1112,8 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
   </p>
 </div>
       
@@ -616,7 +1126,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
 </p></div>
       
     </div>

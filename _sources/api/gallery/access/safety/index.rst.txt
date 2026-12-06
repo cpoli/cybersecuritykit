@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_api_gallery_access_safety:
+
+The safety problem
+------------------
+
+Harrison, Ruzzo and Ullman's undecidable safety question and the take-grant
+model, where it is decidable in linear time.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Harrison, Ruzzo and Ullman modelled a protection system as an access matrix plus a finite set of commands. Each command is a list of conditions r \in A[s, o] followed by primitive operations: enter, delete, create and destroy. The system is safe for a right r if no sequence of commands can enter r into a cell that did not already hold it:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/safety/images/thumb/sphx_glr_plot_06_harrison_ruzzo_ullman_safety_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/safety/plot_06_harrison_ruzzo_ullman_safety`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The safety problem (Harrison, Ruzzo and Ullman, 1976)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="HRU safety is undecidable because its commands are arbitrary. The take-grant model allows only four graph rewriting rules: take, grant, create and remove. With those rules safety becomes a graph property that can be decided in linear time. In a graph of subjects only, x can obtain \alpha over y exactly when">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/safety/images/thumb/sphx_glr_plot_07_take_grant_model_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/safety/plot_07_take_grant_model`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The take-grant model (Jones, Lipton and Snyder, 1976)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/access/safety/plot_06_harrison_ruzzo_ullman_safety
+   /api/gallery/access/safety/plot_07_take_grant_model
+

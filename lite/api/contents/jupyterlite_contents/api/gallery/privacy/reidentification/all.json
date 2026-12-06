@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.980876Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.980876Z",
+      "mimetype": null,
+      "name": "plot_10_sweeney_linkage.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/reidentification/plot_10_sweeney_linkage.ipynb",
+      "size": 4080,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.980989Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.980989Z",
+      "mimetype": null,
+      "name": "plot_11_netflix_deanonymization.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/reidentification/plot_11_netflix_deanonymization.ipynb",
+      "size": 4628,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.981119Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.981119Z",
+      "mimetype": null,
+      "name": "plot_12_homer_genomic_mixture.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/reidentification/plot_12_homer_genomic_mixture.ipynb",
+      "size": 4154,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.981251Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.981251Z",
+      "mimetype": null,
+      "name": "plot_13_membership_inference.ipynb",
+      "path": "jupyterlite_contents/api/gallery/privacy/reidentification/plot_13_membership_inference.ipynb",
+      "size": 4102,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.020122Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.020827Z",
+  "mimetype": null,
+  "name": "reidentification",
+  "path": "jupyterlite_contents/api/gallery/privacy/reidentification",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

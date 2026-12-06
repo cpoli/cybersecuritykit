@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.971658Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.971658Z",
+      "mimetype": null,
+      "name": "plot_01_roc_curves.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/statistics/plot_01_roc_curves.ipynb",
+      "size": 4152,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.971924Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.971924Z",
+      "mimetype": null,
+      "name": "plot_03_cusum_syn_flood.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/statistics/plot_03_cusum_syn_flood.ipynb",
+      "size": 3671,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.971801Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.971801Z",
+      "mimetype": null,
+      "name": "plot_02_base_rate_fallacy.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/statistics/plot_02_base_rate_fallacy.ipynb",
+      "size": 3855,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.972042Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.972042Z",
+      "mimetype": null,
+      "name": "plot_04_threshold_random_walk.ipynb",
+      "path": "jupyterlite_contents/api/gallery/detection/statistics/plot_04_threshold_random_walk.ipynb",
+      "size": 4410,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.003959Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.004667Z",
+  "mimetype": null,
+  "name": "statistics",
+  "path": "jupyterlite_contents/api/gallery/detection/statistics",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

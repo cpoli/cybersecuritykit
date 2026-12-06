@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.protocols.systems.signal &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/protocols/systems/signal';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/protocols/systems/signal.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.protocols.systems.signal</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.protocols.systems.signal</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Signal's X3DH key agreement and the double ratchet (Marlinspike and Perrin, 2016).</span>
+
+<span class="sd">**X3DH** lets Alice start a conversation with an offline Bob. Bob has</span>
+<span class="sd">published an identity key :math:`IK_B`, a signed prekey :math:`SPK_B` and</span>
+<span class="sd">one-time prekeys :math:`OPK_B`. Alice, with identity key :math:`IK_A`</span>
+<span class="sd">and a fresh ephemeral key :math:`EK_A`, checks the prekey signature and</span>
+<span class="sd">computes</span>
+
+<span class="sd">.. math::</span>
+
+<span class="sd">   SK = \\mathrm{KDF}\\bigl(DH(IK_A, SPK_B) \\,\\|\\, DH(EK_A, IK_B) \\,\\|\\,</span>
+<span class="sd">        DH(EK_A, SPK_B) \\,\\|\\, DH(EK_A, OPK_B)\\bigr).</span>
+
+<span class="sd">The first two terms authenticate both identities; the last two give</span>
+<span class="sd">forward secrecy.</span>
+
+<span class="sd">The **double ratchet** then derives a new key for every message. A</span>
+<span class="sd">symmetric *chain* ratchet steps :math:`CK \\to (CK', MK)` with HMAC, so</span>
+<span class="sd">old message keys cannot be recomputed from the current state (forward</span>
+<span class="sd">secrecy). Each time the conversation changes direction the new sender</span>
+<span class="sd">draws a fresh Diffie-Hellman key and mixes :math:`DH` into the root key,</span>
+<span class="sd">so an attacker who copied the state loses track at the next exchange</span>
+<span class="sd">(post-compromise security, "self-healing").</span>
+
+<span class="sd">Here the Diffie-Hellman operations run in the package's toy</span>
+<span class="sd">:func:`~cybersecuritykit.protocols.systems.diffie_hellman.dh_group` (where</span>
+<span class="sd">Signal uses X25519), Bob's prekey is signed with toy RSA (where Signal</span>
+<span class="sd">uses XEdDSA with the identity key), and messages are delivered in order,</span>
+<span class="sd">so the skipped-message-key store is not modelled.</span>
+<span class="sd">"""</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">copy</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">hmac</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Sequence</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">_validation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">DEFAULT_SEED</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.core.base</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">DHGroup</span><span class="p">,</span>
+    <span class="n">DHKeyPair</span><span class="p">,</span>
+    <span class="n">RatchetCompromise</span><span class="p">,</span>
+    <span class="n">RatchetMessage</span><span class="p">,</span>
+    <span class="n">RatchetSession</span><span class="p">,</span>
+    <span class="n">X3DHResult</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.systems.diffie_hellman</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">dh_group</span><span class="p">,</span>
+    <span class="n">dh_keypair</span><span class="p">,</span>
+    <span class="n">dh_shared_secret</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.systems.rsa</span><span class="w"> </span><span class="kn">import</span> <span class="n">rsa_keygen</span><span class="p">,</span> <span class="n">rsa_sign</span><span class="p">,</span> <span class="n">rsa_verify</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.utils.symmetric</span><span class="w"> </span><span class="kn">import</span> <span class="n">hkdf</span><span class="p">,</span> <span class="n">open_box</span><span class="p">,</span> <span class="n">pack</span><span class="p">,</span> <span class="n">seal_box</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.utils.trace</span><span class="w"> </span><span class="kn">import</span> <span class="n">encode_int</span><span class="p">,</span> <span class="n">transcript</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"double_ratchet"</span><span class="p">,</span> <span class="s2">"ratchet_compromise"</span><span class="p">,</span> <span class="s2">"x3dh"</span><span class="p">]</span>
+
+<span class="n">_BITS</span> <span class="o">=</span> <span class="mi">64</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_dh</span><span class="p">(</span><span class="n">pair</span><span class="p">:</span> <span class="n">DHKeyPair</span><span class="p">,</span> <span class="n">public</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">encode_int</span><span class="p">(</span><span class="n">dh_shared_secret</span><span class="p">(</span><span class="n">pair</span><span class="p">,</span> <span class="n">public</span><span class="p">))</span>
+
+
+<div class="viewcode-block" id="x3dh">
+<a class="viewcode-back" href="../../../../api/protocols.html#cybersecuritykit.protocols.systems.signal.x3dh">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">x3dh</span><span class="p">(</span>
+    <span class="o">*</span><span class="p">,</span> <span class="n">one_time_prekey</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">forge_prekey</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">X3DHResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Run X3DH from Bob's published prekey bundle to a shared secret.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    one_time_prekey : bool, default True</span>
+<span class="sd">        Bob's bundle still has a one-time prekey (the fourth DH term).</span>
+<span class="sd">    forge_prekey : bool, default False</span>
+<span class="sd">        A server or attacker replaces Bob's signed prekey with its own; the</span>
+<span class="sd">        signature check fails and Alice aborts with an empty key.</span>
+<span class="sd">    seed : int</span>
+<span class="sd">        Seeds the group and all key pairs.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    X3DHResult</span>
+<span class="sd">        The secret each side derived (empty when Alice aborted).</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import protocols</span>
+<span class="sd">    &gt;&gt;&gt; protocols.x3dh(seed=1).agreed</span>
+<span class="sd">    True</span>
+<span class="sd">    &gt;&gt;&gt; protocols.x3dh(forge_prekey=True, seed=1).signature_valid</span>
+<span class="sd">    False</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    M. Marlinspike and T. Perrin, "The X3DH key agreement protocol",</span>
+<span class="sd">    Signal specification, revision 1, 4 November 2016.</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">group</span> <span class="o">=</span> <span class="n">dh_group</span><span class="p">(</span><span class="n">_BITS</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span>
+    <span class="n">ik_a</span><span class="p">,</span> <span class="n">ek_a</span><span class="p">,</span> <span class="n">ik_b</span><span class="p">,</span> <span class="n">spk_b</span><span class="p">,</span> <span class="n">opk_b</span><span class="p">,</span> <span class="n">fake</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">dh_keypair</span><span class="p">(</span><span class="n">group</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">signing</span> <span class="o">=</span> <span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span>
+    <span class="n">signature</span> <span class="o">=</span> <span class="n">rsa_sign</span><span class="p">(</span><span class="n">signing</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">encode_int</span><span class="p">(</span><span class="n">spk_b</span><span class="o">.</span><span class="n">public</span><span class="p">))</span>
+    <span class="n">published</span> <span class="o">=</span> <span class="n">fake</span> <span class="k">if</span> <span class="n">forge_prekey</span> <span class="k">else</span> <span class="n">spk_b</span>
+    <span class="n">bundle</span> <span class="o">=</span> <span class="s2">"IK_B, SPK_B, sig(SPK_B)"</span> <span class="o">+</span> <span class="p">(</span><span class="s2">", OPK_B"</span> <span class="k">if</span> <span class="n">one_time_prekey</span> <span class="k">else</span> <span class="s2">""</span><span class="p">)</span>
+    <span class="n">messages</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">"B"</span><span class="p">,</span> <span class="s2">"server"</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"publish </span><span class="si">{</span><span class="n">bundle</span><span class="si">}</span><span class="s2">"</span><span class="p">)]</span>
+    <span class="k">if</span> <span class="n">forge_prekey</span><span class="p">:</span>
+        <span class="n">messages</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"M"</span><span class="p">,</span> <span class="s2">"A"</span><span class="p">,</span> <span class="s2">"IK_B, SPK_M, sig(SPK_B)"</span><span class="p">))</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">messages</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"server"</span><span class="p">,</span> <span class="s2">"A"</span><span class="p">,</span> <span class="n">bundle</span><span class="p">))</span>
+    <span class="n">valid</span> <span class="o">=</span> <span class="n">rsa_verify</span><span class="p">(</span><span class="n">signing</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">encode_int</span><span class="p">(</span><span class="n">published</span><span class="o">.</span><span class="n">public</span><span class="p">),</span> <span class="n">signature</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">valid</span><span class="p">:</span>
+        <span class="n">messages</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"A"</span><span class="p">,</span> <span class="s2">"abort: prekey signature fails"</span><span class="p">))</span>
+        <span class="k">return</span> <span class="n">X3DHResult</span><span class="p">(</span><span class="sa">b</span><span class="s2">""</span><span class="p">,</span> <span class="sa">b</span><span class="s2">""</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="n">one_time_prekey</span><span class="p">,</span> <span class="n">transcript</span><span class="p">(</span><span class="n">messages</span><span class="p">))</span>
+    <span class="n">alice_parts</span> <span class="o">=</span> <span class="p">[</span><span class="n">_dh</span><span class="p">(</span><span class="n">ik_a</span><span class="p">,</span> <span class="n">spk_b</span><span class="o">.</span><span class="n">public</span><span class="p">),</span> <span class="n">_dh</span><span class="p">(</span><span class="n">ek_a</span><span class="p">,</span> <span class="n">ik_b</span><span class="o">.</span><span class="n">public</span><span class="p">),</span> <span class="n">_dh</span><span class="p">(</span><span class="n">ek_a</span><span class="p">,</span> <span class="n">spk_b</span><span class="o">.</span><span class="n">public</span><span class="p">)]</span>
+    <span class="n">bob_parts</span> <span class="o">=</span> <span class="p">[</span><span class="n">_dh</span><span class="p">(</span><span class="n">spk_b</span><span class="p">,</span> <span class="n">ik_a</span><span class="o">.</span><span class="n">public</span><span class="p">),</span> <span class="n">_dh</span><span class="p">(</span><span class="n">ik_b</span><span class="p">,</span> <span class="n">ek_a</span><span class="o">.</span><span class="n">public</span><span class="p">),</span> <span class="n">_dh</span><span class="p">(</span><span class="n">spk_b</span><span class="p">,</span> <span class="n">ek_a</span><span class="o">.</span><span class="n">public</span><span class="p">)]</span>
+    <span class="k">if</span> <span class="n">one_time_prekey</span><span class="p">:</span>
+        <span class="n">alice_parts</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_dh</span><span class="p">(</span><span class="n">ek_a</span><span class="p">,</span> <span class="n">opk_b</span><span class="o">.</span><span class="n">public</span><span class="p">))</span>
+        <span class="n">bob_parts</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_dh</span><span class="p">(</span><span class="n">opk_b</span><span class="p">,</span> <span class="n">ek_a</span><span class="o">.</span><span class="n">public</span><span class="p">))</span>
+    <span class="n">alice_key</span> <span class="o">=</span> <span class="n">hkdf</span><span class="p">(</span><span class="n">pack</span><span class="p">(</span><span class="o">*</span><span class="n">alice_parts</span><span class="p">),</span> <span class="n">info</span><span class="o">=</span><span class="sa">b</span><span class="s2">"X3DH"</span><span class="p">)</span>
+    <span class="n">bob_key</span> <span class="o">=</span> <span class="n">hkdf</span><span class="p">(</span><span class="n">pack</span><span class="p">(</span><span class="o">*</span><span class="n">bob_parts</span><span class="p">),</span> <span class="n">info</span><span class="o">=</span><span class="sa">b</span><span class="s2">"X3DH"</span><span class="p">)</span>
+    <span class="n">messages</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"IK_A, EK_A, prekey ids, AEAD_SK(first message)"</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">X3DHResult</span><span class="p">(</span><span class="n">alice_key</span><span class="p">,</span> <span class="n">bob_key</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="n">one_time_prekey</span><span class="p">,</span> <span class="n">transcript</span><span class="p">(</span><span class="n">messages</span><span class="p">))</span></div>
+
+
+
+<span class="c1"># --- double ratchet -----------------------------------------------------------</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_kdf_rk</span><span class="p">(</span><span class="n">root</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">dh_out</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]:</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">hkdf</span><span class="p">(</span><span class="n">dh_out</span><span class="p">,</span> <span class="n">salt</span><span class="o">=</span><span class="n">root</span><span class="p">,</span> <span class="n">info</span><span class="o">=</span><span class="sa">b</span><span class="s2">"ratchet"</span><span class="p">,</span> <span class="n">length</span><span class="o">=</span><span class="mi">64</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">out</span><span class="p">[:</span><span class="mi">32</span><span class="p">],</span> <span class="n">out</span><span class="p">[</span><span class="mi">32</span><span class="p">:]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_kdf_ck</span><span class="p">(</span><span class="n">chain</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]:</span>
+    <span class="n">nxt</span> <span class="o">=</span> <span class="n">hmac</span><span class="o">.</span><span class="n">new</span><span class="p">(</span><span class="n">chain</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\x02</span><span class="s2">"</span><span class="p">,</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">)</span><span class="o">.</span><span class="n">digest</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">nxt</span><span class="p">,</span> <span class="n">hmac</span><span class="o">.</span><span class="n">new</span><span class="p">(</span><span class="n">chain</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\x01</span><span class="s2">"</span><span class="p">,</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">)</span><span class="o">.</span><span class="n">digest</span><span class="p">()</span>
+
+
+<span class="nd">@dataclass</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">_Party</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Mutable ratchet state of one party (internal; results are frozen)."""</span>
+
+    <span class="n">group</span><span class="p">:</span> <span class="n">DHGroup</span>
+    <span class="n">rng</span><span class="p">:</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span>
+    <span class="n">dh</span><span class="p">:</span> <span class="n">DHKeyPair</span>
+    <span class="n">remote</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">root</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">send_chain</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="n">recv_chain</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="n">sent</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">received</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_new_key</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DHKeyPair</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">dh_keypair</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">group</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">encrypt</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">plaintext</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]:</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">send_chain</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">assert</span> <span class="bp">self</span><span class="o">.</span><span class="n">remote</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">dh</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_new_key</span><span class="p">()</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">send_chain</span> <span class="o">=</span> <span class="n">_kdf_rk</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="n">_dh</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dh</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">remote</span><span class="p">))</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">sent</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">send_chain</span><span class="p">,</span> <span class="n">key</span> <span class="o">=</span> <span class="n">_kdf_ck</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">send_chain</span><span class="p">)</span>
+        <span class="n">header</span> <span class="o">=</span> <span class="n">pack</span><span class="p">(</span><span class="n">encode_int</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dh</span><span class="o">.</span><span class="n">public</span><span class="p">),</span> <span class="n">encode_int</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">sent</span><span class="p">))</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">sent</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">dh</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">sent</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">seal_box</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">plaintext</span><span class="p">,</span> <span class="n">header</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">decrypt</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">public</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">box</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">public</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">remote</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">remote</span> <span class="o">=</span> <span class="n">public</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">recv_chain</span> <span class="o">=</span> <span class="n">_kdf_rk</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="n">_dh</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dh</span><span class="p">,</span> <span class="n">public</span><span class="p">))</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">send_chain</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">received</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="mi">0</span>
+        <span class="k">assert</span> <span class="bp">self</span><span class="o">.</span><span class="n">recv_chain</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+        <span class="k">while</span> <span class="bp">self</span><span class="o">.</span><span class="n">received</span> <span class="o">&lt;=</span> <span class="n">index</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">recv_chain</span><span class="p">,</span> <span class="n">key</span> <span class="o">=</span> <span class="n">_kdf_ck</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">recv_chain</span><span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">received</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">return</span> <span class="n">open_box</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">box</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">read_own</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">public</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">box</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Decrypt one of this party's own sent messages from a copied state."""</span>
+        <span class="k">if</span> <span class="n">public</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">dh</span><span class="o">.</span><span class="n">public</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">send_chain</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"message is not on the copied sending chain"</span><span class="p">)</span>
+        <span class="k">while</span> <span class="bp">self</span><span class="o">.</span><span class="n">sent</span> <span class="o">&lt;=</span> <span class="n">index</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">send_chain</span><span class="p">,</span> <span class="n">key</span> <span class="o">=</span> <span class="n">_kdf_ck</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">send_chain</span><span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">sent</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">return</span> <span class="n">open_box</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">box</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_schedule</span><span class="p">(</span><span class="n">senders</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">senders</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">senders</span> <span class="ow">or</span> <span class="nb">set</span><span class="p">(</span><span class="n">senders</span><span class="p">)</span> <span class="o">-</span> <span class="p">{</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">}:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"senders must be a non-empty string of 'A' and 'B'"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">senders</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">"A"</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Alice sends the first message"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">senders</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_start</span><span class="p">(</span><span class="n">seed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">_Party</span><span class="p">,</span> <span class="n">_Party</span><span class="p">]:</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">group</span> <span class="o">=</span> <span class="n">dh_group</span><span class="p">(</span><span class="n">_BITS</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span>
+    <span class="n">shared</span> <span class="o">=</span> <span class="n">hkdf</span><span class="p">(</span><span class="n">encode_int</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">256</span><span class="p">)),</span> <span class="n">info</span><span class="o">=</span><span class="sa">b</span><span class="s2">"X3DH"</span><span class="p">)</span>
+    <span class="c1"># Bob's signed prekey is his first ratchet key; Alice ratchets on her first send.</span>
+    <span class="n">bob_key</span> <span class="o">=</span> <span class="n">dh_keypair</span><span class="p">(</span><span class="n">group</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span>
+    <span class="n">alice_key</span> <span class="o">=</span> <span class="n">dh_keypair</span><span class="p">(</span><span class="n">group</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">))</span>
+    <span class="n">alice</span> <span class="o">=</span> <span class="n">_Party</span><span class="p">(</span><span class="n">group</span><span class="p">,</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">)),</span> <span class="n">alice_key</span><span class="p">,</span> <span class="n">bob_key</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">shared</span><span class="p">)</span>
+    <span class="n">bob</span> <span class="o">=</span> <span class="n">_Party</span><span class="p">(</span><span class="n">group</span><span class="p">,</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">getrandbits</span><span class="p">(</span><span class="mi">32</span><span class="p">)),</span> <span class="n">bob_key</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="n">shared</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">alice</span><span class="p">,</span> <span class="n">bob</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_run</span><span class="p">(</span>
+    <span class="n">senders</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">plaintexts</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">steal_before</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">RatchetMessage</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bool</span><span class="p">],</span> <span class="n">_Party</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">int</span><span class="p">]:</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">senders</span> <span class="o">=</span> <span class="n">_schedule</span><span class="p">(</span><span class="n">senders</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">plaintexts</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">plaintexts</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"message </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2"> from </span><span class="si">{</span><span class="n">s</span><span class="si">}</span><span class="s2">"</span><span class="o">.</span><span class="n">encode</span><span class="p">()</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">senders</span><span class="p">)]</span>
+    <span class="n">plaintexts</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">plaintexts</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">plaintexts</span><span class="p">)</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="n">senders</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"need one plaintext per sender"</span><span class="p">)</span>
+    <span class="n">alice</span><span class="p">,</span> <span class="n">bob</span> <span class="o">=</span> <span class="n">_start</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">parties</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"A"</span><span class="p">:</span> <span class="p">(</span><span class="n">alice</span><span class="p">,</span> <span class="n">bob</span><span class="p">),</span> <span class="s2">"B"</span><span class="p">:</span> <span class="p">(</span><span class="n">bob</span><span class="p">,</span> <span class="n">alice</span><span class="p">)}</span>
+    <span class="n">messages</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">RatchetMessage</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">ok</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bool</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">stolen</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="n">steps</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="p">(</span><span class="n">who</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">senders</span><span class="p">,</span> <span class="n">plaintexts</span><span class="p">,</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">)):</span>
+        <span class="n">_validation</span><span class="o">.</span><span class="n">byte_string</span><span class="p">(</span><span class="n">text</span><span class="p">,</span> <span class="s2">"plaintext"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="n">steal_before</span><span class="p">:</span>
+            <span class="n">stolen</span> <span class="o">=</span> <span class="n">copy</span><span class="o">.</span><span class="n">deepcopy</span><span class="p">(</span><span class="n">alice</span><span class="p">)</span>
+            <span class="n">stolen</span><span class="o">.</span><span class="n">rng</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="o">~</span><span class="n">seed</span><span class="p">)</span>  <span class="c1"># The thief cannot predict Alice's draws.</span>
+        <span class="n">sender</span><span class="p">,</span> <span class="n">receiver</span> <span class="o">=</span> <span class="n">parties</span><span class="p">[</span><span class="n">who</span><span class="p">]</span>
+        <span class="n">steps</span> <span class="o">+=</span> <span class="n">sender</span><span class="o">.</span><span class="n">send_chain</span> <span class="ow">is</span> <span class="kc">None</span>
+        <span class="n">public</span><span class="p">,</span> <span class="n">index</span><span class="p">,</span> <span class="n">box</span> <span class="o">=</span> <span class="n">sender</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="n">text</span><span class="p">)</span>
+        <span class="n">messages</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">RatchetMessage</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">who</span><span class="p">,</span> <span class="n">public</span><span class="p">,</span> <span class="n">index</span><span class="p">,</span> <span class="n">box</span><span class="p">,</span> <span class="n">text</span><span class="p">))</span>
+        <span class="n">ok</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">receiver</span><span class="o">.</span><span class="n">decrypt</span><span class="p">(</span><span class="n">public</span><span class="p">,</span> <span class="n">index</span><span class="p">,</span> <span class="n">box</span><span class="p">)</span> <span class="o">==</span> <span class="n">text</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">messages</span><span class="p">,</span> <span class="n">ok</span><span class="p">,</span> <span class="n">stolen</span><span class="p">,</span> <span class="n">steps</span>
+
+
+<div class="viewcode-block" id="double_ratchet">
+<a class="viewcode-back" href="../../../../api/protocols.html#cybersecuritykit.protocols.systems.signal.double_ratchet">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">double_ratchet</span><span class="p">(</span>
+    <span class="n">senders</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"AABBBAB"</span><span class="p">,</span>
+    <span class="n">plaintexts</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">RatchetSession</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Exchange messages under the double ratchet, starting from an X3DH secret.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    senders : str, default "AABBBAB"</span>
+<span class="sd">        Who sends each message, ``"A"`` or ``"B"``; Alice sends first.</span>
+<span class="sd">    plaintexts : sequence of bytes, optional</span>
+<span class="sd">        One plaintext per message; default ``b"message i from X"``.</span>
+<span class="sd">    seed : int</span>
+<span class="sd">        Seeds the group, the initial secret and every ratchet key.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    RatchetSession</span>
+<span class="sd">        Every message with its header, whether the receiver decrypted it,</span>
+<span class="sd">        and the number of Diffie-Hellman ratchet steps.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import protocols</span>
+<span class="sd">    &gt;&gt;&gt; session = protocols.double_ratchet("AABBA", seed=1)</span>
+<span class="sd">    &gt;&gt;&gt; all(session.decrypted), session.dh_steps</span>
+<span class="sd">    (True, 3)</span>
+<span class="sd">    &gt;&gt;&gt; [m.chain_index for m in session.messages]</span>
+<span class="sd">    [0, 1, 0, 1, 0]</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    T. Perrin and M. Marlinspike, "The Double Ratchet algorithm", Signal</span>
+<span class="sd">    specification, revision 1, 20 November 2016.</span>
+<span class="sd">    """</span>
+    <span class="n">messages</span><span class="p">,</span> <span class="n">ok</span><span class="p">,</span> <span class="n">_</span><span class="p">,</span> <span class="n">steps</span> <span class="o">=</span> <span class="n">_run</span><span class="p">(</span><span class="n">senders</span><span class="p">,</span> <span class="n">plaintexts</span><span class="p">,</span> <span class="n">seed</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">RatchetSession</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">messages</span><span class="p">),</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">ok</span><span class="p">),</span> <span class="n">steps</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ratchet_compromise">
+<a class="viewcode-back" href="../../../../api/protocols.html#cybersecuritykit.protocols.systems.signal.ratchet_compromise">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">ratchet_compromise</span><span class="p">(</span>
+    <span class="n">senders</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"AABBBAAB"</span><span class="p">,</span> <span class="n">compromised_at</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">3</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">DEFAULT_SEED</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">RatchetCompromise</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Copy Alice's ratchet state before one message and try to read the rest.</span>
+
+<span class="sd">    The attacker sees every ciphertext. With the copied state she can follow</span>
+<span class="sd">    Alice's current sending chain and Bob's next chain (she holds Alice's</span>
+<span class="sd">    current private key), but not past Alice's next fresh key: the</span>
+<span class="sd">    conversation heals. Messages before the copy stay secret because the</span>
+<span class="sd">    chain keys that produced them were overwritten.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    senders : str, default "AABBBAAB"</span>
+<span class="sd">        Who sends each message; Alice sends first.</span>
+<span class="sd">    compromised_at : int, default 3</span>
+<span class="sd">        Index of the first message sent after the copy.</span>
+<span class="sd">    seed : int</span>
+<span class="sd">        Seeds the conversation.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    RatchetCompromise</span>
+<span class="sd">        For each message, whether the attacker can decrypt it.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from cybersecuritykit import protocols</span>
+<span class="sd">    &gt;&gt;&gt; protocols.ratchet_compromise("AABBBAAB", 3, seed=1).decryptable</span>
+<span class="sd">    (False, False, False, True, True, False, False, False)</span>
+<span class="sd">    """</span>
+    <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="n">compromised_at</span><span class="p">,</span> <span class="s2">"compromised_at"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">compromised_at</span> <span class="o">&gt;=</span> <span class="nb">len</span><span class="p">(</span><span class="n">_schedule</span><span class="p">(</span><span class="n">senders</span><span class="p">)):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"compromised_at must index a message"</span><span class="p">)</span>
+    <span class="n">messages</span><span class="p">,</span> <span class="n">_</span><span class="p">,</span> <span class="n">stolen</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">_run</span><span class="p">(</span><span class="n">senders</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="n">seed</span><span class="p">,</span> <span class="n">compromised_at</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">stolen</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+    <span class="n">readable</span> <span class="o">=</span> <span class="p">[</span><span class="kc">False</span><span class="p">]</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">messages</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">messages</span><span class="p">[</span><span class="n">compromised_at</span><span class="p">:]:</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">m</span><span class="o">.</span><span class="n">sender</span> <span class="o">==</span> <span class="s2">"B"</span><span class="p">:</span>
+                <span class="n">text</span> <span class="o">=</span> <span class="n">stolen</span><span class="o">.</span><span class="n">decrypt</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">ratchet_public</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">chain_index</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">text</span> <span class="o">=</span> <span class="n">stolen</span><span class="o">.</span><span class="n">read_own</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">ratchet_public</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">chain_index</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="n">readable</span><span class="p">[</span><span class="n">m</span><span class="o">.</span><span class="n">index</span><span class="p">]</span> <span class="o">=</span> <span class="n">text</span> <span class="o">==</span> <span class="n">m</span><span class="o">.</span><span class="n">plaintext</span>
+    <span class="k">return</span> <span class="n">RatchetCompromise</span><span class="p">(</span><span class="n">compromised_at</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">readable</span><span class="p">),</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">senders</span><span class="p">))</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,1518 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cybersecuritykit.detection.core.base &#8212; cybersecuritykit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/custom.css?v=865bd79b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cybersecuritykit/detection/core/base';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/cybersecuritykit/_modules/cybersecuritykit/detection/core/base.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-light" alt="cybersecuritykit logo"/>
+    <img src="../../../../_static/cybersecuritykit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="cybersecuritykit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../exercises/index.html">
+    Exercises
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../scope.html">
+    Scope and model boundaries
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/cybersecuritykit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">cybersecuritykit.detection.core.base</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for cybersecuritykit.detection.core.base</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Frozen record and result dataclasses for :mod:`cybersecuritykit.detection`.</span>
+
+<span class="sd">Detectors here read the synthetic traces of</span>
+<span class="sd">:mod:`cybersecuritykit.network.systems.traffic` and the synthetic audit logs</span>
+<span class="sd">and system-call traces of this subpackage. Every record keeps its ground-truth</span>
+<span class="sd">``label``, so each detector can be scored against the truth.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span><span class="p">,</span> <span class="n">field</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">_validation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.network.core.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">Packet</span>
+
+<span class="n">__all__</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"FLOW_STATES"</span><span class="p">,</span>
+    <span class="s2">"Alert"</span><span class="p">,</span>
+    <span class="s2">"AuditRecord"</span><span class="p">,</span>
+    <span class="s2">"BaseRateResult"</span><span class="p">,</span>
+    <span class="s2">"BroEvent"</span><span class="p">,</span>
+    <span class="s2">"BroResult"</span><span class="p">,</span>
+    <span class="s2">"ClosedWorldResult"</span><span class="p">,</span>
+    <span class="s2">"Confusion"</span><span class="p">,</span>
+    <span class="s2">"CorrelationResult"</span><span class="p">,</span>
+    <span class="s2">"CusumResult"</span><span class="p">,</span>
+    <span class="s2">"DenningResult"</span><span class="p">,</span>
+    <span class="s2">"EvasionResult"</span><span class="p">,</span>
+    <span class="s2">"FeatureRule"</span><span class="p">,</span>
+    <span class="s2">"Flow"</span><span class="p">,</span>
+    <span class="s2">"HoneypotResult"</span><span class="p">,</span>
+    <span class="s2">"IsolationForest"</span><span class="p">,</span>
+    <span class="s2">"IsolationNode"</span><span class="p">,</span>
+    <span class="s2">"Match"</span><span class="p">,</span>
+    <span class="s2">"MetaAlert"</span><span class="p">,</span>
+    <span class="s2">"NgramModel"</span><span class="p">,</span>
+    <span class="s2">"NgramScore"</span><span class="p">,</span>
+    <span class="s2">"PatternAutomaton"</span><span class="p">,</span>
+    <span class="s2">"PolygraphSignature"</span><span class="p">,</span>
+    <span class="s2">"Profile"</span><span class="p">,</span>
+    <span class="s2">"RocCurve"</span><span class="p">,</span>
+    <span class="s2">"SearchResult"</span><span class="p">,</span>
+    <span class="s2">"SnortResult"</span><span class="p">,</span>
+    <span class="s2">"SnortRule"</span><span class="p">,</span>
+    <span class="s2">"SyscallTrace"</span><span class="p">,</span>
+    <span class="s2">"TrwDecision"</span><span class="p">,</span>
+    <span class="s2">"TrwExpectation"</span><span class="p">,</span>
+    <span class="s2">"TrwResult"</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">FLOW_STATES</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"S0"</span><span class="p">,</span> <span class="s2">"REJ"</span><span class="p">,</span> <span class="s2">"S1"</span><span class="p">,</span> <span class="s2">"SF"</span><span class="p">,</span> <span class="s2">"RSTO"</span><span class="p">,</span> <span class="s2">"RSTR"</span><span class="p">,</span> <span class="s2">"OTH"</span><span class="p">)</span>
+<span class="sd">"""Connection states of a :class:`Flow`, after Bro's ``conn.log``.</span>
+
+<span class="sd">``S0`` a SYN with no answer; ``REJ`` a SYN answered by a reset; ``S1``</span>
+<span class="sd">answered by a SYN-ACK and not closed; ``SF`` closed by FINs from both sides</span>
+<span class="sd">(for UDP and ICMP: answered); ``RSTO`` and ``RSTR`` answered and then reset</span>
+<span class="sd">by the originator or the responder; ``OTH`` a TCP flow first seen mid-stream.</span>
+<span class="sd">"""</span>
+
+
+<div class="viewcode-block" id="Confusion">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.Confusion">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Confusion</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Counts of a detector's decisions against the ground truth.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    tp, fp, tn, fn : int</span>
+<span class="sd">        True and false positives, true and false negatives.</span>
+<span class="sd">    """</span>
+
+    <span class="n">tp</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">fp</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">tn</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">fn</span><span class="p">:</span> <span class="nb">int</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">tpr</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Detection rate ``tp / (tp + fn)``; zero when there are no attacks."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">tp</span> <span class="o">/</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">tp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">fn</span><span class="p">)</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">tp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">fn</span> <span class="k">else</span> <span class="mf">0.0</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fpr</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""False-alarm rate ``fp / (fp + tn)``; zero when there is no benign case."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">fp</span> <span class="o">/</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">fp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">tn</span><span class="p">)</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">fp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">tn</span> <span class="k">else</span> <span class="mf">0.0</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">precision</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Share of alarms that are real, ``tp / (tp + fp)``; one with no alarms."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">tp</span> <span class="o">/</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">tp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">fp</span><span class="p">)</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">tp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">fp</span> <span class="k">else</span> <span class="mf">1.0</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">accuracy</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Share of correct decisions; one for an empty test."""</span>
+        <span class="n">total</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">tp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">fp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">tn</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">fn</span>
+        <span class="k">return</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">tp</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">tn</span><span class="p">)</span> <span class="o">/</span> <span class="n">total</span> <span class="k">if</span> <span class="n">total</span> <span class="k">else</span> <span class="mf">1.0</span></div>
+
+
+
+<div class="viewcode-block" id="RocCurve">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.RocCurve">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RocCurve</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A receiver operating characteristic: detection against false alarms.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    thresholds : tuple of float</span>
+<span class="sd">        Decreasing; the detector alarms when its score is at least the</span>
+<span class="sd">        threshold. The first is ``inf`` (no alarms).</span>
+<span class="sd">    fpr, tpr : tuple of float</span>
+<span class="sd">        False-alarm and detection rate at each threshold, from (0, 0) to (1, 1).</span>
+<span class="sd">    auc : float</span>
+<span class="sd">        Area under the curve, by the trapezoid rule.</span>
+<span class="sd">    """</span>
+
+    <span class="n">thresholds</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">fpr</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">tpr</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">auc</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="BaseRateResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.BaseRateResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">BaseRateResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Axelsson's Bayesian reading of an alarm.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    base_rate : float</span>
+<span class="sd">        Prior probability that an event is an intrusion.</span>
+<span class="sd">    tpr, fpr : float</span>
+<span class="sd">        Detection and false-alarm rates of the detector.</span>
+<span class="sd">    p_intrusion_given_alarm : float</span>
+<span class="sd">        The Bayesian detection rate :math:`P(I \\mid A)`.</span>
+<span class="sd">    p_benign_given_quiet : float</span>
+<span class="sd">        :math:`P(\\neg I \\mid \\neg A)`.</span>
+<span class="sd">    false_per_true : float</span>
+<span class="sd">        Expected false alarms per true alarm, ``inf`` if the detector never</span>
+<span class="sd">        fires on an intrusion.</span>
+<span class="sd">    """</span>
+
+    <span class="n">base_rate</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">tpr</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">fpr</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">p_intrusion_given_alarm</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">p_benign_given_quiet</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">false_per_true</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="Match">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.Match">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Match</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One occurrence of a pattern in a text.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    start : int</span>
+<span class="sd">        Offset of the first byte of the occurrence.</span>
+<span class="sd">    pattern : bytes</span>
+<span class="sd">        The pattern found.</span>
+<span class="sd">    """</span>
+
+    <span class="n">start</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">pattern</span><span class="p">:</span> <span class="nb">bytes</span></div>
+
+
+
+<div class="viewcode-block" id="SearchResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.SearchResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SearchResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Every match of a search, and what it cost.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    matches : tuple of Match</span>
+<span class="sd">        Sorted by end offset, then by start offset.</span>
+<span class="sd">    steps : int</span>
+<span class="sd">        Byte comparisons (Boyer-Moore and the naive search) or automaton</span>
+<span class="sd">        transitions, failure moves included (Aho-Corasick).</span>
+<span class="sd">    text_length : int</span>
+<span class="sd">        Length of the searched text.</span>
+<span class="sd">    """</span>
+
+    <span class="n">matches</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Match</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">steps</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">text_length</span><span class="p">:</span> <span class="nb">int</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">starts</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""The start offsets of :attr:`matches`."""</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">match</span><span class="o">.</span><span class="n">start</span> <span class="k">for</span> <span class="n">match</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">matches</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="PatternAutomaton">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.PatternAutomaton">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PatternAutomaton</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Aho and Corasick's pattern-matching machine.</span>
+
+<span class="sd">    State 0 is the root of the trie of patterns.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    patterns : tuple of bytes</span>
+<span class="sd">        The keywords, in the order given.</span>
+<span class="sd">    goto : tuple of dict</span>
+<span class="sd">        ``goto[s][byte]`` is the trie child of state ``s``.</span>
+<span class="sd">    fail : tuple of int</span>
+<span class="sd">        The failure function: the state for the longest proper suffix of</span>
+<span class="sd">        ``s``'s string that is also a trie prefix.</span>
+<span class="sd">    output : tuple of tuple of int</span>
+<span class="sd">        Indices into :attr:`patterns` recognized on entering each state.</span>
+<span class="sd">    """</span>
+
+    <span class="n">patterns</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">goto</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="nb">hash</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">fail</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">output</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">states</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Number of states, one more than the trie's edges."""</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">goto</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="SnortRule">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.SnortRule">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SnortRule</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One rule in the subset of Snort's language this package parses.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    action : str</span>
+<span class="sd">        ``"alert"``.</span>
+<span class="sd">    protocol : str</span>
+<span class="sd">        ``"tcp"``, ``"udp"``, ``"icmp"`` or ``"ip"`` (any).</span>
+<span class="sd">    src, dst : str</span>
+<span class="sd">        ``"any"``, an address or a CIDR prefix in an RFC 5737 block.</span>
+<span class="sd">    sport, dport : str</span>
+<span class="sd">        ``"any"``, a port, or a range ``lo:hi`` with either end optional.</span>
+<span class="sd">    msg : str</span>
+<span class="sd">        The alert text.</span>
+<span class="sd">    contents : tuple of bytes</span>
+<span class="sd">        Byte strings that must all occur in the payload.</span>
+<span class="sd">    nocase : tuple of bool</span>
+<span class="sd">        Per content, whether case is ignored.</span>
+<span class="sd">    flags : str</span>
+<span class="sd">        TCP flags that must be set exactly, or empty for any.</span>
+<span class="sd">    sid : int</span>
+<span class="sd">        The rule's identifier.</span>
+<span class="sd">    """</span>
+
+    <span class="n">action</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">protocol</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">src</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">sport</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">dst</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">dport</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">msg</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">contents</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+    <span class="n">nocase</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+    <span class="n">flags</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span>
+    <span class="n">sid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span></div>
+
+
+
+<div class="viewcode-block" id="Alert">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.Alert">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Alert</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""An alarm raised by a sensor, with the ground truth of what caused it.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : float</span>
+<span class="sd">        When it fired.</span>
+<span class="sd">    src, dst : str</span>
+<span class="sd">        Addresses of the offending packet or connection.</span>
+<span class="sd">    dport : int</span>
+<span class="sd">        Its destination port.</span>
+<span class="sd">    kind : str</span>
+<span class="sd">        What the sensor saw: a rule's ``msg`` or a notice name.</span>
+<span class="sd">    sensor : str</span>
+<span class="sd">        The detector that fired, such as ``"snort"`` or ``"bro"``.</span>
+<span class="sd">    label : str</span>
+<span class="sd">        Ground-truth label of the traffic behind the alert.</span>
+<span class="sd">    """</span>
+
+    <span class="n">time</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">src</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">dst</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">dport</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">sensor</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"benign"</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">_validation</span><span class="o">.</span><span class="n">integer</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dport</span><span class="p">,</span> <span class="s2">"dport"</span><span class="p">)</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_attack</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Whether the traffic behind the alert was not benign."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">label</span> <span class="o">!=</span> <span class="s2">"benign"</span></div>
+
+
+
+<div class="viewcode-block" id="SnortResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.SnortResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SnortResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Alerts from running Snort-like rules over a trace.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    alerts : tuple of Alert</span>
+<span class="sd">        One per packet and matching rule, in time order.</span>
+<span class="sd">    packets : int</span>
+<span class="sd">        Packets inspected.</span>
+<span class="sd">    header_matches : int</span>
+<span class="sd">        Packet-rule pairs whose header test passed and so needed a content search.</span>
+<span class="sd">    steps : int</span>
+<span class="sd">        Boyer-Moore byte comparisons spent on content searches.</span>
+<span class="sd">    """</span>
+
+    <span class="n">alerts</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Alert</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">packets</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">header_matches</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">steps</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="Flow">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.Flow">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Flow</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A bidirectional connection summary, one line of Bro's ``conn.log``.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    orig, resp : str</span>
+<span class="sd">        Originator (sender of the first packet) and responder.</span>
+<span class="sd">    orig_port, resp_port : int</span>
+<span class="sd">        Their ports.</span>
+<span class="sd">    protocol : str</span>
+<span class="sd">        ``"tcp"``, ``"udp"`` or ``"icmp"``.</span>
+<span class="sd">    start, end : float</span>
+<span class="sd">        Times of the first and last packet.</span>
+<span class="sd">    packets : int</span>
+<span class="sd">        Packets in both directions.</span>
+<span class="sd">    orig_bytes, resp_bytes : int</span>
+<span class="sd">        Payload bytes each side sent.</span>
+<span class="sd">    state : str</span>
+<span class="sd">        One of :data:`FLOW_STATES`.</span>
+<span class="sd">    label : str</span>
+<span class="sd">        Ground truth: the label of the flow's first packet.</span>
+<span class="sd">    payload : bytes</span>
+<span class="sd">        The originator's first non-empty payload, or empty.</span>
+<span class="sd">    """</span>
+
+    <span class="n">orig</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">resp</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">orig_port</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">resp_port</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">protocol</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">start</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">end</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">packets</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">orig_bytes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">resp_bytes</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">state</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">label</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">payload</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">""</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_attack</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Whether the flow's label is not ``"benign"``."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">label</span> <span class="o">!=</span> <span class="s2">"benign"</span></div>
+
+
+
+<div class="viewcode-block" id="BroEvent">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.BroEvent">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">BroEvent</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One event from Bro's event engine, handed to the policy layer.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    time : float</span>
+<span class="sd">        When the event was generated.</span>
+<span class="sd">    name : str</span>
+<span class="sd">        Such as ``"connection_established"`` or ``"http_request"``.</span>
+<span class="sd">    flow : Flow</span>
+<span class="sd">        The connection it belongs to.</span>
+<span class="sd">    detail : str</span>
+<span class="sd">        Event-specific text: the request URI, or empty.</span>
+<span class="sd">    """</span>
+
+    <span class="n">time</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">flow</span><span class="p">:</span> <span class="n">Flow</span>
+    <span class="n">detail</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span></div>
+
+
+
+<div class="viewcode-block" id="BroResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.BroResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">BroResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Events and notices from running Bro's two layers over a trace.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    connections : tuple of Flow</span>
+<span class="sd">        The connections the event engine tracked.</span>
+<span class="sd">    events : tuple of BroEvent</span>
+<span class="sd">        In time order.</span>
+<span class="sd">    notices : tuple of Alert</span>
+<span class="sd">        What the policy scripts reported.</span>
+<span class="sd">    """</span>
+
+    <span class="n">connections</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Flow</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">events</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">BroEvent</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">notices</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Alert</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="EvasionResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.EvasionResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">EvasionResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Ptacek and Newsham's overlapping-segment ambiguity, from both ends.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    packets : tuple of Packet</span>
+<span class="sd">        The segments the attacker sent.</span>
+<span class="sd">    nids_policy, host_policy : str</span>
+<span class="sd">        How each end resolves overlaps: ``"first"`` or ``"last"``.</span>
+<span class="sd">    normalized : bool</span>
+<span class="sd">        Whether a traffic normalizer removed the ambiguity in transit.</span>
+<span class="sd">    nids_stream, host_stream : bytes</span>
+<span class="sd">        What each end reassembled.</span>
+<span class="sd">    detected : bool</span>
+<span class="sd">        Whether the signature occurs in the monitor's stream.</span>
+<span class="sd">    delivered : bool</span>
+<span class="sd">        Whether it occurs in the host's stream.</span>
+<span class="sd">    """</span>
+
+    <span class="n">packets</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Packet</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">nids_policy</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">host_policy</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">normalized</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">nids_stream</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">host_stream</span><span class="p">:</span> <span class="nb">bytes</span>
+    <span class="n">detected</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">delivered</span><span class="p">:</span> <span class="nb">bool</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">evaded</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""The host received the signature and the monitor did not see it."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">delivered</span> <span class="ow">and</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">detected</span></div>
+
+
+
+<div class="viewcode-block" id="AuditRecord">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.AuditRecord">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">AuditRecord</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One login session in a synthetic audit trail.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    day : int</span>
+<span class="sd">        Day of the trail, from zero.</span>
+<span class="sd">    user : str</span>
+<span class="sd">        The account, such as ``"user03"``.</span>
+<span class="sd">    hour : float</span>
+<span class="sd">        Login time of day, 0 to 24.</span>
+<span class="sd">    cpu : float</span>
+<span class="sd">        CPU seconds used.</span>
+<span class="sd">    files : int</span>
+<span class="sd">        Files opened.</span>
+<span class="sd">    failures : int</span>
+<span class="sd">        Failed logins before this session.</span>
+<span class="sd">    label : str</span>
+<span class="sd">        ``"normal"``, or ``"masquerader"`` if someone else used the account.</span>
+<span class="sd">    """</span>
+
+    <span class="n">day</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">user</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">hour</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">cpu</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">files</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">failures</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"normal"</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_attack</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Whether the session was a masquerader's."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">label</span> <span class="o">!=</span> <span class="s2">"normal"</span></div>
+
+
+
+<div class="viewcode-block" id="Profile">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.Profile">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Profile</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Denning's statistical profile of one metric for one subject.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    user : str</span>
+<span class="sd">        The subject.</span>
+<span class="sd">    metric : str</span>
+<span class="sd">        A numeric :class:`AuditRecord` field.</span>
+<span class="sd">    mean, std : float</span>
+<span class="sd">        Of the metric over the training sessions.</span>
+<span class="sd">    sessions : int</span>
+<span class="sd">        Training sessions seen.</span>
+<span class="sd">    """</span>
+
+    <span class="n">user</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">metric</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">mean</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">std</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">sessions</span><span class="p">:</span> <span class="nb">int</span>
+
+<div class="viewcode-block" id="Profile.bounds">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.Profile.bounds">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">bounds</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">d</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""The confidence interval ``mean ± d·std`` of the mean-and-deviation model."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">mean</span> <span class="o">-</span> <span class="n">d</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">std</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">mean</span> <span class="o">+</span> <span class="n">d</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">std</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="DenningResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.DenningResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DenningResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Sessions flagged by Denning's mean-and-standard-deviation model.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    profiles : tuple of Profile</span>
+<span class="sd">        One per user and metric, learned from the training sessions.</span>
+<span class="sd">    d : float</span>
+<span class="sd">        Width of the interval in standard deviations.</span>
+<span class="sd">    flagged : tuple of AuditRecord</span>
+<span class="sd">        Test sessions with at least one metric outside its interval.</span>
+<span class="sd">    confusion : Confusion</span>
+<span class="sd">        Against the ``label`` of the test sessions.</span>
+<span class="sd">    """</span>
+
+    <span class="n">profiles</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Profile</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">d</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">flagged</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">AuditRecord</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">confusion</span><span class="p">:</span> <span class="n">Confusion</span></div>
+
+
+
+<div class="viewcode-block" id="SyscallTrace">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.SyscallTrace">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SyscallTrace</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The system calls one run of a toy daemon made, in order.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    calls : tuple of str</span>
+<span class="sd">        Call names such as ``"open"`` and ``"read"``.</span>
+<span class="sd">    label : str</span>
+<span class="sd">        ``"normal"`` or ``"exploited"``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">calls</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"normal"</span></div>
+
+
+
+<div class="viewcode-block" id="NgramModel">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.NgramModel">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NgramModel</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Forrest's database of normal behaviour for one program.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    n : int</span>
+<span class="sd">        Window length.</span>
+<span class="sd">    method : str</span>
+<span class="sd">        ``"pairs"`` (the 1996 lookahead pairs) or ``"sequences"`` (whole windows).</span>
+<span class="sd">    entries : frozenset of tuple</span>
+<span class="sd">        ``(call, offset, later_call)`` triples for pairs, or windows of ``n``</span>
+<span class="sd">        calls for sequences.</span>
+<span class="sd">    """</span>
+
+    <span class="n">n</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">method</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">entries</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span> <span class="o">|</span> <span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__len__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">entries</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="NgramScore">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.NgramScore">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">NgramScore</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""How far a trace strays from a :class:`NgramModel`.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    mismatches : int</span>
+<span class="sd">        Pairs or windows not in the database.</span>
+<span class="sd">    checked : int</span>
+<span class="sd">        Pairs or windows examined.</span>
+<span class="sd">    anomalous_windows : int</span>
+<span class="sd">        Windows with at least one mismatch.</span>
+<span class="sd">    """</span>
+
+    <span class="n">mismatches</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">checked</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">anomalous_windows</span><span class="p">:</span> <span class="nb">int</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">rate</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""``mismatches / checked``, zero for an empty check."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">mismatches</span> <span class="o">/</span> <span class="bp">self</span><span class="o">.</span><span class="n">checked</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">checked</span> <span class="k">else</span> <span class="mf">0.0</span></div>
+
+
+
+<div class="viewcode-block" id="CusumResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.CusumResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">CusumResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Wang, Zhang and Shin's SYN-FIN CUSUM over a trace.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    times : tuple of float</span>
+<span class="sd">        End of each observation interval.</span>
+<span class="sd">    syns, fins : tuple of int</span>
+<span class="sd">        Connection openings and closings counted in each interval.</span>
+<span class="sd">    x : tuple of float</span>
+<span class="sd">        Normalized difference :math:`X_n = (\\text{SYN}_n - \\text{FIN}_n)/\\bar F_n`.</span>
+<span class="sd">    statistic : tuple of float</span>
+<span class="sd">        The CUSUM :math:`y_n`.</span>
+<span class="sd">    drift, threshold : float</span>
+<span class="sd">        The parameters :math:`a` and :math:`N`.</span>
+<span class="sd">    alarm_time : float or None</span>
+<span class="sd">        End of the first interval with :math:`y_n &gt; N`.</span>
+<span class="sd">    """</span>
+
+    <span class="n">times</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">syns</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">fins</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">x</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">statistic</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">drift</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">threshold</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">alarm_time</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">detected</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Whether the statistic crossed the threshold."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">alarm_time</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="TrwDecision">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.TrwDecision">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">TrwDecision</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Threshold random walk verdict on one source.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    source : str</span>
+<span class="sd">        The remote host.</span>
+<span class="sd">    outcomes : tuple of bool</span>
+<span class="sd">        Success of each first-contact attempt, in time order, up to the decision.</span>
+<span class="sd">    ratios : tuple of float</span>
+<span class="sd">        The likelihood ratio after each outcome.</span>
+<span class="sd">    decision : str</span>
+<span class="sd">        ``"scanner"``, ``"benign"`` or ``"pending"``.</span>
+<span class="sd">    label : str</span>
+<span class="sd">        Ground truth: the label of the source's first flow.</span>
+<span class="sd">    """</span>
+
+    <span class="n">source</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">outcomes</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">ratios</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">decision</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">label</span><span class="p">:</span> <span class="nb">str</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">attempts</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""First contacts observed before the walk stopped."""</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">outcomes</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="TrwResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.TrwResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">TrwResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Threshold random walk over every source of a trace.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    decisions : tuple of TrwDecision</span>
+<span class="sd">        One per source that initiated TCP connections, sorted by source.</span>
+<span class="sd">    eta0, eta1 : float</span>
+<span class="sd">        The lower (benign) and upper (scanner) thresholds.</span>
+<span class="sd">    """</span>
+
+    <span class="n">decisions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">TrwDecision</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">eta0</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">eta1</span><span class="p">:</span> <span class="nb">float</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">scanners</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Sources declared scanners."""</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">source</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">decisions</span> <span class="k">if</span> <span class="n">d</span><span class="o">.</span><span class="n">decision</span> <span class="o">==</span> <span class="s2">"scanner"</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="TrwExpectation">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.TrwExpectation">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">TrwExpectation</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Wald's approximation to the mean length of a threshold random walk.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    scanner : float</span>
+<span class="sd">        Expected first contacts before a decision when the source scans.</span>
+<span class="sd">    benign : float</span>
+<span class="sd">        Expected first contacts before a decision when the source is benign.</span>
+<span class="sd">    """</span>
+
+    <span class="n">scanner</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">benign</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="MetaAlert">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.MetaAlert">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MetaAlert</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Alerts fused by probabilistic correlation into one incident.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    alerts : tuple of Alert</span>
+<span class="sd">        Members, in time order.</span>
+<span class="sd">    """</span>
+
+    <span class="n">alerts</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Alert</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">sources</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Distinct source addresses, sorted."""</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">({</span><span class="n">a</span><span class="o">.</span><span class="n">src</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">alerts</span><span class="p">}))</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">targets</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Distinct destination addresses, sorted."""</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">({</span><span class="n">a</span><span class="o">.</span><span class="n">dst</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">alerts</span><span class="p">}))</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">sensors</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Distinct sensors that contributed, sorted."""</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">({</span><span class="n">a</span><span class="o">.</span><span class="n">sensor</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">alerts</span><span class="p">}))</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Time of the first member."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">alerts</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">time</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">end</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Time of the last member."""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">alerts</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">time</span></div>
+
+
+
+<div class="viewcode-block" id="CorrelationResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.CorrelationResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">CorrelationResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Valdes and Skinner's fusion of an alert stream.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    meta_alerts : tuple of MetaAlert</span>
+<span class="sd">        Ordered by first member.</span>
+<span class="sd">    threshold : float</span>
+<span class="sd">        Minimum overall similarity to join a meta-alert.</span>
+<span class="sd">    """</span>
+
+    <span class="n">meta_alerts</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">MetaAlert</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">threshold</span><span class="p">:</span> <span class="nb">float</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">alerts</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Alerts in the input stream."""</span>
+        <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">alerts</span><span class="p">)</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">meta_alerts</span><span class="p">)</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">reduction</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""``1 - meta_alerts / alerts``: the share of reports an analyst is spared."""</span>
+        <span class="k">return</span> <span class="mi">1</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">meta_alerts</span><span class="p">)</span> <span class="o">/</span> <span class="bp">self</span><span class="o">.</span><span class="n">alerts</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">alerts</span> <span class="k">else</span> <span class="mf">0.0</span></div>
+
+
+
+<div class="viewcode-block" id="PolygraphSignature">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.PolygraphSignature">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PolygraphSignature</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A signature for a polymorphic worm, scored on both pools.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    kind : str</span>
+<span class="sd">        ``"longest"`` (one substring), ``"conjunction"`` (all tokens, any</span>
+<span class="sd">        order) or ``"subsequence"`` (all tokens, in order).</span>
+<span class="sd">    tokens : tuple of bytes</span>
+<span class="sd">        The invariant substrings, in the order they occur in the first sample.</span>
+<span class="sd">    false_negatives : float</span>
+<span class="sd">        Share of the suspicious pool the signature misses.</span>
+<span class="sd">    false_positives : float</span>
+<span class="sd">        Share of the benign pool it matches.</span>
+<span class="sd">    """</span>
+
+    <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">tokens</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bytes</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">false_negatives</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">false_positives</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="IsolationNode">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.IsolationNode">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">IsolationNode</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A node of an isolation tree.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    size : int</span>
+<span class="sd">        Training points that reached the node.</span>
+<span class="sd">    feature : int</span>
+<span class="sd">        Split coordinate, or -1 at a leaf.</span>
+<span class="sd">    split : float</span>
+<span class="sd">        Points with ``x[feature] &lt; split`` go left.</span>
+<span class="sd">    left, right : IsolationNode or None</span>
+<span class="sd">        Children; both ``None`` at a leaf.</span>
+<span class="sd">    """</span>
+
+    <span class="n">size</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">feature</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span>
+    <span class="n">split</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
+    <span class="n">left</span><span class="p">:</span> <span class="s2">"IsolationNode | None"</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="n">right</span><span class="p">:</span> <span class="s2">"IsolationNode | None"</span> <span class="o">=</span> <span class="kc">None</span></div>
+
+
+
+<div class="viewcode-block" id="IsolationForest">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.IsolationForest">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">IsolationForest</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Liu, Ting and Zhou's ensemble of random isolation trees.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    trees : tuple of IsolationNode</span>
+<span class="sd">        The roots.</span>
+<span class="sd">    sample_size : int</span>
+<span class="sd">        Points drawn, without replacement, to grow each tree (:math:`\\psi`).</span>
+<span class="sd">    height_limit : int</span>
+<span class="sd">        :math:`\\lceil \\log_2 \\psi \\rceil`.</span>
+<span class="sd">    dimensions : int</span>
+<span class="sd">        Coordinates per point.</span>
+<span class="sd">    """</span>
+
+    <span class="n">trees</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">IsolationNode</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">sample_size</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">height_limit</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">dimensions</span><span class="p">:</span> <span class="nb">int</span></div>
+
+
+
+<div class="viewcode-block" id="HoneypotResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.HoneypotResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">HoneypotResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""What a set of decoy hosts saw.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    decoys : tuple of str</span>
+<span class="sd">        Addresses that run no service anyone should use.</span>
+<span class="sd">    alerts : tuple of Alert</span>
+<span class="sd">        One per packet sent to a decoy.</span>
+<span class="sd">    sources : tuple of str</span>
+<span class="sd">        Distinct hosts that touched a decoy, sorted.</span>
+<span class="sd">    confusion : Confusion</span>
+<span class="sd">        Per host that opened a connection: it is flagged if it touched a</span>
+<span class="sd">        decoy, and is an attacker if any connection it opened is not benign.</span>
+<span class="sd">    """</span>
+
+    <span class="n">decoys</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">alerts</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Alert</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">sources</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">confusion</span><span class="p">:</span> <span class="n">Confusion</span></div>
+
+
+
+<div class="viewcode-block" id="FeatureRule">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.FeatureRule">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">FeatureRule</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A one-feature classifier of flows: alarm on a set of feature values.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    feature : str</span>
+<span class="sd">        Which flow feature it reads.</span>
+<span class="sd">    attack_values : frozenset of str</span>
+<span class="sd">        Values seen more often in attacks than in benign flows during training.</span>
+<span class="sd">    train : Confusion</span>
+<span class="sd">        On the training flows.</span>
+<span class="sd">    test : Confusion</span>
+<span class="sd">        On the test flows.</span>
+<span class="sd">    """</span>
+
+    <span class="n">feature</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">attack_values</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+    <span class="n">train</span><span class="p">:</span> <span class="n">Confusion</span>
+    <span class="n">test</span><span class="p">:</span> <span class="n">Confusion</span></div>
+
+
+
+<div class="viewcode-block" id="ClosedWorldResult">
+<a class="viewcode-back" href="../../../../api/detection.html#cybersecuritykit.detection.core.base.ClosedWorldResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ClosedWorldResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A novelty detector trained on one week and run on the next.</span>
+
+<span class="sd">    Attributes</span>
+<span class="sd">    ----------</span>
+<span class="sd">    known : frozenset of str</span>
+<span class="sd">        Services, as ``"resp:port/protocol"``, seen in benign training flows.</span>
+<span class="sd">    confusion : Confusion</span>
+<span class="sd">        Over the test flows: a flow to an unknown service is an alarm.</span>
+<span class="sd">    novel_benign : tuple of str</span>
+<span class="sd">        Benign services in the test window the model had never seen, sorted.</span>
+<span class="sd">    """</span>
+
+    <span class="n">known</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+    <span class="n">confusion</span><span class="p">:</span> <span class="n">Confusion</span>
+    <span class="n">novel_benign</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Charles Poli.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

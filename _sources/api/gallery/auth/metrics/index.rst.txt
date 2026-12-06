@@ -1,0 +1,86 @@
+
+
+.. _sphx_glr_api_gallery_auth_metrics:
+
+Measuring passwords
+-------------------
+
+Composition policies, Bonneau's partial guessing metrics and Zipf's law, on corpora drawn from a seeded model of user choice.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Sites demand eight characters, a digit, a capital and a symbol, on the theory that rules make passwords harder to guess. Saranga Komanduri and colleagues measured it: 12,000 participants created passwords under four policies, and the simple basic16 (sixteen characters, nothing else) beat the comprehensive8 rules on guessability while being easier to use. Plain entropy estimates such as">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/metrics/images/thumb/sphx_glr_plot_07_komanduri_composition_policies_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/metrics/plot_07_komanduri_composition_policies`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Password-composition policies (Komanduri et al., 2011)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Joseph Bonneau analysed 70 million anonymized Yahoo! passwords and argued that Shannon entropy is the wrong measure: an attacker guesses the most popular passwords first and stops when enough accounts fall. His \alpha-guesswork measures the expected work to break a fraction \alpha of accounts, converted to bits,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/metrics/images/thumb/sphx_glr_plot_08_bonneau_guessing_metrics_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/metrics/plot_08_bonneau_guessing_metrics`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Partial guessing metrics (Bonneau, 2012)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Ding Wang and colleagues fitted 14 large leaked corpora and found that the frequency of the password of rank r follows a Zipf law,">
+
+.. only:: html
+
+  .. image:: /api/gallery/auth/metrics/images/thumb/sphx_glr_plot_09_wang_zipf_law_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/auth/metrics/plot_09_wang_zipf_law`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Zipf's law in passwords (Wang et al., 2017)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/auth/metrics/plot_07_komanduri_composition_policies
+   /api/gallery/auth/metrics/plot_08_bonneau_guessing_metrics
+   /api/gallery/auth/metrics/plot_09_wang_zipf_law
+

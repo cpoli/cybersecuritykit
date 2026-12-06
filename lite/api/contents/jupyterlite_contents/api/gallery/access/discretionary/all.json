@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.963576Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.963576Z",
+      "mimetype": null,
+      "name": "plot_01_dennis_van_horn_capabilities.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/discretionary/plot_01_dennis_van_horn_capabilities.ipynb",
+      "size": 4457,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.963722Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.963722Z",
+      "mimetype": null,
+      "name": "plot_02_lampson_access_matrix.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/discretionary/plot_02_lampson_access_matrix.ipynb",
+      "size": 4680,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.963862Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.963862Z",
+      "mimetype": null,
+      "name": "plot_12_hardy_confused_deputy.ipynb",
+      "path": "jupyterlite_contents/api/gallery/access/discretionary/plot_12_hardy_confused_deputy.ipynb",
+      "size": 4742,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:24.987499Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:24.988147Z",
+  "mimetype": null,
+  "name": "discretionary",
+  "path": "jupyterlite_contents/api/gallery/access/discretionary",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

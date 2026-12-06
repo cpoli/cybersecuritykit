@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-30T12:59:12.975542Z",
+      "created": "2026-12-06T06:32:22.968062Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-30T12:59:09.964161Z",
+      "last_modified": "2026-12-06T06:32:22.968062Z",
       "mimetype": null,
       "name": "plot_01_rejewski.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/enigma/plot_01_rejewski.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-11-30T12:59:12.975775Z",
+      "created": "2026-12-06T06:32:22.968169Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-30T12:59:09.964343Z",
+      "last_modified": "2026-12-06T06:32:22.968169Z",
       "mimetype": null,
       "name": "plot_02_bombe.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/enigma/plot_02_bombe.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-30T12:59:12.975775Z",
+  "created": "2026-12-06T06:32:24.996818Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-30T12:59:12.975775Z",
+  "last_modified": "2026-12-06T06:32:24.997296Z",
   "mimetype": null,
   "name": "enigma",
   "path": "jupyterlite_contents/api/gallery/classical/enigma",

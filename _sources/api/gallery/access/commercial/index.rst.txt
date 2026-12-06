@@ -1,0 +1,68 @@
+
+
+.. _sphx_glr_api_gallery_access_commercial:
+
+Commercial policies
+-------------------
+
+Clark-Wilson well-formed transactions and the Brewer-Nash Chinese wall.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Clark and Wilson argued that commercial integrity is not about levels. A bank cares that money moves only through well-formed transactions, and that no one person can both enter and approve a payment (separation of duty). Constrained data items (CDIs) change only through transformation procedures (TPs) certified to keep the state valid. A user may run a TP only on the CDIs a triple allows:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/commercial/images/thumb/sphx_glr_plot_11_clark_wilson_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/commercial/plot_11_clark_wilson`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Clark-Wilson integrity (Clark and Wilson, 1987)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A consultant may advise any company, but after seeing one bank&#x27;s data must not see a competing bank&#x27;s. Brewer and Nash formalized this rule from the City of London. Objects belong to company datasets, and companies to conflict-of-interest classes. A subject with access history H_s may read an object if it has already accessed that company, or no company in the same class:">
+
+.. only:: html
+
+  .. image:: /api/gallery/access/commercial/images/thumb/sphx_glr_plot_13_brewer_nash_chinese_wall_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/access/commercial/plot_13_brewer_nash_chinese_wall`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The Chinese wall (Brewer and Nash, 1989)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/access/commercial/plot_11_clark_wilson
+   /api/gallery/access/commercial/plot_13_brewer_nash_chinese_wall
+

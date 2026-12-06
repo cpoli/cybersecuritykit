@@ -129,7 +129,7 @@ Relate the answer to the unicity distance of simple substitution.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.264 seconds)
+   **Total running time of the script:** (0 minutes 0.149 seconds)
 
 
 .. _sphx_glr_download_api_gallery_classical_substitution_solvers_plot_01_hill_climbing.py:

@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_api_gallery_symmetric_generic:
+
+Generic attacks
+---------------
+
+Attacks that treat the cipher as a black box and trade time, memory and
+known plaintext against the size of the key.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Martin Hellman showed how to break a cipher on a fixed plaintext P_0 faster than exhaustive search after one precomputation. Define f(K) = E_K(P_0), reduced to a key, and walk chains K_0 \to f(K_0) \to \dots \to f^t(K_0), storing only start and end points. Given C = E_K(P_0), iterate f from C until an end point appears, then rebuild that chain from its start. With m chains of length t in each of t tables,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/generic/images/thumb/sphx_glr_plot_05_hellman_tradeoff_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/generic/plot_05_hellman_tradeoff`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hellman's time-memory trade-off (Hellman, 1980)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Encrypting twice with two independent keys looks like doubling the key, but Ralph Merkle and Martin Hellman showed it does not. From a known pair,">
+
+.. only:: html
+
+  .. image:: /api/gallery/symmetric/generic/images/thumb/sphx_glr_plot_06_meet_in_the_middle_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/symmetric/generic/plot_06_meet_in_the_middle`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Meet-in-the-middle against double encryption (Merkle and Hellman, 1981)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/symmetric/generic/plot_05_hellman_tradeoff
+   /api/gallery/symmetric/generic/plot_06_meet_in_the_middle
+

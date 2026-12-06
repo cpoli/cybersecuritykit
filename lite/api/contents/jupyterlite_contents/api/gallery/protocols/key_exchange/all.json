@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.982309Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.982309Z",
+      "mimetype": null,
+      "name": "plot_01_diffie_hellman_mitm.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/key_exchange/plot_01_diffie_hellman_mitm.ipynb",
+      "size": 4844,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-06T06:32:22.982436Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-06T06:32:22.982436Z",
+      "mimetype": null,
+      "name": "plot_02_sigma.ipynb",
+      "path": "jupyterlite_contents/api/gallery/protocols/key_exchange/plot_02_sigma.ipynb",
+      "size": 3806,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-06T06:32:25.023219Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-06T06:32:25.023516Z",
+  "mimetype": null,
+  "name": "key_exchange",
+  "path": "jupyterlite_contents/api/gallery/protocols/key_exchange",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
