@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use cybersecuritykit in your research or teaching, please cite it as below."
 title: "cybersecuritykit: cybersecurity breakthroughs, explained through reproducible and simulated Python experiments"
 type: software
-version: 0.1.0
+version: 0.2.0
 # Add this release's own Zenodo version DOI (never the concept DOI) once
 # Zenodo has archived the first GitHub Release, as `doi:` with `date-released:`.
 license: MIT

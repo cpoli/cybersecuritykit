@@ -5,7 +5,7 @@ here touches a real network, host or account.
 
 >>> import cybersecuritykit as csk
 >>> csk.__version__
-'0.1.0'
+'0.2.0'
 """
 
 from cybersecuritykit import (
@@ -25,7 +25,7 @@ from cybersecuritykit import (
 )
 from cybersecuritykit.constants import DEFAULT_SEED
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
     "DEFAULT_SEED",

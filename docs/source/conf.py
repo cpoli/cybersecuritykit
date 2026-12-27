@@ -445,6 +445,7 @@ source_suffix = {
 SUBPACKAGES = [
     {
         "name": "classical",
+        "title": "Classical ciphers and their cryptanalysis",
         "category": "Cryptography",
         "blurb": "Substitution and transposition ciphers, frequency analysis, Kasiski and the "
         "index of coincidence, rotor machines, and Shannon's perfect secrecy and unicity "
@@ -452,66 +453,77 @@ SUBPACKAGES = [
     },
     {
         "name": "symmetric",
+        "title": "Block ciphers, modes and their attacks",
         "category": "Cryptography",
         "blurb": "Feistel networks and toy DES and AES, differential and linear cryptanalysis, "
         "modes of operation, padding oracles, MACs and authenticated encryption.",
     },
     {
         "name": "pqc",
+        "title": "Post-quantum cryptography",
         "category": "Cryptography",
         "blurb": "Shor's and Grover's threat models, learning with errors, toy Kyber-style "
         "encryption, McEliece, and Lamport and Merkle hash-based signatures.",
     },
     {
         "name": "protocols",
+        "title": "Security protocols",
         "category": "Protocols and identity",
         "blurb": "Needham-Schroeder and Lowe's attack, the Dolev-Yao attacker, Kerberos, BAN "
         "logic, and toy TLS handshakes with downgrade and replay attacks.",
     },
     {
         "name": "auth",
+        "title": "Authentication",
         "category": "Protocols and identity",
         "blurb": "Password entropy and guessing, salted and slow hashing from crypt to Argon2, "
         "rainbow tables, HOTP and TOTP, and challenge-response.",
     },
     {
         "name": "access",
+        "title": "Access control",
         "category": "Protocols and identity",
         "blurb": "Lampson's access matrix, Bell-LaPadula and Biba, Clark-Wilson, the HRU safety "
         "problem, role-based access control, and capability systems.",
     },
     {
         "name": "software",
+        "title": "Software security",
         "category": "Systems",
         "blurb": "Stack smashing and return-oriented programming on a toy VM, canaries, W^X and "
         "ASLR, fuzzing, symbolic execution, and injection attacks.",
     },
     {
         "name": "sidechannel",
+        "title": "Side channels",
         "category": "Systems",
         "blurb": "Kocher's timing attack, simple and differential power analysis on synthetic "
         "traces, cache timing, fault attacks, and constant-time countermeasures.",
     },
     {
         "name": "malware",
+        "title": "Malware as epidemics",
         "category": "Systems",
         "blurb": "Cohen's undecidability result, SI and SIR worm models fitted to Morris, Code Red "
         "and Slammer, scanning strategies, botnets, and patching and quarantine.",
     },
     {
         "name": "network",
+        "title": "Network security",
         "category": "Networks",
         "blurb": "Packet filters and rule conflicts, simulated port scans, SYN floods and SYN "
         "cookies, ARP and DNS spoofing, and traceback, all on synthetic traffic.",
     },
     {
         "name": "detection",
+        "title": "Intrusion detection",
         "category": "Networks",
         "blurb": "Denning's IDS model, Aho-Corasick signature matching, anomaly scores, the "
         "base-rate fallacy, ROC curves, and alert correlation on synthetic logs.",
     },
     {
         "name": "privacy",
+        "title": "Data privacy",
         "category": "Data and decisions",
         "blurb": "Re-identification by linkage, k-anonymity, l-diversity and t-closeness, "
         "randomized response, differential privacy and its composition, and membership "
@@ -519,6 +531,7 @@ SUBPACKAGES = [
     },
     {
         "name": "risk",
+        "title": "Risk and economics",
         "category": "Data and decisions",
         "blurb": "Attack trees and graphs, CVSS scoring, annualized loss expectancy, the "
         "Gordon-Loeb investment model, and Stackelberg security games.",
@@ -528,6 +541,7 @@ SUBPACKAGES = [
 for _s in SUBPACKAGES:
     _s.setdefault("history_doc", f"{_s['name']}_breakthroughs")
     _s["examples_doc"] = f"api/gallery/{_s['name']}/index"
+    _s.setdefault("hero", f"_static/images/readme_{_s['name']}.png")
 del _s
 
 _CATEGORY_ORDER = [
@@ -689,11 +703,13 @@ def _generate_subpackage_docs(app):
     _write(out / "grid_api.rst", _grouped_grid(lambda s: f"/api/{s['name']}"))
     _write(out / "grid_examples.rst", _grouped_grid(lambda s: f"/{s['examples_doc']}"))
     _write(out / "grid_history.rst", _grouped_grid(lambda s: f"/history/{s['history_doc']}"))
+    _write(out / "grid_exercises.rst", _grouped_grid(lambda s: f"/exercises/{s['name']}"))
     _write(out / "grid_hub.rst", _grouped_grid(lambda s: f"/_generated/subpackages/{s['name']}"))
 
     for s in SUBPACKAGES:
         name = s["name"]
-        title = f"cybersecuritykit.{name}"
+        title = f"cybersecuritykit.{name}: {s['title']}"
+        hero = f".. image:: /{s['hero']}\n   :align: center\n\n" if s["hero"] else ""
         cards = _grid(
             [
                 _card(
@@ -702,18 +718,20 @@ def _generate_subpackage_docs(app):
                     "History",
                 ),
                 _card(f"/{s['examples_doc']}", "The runnable example gallery.", "Examples"),
+                _card(f"/exercises/{name}", "Exercises with worked solutions.", "Exercises"),
                 _card(f"/api/{name}", "Every public class and function.", "API reference"),
             ]
         )
         _write(
             out / "subpackages" / f"{name}.rst",
-            f"{title}\n{'=' * len(title)}\n\n{s['blurb']}\n\n{cards}",
+            f"{title}\n{'=' * len(title)}\n\n{hero}{s['blurb']}\n\n{cards}",
         )
 
         links = [
             f":doc:`cybersecuritykit.{name} hub </_generated/subpackages/{name}>`",
             f":doc:`History </history/{s['history_doc']}>`",
             f":doc:`Examples </{s['examples_doc']}>`",
+            f":doc:`Exercises </exercises/{name}>`",
             f":doc:`API reference </api/{name}>`",
         ]
         _write(
@@ -721,5 +739,54 @@ def _generate_subpackage_docs(app):
         )
 
 
+def _resolve_reexport(app, env, node, contnode):
+    """Resolve a py ref to a re-exported or unqualified name at its documented path.
+
+    Objects are documented where they are defined
+    (``cybersecuritykit.classical.core.base.KasiskiResult``), but docstrings refer to them as
+    ``cybersecuritykit.classical.KasiskiResult`` or bare ``KasiskiResult``. Bare names are
+    looked up in the current module and then each parent package.
+    """
+    import importlib
+
+    if node.get("refdomain") != "py":
+        return None
+    target = node["reftarget"]
+    module = node.get("py:module") or ""
+    parts = module.split(".") if module else []
+    candidates = [target] if target.startswith("cybersecuritykit.") else []
+    candidates += [".".join(parts[:i] + [target]) for i in range(len(parts), 0, -1)]
+    for cand in candidates:
+        path = cand.split(".")
+        for i in range(len(path) - 1, 0, -1):
+            try:
+                obj = importlib.import_module(".".join(path[:i]))
+            except ImportError:
+                continue
+            try:
+                for attr in path[i:]:
+                    obj = getattr(obj, attr)
+            except AttributeError:
+                break
+            mod = getattr(obj, "__module__", None)
+            qual = getattr(obj, "__qualname__", None)
+            if (
+                isinstance(mod, str)
+                and isinstance(qual, str)
+                and mod.startswith("cybersecuritykit")
+            ):
+                full = f"{mod}.{qual}"
+                if full != target:
+                    py = env.get_domain("py")
+                    return py.resolve_xref(
+                        env, node["refdoc"], app.builder, node["reftype"], full, node, contnode
+                    ) or py.resolve_xref(
+                        env, node["refdoc"], app.builder, "obj", full, node, contnode
+                    )
+            break
+    return None
+
+
 def setup(app):
     app.connect("builder-inited", _generate_subpackage_docs)
+    app.connect("missing-reference", _resolve_reexport)

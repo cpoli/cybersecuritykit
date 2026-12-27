@@ -41,7 +41,7 @@ workflows. No domain code yet. Version `0.1.0`, unreleased.
   `docs/source/glossary.rst`, `start_here.rst`, `quickstart.rst`,
   `notebooks/quickstart.ipynb`, cross-subpackage tutorials, logo. Status: not
   started.
-- **Phase 4, release 0.1.0.** CHANGELOG section, CITATION.cff, tag. Then add
+- **Phase 4, release 0.2.0.** CHANGELOG section, CITATION.cff, tag. Then add
   the Zenodo version DOI to CITATION.cff and README. Status: not started.
 
 ## Parallel work plan

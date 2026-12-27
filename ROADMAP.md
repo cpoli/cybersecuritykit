@@ -43,9 +43,10 @@ three or four cross-domain tutorials (for example "one password's life",
 and logo, start-here, quickstart and glossary pages, the quickstart notebook,
 three tutorials, conf.py alias cleanup, and scope page refresh.
 
-## R4. Release 0.1.0
+## R4. Release 0.2.0
 
 **Why:** publish to PyPI and get a Zenodo version DOI.
-**Approach:** CHANGELOG `## [0.1.0] - date`, CITATION.cff `date-released`, tag
-`v0.1.0`; then add the release's own Zenodo version DOI (never the concept DOI)
-to CITATION.cff and the README badge.
+**Approach:** CHANGELOG `## [0.2.0] - date`, CITATION.cff `date-released`, tag
+`v0.2.0`; then add the release's own Zenodo version DOI (never the concept DOI)
+to CITATION.cff and the README badge. Not 0.1.0: that version went to PyPI on
+2026-11-23 with only `classical` in it, and PyPI does not reuse versions.

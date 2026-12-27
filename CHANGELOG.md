@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-27
+
+The first full release: thirteen subpackages covering 219 breakthroughs, with 222 gallery
+examples, and an exercise and history page for each subpackage. Everything is simulated.
+
 ### Added
 
 - Package scaffold: thirteen subpackages (`classical`, `symmetric`, `pqc`,
