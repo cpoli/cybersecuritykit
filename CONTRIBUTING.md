@@ -29,8 +29,8 @@ pre-commit install
 ruff check .
 ruff format --check .
 mypy
-pytest --cov=cybersecuritykit --cov-branch --cov-report=term-missing
-pytest --doctest-modules cybersecuritykit --ignore-glob="*/tests/*"
+pytest -n auto --dist worksteal --cov=cybersecuritykit --cov-branch --cov-report=term-missing
+pytest -n auto --dist worksteal --doctest-modules cybersecuritykit --ignore-glob="*/tests/*"
 cd docs && MPLBACKEND=Agg make html && MPLBACKEND=Agg make doctest && cd ..
 python -m build
 ```

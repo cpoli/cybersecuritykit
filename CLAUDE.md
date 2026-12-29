@@ -27,11 +27,11 @@ ruff check .
 ruff format .
 
 # unit tests: must stay at 100% statement and branch coverage
-pytest -q --cov=cybersecuritykit --cov-branch --cov-report=term-missing
+pytest -q -n auto --dist worksteal --cov=cybersecuritykit --cov-branch --cov-report=term-missing
 pytest cybersecuritykit/classical/tests
 
 # docstring examples
-pytest --doctest-modules cybersecuritykit --ignore-glob="*/tests/*"
+pytest -n auto --dist worksteal --doctest-modules cybersecuritykit --ignore-glob="*/tests/*"
 
 # type check (strict, blocking in CI)
 mypy

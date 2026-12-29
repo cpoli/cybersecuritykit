@@ -149,8 +149,8 @@ links to it rather than teaching them twice.
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pre-commit install
-pytest --cov=cybersecuritykit --cov-branch      # 100% statement and branch coverage, enforced
-pytest --doctest-modules cybersecuritykit --ignore-glob="*/tests/*"
+pytest -n auto --dist worksteal --cov=cybersecuritykit --cov-branch  # 100% statement and branch coverage, enforced
+pytest -n auto --dist worksteal --doctest-modules cybersecuritykit --ignore-glob="*/tests/*"
 ruff check . && ruff format --check .
 mypy                                            # strict
 cd docs && MPLBACKEND=Agg make html && MPLBACKEND=Agg make doctest
