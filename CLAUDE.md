@@ -44,7 +44,7 @@ cd docs && CYBERSECURITYKIT_GALLERY=symmetric MPLBACKEND=Agg make html
 python -m build
 ```
 
-CI: `.github/workflows/ci.yml` runs lint, tests on Python 3.10-3.15 on Linux and macOS, the package build (`twine check`), and mypy; `docs.yml` runs the HTML and doctest builds. `release.yml` runs on a `vX.Y.Z` tag: the tag must match `__version__`, CITATION.cff's `version` and a `## [X.Y.Z] - date` CHANGELOG section; it publishes to PyPI (trusted publisher, environment `pypi`), creates the GitHub Release, and deploys the docs to gh-pages.
+CI: `.github/workflows/ci.yml` runs lint, tests on Python 3.10-3.15 on Linux and macOS, the package build (`twine check`), and mypy; `docs.yml` runs the HTML and doctest builds from the last passing build's cache. `release.yml` runs on a `vX.Y.Z` tag: the tag must match `__version__`, CITATION.cff's `version` and a `## [X.Y.Z] - date` CHANGELOG section; it publishes to PyPI (trusted publisher, environment `pypi`), creates the GitHub Release, and deploys the docs to gh-pages.
 
 ## Architecture
 
@@ -70,7 +70,7 @@ Determinism is a design requirement: randomness comes from explicit seeds (`rand
 - Public functions need type annotations and NumPy-style docstrings. Sphinx uses napoleon with `nitpicky`, so new types referenced in docstrings may need `napoleon_type_aliases` or `nitpick_ignore` entries in `docs/source/conf.py`. New algorithms cite their source.
 - History is a first-class deliverable: one page per subpackage, `docs/source/history/<subpackage>_breakthroughs.rst`, with at least 15 breakthroughs. Entries follow mathematicskit's form: a `YEAR -- Title` heading, prose on the original problem and key mechanism with a `.. math::` block, an *Implementation:* line that links the API and states how the teaching version differs from the real system, a *References:* line citing a primary source, and `.. minigallery::` linking its own gallery example(s). Each page opens with an epigraph. No labelled sub-blocks, admonitions or doctests inside entries. No example is shared between two breakthroughs, and each example's title names its breakthrough.
 - Tutorials (`docs/source/tutorials/`) and exercise pages (`docs/source/exercises/<subpackage>.rst`) use `.. doctest::`; exercise solutions sit in `.. dropdown::` boxes.
-- Examples live in `examples/<subpackage>/<topic>/plot_NN_<name>.py`, each topic folder with a `README.rst`; sphinx-gallery renders them under `docs/source/api/gallery/` (generated; never edit). Examples use an `r"""` docstring with the title and plain paragraphs, one `# %%` cell holding every import, then `# %%` sections with fixed seeds, small bounded searches and assertions, `plt.show()` closing the last figure cell, and a final `# Exercise` cell.
+- Examples live in `examples/<subpackage>/<topic>/plot_NN_<name>.py`, each topic folder with a `README.rst`; sphinx-gallery renders them under `docs/source/api/gallery/` (generated; never edit), rerunning an example only if it, or package code it ran, changed (`docs/gallery_cache.py`; delete the folder to rerun all). Examples use an `r"""` docstring with the title and plain paragraphs, one `# %%` cell holding every import, then `# %%` sections with fixed seeds, small bounded searches and assertions, `plt.show()` closing the last figure cell, and a final `# Exercise` cell.
 - Releases cite the release's own Zenodo version DOI, never the concept DOI.
 
 ## Agent skills

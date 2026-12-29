@@ -35,6 +35,10 @@ cd docs && MPLBACKEND=Agg make html && MPLBACKEND=Agg make doctest && cd ..
 python -m build
 ```
 
+The docs build executes only new examples and those that ran code you have since
+changed; the others keep their saved plots (`docs/gallery_cache.py`). Delete
+`docs/source/api/gallery` to run them all.
+
 Coverage must reach 100% for statements and branches across all package
 modules; `pyproject.toml` enforces it. Add meaningful boundary and failure
 tests; do not exclude code to meet the target. Tests compare published test
@@ -55,8 +59,8 @@ simulation.
 ## Examples
 
 Examples live in `examples/<subpackage>/<topic>/plot_NN_<name>.py`, and each
-topic folder has a `README.rst` header. Sphinx-Gallery runs every script during
-the docs build and offers each one as a downloadable notebook and a JupyterLite
-launch. Use fixed seeds, small bounded searches, assertions of the expected
+topic folder has a `README.rst` header. Sphinx-Gallery runs new and affected
+scripts during the docs build and offers each one as a downloadable notebook
+and a JupyterLite launch. Use fixed seeds, small bounded searches, assertions of the expected
 result, and an exercise. Plot with the subpackage's `visualizers` where one
 fits.
