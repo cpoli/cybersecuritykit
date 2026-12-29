@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:10.494** total execution time for 4 files **from api/gallery/sidechannel/timing**:
+**00:04.461** total execution time for 4 files **from api/gallery/sidechannel/timing**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_02_brumley_boneh.py` (``plot_02_brumley_boneh.py``)
-     - 00:05.106
+     - 00:02.397
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_01_kocher_timing.py` (``plot_01_kocher_timing.py``)
-     - 00:03.162
+     - 00:01.232
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_04_lucky_thirteen.py` (``plot_04_lucky_thirteen.py``)
-     - 00:01.542
+     - 00:00.615
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_timing_plot_03_bernstein_cache_timing.py` (``plot_03_bernstein_cache_timing.py``)
-     - 00:00.683
+     - 00:00.217
      - 0.0

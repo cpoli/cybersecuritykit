@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.866** total execution time for 6 files **from api/gallery/risk/economics**:
+**00:00.472** total execution time for 6 files **from api/gallery/risk/economics**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_risk_economics_plot_04_cyber_insurance.py` (``plot_04_cyber_insurance.py``)
-     - 00:00.628
+     - 00:00.153
      - 0.0
    * - :ref:`sphx_glr_api_gallery_risk_economics_plot_06_breach_sizes.py` (``plot_06_breach_sizes.py``)
-     - 00:00.490
+     - 00:00.148
      - 0.0
    * - :ref:`sphx_glr_api_gallery_risk_economics_plot_01_gordon_loeb.py` (``plot_01_gordon_loeb.py``)
-     - 00:00.279
+     - 00:00.065
      - 0.0
    * - :ref:`sphx_glr_api_gallery_risk_economics_plot_05_rejecting_advice.py` (``plot_05_rejecting_advice.py``)
-     - 00:00.221
+     - 00:00.051
      - 0.0
    * - :ref:`sphx_glr_api_gallery_risk_economics_plot_02_interdependent_security.py` (``plot_02_interdependent_security.py``)
-     - 00:00.128
+     - 00:00.032
      - 0.0
    * - :ref:`sphx_glr_api_gallery_risk_economics_plot_03_free_riding.py` (``plot_03_free_riding.py``)
-     - 00:00.120
+     - 00:00.023
      - 0.0

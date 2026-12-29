@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.336** total execution time for 4 files **from api/gallery/symmetric/foundations**:
+**00:00.414** total execution time for 4 files **from api/gallery/symmetric/foundations**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_03_feistel_network.py` (``plot_03_feistel_network.py``)
-     - 00:00.460
+     - 00:00.169
      - 0.0
    * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_01_shannon_spn.py` (``plot_01_shannon_spn.py``)
-     - 00:00.440
+     - 00:00.128
      - 0.0
    * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_02_lfsr_berlekamp_massey.py` (``plot_02_lfsr_berlekamp_massey.py``)
-     - 00:00.267
+     - 00:00.076
      - 0.0
    * - :ref:`sphx_glr_api_gallery_symmetric_foundations_plot_08_luby_rackoff.py` (``plot_08_luby_rackoff.py``)
-     - 00:00.169
+     - 00:00.041
      - 0.0

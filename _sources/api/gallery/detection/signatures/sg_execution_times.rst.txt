@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.620** total execution time for 4 files **from api/gallery/detection/signatures**:
+**00:00.157** total execution time for 4 files **from api/gallery/detection/signatures**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_03_snort_rules.py` (``plot_03_snort_rules.py``)
-     - 00:00.199
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_04_polygraph.py` (``plot_04_polygraph.py``)
-     - 00:00.152
+     - 00:00.047
      - 0.0
    * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_01_aho_corasick.py` (``plot_01_aho_corasick.py``)
-     - 00:00.150
+     - 00:00.042
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_04_polygraph.py` (``plot_04_polygraph.py``)
+     - 00:00.038
      - 0.0
    * - :ref:`sphx_glr_api_gallery_detection_signatures_plot_02_boyer_moore.py` (``plot_02_boyer_moore.py``)
-     - 00:00.119
+     - 00:00.031
      - 0.0

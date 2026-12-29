@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:27:47.814290Z",
+      "created": "2026-12-29T04:53:05.035533Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:27:44.267279Z",
+      "last_modified": "2026-12-29T04:53:05.035533Z",
       "mimetype": null,
       "name": "plot_01_diffie_hellman_mitm.ipynb",
       "path": "jupyterlite_contents/api/gallery/protocols/key_exchange/plot_01_diffie_hellman_mitm.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:27:47.814595Z",
+      "created": "2026-12-29T04:53:05.035661Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:27:44.267532Z",
+      "last_modified": "2026-12-29T04:53:05.035661Z",
       "mimetype": null,
       "name": "plot_02_sigma.ipynb",
       "path": "jupyterlite_contents/api/gallery/protocols/key_exchange/plot_02_sigma.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:27:47.814595Z",
+  "created": "2026-12-29T04:53:08.038033Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:27:47.814595Z",
+  "last_modified": "2026-12-29T04:53:08.038573Z",
   "mimetype": null,
   "name": "key_exchange",
   "path": "jupyterlite_contents/api/gallery/protocols/key_exchange",

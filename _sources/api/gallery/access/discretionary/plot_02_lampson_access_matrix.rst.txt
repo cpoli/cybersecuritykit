@@ -112,8 +112,8 @@ The same rights, stored by object (an ACL) or by subject (a C-list).
 
  .. code-block:: none
 
-    ACL of report: {'alice': frozenset({'write', 'read', 'own'}), 'bob': frozenset({'read*', 'read'})}
-    C-list of bob: {'budget': frozenset({'read', 'own'}), 'report': frozenset({'read*', 'read'})}
+    ACL of report: {'alice': frozenset({'own', 'read', 'write'}), 'bob': frozenset({'read*', 'read'})}
+    C-list of bob: {'budget': frozenset({'own', 'read'}), 'report': frozenset({'read*', 'read'})}
 
 
 
@@ -179,7 +179,7 @@ A worked solution is in :doc:`/exercises/access`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.132 seconds)
+   **Total running time of the script:** (0 minutes 0.034 seconds)
 
 
 .. _sphx_glr_download_api_gallery_access_discretionary_plot_02_lampson_access_matrix.py:

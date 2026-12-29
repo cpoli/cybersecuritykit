@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:06.468** total execution time for 3 files **from api/gallery/risk/vulnerabilities**:
+**00:02.061** total execution time for 3 files **from api/gallery/risk/vulnerabilities**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_03_epss.py` (``plot_03_epss.py``)
-     - 00:05.989
+     - 00:01.916
      - 0.0
    * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_01_windows_of_vulnerability.py` (``plot_01_windows_of_vulnerability.py``)
-     - 00:00.386
+     - 00:00.116
      - 0.0
    * - :ref:`sphx_glr_api_gallery_risk_vulnerabilities_plot_02_cvss.py` (``plot_02_cvss.py``)
-     - 00:00.093
+     - 00:00.029
      - 0.0

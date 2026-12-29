@@ -646,7 +646,7 @@ bank’s credential delegates to Alice’s key, and nobody vouches for Mallory.<
 </span>    <a class="sphx-glr-backref-module-builtins sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="list"><span class="n">chain</span></a><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;</span><span class="s2">mallory_key</span><span class="s2">&quot;</span><span class="p">]</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;</span><span class="s2">action</span><span class="s2">&quot;</span><span class="p">:</span> <span class="s2">&quot;</span><span class="s2">pay</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">amount</span><span class="s2">&quot;</span><span class="p">:</span> <span class="s2">&quot;</span><span class="s2">small</span><span class="s2">&quot;</span><span class="p">}</span><span class="w">
 </span><span class="p">)</span><span class="o">.</span><span class="n">complies</span><span class="w">
 </span></pre></div></div>
-<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>ComplianceResult(complies=True, used=(1, 0), supporters=frozenset({'POLICY', 'alice_key', 'bank_key'}), rounds=3)
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>ComplianceResult(complies=True, used=(1, 0), supporters=frozenset({'alice_key', 'bank_key', 'POLICY'}), rounds=3)
 </pre></div>
 </div>
 </section>
@@ -673,7 +673,7 @@ bank’s credential delegates to Alice’s key, and nobody vouches for Mallory.<
 <p>Add a credential in which <code class="docutils literal notranslate"><span class="pre">o1</span></code> delegates to <code class="docutils literal notranslate"><span class="pre">deputy</span></code> for large
 payments. Which pairs of keys now comply? Does <code class="docutils literal notranslate"><span class="pre">deputy</span></code> alone?</p>
 <p>A worked solution is in <a class="reference internal" href="../../../../exercises/access.html"><span class="doc">Exercises: cybersecuritykit.access</span></a>.</p>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.075 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.022 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-api-gallery-access-policies-plot-15-blaze-policymaker-trust-management-py">
 <div class="lite-badge docutils container">
 <a class="reference external image-reference" href="../../../../lite/lab/index.html?path=api/gallery/access/policies/plot_15_blaze_policymaker_trust_management.ipynb"><img alt="Launch JupyterLite" src="../../../../_images/jupyterlite_badge_logo4.svg" style="width: 150px;" />

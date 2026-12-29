@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.426** total execution time for 4 files **from api/gallery/access/policies**:
+**00:00.116** total execution time for 4 files **from api/gallery/access/policies**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_access_policies_plot_14_ferraiolo_kuhn_rbac.py` (``plot_14_ferraiolo_kuhn_rbac.py``)
-     - 00:00.182
+     - 00:00.047
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_policies_plot_17_zanzibar_rebac.py` (``plot_17_zanzibar_rebac.py``)
-     - 00:00.092
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_policies_plot_16_xacml_abac.py` (``plot_16_xacml_abac.py``)
-     - 00:00.078
+     - 00:00.030
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_policies_plot_15_blaze_policymaker_trust_management.py` (``plot_15_blaze_policymaker_trust_management.py``)
-     - 00:00.075
+     - 00:00.022
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_policies_plot_16_xacml_abac.py` (``plot_16_xacml_abac.py``)
+     - 00:00.017
      - 0.0

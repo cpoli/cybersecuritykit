@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.246** total execution time for 2 files **from api/gallery/risk/loss**:
+**00:00.084** total execution time for 2 files **from api/gallery/risk/loss**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_risk_loss_plot_02_fair.py` (``plot_02_fair.py``)
-     - 00:00.174
+     - 00:00.060
      - 0.0
    * - :ref:`sphx_glr_api_gallery_risk_loss_plot_01_annual_loss_expectancy.py` (``plot_01_annual_loss_expectancy.py``)
-     - 00:00.073
+     - 00:00.024
      - 0.0

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.412** total execution time for 1 file **from api/gallery/auth/biometrics**:
+**00:00.137** total execution time for 1 file **from api/gallery/auth/biometrics**:
 
 .. container::
 
@@ -33,5 +33,5 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_auth_biometrics_plot_17_daugman_iris_codes.py` (``plot_17_daugman_iris_codes.py``)
-     - 00:00.412
+     - 00:00.137
      - 0.0

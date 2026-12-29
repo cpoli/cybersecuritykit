@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:27:47.821050Z",
+      "created": "2026-12-29T04:53:05.038101Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:27:44.272377Z",
+      "last_modified": "2026-12-29T04:53:05.038101Z",
       "mimetype": null,
       "name": "plot_01_armor.ipynb",
       "path": "jupyterlite_contents/api/gallery/risk/games/plot_01_armor.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:27:47.821050Z",
+  "created": "2026-12-29T04:53:08.043031Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:27:47.821050Z",
+  "last_modified": "2026-12-29T04:53:08.043101Z",
   "mimetype": null,
   "name": "games",
   "path": "jupyterlite_contents/api/gallery/risk/games",

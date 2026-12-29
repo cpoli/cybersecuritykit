@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:27:47.780993Z",
+      "created": "2026-12-29T04:53:05.023669Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:27:44.240180Z",
+      "last_modified": "2026-12-29T04:53:05.023669Z",
       "mimetype": null,
       "name": "plot_02_index_of_coincidence.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/vigenere_cryptanalysis/plot_02_index_of_coincidence.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:27:47.780659Z",
+      "created": "2026-12-29T04:53:05.023542Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:27:44.239732Z",
+      "last_modified": "2026-12-29T04:53:05.023542Z",
       "mimetype": null,
       "name": "plot_01_kasiski.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/vigenere_cryptanalysis/plot_01_kasiski.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:27:47.780702Z",
+  "created": "2026-12-29T04:53:08.000095Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:27:47.780702Z",
+  "last_modified": "2026-12-29T04:53:08.000964Z",
   "mimetype": null,
   "name": "vigenere_cryptanalysis",
   "path": "jupyterlite_contents/api/gallery/classical/vigenere_cryptanalysis",

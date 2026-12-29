@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:27:47.815692Z",
+      "created": "2026-12-29T04:53:05.036052Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:27:44.268294Z",
+      "last_modified": "2026-12-29T04:53:05.036052Z",
       "mimetype": null,
       "name": "plot_01_eke.ipynb",
       "path": "jupyterlite_contents/api/gallery/protocols/passwords/plot_01_eke.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:27:47.815692Z",
+  "created": "2026-12-29T04:53:08.039358Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:27:47.815692Z",
+  "last_modified": "2026-12-29T04:53:08.039427Z",
   "mimetype": null,
   "name": "passwords",
   "path": "jupyterlite_contents/api/gallery/protocols/passwords",

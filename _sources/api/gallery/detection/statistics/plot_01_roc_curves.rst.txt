@@ -152,7 +152,7 @@ A worked solution is in :doc:`/exercises/detection`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.596 seconds)
+   **Total running time of the script:** (0 minutes 0.206 seconds)
 
 
 .. _sphx_glr_download_api_gallery_detection_statistics_plot_01_roc_curves.py:

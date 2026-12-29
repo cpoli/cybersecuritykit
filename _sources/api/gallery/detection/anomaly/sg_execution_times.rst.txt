@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.737** total execution time for 3 files **from api/gallery/detection/anomaly**:
+**00:00.229** total execution time for 3 files **from api/gallery/detection/anomaly**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_03_isolation_forest.py` (``plot_03_isolation_forest.py``)
-     - 00:00.423
+     - 00:00.141
      - 0.0
    * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_02_forrest_ngrams.py` (``plot_02_forrest_ngrams.py``)
-     - 00:00.202
+     - 00:00.045
      - 0.0
    * - :ref:`sphx_glr_api_gallery_detection_anomaly_plot_01_denning.py` (``plot_01_denning.py``)
-     - 00:00.112
+     - 00:00.042
      - 0.0

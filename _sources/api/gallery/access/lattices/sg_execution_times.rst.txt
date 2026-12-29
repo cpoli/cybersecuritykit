@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.238** total execution time for 3 files **from api/gallery/access/lattices**:
+**00:00.068** total execution time for 3 files **from api/gallery/access/lattices**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
+   * - :ref:`sphx_glr_api_gallery_access_lattices_plot_09_goguen_meseguer_noninterference.py` (``plot_09_goguen_meseguer_noninterference.py``)
+     - 00:00.025
+     - 0.0
    * - :ref:`sphx_glr_api_gallery_access_lattices_plot_04_bell_lapadula.py` (``plot_04_bell_lapadula.py``)
-     - 00:00.106
+     - 00:00.025
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_lattices_plot_08_biba_integrity.py` (``plot_08_biba_integrity.py``)
-     - 00:00.083
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_lattices_plot_09_goguen_meseguer_noninterference.py` (``plot_09_goguen_meseguer_noninterference.py``)
-     - 00:00.049
+     - 00:00.018
      - 0.0

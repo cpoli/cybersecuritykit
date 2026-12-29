@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.327** total execution time for 2 files **from api/gallery/detection/evaluation**:
+**00:00.106** total execution time for 2 files **from api/gallery/detection/evaluation**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_detection_evaluation_plot_02_closed_world.py` (``plot_02_closed_world.py``)
-     - 00:00.203
+     - 00:00.065
      - 0.0
    * - :ref:`sphx_glr_api_gallery_detection_evaluation_plot_01_mchugh_artifacts.py` (``plot_01_mchugh_artifacts.py``)
-     - 00:00.124
+     - 00:00.041
      - 0.0

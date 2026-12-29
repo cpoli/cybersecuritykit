@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T04:27:47.778890Z",
+      "created": "2026-12-29T04:53:05.022913Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:27:44.238515Z",
+      "last_modified": "2026-12-29T04:53:05.022913Z",
       "mimetype": null,
       "name": "plot_01_alberti_disk.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/polyalphabetic/plot_01_alberti_disk.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-29T04:27:47.779189Z",
+      "created": "2026-12-29T04:53:05.023022Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T04:27:44.238779Z",
+      "last_modified": "2026-12-29T04:53:05.023022Z",
       "mimetype": null,
       "name": "plot_02_vigenere.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/polyalphabetic/plot_02_vigenere.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T04:27:47.778890Z",
+  "created": "2026-12-29T04:53:07.998278Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T04:27:47.778890Z",
+  "last_modified": "2026-12-29T04:53:07.998677Z",
   "mimetype": null,
   "name": "polyalphabetic",
   "path": "jupyterlite_contents/api/gallery/classical/polyalphabetic",

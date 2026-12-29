@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:03.679** total execution time for 3 files **from api/gallery/sidechannel/countermeasures**:
+**00:01.347** total execution time for 3 files **from api/gallery/sidechannel/countermeasures**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_01_masking.py` (``plot_01_masking.py``)
-     - 00:02.346
+     - 00:01.024
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_03_tvla.py` (``plot_03_tvla.py``)
-     - 00:00.809
+     - 00:00.211
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_countermeasures_plot_02_isw_probing.py` (``plot_02_isw_probing.py``)
-     - 00:00.523
+     - 00:00.112
      - 0.0

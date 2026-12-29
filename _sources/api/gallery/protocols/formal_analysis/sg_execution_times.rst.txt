@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.441** total execution time for 3 files **from api/gallery/protocols/formal_analysis**:
+**00:00.115** total execution time for 3 files **from api/gallery/protocols/formal_analysis**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_01_dolev_yao.py` (``plot_01_dolev_yao.py``)
-     - 00:00.166
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_03_lowe_attack.py` (``plot_03_lowe_attack.py``)
-     - 00:00.145
+     - 00:00.053
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_01_dolev_yao.py` (``plot_01_dolev_yao.py``)
+     - 00:00.038
      - 0.0
    * - :ref:`sphx_glr_api_gallery_protocols_formal_analysis_plot_02_ban_logic.py` (``plot_02_ban_logic.py``)
-     - 00:00.131
+     - 00:00.025
      - 0.0

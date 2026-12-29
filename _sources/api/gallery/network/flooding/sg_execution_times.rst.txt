@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.213** total execution time for 4 files **from api/gallery/network/flooding**:
+**00:00.308** total execution time for 4 files **from api/gallery/network/flooding**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_network_flooding_plot_01_syn_cookies.py` (``plot_01_syn_cookies.py``)
-     - 00:00.399
+     - 00:00.112
      - 0.0
    * - :ref:`sphx_glr_api_gallery_network_flooding_plot_02_smurf.py` (``plot_02_smurf.py``)
-     - 00:00.355
+     - 00:00.086
      - 0.0
    * - :ref:`sphx_glr_api_gallery_network_flooding_plot_04_dyn_ddos_capacity.py` (``plot_04_dyn_ddos_capacity.py``)
-     - 00:00.234
+     - 00:00.061
      - 0.0
    * - :ref:`sphx_glr_api_gallery_network_flooding_plot_03_rossow_amplification.py` (``plot_03_rossow_amplification.py``)
-     - 00:00.225
+     - 00:00.049
      - 0.0

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.786** total execution time for 3 files **from api/gallery/auth/metrics**:
+**00:00.225** total execution time for 3 files **from api/gallery/auth/metrics**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_09_wang_zipf_law.py` (``plot_09_wang_zipf_law.py``)
-     - 00:00.363
+     - 00:00.097
      - 0.0
    * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_07_komanduri_composition_policies.py` (``plot_07_komanduri_composition_policies.py``)
-     - 00:00.282
+     - 00:00.069
      - 0.0
    * - :ref:`sphx_glr_api_gallery_auth_metrics_plot_08_bonneau_guessing_metrics.py` (``plot_08_bonneau_guessing_metrics.py``)
-     - 00:00.141
+     - 00:00.059
      - 0.0

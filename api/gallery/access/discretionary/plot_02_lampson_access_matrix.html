@@ -654,8 +654,8 @@ owns the budget.</p>
 </span><span class="k">assert</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">acl</span><span class="p">(</span><a class="sphx-glr-backref-module-cybersecuritykit-access sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../../access.html#cybersecuritykit.access.core.base.AccessMatrix" title="cybersecuritykit.access.AccessMatrix"><span class="n">matrix</span></a><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">report</span><span class="s2">&quot;</span><span class="p">)</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;</span><span class="s2">alice</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">bob</span><span class="s2">&quot;</span><span class="p">]</span><span class="w">
 </span><span class="k">assert</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">capability_list</span><span class="p">(</span><a class="sphx-glr-backref-module-cybersecuritykit-access sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../../access.html#cybersecuritykit.access.core.base.AccessMatrix" title="cybersecuritykit.access.AccessMatrix"><span class="n">matrix</span></a><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">bob</span><span class="s2">&quot;</span><span class="p">)</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;</span><span class="s2">budget</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">report</span><span class="s2">&quot;</span><span class="p">]</span><span class="w">
 </span></pre></div></div>
-<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>ACL of report: {'alice': frozenset({'write', 'read', 'own'}), 'bob': frozenset({'read*', 'read'})}
-C-list of bob: {'budget': frozenset({'read', 'own'}), 'report': frozenset({'read*', 'read'})}
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>ACL of report: {'alice': frozenset({'own', 'read', 'write'}), 'bob': frozenset({'read*', 'read'})}
+C-list of bob: {'budget': frozenset({'own', 'read'}), 'report': frozenset({'read*', 'read'})}
 </pre></div>
 </div>
 </section>
@@ -691,7 +691,7 @@ revoke what Bob gave.</p>
 enter in Carol’s cell? After Carol shares it with Dave, Alice revokes
 Carol’s rights: does Dave keep his?</p>
 <p>A worked solution is in <a class="reference internal" href="../../../../exercises/access.html"><span class="doc">Exercises: cybersecuritykit.access</span></a>.</p>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.132 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.034 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-api-gallery-access-discretionary-plot-02-lampson-access-matrix-py">
 <div class="lite-badge docutils container">
 <a class="reference external image-reference" href="../../../../lite/lab/index.html?path=api/gallery/access/discretionary/plot_02_lampson_access_matrix.ipynb"><img alt="Launch JupyterLite" src="../../../../_images/jupyterlite_badge_logo1.svg" style="width: 150px;" />

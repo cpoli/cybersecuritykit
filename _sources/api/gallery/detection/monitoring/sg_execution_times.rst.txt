@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.839** total execution time for 4 files **from api/gallery/detection/monitoring**:
+**00:00.201** total execution time for 4 files **from api/gallery/detection/monitoring**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_04_alert_correlation.py` (``plot_04_alert_correlation.py``)
-     - 00:00.283
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_02_bro_events.py` (``plot_02_bro_events.py``)
-     - 00:00.246
+     - 00:00.063
      - 0.0
    * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_01_stoll_honeypot.py` (``plot_01_stoll_honeypot.py``)
-     - 00:00.217
+     - 00:00.057
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_02_bro_events.py` (``plot_02_bro_events.py``)
+     - 00:00.056
      - 0.0
    * - :ref:`sphx_glr_api_gallery_detection_monitoring_plot_03_ptacek_newsham_evasion.py` (``plot_03_ptacek_newsham_evasion.py``)
-     - 00:00.093
+     - 00:00.026
      - 0.0

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.633** total execution time for 3 files **from api/gallery/auth/otp**:
+**00:00.163** total execution time for 3 files **from api/gallery/auth/otp**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_auth_otp_plot_12_hotp_counter_codes.py` (``plot_12_hotp_counter_codes.py``)
-     - 00:00.340
+     - 00:00.091
      - 0.0
    * - :ref:`sphx_glr_api_gallery_auth_otp_plot_13_totp_clock_drift.py` (``plot_13_totp_clock_drift.py``)
-     - 00:00.173
+     - 00:00.036
      - 0.0
    * - :ref:`sphx_glr_api_gallery_auth_otp_plot_11_lamport_hash_chains.py` (``plot_11_lamport_hash_chains.py``)
-     - 00:00.120
+     - 00:00.036
      - 0.0

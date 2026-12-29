@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.431** total execution time for 3 files **from api/gallery/sidechannel/emanations**:
+**00:00.147** total execution time for 3 files **from api/gallery/sidechannel/emanations**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_03_acoustic_cryptanalysis.py` (``plot_03_acoustic_cryptanalysis.py``)
-     - 00:00.172
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_01_van_eck.py` (``plot_01_van_eck.py``)
-     - 00:00.136
+     - 00:00.077
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_03_acoustic_cryptanalysis.py` (``plot_03_acoustic_cryptanalysis.py``)
+     - 00:00.039
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_emanations_plot_02_keystroke_timing.py` (``plot_02_keystroke_timing.py``)
-     - 00:00.123
+     - 00:00.031
      - 0.0

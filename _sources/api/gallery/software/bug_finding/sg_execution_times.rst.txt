@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:20.719** total execution time for 4 files **from api/gallery/software/bug_finding**:
+**00:07.402** total execution time for 4 files **from api/gallery/software/bug_finding**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_14_dart_concolic_testing.py` (``plot_14_dart_concolic_testing.py``)
-     - 00:18.545
+     - 00:06.801
      - 0.0
    * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_16_afl_coverage_fuzzing.py` (``plot_16_afl_coverage_fuzzing.py``)
-     - 00:01.276
+     - 00:00.391
      - 0.0
    * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_04_miller_random_fuzzing.py` (``plot_04_miller_random_fuzzing.py``)
-     - 00:00.669
+     - 00:00.154
      - 0.0
    * - :ref:`sphx_glr_api_gallery_software_bug_finding_plot_02_king_symbolic_execution.py` (``plot_02_king_symbolic_execution.py``)
-     - 00:00.229
+     - 00:00.056
      - 0.0

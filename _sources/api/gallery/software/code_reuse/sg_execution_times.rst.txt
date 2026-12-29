@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.163** total execution time for 2 files **from api/gallery/software/code_reuse**:
+**00:00.060** total execution time for 2 files **from api/gallery/software/code_reuse**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_software_code_reuse_plot_06_return_into_libc.py` (``plot_06_return_into_libc.py``)
-     - 00:00.090
+     - 00:00.035
      - 0.0
    * - :ref:`sphx_glr_api_gallery_software_code_reuse_plot_15_return_oriented_programming.py` (``plot_15_return_oriented_programming.py``)
-     - 00:00.073
+     - 00:00.025
      - 0.0

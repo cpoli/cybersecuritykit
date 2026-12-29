@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.504** total execution time for 3 files **from api/gallery/pqc/codes**:
+**00:00.537** total execution time for 3 files **from api/gallery/pqc/codes**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_30_prange_isd.py` (``plot_30_prange_isd.py``)
-     - 00:00.866
+     - 00:00.310
      - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_32_niederreiter.py` (``plot_32_niederreiter.py``)
-     - 00:00.454
+     - 00:00.164
      - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_codes_plot_31_mceliece.py` (``plot_31_mceliece.py``)
-     - 00:00.185
+     - 00:00.064
      - 0.0

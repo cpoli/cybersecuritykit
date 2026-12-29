@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.217** total execution time for 2 files **from api/gallery/protocols/messaging**:
+**00:00.084** total execution time for 2 files **from api/gallery/protocols/messaging**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_protocols_messaging_plot_01_x3dh.py` (``plot_01_x3dh.py``)
-     - 00:00.139
+     - 00:00.056
      - 0.0
    * - :ref:`sphx_glr_api_gallery_protocols_messaging_plot_02_double_ratchet.py` (``plot_02_double_ratchet.py``)
-     - 00:00.078
+     - 00:00.028
      - 0.0

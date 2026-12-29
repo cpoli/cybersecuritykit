@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.153** total execution time for 6 files **from api/gallery/privacy/differential**:
+**00:00.673** total execution time for 6 files **from api/gallery/privacy/differential**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_24_rappor.py` (``plot_24_rappor.py``)
-     - 00:00.595
+     - 00:00.257
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_25_dp_sgd.py` (``plot_25_dp_sgd.py``)
-     - 00:00.497
+     - 00:00.151
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_22_advanced_composition.py` (``plot_22_advanced_composition.py``)
-     - 00:00.353
+     - 00:00.093
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_21_exponential_mechanism.py` (``plot_21_exponential_mechanism.py``)
-     - 00:00.304
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_20_laplace_mechanism.py` (``plot_20_laplace_mechanism.py``)
-     - 00:00.210
+     - 00:00.075
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_23_renyi_dp.py` (``plot_23_renyi_dp.py``)
-     - 00:00.194
+     - 00:00.052
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_differential_plot_20_laplace_mechanism.py` (``plot_20_laplace_mechanism.py``)
+     - 00:00.046
      - 0.0
