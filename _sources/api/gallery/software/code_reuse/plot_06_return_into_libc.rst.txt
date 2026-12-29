@@ -162,7 +162,7 @@ A worked solution is in :doc:`/exercises/software`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.171 seconds)
+   **Total running time of the script:** (0 minutes 0.090 seconds)
 
 
 .. _sphx_glr_download_api_gallery_software_code_reuse_plot_06_return_into_libc.py:

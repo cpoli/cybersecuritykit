@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.168** total execution time for 3 files **from api/gallery/pqc/multivariate**:
+**00:00.596** total execution time for 3 files **from api/gallery/pqc/multivariate**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_34_oil_and_vinegar.py` (``plot_34_oil_and_vinegar.py``)
-     - 00:00.068
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_35_beullens_rainbow.py` (``plot_35_beullens_rainbow.py``)
-     - 00:00.065
+     - 00:00.261
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_34_oil_and_vinegar.py` (``plot_34_oil_and_vinegar.py``)
+     - 00:00.177
      - 0.0
    * - :ref:`sphx_glr_api_gallery_pqc_multivariate_plot_33_matsumoto_imai_patarin.py` (``plot_33_matsumoto_imai_patarin.py``)
-     - 00:00.035
+     - 00:00.158
      - 0.0

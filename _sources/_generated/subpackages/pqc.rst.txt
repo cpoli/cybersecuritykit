@@ -1,5 +1,8 @@
-cybersecuritykit.pqc
-====================
+cybersecuritykit.pqc: Post-quantum cryptography
+===============================================
+
+.. image:: /_static/images/readme_pqc.png
+   :align: center
 
 Shor's and Grover's threat models, learning with errors, toy Kyber-style encryption, McEliece, and Lamport and Merkle hash-based signatures.
 
@@ -17,6 +20,12 @@ Shor's and Grover's threat models, learning with errors, toy Kyber-style encrypt
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/pqc
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/pqc

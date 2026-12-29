@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -11,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/api/symmetric.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="cybersecuritykit.symmetric hub · History · Examples · API reference Symmetric cryptography: block ciphers, modes of operation, and their attacks. Block ciphers, modes of operation and their attacks..." />
+<meta property="og:description" content="cybersecuritykit.symmetric hub · History · Examples · Exercises · API reference Symmetric cryptography: block ciphers, modes of operation, and their attacks. Block ciphers, modes of operation and t..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="cybersecuritykit.symmetric hub · History · Examples · API reference Symmetric cryptography: block ciphers, modes of operation, and their attacks. Block ciphers, modes of operation and their attacks..." />
+<meta name="description" content="cybersecuritykit.symmetric hub · History · Examples · Exercises · API reference Symmetric cryptography: block ciphers, modes of operation, and their attacks. Block ciphers, modes of operation and t..." />
 
     <title>cybersecuritykit.symmetric &#8212; cybersecuritykit</title>
   
@@ -34,32 +33,32 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
-    <script src="../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../_static/documentation_options.js?v=95e61db4"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/symmetric';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
@@ -70,6 +69,7 @@
     <link rel="next" title="cybersecuritykit.pqc" href="pqc.html" />
     <link rel="prev" title="cybersecuritykit.classical" href="classical.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -93,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -108,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -119,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -211,10 +212,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -222,15 +223,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -267,16 +268,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -290,7 +291,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -360,15 +361,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -403,7 +404,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -417,7 +418,7 @@
   <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
   <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="classical.html">cybersecuritykit.classical</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">cybersecuritykit.symmetric</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">cybersecuritykit.symmetric</a></li>
 <li class="toctree-l1"><a class="reference internal" href="pqc.html">cybersecuritykit.pqc</a></li>
 <li class="toctree-l1"><a class="reference internal" href="protocols.html">cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="auth.html">cybersecuritykit.auth</a></li>
@@ -466,7 +467,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -492,7 +493,7 @@
   <section id="cybersecuritykit-symmetric">
 <h1>cybersecuritykit.symmetric<a class="headerlink" href="#cybersecuritykit-symmetric" title="Link to this heading">#</a></h1>
 <div class="subpkg-nav docutils container">
-<p><a class="reference internal" href="../_generated/subpackages/symmetric.html"><span class="doc">cybersecuritykit.symmetric hub</span></a> · <a class="reference internal" href="../history/symmetric_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/symmetric/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
+<p><a class="reference internal" href="../_generated/subpackages/symmetric.html"><span class="doc">cybersecuritykit.symmetric hub</span></a> · <a class="reference internal" href="../history/symmetric_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/symmetric/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="../exercises/symmetric.html"><span class="doc">Exercises</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
 </div>
 <p id="module-cybersecuritykit.symmetric">Symmetric cryptography: block ciphers, modes of operation, and their attacks.</p>
 <p>Block ciphers, modes of operation and their attacks: Shannon’s substitution-
@@ -1274,8 +1275,8 @@ other subpackages import it as a small, fast victim.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">spn_cipher</span><span class="p">(</span><span class="mh">0xBEEF</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span><span class="o">.</span><span class="n">decrypt</span><span class="p">(</span><span class="n">cipher</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;hi&quot;</span><span class="p">))</span>
-<span class="go">b&#39;hi&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span><span class="o">.</span><span class="n">decrypt</span><span class="p">(</span><span class="n">cipher</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">"hi"</span><span class="p">))</span>
+<span class="go">b'hi'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1301,7 +1302,7 @@ other subpackages import it as a small, fast victim.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">spn_decrypt</span><span class="p">(</span><span class="mh">0x777E</span><span class="p">,</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)))</span>
-<span class="go">&#39;0x0&#39;</span>
+<span class="go">'0x0'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1327,7 +1328,7 @@ other subpackages import it as a small, fast victim.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">spn_encrypt</span><span class="p">(</span><span class="mh">0x0000</span><span class="p">,</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)))</span>
-<span class="go">&#39;0x777e&#39;</span>
+<span class="go">'0x777e'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1356,7 +1357,7 @@ time-memory attacks.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">hex</span><span class="p">(</span><span class="n">k</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">spn_key_schedule</span><span class="p">(</span><span class="mh">0x1234</span><span class="p">,</span> <span class="n">rounds</span><span class="o">=</span><span class="mi">2</span><span class="p">)]</span>
-<span class="go">[&#39;0x1234&#39;, &#39;0x2341&#39;, &#39;0x3412&#39;]</span>
+<span class="go">['0x1234', '0x2341', '0x3412']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1376,7 +1377,7 @@ time-memory attacks.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">spn_permute</span><span class="p">(</span><span class="mh">0xEEEE</span><span class="p">))</span>
-<span class="go">&#39;0xfff0&#39;</span>
+<span class="go">'0xfff0'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1422,7 +1423,7 @@ time-memory attacks.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">spn_substitute</span><span class="p">(</span><span class="mh">0x0000</span><span class="p">))</span>
-<span class="go">&#39;0xeeee&#39;</span>
+<span class="go">'0xeeee'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1521,8 +1522,8 @@ every round is literally the same map when the round keys are equal.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_cipher</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_round_keys</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">12</span><span class="p">),</span> <span class="mi">12</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span><span class="o">.</span><span class="n">block_size</span><span class="p">,</span> <span class="n">cipher</span><span class="o">.</span><span class="n">decrypt</span><span class="p">(</span><span class="n">cipher</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;abc&quot;</span><span class="p">))</span>
-<span class="go">(3, b&#39;abc&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span><span class="o">.</span><span class="n">block_size</span><span class="p">,</span> <span class="n">cipher</span><span class="o">.</span><span class="n">decrypt</span><span class="p">(</span><span class="n">cipher</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">"abc"</span><span class="p">))</span>
+<span class="go">(3, b'abc')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1546,7 +1547,7 @@ every round is literally the same map when the round keys are equal.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_decrypt</span><span class="p">(</span><span class="mh">0x5A65</span><span class="p">,</span> <span class="p">(</span><span class="mh">0x5A</span><span class="p">,),</span> <span class="mi">8</span><span class="p">))</span>
-<span class="go">&#39;0x125a&#39;</span>
+<span class="go">'0x125a'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1573,7 +1574,7 @@ every round is literally the same map when the round keys are equal.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_encrypt</span><span class="p">(</span><span class="mh">0x125A</span><span class="p">,</span> <span class="p">(</span><span class="mh">0x5A</span><span class="p">,),</span> <span class="mi">8</span><span class="p">))</span>
-<span class="go">&#39;0x5a65&#39;</span>
+<span class="go">'0x5a65'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1597,7 +1598,7 @@ every round is literally the same map when the round keys are equal.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_round_function</span><span class="p">(</span><span class="mh">0x5A</span><span class="p">,</span> <span class="mh">0x5A</span><span class="p">,</span> <span class="mi">8</span><span class="p">))</span>
-<span class="go">&#39;0x77&#39;</span>
+<span class="go">'0x77'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1621,7 +1622,7 @@ every round is literally the same map when the round keys are equal.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_round_key</span><span class="p">(</span><span class="mh">0x5A</span><span class="p">,</span> <span class="mh">0x77</span><span class="p">,</span> <span class="mi">8</span><span class="p">))</span>
-<span class="go">&#39;0x5a&#39;</span>
+<span class="go">'0x5a'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1688,8 +1689,8 @@ as in the standard. Pure Python: about ten thousand blocks a second.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x133457799BBCDFF1</span><span class="p">)</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;0123456789abcdef&quot;</span><span class="p">))</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;85e813540f0ab405&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x133457799BBCDFF1</span><span class="p">)</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"0123456789abcdef"</span><span class="p">))</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
+<span class="go">'85e813540f0ab405'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1713,7 +1714,7 @@ as in the standard. Pure Python: about ten thousand blocks a second.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">des_decrypt</span><span class="p">(</span><span class="mh">0x85E813540F0AB405</span><span class="p">,</span> <span class="mh">0x133457799BBCDFF1</span><span class="p">))</span>
-<span class="go">&#39;0x123456789abcdef&#39;</span>
+<span class="go">'0x123456789abcdef'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1737,7 +1738,7 @@ as in the standard. Pure Python: about ten thousand blocks a second.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">des_encrypt</span><span class="p">(</span><span class="mh">0x0123456789ABCDEF</span><span class="p">,</span> <span class="mh">0x133457799BBCDFF1</span><span class="p">))</span>
-<span class="go">&#39;0x85e813540f0ab405&#39;</span>
+<span class="go">'0x85e813540f0ab405'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1760,7 +1761,7 @@ as in the standard. Pure Python: about ten thousand blocks a second.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">des_key_schedule</span><span class="p">(</span><span class="mh">0x133457799BBCDFF1</span><span class="p">)[</span><span class="mi">0</span><span class="p">])</span>
-<span class="go">&#39;0x1b02effc7072&#39;</span>
+<span class="go">'0x1b02effc7072'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1813,7 +1814,7 @@ what cache-timing attacks exploit.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">aes_cipher</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span><span class="o">.</span><span class="n">name</span>
-<span class="go">&#39;AES-128&#39;</span>
+<span class="go">'AES-128'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1836,9 +1837,9 @@ what cache-timing attacks exploit.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;69c4e0d86a7b0430d8cdb78070b4c55a&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"69c4e0d86a7b0430d8cdb78070b4c55a"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">aes_decrypt</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)))</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;00112233445566778899aabbccddeeff&#39;</span>
+<span class="go">'00112233445566778899aabbccddeeff'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1862,9 +1863,9 @@ omits MixColumns whatever the count.</p></li>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">plain</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;00112233445566778899aabbccddeeff&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">plain</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"00112233445566778899aabbccddeeff"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">aes_encrypt</span><span class="p">(</span><span class="n">plain</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)))</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;69c4e0d86a7b0430d8cdb78070b4c55a&#39;</span>
+<span class="go">'69c4e0d86a7b0430d8cdb78070b4c55a'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1883,9 +1884,9 @@ omits MixColumns whatever the count.</p></li>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">aes_key_expansion</span><span class="p">(</span><span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;2b7e151628aed2a6abf7158809cf4f3c&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">aes_key_expansion</span><span class="p">(</span><span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"2b7e151628aed2a6abf7158809cf4f3c"</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">keys</span><span class="p">),</span> <span class="n">keys</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">(11, &#39;d014f9a8c9ee2589e13f0cc8b6630ca6&#39;)</span>
+<span class="go">(11, 'd014f9a8c9ee2589e13f0cc8b6630ca6')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1956,8 +1957,8 @@ byte strings, not radio frames.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">secret</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;</span><span class="se">\x0b\xad</span><span class="s2">&quot;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">packets</span> <span class="o">=</span> <span class="p">[</span><span class="n">symmetric</span><span class="o">.</span><span class="n">wep_encrypt</span><span class="p">(</span><span class="n">iv</span><span class="p">,</span> <span class="n">secret</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;</span><span class="se">\xaa</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">secret</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\x0b\xad</span><span class="s2">"</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">packets</span> <span class="o">=</span> <span class="p">[</span><span class="n">symmetric</span><span class="o">.</span><span class="n">wep_encrypt</span><span class="p">(</span><span class="n">iv</span><span class="p">,</span> <span class="n">secret</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\xaa</span><span class="s2">"</span><span class="p">)</span>
 <span class="gp">... </span>           <span class="k">for</span> <span class="n">iv</span> <span class="ow">in</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">fms_weak_ivs</span><span class="p">(</span><span class="mi">2</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">fms_attack</span><span class="p">(</span><span class="n">packets</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="n">secret</span>
 <span class="go">True</span>
@@ -1991,8 +1992,8 @@ byte strings, not radio frames.</p>
 <dd><p>XOR <code class="docutils literal notranslate"><span class="pre">data</span></code> with RC4’s keystream (encryption and decryption are the same).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">rc4_encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;Key&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;Plaintext&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;bbf316e8d940af0ad3&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">rc4_encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">"Key"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"Plaintext"</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
+<span class="go">'bbf316e8d940af0ad3'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2025,8 +2026,8 @@ byte strings, not radio frames.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">rc4_keystream</span><span class="p">(</span><span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;0102030405&quot;</span><span class="p">),</span> <span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;b2396305&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">rc4_keystream</span><span class="p">(</span><span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"0102030405"</span><span class="p">),</span> <span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
+<span class="go">'b2396305'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2049,7 +2050,7 @@ byte strings, not radio frames.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">wep_encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;abc&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;12345&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hi&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">wep_encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">"abc"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"12345"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hi"</span><span class="p">)</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">)</span>
 <span class="go">6</span>
 </pre></div>
 </div>
@@ -2091,9 +2092,9 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x0123456789ABCDEF</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">iv</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;1234567890abcdef&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="n">iv</span><span class="p">,</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;e5c7cdde872bf27c&quot;</span><span class="p">))</span>
-<span class="go">b&#39;Now is t&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">iv</span> <span class="o">=</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"1234567890abcdef"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="n">iv</span><span class="p">,</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"e5c7cdde872bf27c"</span><span class="p">))</span>
+<span class="go">b'Now is t'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2120,8 +2121,8 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x0123456789ABCDEF</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;1234567890abcdef&quot;</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;Now is t&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;e5c7cdde872bf27c&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"1234567890abcdef"</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"Now is t"</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
+<span class="go">'e5c7cdde872bf27c'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2145,8 +2146,8 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">cfb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cfb_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;abc&quot;</span><span class="p">))</span>
-<span class="go">b&#39;abc&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">cfb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cfb_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"abc"</span><span class="p">))</span>
+<span class="go">b'abc'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2170,9 +2171,9 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x0123456789ABCDEF</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cfb_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;hello&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cfb_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"hello"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">cfb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="n">c</span><span class="p">)</span>
-<span class="go">b&#39;hello&#39;</span>
+<span class="go">b'hello'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2221,8 +2222,8 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ctr_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">ctr_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;abc&quot;</span><span class="p">))</span>
-<span class="go">b&#39;abc&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ctr_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">ctr_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"abc"</span><span class="p">))</span>
+<span class="go">b'abc'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2245,8 +2246,8 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x0123456789ABCDEF</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ecb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;3fa40e8a984d4815&quot;</span><span class="p">))</span>
-<span class="go">b&#39;Now is t&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ecb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"3fa40e8a984d4815"</span><span class="p">))</span>
+<span class="go">b'Now is t'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2269,8 +2270,8 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mh">0x0123456789ABCDEF</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ecb_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;Now is t&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;3fa40e8a984d4815&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ecb_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"Now is t"</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
+<span class="go">'3fa40e8a984d4815'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2294,7 +2295,7 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ofb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ofb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">""</span><span class="p">)</span> <span class="o">==</span> <span class="sa">b</span><span class="s2">""</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2319,8 +2320,8 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">des</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">des_cipher</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ofb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">ofb_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;abc&quot;</span><span class="p">))</span>
-<span class="go">b&#39;abc&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ofb_decrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">ofb_encrypt</span><span class="p">(</span><span class="n">des</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">8</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"abc"</span><span class="p">))</span>
+<span class="go">b'abc'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2342,8 +2343,8 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">pkcs7_pad</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;YELLOW SUBMARINE&quot;</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
-<span class="go">b&#39;YELLOW SUBMARINE\x04\x04\x04\x04&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">pkcs7_pad</span><span class="p">(</span><span class="sa">b</span><span class="s2">"YELLOW SUBMARINE"</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
+<span class="go">b'YELLOW SUBMARINE\x04\x04\x04\x04'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2367,8 +2368,8 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">pkcs7_unpad</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;ICE ICE BABY</span><span class="se">\x04\x04\x04\x04</span><span class="s2">&quot;</span><span class="p">,</span> <span class="mi">16</span><span class="p">)</span>
-<span class="go">b&#39;ICE ICE BABY&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">pkcs7_unpad</span><span class="p">(</span><span class="sa">b</span><span class="s2">"ICE ICE BABY</span><span class="se">\x04\x04\x04\x04</span><span class="s2">"</span><span class="p">,</span> <span class="mi">16</span><span class="p">)</span>
+<span class="go">b'ICE ICE BABY'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2390,7 +2391,7 @@ variant (CFB-128 for AES, CFB-64 for DES).</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">repeated_blocks</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;ABABABAB&quot;</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">repeated_blocks</span><span class="p">(</span><span class="sa">b</span><span class="s2">"ABABABAB"</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
 <span class="go">3</span>
 </pre></div>
 </div>
@@ -2433,7 +2434,7 @@ the MAC secure for variable-length messages.</p></li>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">spn_cipher</span><span class="p">(</span><span class="mh">0x3A94</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;four&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"four"</span><span class="p">))</span>
 <span class="go">2</span>
 </pre></div>
 </div>
@@ -2462,7 +2463,7 @@ the MAC secure for variable-length messages.</p></li>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">spn_cipher</span><span class="p">(</span><span class="mh">0x3A94</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m1</span><span class="p">,</span> <span class="n">m2</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;ab&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;cdef&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m1</span><span class="p">,</span> <span class="n">m2</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"ab"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"cdef"</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">f</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_mac_forge</span><span class="p">(</span><span class="n">m1</span><span class="p">,</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">m1</span><span class="p">),</span>
 <span class="gp">... </span>                            <span class="n">m2</span><span class="p">,</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">m2</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_mac</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="n">f</span><span class="o">.</span><span class="n">message</span><span class="p">)</span> <span class="o">==</span> <span class="n">f</span><span class="o">.</span><span class="n">tag</span>
@@ -2495,9 +2496,9 @@ and the nonce is 96 bits.</p>
 <dd><p>Verify the tag, then decrypt; raise <code class="docutils literal notranslate"><span class="pre">ValueError</span></code> on any mismatch.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">sealed</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_encrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">12</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;hi&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sealed</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_encrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">12</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"hi"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_decrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">12</span><span class="p">),</span> <span class="n">sealed</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">,</span> <span class="n">sealed</span><span class="o">.</span><span class="n">tag</span><span class="p">)</span>
-<span class="go">b&#39;hi&#39;</span>
+<span class="go">b'hi'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2535,8 +2536,8 @@ and the nonce is 96 bits.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_encrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">12</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">tag</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;58e2fccefa7e3061367f1d57a4e7455a&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_encrypt</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">12</span><span class="p">),</span> <span class="sa">b</span><span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">tag</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
+<span class="go">'58e2fccefa7e3061367f1d57a4e7455a'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2567,10 +2568,10 @@ under the reused nonce.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">key</span><span class="p">,</span> <span class="n">nonce</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">16</span><span class="p">)),</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">12</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_encrypt</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">nonce</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;A&quot;</span> <span class="o">*</span> <span class="mi">16</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_encrypt</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">nonce</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;B&quot;</span> <span class="o">*</span> <span class="mi">16</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_encrypt</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">nonce</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"A"</span> <span class="o">*</span> <span class="mi">16</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_encrypt</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">nonce</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"B"</span> <span class="o">*</span> <span class="mi">16</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">f</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_forbidden_attack</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">tag</span><span class="p">,</span> <span class="n">b</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">,</span> <span class="n">b</span><span class="o">.</span><span class="n">tag</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">))</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">keystream</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">x</span> <span class="o">^</span> <span class="nb">ord</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">a</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">keystream</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">x</span> <span class="o">^</span> <span class="nb">ord</span><span class="p">(</span><span class="s2">"A"</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">a</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">gcm_decrypt</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">nonce</span><span class="p">,</span> <span class="n">f</span><span class="o">.</span><span class="n">ciphertext</span><span class="p">,</span> <span class="n">f</span><span class="o">.</span><span class="n">tag</span><span class="p">)</span> <span class="o">==</span> <span class="n">keystream</span>
 <span class="go">True</span>
 </pre></div>
@@ -2623,8 +2624,8 @@ of <span class="math notranslate nohighlight">\(1\)</span>, so the field’s one
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ghash</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;any&quot;</span><span class="p">)</span>
-<span class="go">b&#39;\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">ghash</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">16</span><span class="p">),</span> <span class="sa">b</span><span class="s2">""</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"any"</span><span class="p">)</span>
+<span class="go">b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2743,7 +2744,7 @@ restricted to <span class="math notranslate nohighlight">\(k \le 16\)</span> bit
 <span class="gp">&gt;&gt;&gt; </span><span class="n">inner</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">spn_cipher</span><span class="p">(</span><span class="mh">0x0001</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">outer</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">spn_cipher</span><span class="p">(</span><span class="mh">0x0002</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">double_encrypt</span><span class="p">(</span><span class="mh">0x1234</span><span class="p">,</span> <span class="mh">0x0001</span><span class="p">,</span> <span class="mh">0x0002</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;big&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="n">outer</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="n">inner</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;</span><span class="se">\x12\x34</span><span class="s2">&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">"big"</span><span class="p">)</span> <span class="o">==</span> <span class="n">outer</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="n">inner</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="sa">b</span><span class="s2">"</span><span class="se">\x12\x34</span><span class="s2">"</span><span class="p">))</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2991,7 +2992,7 @@ the fourth round key into the master key.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">integral_sums</span><span class="p">([</span><span class="nb">bytes</span><span class="p">([</span><span class="n">v</span><span class="p">,</span> <span class="mi">7</span><span class="p">])</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">256</span><span class="p">)])</span>
-<span class="go">b&#39;\x00\x00&#39;</span>
+<span class="go">b'\x00\x00'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3067,7 +3068,7 @@ key in every round, and any number of rounds.</p></li>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="p">(</span><span class="mh">0xA7</span><span class="p">,)</span> <span class="o">*</span> <span class="mi">20</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">slide_attack</span><span class="p">(</span><span class="k">lambda</span> <span class="n">p</span><span class="p">:</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_encrypt</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">keys</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="mi">8</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">key</span><span class="p">)</span>
-<span class="go">&#39;0xa7&#39;</span>
+<span class="go">'0xa7'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3108,7 +3109,7 @@ it (encrypt-then-MAC), or to use an AEAD mode such as GCM.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">spn_cipher</span><span class="p">(</span><span class="mh">0x3A94</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">oracle</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">make_padding_oracle</span><span class="p">(</span><span class="n">cipher</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">oracle</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;iv&quot;</span><span class="p">,</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_encrypt</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;iv&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hi</span><span class="se">\x02\x02</span><span class="s2">&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">oracle</span><span class="p">(</span><span class="sa">b</span><span class="s2">"iv"</span><span class="p">,</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_encrypt</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"iv"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hi</span><span class="se">\x02\x02</span><span class="s2">"</span><span class="p">))</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -3137,10 +3138,10 @@ it (encrypt-then-MAC), or to use an AEAD mode such as GCM.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">spn_cipher</span><span class="p">(</span><span class="mh">0x3A94</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_encrypt</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;iv&quot;</span><span class="p">,</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">pkcs7_pad</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;toy&quot;</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">cbc_encrypt</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"iv"</span><span class="p">,</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">pkcs7_pad</span><span class="p">(</span><span class="sa">b</span><span class="s2">"toy"</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">oracle</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">make_padding_oracle</span><span class="p">(</span><span class="n">cipher</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">padding_oracle_attack</span><span class="p">(</span><span class="n">oracle</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;iv&quot;</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">plaintext</span>
-<span class="go">b&#39;toy&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">padding_oracle_attack</span><span class="p">(</span><span class="n">oracle</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"iv"</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">plaintext</span>
+<span class="go">b'toy'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3181,8 +3182,8 @@ blocks the attacker knows.</p></li>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">symmetric</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">cipher</span> <span class="o">=</span> <span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_cipher</span><span class="p">(</span><span class="n">symmetric</span><span class="o">.</span><span class="n">feistel_round_keys</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="mi">8</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">sweet32_attack</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;pw&quot;</span><span class="p">,</span> <span class="n">blocks</span><span class="o">=</span><span class="mi">2000</span><span class="p">)</span><span class="o">.</span><span class="n">secret</span>
-<span class="go">b&#39;pw&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">symmetric</span><span class="o">.</span><span class="n">sweet32_attack</span><span class="p">(</span><span class="n">cipher</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"pw"</span><span class="p">,</span> <span class="n">blocks</span><span class="o">=</span><span class="mi">2000</span><span class="p">)</span><span class="o">.</span><span class="n">secret</span>
+<span class="go">b'pw'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3441,7 +3442,7 @@ or <a class="reference internal" href="#cybersecuritykit.symmetric.systems.linea
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -3682,9 +3683,9 @@ or <a class="reference internal" href="#cybersecuritykit.symmetric.systems.linea
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -3704,8 +3705,7 @@ or <a class="reference internal" href="#cybersecuritykit.symmetric.systems.linea
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -3718,7 +3718,7 @@ or <a class="reference internal" href="#cybersecuritykit.symmetric.systems.linea
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

@@ -87,7 +87,7 @@ bank's credential delegates to Alice's key, and nobody vouches for Mallory.
 
  .. code-block:: none
 
-    ComplianceResult(complies=True, used=(1, 0), supporters=frozenset({'POLICY', 'bank_key', 'alice_key'}), rounds=3)
+    ComplianceResult(complies=True, used=(1, 0), supporters=frozenset({'POLICY', 'alice_key', 'bank_key'}), rounds=3)
 
 
 
@@ -141,7 +141,7 @@ A worked solution is in :doc:`/exercises/access`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.023 seconds)
+   **Total running time of the script:** (0 minutes 0.075 seconds)
 
 
 .. _sphx_glr_download_api_gallery_access_policies_plot_15_blaze_policymaker_trust_management.py:

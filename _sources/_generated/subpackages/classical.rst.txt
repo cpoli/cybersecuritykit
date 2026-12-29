@@ -1,5 +1,8 @@
-cybersecuritykit.classical
-==========================
+cybersecuritykit.classical: Classical ciphers and their cryptanalysis
+=====================================================================
+
+.. image:: /_static/images/readme_classical.png
+   :align: center
 
 Substitution and transposition ciphers, frequency analysis, Kasiski and the index of coincidence, rotor machines, and Shannon's perfect secrecy and unicity distance.
 
@@ -17,6 +20,12 @@ Substitution and transposition ciphers, frequency analysis, Kasiski and the inde
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/classical
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/classical

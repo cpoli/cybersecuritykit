@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.967960Z",
+      "created": "2026-12-29T04:27:47.775788Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.967960Z",
+      "last_modified": "2026-12-29T04:27:44.236163Z",
       "mimetype": null,
       "name": "plot_02_hill.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/digraphic/plot_02_hill.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.967831Z",
+      "created": "2026-12-29T04:27:47.775478Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.967831Z",
+      "last_modified": "2026-12-29T04:27:44.235732Z",
       "mimetype": null,
       "name": "plot_01_playfair.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/digraphic/plot_01_playfair.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T06:32:24.996232Z",
+  "created": "2026-12-29T04:27:47.775788Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T06:32:24.996520Z",
+  "last_modified": "2026-12-29T04:27:47.775788Z",
   "mimetype": null,
   "name": "digraphic",
   "path": "jupyterlite_contents/api/gallery/classical/digraphic",

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.088** total execution time for 1 file **from api/gallery/auth/breach**:
+**00:00.212** total execution time for 1 file **from api/gallery/auth/breach**:
 
 .. container::
 
@@ -33,5 +33,5 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_auth_breach_plot_16_juels_rivest_honeywords.py` (``plot_16_juels_rivest_honeywords.py``)
-     - 00:00.088
+     - 00:00.212
      - 0.0

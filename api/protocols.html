@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -11,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/api/protocols.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="cybersecuritykit.protocols hub · History · Examples · API reference Security protocols: key exchange, authentication, and the attacks on them. Key exchange, authentication and secure-channel protoc..." />
+<meta property="og:description" content="cybersecuritykit.protocols hub · History · Examples · Exercises · API reference Security protocols: key exchange, authentication, and the attacks on them. Key exchange, authentication and secure-ch..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="cybersecuritykit.protocols hub · History · Examples · API reference Security protocols: key exchange, authentication, and the attacks on them. Key exchange, authentication and secure-channel protoc..." />
+<meta name="description" content="cybersecuritykit.protocols hub · History · Examples · Exercises · API reference Security protocols: key exchange, authentication, and the attacks on them. Key exchange, authentication and secure-ch..." />
 
     <title>cybersecuritykit.protocols &#8212; cybersecuritykit</title>
   
@@ -34,32 +33,32 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
-    <script src="../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../_static/documentation_options.js?v=95e61db4"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/protocols';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
@@ -70,6 +69,7 @@
     <link rel="next" title="cybersecuritykit.auth" href="auth.html" />
     <link rel="prev" title="cybersecuritykit.pqc" href="pqc.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -93,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -108,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -119,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -211,10 +212,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -222,15 +223,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -267,16 +268,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -290,7 +291,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -360,15 +361,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -403,7 +404,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -419,7 +420,7 @@
 <li class="toctree-l1"><a class="reference internal" href="classical.html">cybersecuritykit.classical</a></li>
 <li class="toctree-l1"><a class="reference internal" href="symmetric.html">cybersecuritykit.symmetric</a></li>
 <li class="toctree-l1"><a class="reference internal" href="pqc.html">cybersecuritykit.pqc</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">cybersecuritykit.protocols</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="auth.html">cybersecuritykit.auth</a></li>
 <li class="toctree-l1"><a class="reference internal" href="access.html">cybersecuritykit.access</a></li>
 <li class="toctree-l1"><a class="reference internal" href="software.html">cybersecuritykit.software</a></li>
@@ -466,7 +467,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -492,7 +493,7 @@
   <section id="cybersecuritykit-protocols">
 <h1>cybersecuritykit.protocols<a class="headerlink" href="#cybersecuritykit-protocols" title="Link to this heading">#</a></h1>
 <div class="subpkg-nav docutils container">
-<p><a class="reference internal" href="../_generated/subpackages/protocols.html"><span class="doc">cybersecuritykit.protocols hub</span></a> · <a class="reference internal" href="../history/protocols_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/protocols/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
+<p><a class="reference internal" href="../_generated/subpackages/protocols.html"><span class="doc">cybersecuritykit.protocols hub</span></a> · <a class="reference internal" href="../history/protocols_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/protocols/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="../exercises/protocols.html"><span class="doc">Exercises</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
 </div>
 <p id="module-cybersecuritykit.protocols">Security protocols: key exchange, authentication, and the attacks on them.</p>
 <p>Key exchange, authentication and secure-channel protocols, the formal methods
@@ -2078,11 +2079,11 @@ the RSA encryption standard PKCS #1”, CRYPTO 1998, LNCS 1462, pp. 1-12.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">96</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;!&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"!"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">bleichenbacher_attack</span><span class="p">(</span>
 <span class="gp">... </span>    <span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_conforming</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">x</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">success</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">message</span>
-<span class="go">(True, b&#39;!&#39;)</span>
+<span class="go">(True, b'!')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2098,7 +2099,7 @@ padding bytes and a zero separator, as <a class="reference internal" href="#cybe
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_conforming</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;x&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_conforming</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"x"</span><span class="p">))</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2161,9 +2162,9 @@ padding string <span class="math notranslate nohighlight">\(PS\)</span> is at le
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hi&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_encrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hi"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">pkcs1_decrypt</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span>
-<span class="go">b&#39;hi&#39;</span>
+<span class="go">b'hi'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2289,8 +2290,8 @@ the protocol models but not secure.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">keys</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">rsa_keygen</span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">s</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">rsa_sign</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hello&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">rsa_verify</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hello&quot;</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">s</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">rsa_sign</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">private</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hello"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">rsa_verify</span><span class="p">(</span><span class="n">keys</span><span class="o">.</span><span class="n">public</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hello"</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2512,7 +2513,7 @@ the attacker answers with the compromised key.</p>
 <span class="go">True</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stamped</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">needham_schroeder</span><span class="p">(</span><span class="n">timestamps</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">denning_sacco_replay</span><span class="p">(</span><span class="n">stamped</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">86_400</span><span class="p">)</span><span class="o">.</span><span class="n">reason</span>
-<span class="go">&#39;stale timestamp&#39;</span>
+<span class="go">'stale timestamp'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2576,10 +2577,10 @@ slow string-to-key function (see blockchainkit for PBKDF2 and scrypt).</p>
 <dd><p>Build a service request: the ticket plus a fresh authenticator stamped <code class="docutils literal notranslate"><span class="pre">now</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_realm</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;pw&quot;</span><span class="p">},</span> <span class="p">[</span><span class="s2">&quot;files&quot;</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">ticket</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_login</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;pw&quot;</span><span class="p">,</span> <span class="s2">&quot;files&quot;</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">ticket</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_realm</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"pw"</span><span class="p">},</span> <span class="p">[</span><span class="s2">"files"</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">ticket</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_login</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"pw"</span><span class="p">,</span> <span class="s2">"files"</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">ticket</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_ap_request</span><span class="p">(</span><span class="n">ticket</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">service</span>
-<span class="go">&#39;files&#39;</span>
+<span class="go">'files'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2604,10 +2605,10 @@ slow string-to-key function (see blockchainkit for PBKDF2 and scrypt).</p>
 it cannot open the AS reply and the login stops after two messages.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_realm</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;pw&quot;</span><span class="p">},</span> <span class="p">[</span><span class="s2">&quot;files&quot;</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_login</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;pw&quot;</span><span class="p">,</span> <span class="s2">&quot;files&quot;</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">granted</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_realm</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"pw"</span><span class="p">},</span> <span class="p">[</span><span class="s2">"files"</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_login</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"pw"</span><span class="p">,</span> <span class="s2">"files"</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">granted</span>
 <span class="go">True</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_login</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;guess&quot;</span><span class="p">,</span> <span class="s2">&quot;files&quot;</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">granted</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_login</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"guess"</span><span class="p">,</span> <span class="s2">"files"</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">granted</span>
 <span class="go">False</span>
 </pre></div>
 </div>
@@ -2652,9 +2653,9 @@ pp. 191-202.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_realm</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;pw&quot;</span><span class="p">},</span> <span class="p">[</span><span class="s2">&quot;files&quot;</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_realm</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"pw"</span><span class="p">},</span> <span class="p">[</span><span class="s2">"files"</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">realm</span><span class="o">.</span><span class="n">lifetime</span>
-<span class="go">(&#39;EXAMPLE.TEST&#39;, 3600)</span>
+<span class="go">('EXAMPLE.TEST', 3600)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2669,11 +2670,11 @@ authenticator for a different client, a timestamp outside the skew,
 and any authenticator already in its replay cache.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_realm</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;pw&quot;</span><span class="p">},</span> <span class="p">[</span><span class="s2">&quot;files&quot;</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">ticket</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_login</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;pw&quot;</span><span class="p">,</span> <span class="s2">&quot;files&quot;</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">ticket</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">realm</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_realm</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"pw"</span><span class="p">},</span> <span class="p">[</span><span class="s2">"files"</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">ticket</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_login</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"pw"</span><span class="p">,</span> <span class="s2">"files"</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">ticket</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">request</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_ap_request</span><span class="p">(</span><span class="n">ticket</span><span class="p">,</span> <span class="n">now</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">v</span><span class="o">.</span><span class="n">reason</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_serve</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">&quot;files&quot;</span><span class="p">,</span> <span class="p">[(</span><span class="mi">6</span><span class="p">,</span> <span class="n">request</span><span class="p">),</span> <span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="n">request</span><span class="p">)])]</span>
-<span class="go">[&#39;accepted&#39;, &#39;replayed authenticator&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">v</span><span class="o">.</span><span class="n">reason</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">protocols</span><span class="o">.</span><span class="n">kerberos_serve</span><span class="p">(</span><span class="n">realm</span><span class="p">,</span> <span class="s2">"files"</span><span class="p">,</span> <span class="p">[(</span><span class="mi">6</span><span class="p">,</span> <span class="n">request</span><span class="p">),</span> <span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="n">request</span><span class="p">)])]</span>
+<span class="go">['accepted', 'replayed authenticator']</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2775,10 +2776,10 @@ and Merritt describe).</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">words</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;123456&quot;</span><span class="p">,</span> <span class="s2">&quot;password&quot;</span><span class="p">,</span> <span class="s2">&quot;qwerty&quot;</span><span class="p">]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">(</span><span class="n">words</span><span class="p">,</span> <span class="s2">&quot;qwerty&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">recovered</span>
-<span class="go">&#39;qwerty&#39;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">protocols</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">(</span><span class="n">words</span><span class="p">,</span> <span class="s2">&quot;qwerty&quot;</span><span class="p">,</span> <span class="n">protocol</span><span class="o">=</span><span class="s2">&quot;eke&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">candidates</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">words</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"123456"</span><span class="p">,</span> <span class="s2">"password"</span><span class="p">,</span> <span class="s2">"qwerty"</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">(</span><span class="n">words</span><span class="p">,</span> <span class="s2">"qwerty"</span><span class="p">)</span><span class="o">.</span><span class="n">recovered</span>
+<span class="go">'qwerty'</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">protocols</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">(</span><span class="n">words</span><span class="p">,</span> <span class="s2">"qwerty"</span><span class="p">,</span> <span class="n">protocol</span><span class="o">=</span><span class="s2">"eke"</span><span class="p">)</span><span class="o">.</span><span class="n">candidates</span><span class="p">)</span>
 <span class="go">3</span>
 </pre></div>
 </div>
@@ -2791,9 +2792,9 @@ and Merritt describe).</p>
 <p>Both sides derive the same key only when the passwords match.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">eke_exchange</span><span class="p">(</span><span class="s2">&quot;swordfish&quot;</span><span class="p">,</span> <span class="s2">&quot;swordfish&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">agreed</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">eke_exchange</span><span class="p">(</span><span class="s2">"swordfish"</span><span class="p">,</span> <span class="s2">"swordfish"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">agreed</span>
 <span class="go">True</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">eke_exchange</span><span class="p">(</span><span class="s2">&quot;swordfish&quot;</span><span class="p">,</span> <span class="s2">&quot;Swordfish&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">agreed</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">eke_exchange</span><span class="p">(</span><span class="s2">"swordfish"</span><span class="p">,</span> <span class="s2">"Swordfish"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">agreed</span>
 <span class="go">False</span>
 </pre></div>
 </div>
@@ -2855,7 +2856,7 @@ from <span class="math notranslate nohighlight">\(g^{xy}\)</span>; M cannot comp
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">plain</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">signed_dh</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">plain</span><span class="o">.</span><span class="n">alice_peer</span><span class="p">,</span> <span class="n">plain</span><span class="o">.</span><span class="n">bob_peer</span><span class="p">,</span> <span class="n">plain</span><span class="o">.</span><span class="n">misbinding</span>
-<span class="go">(&#39;B&#39;, &#39;M&#39;, True)</span>
+<span class="go">('B', 'M', True)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">signed_dh</span><span class="p">(</span><span class="n">sigma</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">bob_peer</span> <span class="ow">is</span> <span class="kc">None</span>
 <span class="go">True</span>
 </pre></div>
@@ -2884,7 +2885,7 @@ knows. Encryption is perfect, so a term is derivable only by these rules.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Atom</span><span class="p">,</span> <span class="n">Enc</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">Atom</span><span class="p">,</span> <span class="n">protocols</span><span class="o">.</span><span class="n">Encrypted</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Pk</span><span class="p">,</span> <span class="n">Sk</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">PublicKey</span><span class="p">,</span> <span class="n">protocols</span><span class="o">.</span><span class="n">PrivateKey</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">dolev_yao</span><span class="p">({</span><span class="n">Enc</span><span class="p">(</span><span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;K&quot;</span><span class="p">),</span> <span class="n">Pk</span><span class="p">(</span><span class="s2">&quot;I&quot;</span><span class="p">)),</span> <span class="n">Sk</span><span class="p">(</span><span class="s2">&quot;I&quot;</span><span class="p">)},</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;K&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">dolev_yao</span><span class="p">({</span><span class="n">Enc</span><span class="p">(</span><span class="n">Atom</span><span class="p">(</span><span class="s2">"K"</span><span class="p">),</span> <span class="n">Pk</span><span class="p">(</span><span class="s2">"I"</span><span class="p">)),</span> <span class="n">Sk</span><span class="p">(</span><span class="s2">"I"</span><span class="p">)},</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">"K"</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">derivable</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">sizes</span>
 <span class="go">(True, (2, 3))</span>
 </pre></div>
@@ -2914,8 +2915,8 @@ initial size. Each round applies every rule once to the current set.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Atom</span><span class="p">,</span> <span class="n">Enc</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">Atom</span><span class="p">,</span> <span class="n">protocols</span><span class="o">.</span><span class="n">Encrypted</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">closed</span><span class="p">,</span> <span class="n">sizes</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">dolev_yao_closure</span><span class="p">({</span><span class="n">Enc</span><span class="p">(</span><span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;m&quot;</span><span class="p">),</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;k&quot;</span><span class="p">)),</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;k&quot;</span><span class="p">)})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;m&quot;</span><span class="p">)</span> <span class="ow">in</span> <span class="n">closed</span><span class="p">,</span> <span class="n">sizes</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">closed</span><span class="p">,</span> <span class="n">sizes</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">dolev_yao_closure</span><span class="p">({</span><span class="n">Enc</span><span class="p">(</span><span class="n">Atom</span><span class="p">(</span><span class="s2">"m"</span><span class="p">),</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">"k"</span><span class="p">)),</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">"k"</span><span class="p">)})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Atom</span><span class="p">(</span><span class="s2">"m"</span><span class="p">)</span> <span class="ow">in</span> <span class="n">closed</span><span class="p">,</span> <span class="n">sizes</span>
 <span class="go">(True, (2, 3))</span>
 </pre></div>
 </div>
@@ -2936,7 +2937,7 @@ initial size. Each round applies every rule once to the current set.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Atom</span><span class="p">,</span> <span class="n">Enc</span><span class="p">,</span> <span class="n">Pk</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">Atom</span><span class="p">,</span> <span class="n">protocols</span><span class="o">.</span><span class="n">Encrypted</span><span class="p">,</span> <span class="n">protocols</span><span class="o">.</span><span class="n">PublicKey</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">dolev_yao_derivable</span><span class="p">({</span><span class="n">Enc</span><span class="p">(</span><span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;Nb&quot;</span><span class="p">),</span> <span class="n">Pk</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">))},</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;Nb&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">dolev_yao_derivable</span><span class="p">({</span><span class="n">Enc</span><span class="p">(</span><span class="n">Atom</span><span class="p">(</span><span class="s2">"Nb"</span><span class="p">),</span> <span class="n">Pk</span><span class="p">(</span><span class="s2">"B"</span><span class="p">))},</span> <span class="n">Atom</span><span class="p">(</span><span class="s2">"Nb"</span><span class="p">))</span>
 <span class="go">False</span>
 </pre></div>
 </div>
@@ -2959,8 +2960,8 @@ initial size. Each round applies every rule once to the current set.</p>
 <dd><p>Right-nested pairing: <code class="docutils literal notranslate"><span class="pre">pair(x,</span> <span class="pre">y,</span> <span class="pre">z)</span></code> is <span class="math notranslate nohighlight">\(\langle x, \langle y, z\rangle\rangle\)</span>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">str</span><span class="p">(</span><span class="n">protocols</span><span class="o">.</span><span class="n">pair</span><span class="p">(</span><span class="n">protocols</span><span class="o">.</span><span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;Na&quot;</span><span class="p">),</span> <span class="n">protocols</span><span class="o">.</span><span class="n">Atom</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">)))</span>
-<span class="go">&#39;Na, A&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">str</span><span class="p">(</span><span class="n">protocols</span><span class="o">.</span><span class="n">pair</span><span class="p">(</span><span class="n">protocols</span><span class="o">.</span><span class="n">Atom</span><span class="p">(</span><span class="s2">"Na"</span><span class="p">),</span> <span class="n">protocols</span><span class="o">.</span><span class="n">Atom</span><span class="p">(</span><span class="s2">"A"</span><span class="p">)))</span>
+<span class="go">'Na, A'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2996,14 +2997,14 @@ responder believe the session key is fresh.</p>
 <dd><p>Apply the BAN rules to <code class="docutils literal notranslate"><span class="pre">assumptions</span></code> until nothing new follows, then check <code class="docutils literal notranslate"><span class="pre">goals</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span> <span class="k">as</span> <span class="n">p</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">session</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_key</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;Kab&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">session</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_key</span><span class="p">(</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"Kab"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">assumptions</span> <span class="o">=</span> <span class="p">[</span>
-<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_key</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;S&quot;</span><span class="p">,</span> <span class="s2">&quot;Kbs&quot;</span><span class="p">)),</span>
-<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_controls</span><span class="p">(</span><span class="s2">&quot;S&quot;</span><span class="p">,</span> <span class="n">session</span><span class="p">)),</span>
-<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_fresh</span><span class="p">(</span><span class="s2">&quot;T&quot;</span><span class="p">)),</span>
-<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_sees</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_encrypted</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">ban_and</span><span class="p">(</span><span class="s2">&quot;T&quot;</span><span class="p">,</span> <span class="n">session</span><span class="p">),</span> <span class="s2">&quot;Kbs&quot;</span><span class="p">)),</span>
+<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">"B"</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_key</span><span class="p">(</span><span class="s2">"B"</span><span class="p">,</span> <span class="s2">"S"</span><span class="p">,</span> <span class="s2">"Kbs"</span><span class="p">)),</span>
+<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">"B"</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_controls</span><span class="p">(</span><span class="s2">"S"</span><span class="p">,</span> <span class="n">session</span><span class="p">)),</span>
+<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">"B"</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_fresh</span><span class="p">(</span><span class="s2">"T"</span><span class="p">)),</span>
+<span class="gp">... </span>    <span class="n">p</span><span class="o">.</span><span class="n">ban_sees</span><span class="p">(</span><span class="s2">"B"</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">ban_encrypted</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">ban_and</span><span class="p">(</span><span class="s2">"T"</span><span class="p">,</span> <span class="n">session</span><span class="p">),</span> <span class="s2">"Kbs"</span><span class="p">)),</span>
 <span class="gp">... </span><span class="p">]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span><span class="o">.</span><span class="n">ban_analyze</span><span class="p">(</span><span class="n">assumptions</span><span class="p">,</span> <span class="p">[</span><span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">session</span><span class="p">)])</span><span class="o">.</span><span class="n">achieved</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span><span class="o">.</span><span class="n">ban_analyze</span><span class="p">(</span><span class="n">assumptions</span><span class="p">,</span> <span class="p">[</span><span class="n">p</span><span class="o">.</span><span class="n">ban_believes</span><span class="p">(</span><span class="s2">"B"</span><span class="p">,</span> <span class="n">session</span><span class="p">)])</span><span class="o">.</span><span class="n">achieved</span>
 <span class="go">(True,)</span>
 </pre></div>
 </div>
@@ -3223,9 +3224,9 @@ number of states visited.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">model_check</span><span class="p">(</span><span class="s2">&quot;nspk&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">attack_found</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">model_check</span><span class="p">(</span><span class="s2">"nspk"</span><span class="p">)</span><span class="o">.</span><span class="n">attack_found</span>
 <span class="go">True</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">model_check</span><span class="p">(</span><span class="s2">&quot;nsl&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">attack_found</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">model_check</span><span class="p">(</span><span class="s2">"nsl"</span><span class="p">)</span><span class="o">.</span><span class="n">attack_found</span>
 <span class="go">False</span>
 </pre></div>
 </div>
@@ -3322,7 +3323,7 @@ their Finished messages, so the rewritten offer is detected.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">ssl_negotiate</span><span class="p">(</span><span class="n">version</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">chosen</span>
-<span class="go">&#39;DHE_RSA_EXPORT_DES40_SHA&#39;</span>
+<span class="go">'DHE_RSA_EXPORT_DES40_SHA'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">ssl_negotiate</span><span class="p">(</span><span class="n">version</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">detected</span>
 <span class="go">True</span>
 </pre></div>
@@ -3380,7 +3381,7 @@ whether the prefix was injected or the server aborted.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">tls_renegotiation</span><span class="p">()</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">injected</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">server_stream</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;GET /transfer?to=mallory&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">injected</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">server_stream</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="sa">b</span><span class="s2">"GET /transfer?to=mallory"</span><span class="p">)</span>
 <span class="go">(True, True)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">tls_renegotiation</span><span class="p">(</span><span class="n">secure_renegotiation</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">aborted</span>
 <span class="go">True</span>
@@ -3448,10 +3449,10 @@ application secret each side derived (empty after an abort).</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">ok</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">tls13_handshake</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">ok</span><span class="o">.</span><span class="n">completed</span><span class="p">,</span> <span class="n">ok</span><span class="o">.</span><span class="n">client_secret</span> <span class="o">==</span> <span class="n">ok</span><span class="o">.</span><span class="n">server_secret</span>
 <span class="go">(True, True)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">tls13_handshake</span><span class="p">(</span><span class="s2">&quot;downgrade&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">detected</span>
-<span class="go">&#39;downgrade sentinel&#39;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">tls13_handshake</span><span class="p">(</span><span class="s2">&quot;key_share&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">detected</span>
-<span class="go">&#39;CertificateVerify&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">tls13_handshake</span><span class="p">(</span><span class="s2">"downgrade"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">detected</span>
+<span class="go">'downgrade sentinel'</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">tls13_handshake</span><span class="p">(</span><span class="s2">"key_share"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">detected</span>
+<span class="go">'CertificateVerify'</span>
 </pre></div>
 </div>
 <p class="rubric">References</p>
@@ -3504,7 +3505,7 @@ and the number of Diffie-Hellman ratchet steps.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">session</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">double_ratchet</span><span class="p">(</span><span class="s2">&quot;AABBA&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">session</span> <span class="o">=</span> <span class="n">protocols</span><span class="o">.</span><span class="n">double_ratchet</span><span class="p">(</span><span class="s2">"AABBA"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">all</span><span class="p">(</span><span class="n">session</span><span class="o">.</span><span class="n">decrypted</span><span class="p">),</span> <span class="n">session</span><span class="o">.</span><span class="n">dh_steps</span>
 <span class="go">(True, 3)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">m</span><span class="o">.</span><span class="n">chain_index</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">session</span><span class="o">.</span><span class="n">messages</span><span class="p">]</span>
@@ -3542,7 +3543,7 @@ chain keys that produced them were overwritten.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">protocols</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">ratchet_compromise</span><span class="p">(</span><span class="s2">&quot;AABBBAAB&quot;</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">decryptable</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">ratchet_compromise</span><span class="p">(</span><span class="s2">"AABBBAAB"</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">decryptable</span>
 <span class="go">(False, False, False, True, True, False, False, False)</span>
 </pre></div>
 </div>
@@ -3632,7 +3633,7 @@ keystream, and the plaintext the attacker recovered, if any.</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">nonces</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">reused</span>
 <span class="go">((1, 2, 1, 2), ((0, 2), (1, 3)))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">recovered</span>
-<span class="go">b&#39;POST /login.test password=correct-horse!&#39;</span>
+<span class="go">b'POST /login.test password=correct-horse!'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">protocols</span><span class="o">.</span><span class="n">krack_attack</span><span class="p">(</span><span class="n">patched</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">reused</span>
 <span class="go">()</span>
 </pre></div>
@@ -3736,7 +3737,7 @@ is sound in structure but not a vetted AEAD such as AES-GCM.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">hkdf</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">hkdf</span><span class="p">(</span><span class="nb">bytes</span><span class="p">(</span><span class="mi">22</span><span class="p">),</span> <span class="n">length</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()</span>
-<span class="go">&#39;a51460fa6691f532&#39;</span>
+<span class="go">'a51460fa6691f532'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3762,7 +3763,7 @@ is sound in structure but not a vetted AEAD such as AES-GCM.</p>
 what a key-reinstallation attack exploits.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">keystream</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">keystream</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;key&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;nonce&quot;</span><span class="p">,</span> <span class="mi">40</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">keystream</span><span class="p">(</span><span class="sa">b</span><span class="s2">"key"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"nonce"</span><span class="p">,</span> <span class="mi">40</span><span class="p">))</span>
 <span class="go">40</span>
 </pre></div>
 </div>
@@ -3806,8 +3807,8 @@ what a key-reinstallation attack exploits.</p>
 <dd><p>Concatenate fields with 4-byte length prefixes, so the split is unambiguous.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">pack</span><span class="p">,</span> <span class="n">unpack</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">unpack</span><span class="p">(</span><span class="n">pack</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;Na&quot;</span><span class="p">))</span>
-<span class="go">(b&#39;A&#39;, b&#39;&#39;, b&#39;Na&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">unpack</span><span class="p">(</span><span class="n">pack</span><span class="p">(</span><span class="sa">b</span><span class="s2">"A"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">""</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"Na"</span><span class="p">))</span>
+<span class="go">(b'A', b'', b'Na')</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3826,8 +3827,8 @@ what a key-reinstallation attack exploits.</p>
 <dd><p>Encrypt and authenticate <code class="docutils literal notranslate"><span class="pre">plaintext</span></code>; the box carries its nonce.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">open_box</span><span class="p">,</span> <span class="n">seal_box</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">open_box</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;k&quot;</span><span class="p">,</span> <span class="n">seal_box</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;k&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hello&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;n&quot;</span><span class="p">))</span>
-<span class="go">b&#39;hello&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">open_box</span><span class="p">(</span><span class="sa">b</span><span class="s2">"k"</span><span class="p">,</span> <span class="n">seal_box</span><span class="p">(</span><span class="sa">b</span><span class="s2">"k"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hello"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"n"</span><span class="p">))</span>
+<span class="go">b'hello'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3869,7 +3870,7 @@ what a key-reinstallation attack exploits.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">encode_int</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">encode_int</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span> <span class="n">encode_int</span><span class="p">(</span><span class="mi">258</span><span class="p">)</span>
-<span class="go">(b&#39;\x00&#39;, b&#39;\x01\x02&#39;)</span>
+<span class="go">(b'\x00', b'\x01\x02')</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3888,8 +3889,8 @@ what a key-reinstallation attack exploits.</p>
 <dd><p>Number <code class="docutils literal notranslate"><span class="pre">(sender,</span> <span class="pre">receiver,</span> <span class="pre">label)</span></code> triples from 1 into protocol messages.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.protocols.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">transcript</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">transcript</span><span class="p">([(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;g^a&quot;</span><span class="p">)])[</span><span class="mi">0</span><span class="p">]</span>
-<span class="go">ProtocolMessage(step=1, sender=&#39;A&#39;, receiver=&#39;B&#39;, label=&#39;g^a&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">transcript</span><span class="p">([(</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"g^a"</span><span class="p">)])[</span><span class="mi">0</span><span class="p">]</span>
+<span class="go">ProtocolMessage(step=1, sender='A', receiver='B', label='g^a')</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -4037,7 +4038,7 @@ Long labels are wrapped.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -4440,9 +4441,9 @@ Long labels are wrapped.</p>
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -4462,8 +4463,7 @@ Long labels are wrapped.</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -4476,7 +4476,7 @@ Long labels are wrapped.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -11,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/api/detection.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="cybersecuritykit.detection hub · History · Examples · API reference Intrusion detection: signatures, anomalies, and the statistics of alarms. Signature matching with Aho-Corasick and Boyer-Moore, S..." />
+<meta property="og:description" content="cybersecuritykit.detection hub · History · Examples · Exercises · API reference Intrusion detection: signatures, anomalies, and the statistics of alarms. Signature matching with Aho-Corasick and Bo..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="cybersecuritykit.detection hub · History · Examples · API reference Intrusion detection: signatures, anomalies, and the statistics of alarms. Signature matching with Aho-Corasick and Boyer-Moore, S..." />
+<meta name="description" content="cybersecuritykit.detection hub · History · Examples · Exercises · API reference Intrusion detection: signatures, anomalies, and the statistics of alarms. Signature matching with Aho-Corasick and Bo..." />
 
     <title>cybersecuritykit.detection &#8212; cybersecuritykit</title>
   
@@ -34,32 +33,32 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
-    <script src="../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../_static/documentation_options.js?v=95e61db4"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/detection';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
@@ -70,6 +69,7 @@
     <link rel="next" title="cybersecuritykit.privacy" href="privacy.html" />
     <link rel="prev" title="cybersecuritykit.network" href="network.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -93,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -108,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -119,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -211,10 +212,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -222,15 +223,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -267,16 +268,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -290,7 +291,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -360,15 +361,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -403,7 +404,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -426,7 +427,7 @@
 <li class="toctree-l1"><a class="reference internal" href="sidechannel.html">cybersecuritykit.sidechannel</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware.html">cybersecuritykit.malware</a></li>
 <li class="toctree-l1"><a class="reference internal" href="network.html">cybersecuritykit.network</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">cybersecuritykit.detection</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">cybersecuritykit.detection</a></li>
 <li class="toctree-l1"><a class="reference internal" href="privacy.html">cybersecuritykit.privacy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="risk.html">cybersecuritykit.risk</a></li>
 </ul>
@@ -466,7 +467,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -492,7 +493,7 @@
   <section id="cybersecuritykit-detection">
 <h1>cybersecuritykit.detection<a class="headerlink" href="#cybersecuritykit-detection" title="Link to this heading">#</a></h1>
 <div class="subpkg-nav docutils container">
-<p><a class="reference internal" href="../_generated/subpackages/detection.html"><span class="doc">cybersecuritykit.detection hub</span></a> · <a class="reference internal" href="../history/detection_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/detection/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
+<p><a class="reference internal" href="../_generated/subpackages/detection.html"><span class="doc">cybersecuritykit.detection hub</span></a> · <a class="reference internal" href="../history/detection_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/detection/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="../exercises/detection.html"><span class="doc">Exercises</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
 </div>
 <p id="module-cybersecuritykit.detection">Intrusion detection: signatures, anomalies, and the statistics of alarms.</p>
 <p>Signature matching with Aho-Corasick and Boyer-Moore, Snort-like rules and
@@ -2203,7 +2204,7 @@ of its failure state.</p>
 bibliographic search”, <em>Communications of the ACM</em> 18(6), 333-340, 1975.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">([</span><span class="sa">b</span><span class="s2">&quot;he&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;she&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;his&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hers&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">([</span><span class="sa">b</span><span class="s2">"he"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"she"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"his"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hers"</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span><span class="o">.</span><span class="n">states</span>
 <span class="go">10</span>
 </pre></div>
@@ -2219,10 +2220,10 @@ at least one earlier goto move, so <code class="docutils literal notranslate"><s
 many keywords there are.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">([</span><span class="sa">b</span><span class="s2">&quot;he&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;she&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;his&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hers&quot;</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick_search</span><span class="p">(</span><span class="n">machine</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;ushers&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">([</span><span class="sa">b</span><span class="s2">"he"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"she"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"his"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hers"</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick_search</span><span class="p">(</span><span class="n">machine</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"ushers"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">m</span><span class="o">.</span><span class="n">start</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">pattern</span><span class="p">)</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">matches</span><span class="p">]</span>
-<span class="go">[(1, b&#39;she&#39;), (2, b&#39;he&#39;), (2, b&#39;hers&#39;)]</span>
+<span class="go">[(1, b'she'), (2, b'he'), (2, b'hers')]</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2246,7 +2247,7 @@ many keywords there are.</p>
 bad-character rule shifts the window by <code class="docutils literal notranslate"><span class="pre">j</span> <span class="pre">-</span> <span class="pre">table.get(c,</span> <span class="pre">-1)</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">bad_character_table</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;abca&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">bad_character_table</span><span class="p">(</span><span class="sa">b</span><span class="s2">"abca"</span><span class="p">)</span>
 <span class="go">{97: 3, 98: 1, 99: 2}</span>
 </pre></div>
 </div>
@@ -2287,8 +2288,8 @@ by the pattern’s period, so overlapping occurrences are found.</p>
 <em>Communications of the ACM</em> 20(10), 762-772, 1977.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;HERE IS A SIMPLE EXAMPLE&quot;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">boyer_moore</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;EXAMPLE&quot;</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"HERE IS A SIMPLE EXAMPLE"</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">boyer_moore</span><span class="p">(</span><span class="sa">b</span><span class="s2">"EXAMPLE"</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">starts</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">steps</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">text</span><span class="p">)</span>
 <span class="go">((17,), True)</span>
 </pre></div>
@@ -2304,7 +2305,7 @@ by the pattern’s period, so overlapping occurrences are found.</p>
 the shift after a full match, the period of the pattern.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">good_suffix_table</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;abab&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">good_suffix_table</span><span class="p">(</span><span class="sa">b</span><span class="s2">"abab"</span><span class="p">)</span>
 <span class="go">(2, 2, 2, 4, 1)</span>
 </pre></div>
 </div>
@@ -2326,7 +2327,7 @@ the shift after a full match, the period of the pattern.</p>
 <code class="docutils literal notranslate"><span class="pre">len(text)</span> <span class="pre">-</span> <span class="pre">len(pattern)</span> <span class="pre">+</span> <span class="pre">1</span></code> alignments.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">naive_search</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;aa&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;aaaa&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">naive_search</span><span class="p">(</span><span class="sa">b</span><span class="s2">"aa"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"aaaa"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">starts</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">steps</span>
 <span class="go">((0, 1, 2), 6)</span>
 </pre></div>
@@ -2382,10 +2383,10 @@ repeatable), <code class="docutils literal notranslate"><span class="pre">nocase
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">parse_rule</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="s1">&#39;alert tcp any any -&gt; 203.0.113.0/24 80 (msg:&quot;toy probe&quot;; content:&quot;|de ad|&quot;; sid:1;)&#39;</span>
+<span class="gp">... </span>    <span class="s1">'alert tcp any any -&gt; 203.0.113.0/24 80 (msg:"toy probe"; content:"|de ad|"; sid:1;)'</span>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span><span class="o">.</span><span class="n">dst</span><span class="p">,</span> <span class="n">rule</span><span class="o">.</span><span class="n">dport</span><span class="p">,</span> <span class="n">rule</span><span class="o">.</span><span class="n">contents</span><span class="p">,</span> <span class="n">rule</span><span class="o">.</span><span class="n">sid</span>
-<span class="go">(&#39;203.0.113.0/24&#39;, &#39;80&#39;, (b&#39;\xde\xad&#39;,), 1)</span>
+<span class="go">('203.0.113.0/24', '80', (b'\xde\xad',), 1)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2396,9 +2397,9 @@ repeatable), <code class="docutils literal notranslate"><span class="pre">nocase
 <dd><p>Whether <code class="docutils literal notranslate"><span class="pre">packet</span></code> fires <code class="docutils literal notranslate"><span class="pre">rule</span></code>: header test, then every content.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">parse_rule</span><span class="p">(</span><span class="s1">&#39;alert tcp any any -&gt; any 80 (msg:&quot;syn&quot;; flags:S;)&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">rule_matches</span><span class="p">(</span><span class="n">rule</span><span class="p">,</span> <span class="n">network</span><span class="o">.</span><span class="n">Packet</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">&quot;192.0.2.1&quot;</span><span class="p">,</span> <span class="s2">&quot;203.0.113.1&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span>
-<span class="gp">... </span>                                            <span class="mi">40000</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="s2">&quot;S&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">parse_rule</span><span class="p">(</span><span class="s1">'alert tcp any any -&gt; any 80 (msg:"syn"; flags:S;)'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">rule_matches</span><span class="p">(</span><span class="n">rule</span><span class="p">,</span> <span class="n">network</span><span class="o">.</span><span class="n">Packet</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">"192.0.2.1"</span><span class="p">,</span> <span class="s2">"203.0.113.1"</span><span class="p">,</span> <span class="s2">"tcp"</span><span class="p">,</span>
+<span class="gp">... </span>                                            <span class="mi">40000</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="s2">"S"</span><span class="p">))</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2439,10 +2440,10 @@ repeatable), <code class="docutils literal notranslate"><span class="pre">nocase
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">trace</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">20.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="s1">&#39;alert tcp any any -&gt; any 80 (msg:&quot;news&quot;; content:&quot;GET /news&quot;;)&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="s1">'alert tcp any any -&gt; any 80 (msg:"news"; content:"GET /news";)'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">snort</span><span class="p">(</span><span class="n">trace</span><span class="p">,</span> <span class="p">[</span><span class="n">rule</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">alert</span><span class="o">.</span><span class="n">kind</span> <span class="k">for</span> <span class="n">alert</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">alerts</span><span class="p">}</span>
-<span class="go">{&#39;news&#39;}</span>
+<span class="go">{'news'}</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2472,8 +2473,8 @@ in it executes.</p>
 Tokens come in the order of their first occurrence in the first sample.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">extract_tokens</span><span class="p">([</span><span class="sa">b</span><span class="s2">&quot;xxABCDyyEFG&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;EFGzzABCDw&quot;</span><span class="p">])</span>
-<span class="go">(b&#39;ABCD&#39;, b&#39;EFG&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">extract_tokens</span><span class="p">([</span><span class="sa">b</span><span class="s2">"xxABCDyyEFG"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"EFGzzABCDw"</span><span class="p">])</span>
+<span class="go">(b'ABCD', b'EFG')</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2513,7 +2514,7 @@ Privacy</em>, 226-241, 2005.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">worms</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">polymorphic_worm</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">benign</span> <span class="o">=</span> <span class="p">[</span><span class="sa">b</span><span class="s2">&quot;GET /index.html HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">benign</span> <span class="o">=</span> <span class="p">[</span><span class="sa">b</span><span class="s2">"GET /index.html HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">"</span><span class="p">]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">signature</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">polygraph_signature</span><span class="p">(</span><span class="n">worms</span><span class="p">,</span> <span class="n">benign</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">signature</span><span class="o">.</span><span class="n">false_negatives</span><span class="p">,</span> <span class="n">signature</span><span class="o">.</span><span class="n">false_positives</span>
 <span class="go">(0.0, 0.0)</span>
@@ -2531,7 +2532,7 @@ token, more filler, a second fixed token, and the HTTP trailer for
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">polymorphic_worm</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">!=</span> <span class="n">b</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;GET /toy.cgi?q=&quot;</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;</span><span class="se">\xde\xad\xbe\xef</span><span class="s2">&quot;</span> <span class="ow">in</span> <span class="n">b</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">!=</span> <span class="n">b</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="sa">b</span><span class="s2">"GET /toy.cgi?q="</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\xde\xad\xbe\xef</span><span class="s2">"</span> <span class="ow">in</span> <span class="n">b</span>
 <span class="go">(True, True, True)</span>
 </pre></div>
 </div>
@@ -2554,9 +2555,9 @@ token, more filler, a second fixed token, and the HTTP trailer for
 <dd><p>Whether <code class="docutils literal notranslate"><span class="pre">payload</span></code> matches a signature of the given kind.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">signature_matches</span><span class="p">(</span><span class="s2">&quot;subsequence&quot;</span><span class="p">,</span> <span class="p">(</span><span class="sa">b</span><span class="s2">&quot;AB&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;CD&quot;</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;CD..AB&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">signature_matches</span><span class="p">(</span><span class="s2">"subsequence"</span><span class="p">,</span> <span class="p">(</span><span class="sa">b</span><span class="s2">"AB"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"CD"</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"CD..AB"</span><span class="p">)</span>
 <span class="go">False</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">signature_matches</span><span class="p">(</span><span class="s2">&quot;conjunction&quot;</span><span class="p">,</span> <span class="p">(</span><span class="sa">b</span><span class="s2">&quot;AB&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;CD&quot;</span><span class="p">),</span> <span class="sa">b</span><span class="s2">&quot;CD..AB&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">signature_matches</span><span class="p">(</span><span class="s2">"conjunction"</span><span class="p">,</span> <span class="p">(</span><span class="sa">b</span><span class="s2">"AB"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"CD"</span><span class="p">),</span> <span class="sa">b</span><span class="s2">"CD..AB"</span><span class="p">)</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2694,11 +2695,11 @@ self for Unix processes”, <em>IEEE Symposium on Security and Privacy</em>,
 <p class="rubric">Examples</p>
 <p>The worked example of Forrest et al. (1996), with lookahead 3:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">calls</span> <span class="o">=</span> <span class="p">(</span><span class="s2">&quot;open&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;mmap&quot;</span><span class="p">,</span> <span class="s2">&quot;mmap&quot;</span><span class="p">,</span> <span class="s2">&quot;open&quot;</span><span class="p">,</span> <span class="s2">&quot;getrlimit&quot;</span><span class="p">,</span> <span class="s2">&quot;mmap&quot;</span><span class="p">,</span> <span class="s2">&quot;close&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">calls</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"open"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">,</span> <span class="s2">"mmap"</span><span class="p">,</span> <span class="s2">"mmap"</span><span class="p">,</span> <span class="s2">"open"</span><span class="p">,</span> <span class="s2">"getrlimit"</span><span class="p">,</span> <span class="s2">"mmap"</span><span class="p">,</span> <span class="s2">"close"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">model</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">ngram_model</span><span class="p">([</span><span class="n">detection</span><span class="o">.</span><span class="n">SyscallTrace</span><span class="p">(</span><span class="n">calls</span><span class="p">)],</span> <span class="n">n</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">model</span><span class="p">)</span>
 <span class="go">17</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">odd</span> <span class="o">=</span> <span class="p">(</span><span class="s2">&quot;open&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;mmap&quot;</span><span class="p">,</span> <span class="s2">&quot;open&quot;</span><span class="p">,</span> <span class="s2">&quot;open&quot;</span><span class="p">,</span> <span class="s2">&quot;getrlimit&quot;</span><span class="p">,</span> <span class="s2">&quot;mmap&quot;</span><span class="p">,</span> <span class="s2">&quot;close&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">odd</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"open"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">,</span> <span class="s2">"mmap"</span><span class="p">,</span> <span class="s2">"open"</span><span class="p">,</span> <span class="s2">"open"</span><span class="p">,</span> <span class="s2">"getrlimit"</span><span class="p">,</span> <span class="s2">"mmap"</span><span class="p">,</span> <span class="s2">"close"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">ngram_score</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">detection</span><span class="o">.</span><span class="n">SyscallTrace</span><span class="p">(</span><span class="n">odd</span><span class="p">))</span><span class="o">.</span><span class="n">mismatches</span>
 <span class="go">4</span>
 </pre></div>
@@ -2755,7 +2756,7 @@ self for Unix processes”, <em>IEEE Symposium on Security and Privacy</em>,
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">trace</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">syscall_trace</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">trace</span><span class="o">.</span><span class="n">calls</span><span class="p">[:</span><span class="mi">3</span><span class="p">],</span> <span class="n">trace</span><span class="o">.</span><span class="n">calls</span><span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="p">:]</span>
-<span class="go">((&#39;execve&#39;, &#39;brk&#39;, &#39;open&#39;), (&#39;close&#39;, &#39;exit&#39;))</span>
+<span class="go">(('execve', 'brk', 'open'), ('close', 'exit'))</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3079,7 +3080,7 @@ schemes”, <em>Biometrika</em> 41, 100-115, 1954.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">30.0</span><span class="p">,</span> <span class="mf">10.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">flood</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">syn_flood_traffic</span><span class="p">(</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">duration</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">flood</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">syn_flood_traffic</span><span class="p">(</span><span class="s2">"203.0.113.10"</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">duration</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span>
 <span class="gp">... </span>                                  <span class="n">rate</span><span class="o">=</span><span class="mf">50.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">syn_fin_cusum</span><span class="p">(</span><span class="n">normal</span><span class="p">)</span><span class="o">.</span><span class="n">detected</span>
 <span class="go">False</span>
@@ -3130,10 +3131,10 @@ Security and Privacy</em>, 211-225, 2004.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">targets</span> <span class="o">=</span> <span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">host_address</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">40</span><span class="p">)]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">445</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">445</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">threshold_random_walk</span><span class="p">(</span><span class="n">scan</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">scanners</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">decisions</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">attempts</span>
-<span class="go">((&#39;198.51.100.7&#39;,), 4)</span>
+<span class="go">(('198.51.100.7',), 4)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3206,10 +3207,10 @@ either direction, belong to one flow.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">22</span><span class="p">,</span> <span class="mi">80</span><span class="p">],</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"203.0.113.10"</span><span class="p">],</span> <span class="p">[</span><span class="mi">22</span><span class="p">,</span> <span class="mi">80</span><span class="p">],</span>
 <span class="gp">... </span>                            <span class="n">open_ports</span><span class="o">=</span><span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">((</span><span class="n">flow</span><span class="o">.</span><span class="n">resp_port</span><span class="p">,</span> <span class="n">flow</span><span class="o">.</span><span class="n">state</span><span class="p">)</span> <span class="k">for</span> <span class="n">flow</span> <span class="ow">in</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span><span class="n">scan</span><span class="p">))</span>
-<span class="go">[(22, &#39;REJ&#39;), (80, &#39;RSTO&#39;)]</span>
+<span class="go">[(22, 'REJ'), (80, 'RSTO')]</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3254,10 +3255,10 @@ records from sensor <code class="docutils literal notranslate"><span class="pre"
 7th USENIX Security Symposium, 1998).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">31</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"203.0.113.10"</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">31</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">bro</span><span class="p">(</span><span class="n">scan</span><span class="p">,</span> <span class="n">scan_threshold</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">alert</span><span class="o">.</span><span class="n">src</span><span class="p">,</span> <span class="n">alert</span><span class="o">.</span><span class="n">kind</span><span class="p">)</span> <span class="k">for</span> <span class="n">alert</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">notices</span><span class="p">]</span>
-<span class="go">[(&#39;198.51.100.7&#39;, &#39;PortScan&#39;)]</span>
+<span class="go">[('198.51.100.7', 'PortScan')]</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3295,10 +3296,10 @@ excluded; a host is an attacker if any connection it opened is not benign.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">20.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">targets</span> <span class="o">=</span> <span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">host_address</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">60</span><span class="p">)]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">honeypot</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">scan</span><span class="p">),</span> <span class="p">[</span><span class="s2">&quot;203.0.113.44&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">honeypot</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">scan</span><span class="p">),</span> <span class="p">[</span><span class="s2">"203.0.113.44"</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">sources</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">confusion</span><span class="o">.</span><span class="n">fp</span>
-<span class="go">((&#39;198.51.100.7&#39;,), 0)</span>
+<span class="go">(('198.51.100.7',), 0)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3347,9 +3348,9 @@ service: eluding network intrusion detection”, Secure Networks, Inc.,
 January 1998.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">&quot;first&quot;</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">&quot;last&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">evaded</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">"first"</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">"last"</span><span class="p">)</span><span class="o">.</span><span class="n">evaded</span>
 <span class="go">True</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">&quot;first&quot;</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">&quot;first&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">evaded</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">"first"</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">"first"</span><span class="p">)</span><span class="o">.</span><span class="n">evaded</span>
 <span class="go">False</span>
 </pre></div>
 </div>
@@ -3376,12 +3377,12 @@ stops at the first hole.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">Packet</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">&quot;198.51.100.1&quot;</span><span class="p">,</span> <span class="s2">&quot;203.0.113.1&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="s2">&quot;PA&quot;</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span>
-<span class="gp">... </span>                   <span class="n">payload</span><span class="o">=</span><span class="sa">b</span><span class="s2">&quot;abcd&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">Packet</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="s2">&quot;198.51.100.1&quot;</span><span class="p">,</span> <span class="s2">&quot;203.0.113.1&quot;</span><span class="p">,</span> <span class="s2">&quot;tcp&quot;</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="s2">&quot;PA&quot;</span><span class="p">,</span> <span class="mi">102</span><span class="p">,</span>
-<span class="gp">... </span>                   <span class="n">payload</span><span class="o">=</span><span class="sa">b</span><span class="s2">&quot;XYef&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">reassemble</span><span class="p">([</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">],</span> <span class="s2">&quot;first&quot;</span><span class="p">),</span> <span class="n">detection</span><span class="o">.</span><span class="n">reassemble</span><span class="p">([</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">],</span> <span class="s2">&quot;last&quot;</span><span class="p">)</span>
-<span class="go">(b&#39;abcdef&#39;, b&#39;abXYef&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">Packet</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">"198.51.100.1"</span><span class="p">,</span> <span class="s2">"203.0.113.1"</span><span class="p">,</span> <span class="s2">"tcp"</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="s2">"PA"</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span>
+<span class="gp">... </span>                   <span class="n">payload</span><span class="o">=</span><span class="sa">b</span><span class="s2">"abcd"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">Packet</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="s2">"198.51.100.1"</span><span class="p">,</span> <span class="s2">"203.0.113.1"</span><span class="p">,</span> <span class="s2">"tcp"</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="s2">"PA"</span><span class="p">,</span> <span class="mi">102</span><span class="p">,</span>
+<span class="gp">... </span>                   <span class="n">payload</span><span class="o">=</span><span class="sa">b</span><span class="s2">"XYef"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">reassemble</span><span class="p">([</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">],</span> <span class="s2">"first"</span><span class="p">),</span> <span class="n">detection</span><span class="o">.</span><span class="n">reassemble</span><span class="p">([</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">],</span> <span class="s2">"last"</span><span class="p">)</span>
+<span class="go">(b'abcdef', b'abXYef')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3424,11 +3425,11 @@ its minimum.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">Alert</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="s2">&quot;203.0.113.10&quot;</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="s2">&quot;scan&quot;</span><span class="p">,</span> <span class="s2">&quot;snort&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">Alert</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="s2">&quot;203.0.113.11&quot;</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="s2">&quot;scan&quot;</span><span class="p">,</span> <span class="s2">&quot;bro&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">Alert</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="s2">"203.0.113.10"</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="s2">"scan"</span><span class="p">,</span> <span class="s2">"snort"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">Alert</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="s2">"203.0.113.11"</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="s2">"scan"</span><span class="p">,</span> <span class="s2">"bro"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">alert_similarity</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">),</span> <span class="mi">3</span><span class="p">)</span>
 <span class="go">0.889</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">alert_similarity</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">minimums</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;dst&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">alert_similarity</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">minimums</span><span class="o">=</span><span class="p">{</span><span class="s2">"dst"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">})</span>
 <span class="go">0.0</span>
 </pre></div>
 </div>
@@ -3459,9 +3460,9 @@ similarity reaches <code class="docutils literal notranslate"><span class="pre">
 Advances in Intrusion Detection (RAID 2001)</em>, LNCS 2212, 54-68, 2001.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stream</span> <span class="o">=</span> <span class="p">[</span><span class="n">detection</span><span class="o">.</span><span class="n">Alert</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;203.0.113.</span><span class="si">{</span><span class="mi">10</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">t</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span>
-<span class="gp">... </span>                          <span class="s2">&quot;scan&quot;</span><span class="p">,</span> <span class="s2">&quot;snort&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">)]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">stream</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">Alert</span><span class="p">(</span><span class="mf">9.0</span><span class="p">,</span> <span class="s2">&quot;192.0.2.50&quot;</span><span class="p">,</span> <span class="s2">&quot;203.0.113.80&quot;</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="s2">&quot;web&quot;</span><span class="p">,</span> <span class="s2">&quot;bro&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stream</span> <span class="o">=</span> <span class="p">[</span><span class="n">detection</span><span class="o">.</span><span class="n">Alert</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"203.0.113.</span><span class="si">{</span><span class="mi">10</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">t</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span>
+<span class="gp">... </span>                          <span class="s2">"scan"</span><span class="p">,</span> <span class="s2">"snort"</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">stream</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">Alert</span><span class="p">(</span><span class="mf">9.0</span><span class="p">,</span> <span class="s2">"192.0.2.50"</span><span class="p">,</span> <span class="s2">"203.0.113.80"</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="s2">"web"</span><span class="p">,</span> <span class="s2">"bro"</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">correlate_alerts</span><span class="p">(</span><span class="n">stream</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">meta_alerts</span><span class="p">),</span> <span class="n">result</span><span class="o">.</span><span class="n">reduction</span>
 <span class="go">(2, 0.6666666666666667)</span>
@@ -3526,10 +3527,10 @@ and Privacy</em>, 305-316, 2010.</p>
 <p><code class="docutils literal notranslate"><span class="pre">orig_block</span></code> is the originator’s /24, the others are the flow fields.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"203.0.113.10"</span><span class="p">],</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">flow</span><span class="p">,</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span><span class="n">scan</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">flow_feature</span><span class="p">(</span><span class="n">flow</span><span class="p">,</span> <span class="s2">&quot;orig_block&quot;</span><span class="p">),</span> <span class="n">detection</span><span class="o">.</span><span class="n">flow_feature</span><span class="p">(</span><span class="n">flow</span><span class="p">,</span> <span class="s2">&quot;state&quot;</span><span class="p">)</span>
-<span class="go">(&#39;198.51.100.0/24&#39;, &#39;REJ&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">flow_feature</span><span class="p">(</span><span class="n">flow</span><span class="p">,</span> <span class="s2">"orig_block"</span><span class="p">),</span> <span class="n">detection</span><span class="o">.</span><span class="n">flow_feature</span><span class="p">(</span><span class="n">flow</span><span class="p">,</span> <span class="s2">"state"</span><span class="p">)</span>
+<span class="go">('198.51.100.0/24', 'REJ')</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3572,10 +3573,10 @@ Security</em> 3(4), 262-294, 2000.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">detection</span><span class="p">,</span> <span class="n">network</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lab</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span>
 <span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">20.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span>
-<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">21</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)))</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">one_feature_rule</span><span class="p">(</span><span class="n">lab</span><span class="p">,</span> <span class="n">lab</span><span class="p">,</span> <span class="s2">&quot;orig_block&quot;</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"203.0.113.10"</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">21</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">one_feature_rule</span><span class="p">(</span><span class="n">lab</span><span class="p">,</span> <span class="n">lab</span><span class="p">,</span> <span class="s2">"orig_block"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">rule</span><span class="o">.</span><span class="n">attack_values</span><span class="p">),</span> <span class="n">rule</span><span class="o">.</span><span class="n">train</span><span class="o">.</span><span class="n">tpr</span><span class="p">,</span> <span class="n">rule</span><span class="o">.</span><span class="n">train</span><span class="o">.</span><span class="n">fpr</span>
-<span class="go">([&#39;198.51.100.0/24&#39;], 1.0, 0.0)</span>
+<span class="go">(['198.51.100.0/24'], 1.0, 0.0)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3822,7 +3823,7 @@ Security</em> 3(4), 262-294, 2000.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -4188,9 +4189,9 @@ Security</em> 3(4), 262-294, 2000.</p>
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -4210,8 +4211,7 @@ Security</em> 3(4), 262-294, 2000.</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -4224,7 +4224,7 @@ Security</em> 3(4), 262-294, 2000.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.982** total execution time for 4 files **from api/gallery/sidechannel/power**:
+**00:08.293** total execution time for 4 files **from api/gallery/sidechannel/power**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_02_differential_power_analysis.py` (``plot_02_differential_power_analysis.py``)
-     - 00:02.068
+     - 00:05.823
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_04_correlation_power_analysis.py` (``plot_04_correlation_power_analysis.py``)
-     - 00:00.715
+     - 00:01.896
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_03_template_attack.py` (``plot_03_template_attack.py``)
-     - 00:00.168
+     - 00:00.450
      - 0.0
    * - :ref:`sphx_glr_api_gallery_sidechannel_power_plot_01_simple_power_analysis.py` (``plot_01_simple_power_analysis.py``)
-     - 00:00.031
+     - 00:00.124
      - 0.0

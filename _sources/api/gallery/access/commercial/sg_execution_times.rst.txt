@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.047** total execution time for 2 files **from api/gallery/access/commercial**:
+**00:00.134** total execution time for 2 files **from api/gallery/access/commercial**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_access_commercial_plot_13_brewer_nash_chinese_wall.py` (``plot_13_brewer_nash_chinese_wall.py``)
-     - 00:00.025
+     - 00:00.072
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_commercial_plot_11_clark_wilson.py` (``plot_11_clark_wilson.py``)
-     - 00:00.022
+     - 00:00.061
      - 0.0

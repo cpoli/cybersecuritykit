@@ -1,5 +1,8 @@
-cybersecuritykit.protocols
-==========================
+cybersecuritykit.protocols: Security protocols
+==============================================
+
+.. image:: /_static/images/readme_protocols.png
+   :align: center
 
 Needham-Schroeder and Lowe's attack, the Dolev-Yao attacker, Kerberos, BAN logic, and toy TLS handshakes with downgrade and replay attacks.
 
@@ -17,6 +20,12 @@ Needham-Schroeder and Lowe's attack, the Dolev-Yao attacker, Kerberos, BAN logic
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/protocols
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/protocols

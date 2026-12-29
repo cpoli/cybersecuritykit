@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -11,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/api/auth.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="cybersecuritykit.auth hub · History · Examples · API reference Authentication: passwords, password hashing, one-time passwords, and their attacks. Authentication on toy targets and synthetic corpor..." />
+<meta property="og:description" content="cybersecuritykit.auth hub · History · Examples · Exercises · API reference Authentication: passwords, password hashing, one-time passwords, and their attacks. Authentication on toy targets and synt..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="cybersecuritykit.auth hub · History · Examples · API reference Authentication: passwords, password hashing, one-time passwords, and their attacks. Authentication on toy targets and synthetic corpor..." />
+<meta name="description" content="cybersecuritykit.auth hub · History · Examples · Exercises · API reference Authentication: passwords, password hashing, one-time passwords, and their attacks. Authentication on toy targets and synt..." />
 
     <title>cybersecuritykit.auth &#8212; cybersecuritykit</title>
   
@@ -34,32 +33,32 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
-    <script src="../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../_static/documentation_options.js?v=95e61db4"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/auth';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
@@ -70,6 +69,7 @@
     <link rel="next" title="cybersecuritykit.access" href="access.html" />
     <link rel="prev" title="cybersecuritykit.protocols" href="protocols.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -93,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -108,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -119,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -211,10 +212,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -222,15 +223,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -267,16 +268,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -290,7 +291,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -360,15 +361,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -403,7 +404,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -420,7 +421,7 @@
 <li class="toctree-l1"><a class="reference internal" href="symmetric.html">cybersecuritykit.symmetric</a></li>
 <li class="toctree-l1"><a class="reference internal" href="pqc.html">cybersecuritykit.pqc</a></li>
 <li class="toctree-l1"><a class="reference internal" href="protocols.html">cybersecuritykit.protocols</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">cybersecuritykit.auth</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">cybersecuritykit.auth</a></li>
 <li class="toctree-l1"><a class="reference internal" href="access.html">cybersecuritykit.access</a></li>
 <li class="toctree-l1"><a class="reference internal" href="software.html">cybersecuritykit.software</a></li>
 <li class="toctree-l1"><a class="reference internal" href="sidechannel.html">cybersecuritykit.sidechannel</a></li>
@@ -466,7 +467,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -492,7 +493,7 @@
   <section id="cybersecuritykit-auth">
 <h1>cybersecuritykit.auth<a class="headerlink" href="#cybersecuritykit-auth" title="Link to this heading">#</a></h1>
 <div class="subpkg-nav docutils container">
-<p><a class="reference internal" href="../_generated/subpackages/auth.html"><span class="doc">cybersecuritykit.auth hub</span></a> · <a class="reference internal" href="../history/auth_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/auth/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
+<p><a class="reference internal" href="../_generated/subpackages/auth.html"><span class="doc">cybersecuritykit.auth hub</span></a> · <a class="reference internal" href="../history/auth_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/auth/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="../exercises/auth.html"><span class="doc">Exercises</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
 </div>
 <p id="module-cybersecuritykit.auth">Authentication: passwords, password hashing, one-time passwords, and their attacks.</p>
 <p>Authentication on toy targets and synthetic corpora: one-way and salted
@@ -1627,8 +1628,8 @@ guess by <span class="math notranslate nohighlight">\(n\)</span>.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">:</span> <span class="s2">&quot;tusemi&quot;</span><span class="p">},</span> <span class="n">salt_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">guessing_attack</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="s2">&quot;tusemi&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"kabo"</span><span class="p">,</span> <span class="s2">"bob"</span><span class="p">:</span> <span class="s2">"tusemi"</span><span class="p">},</span> <span class="n">salt_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">guessing_attack</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="p">[</span><span class="s2">"kabo"</span><span class="p">,</span> <span class="s2">"tusemi"</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">fraction</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">hashes</span>
 <span class="go">(1.0, 3)</span>
 </pre></div>
@@ -1656,8 +1657,8 @@ guess by <span class="math notranslate nohighlight">\(n\)</span>.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">hash_password</span><span class="p">(</span><span class="s2">&quot;kabo&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()[:</span><span class="mi">16</span><span class="p">]</span>
-<span class="go">&#39;14132cbab5be02d3&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">hash_password</span><span class="p">(</span><span class="s2">"kabo"</span><span class="p">)</span><span class="o">.</span><span class="n">hex</span><span class="p">()[:</span><span class="mi">16</span><span class="p">]</span>
+<span class="go">'14132cbab5be02d3'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1687,7 +1688,7 @@ different records unless their salts collide.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">:</span> <span class="s2">&quot;kabo&quot;</span><span class="p">},</span> <span class="n">salt_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"kabo"</span><span class="p">,</span> <span class="s2">"bob"</span><span class="p">:</span> <span class="s2">"kabo"</span><span class="p">},</span> <span class="n">salt_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">file</span><span class="o">.</span><span class="n">records</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">digest</span> <span class="o">==</span> <span class="n">file</span><span class="o">.</span><span class="n">records</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">digest</span>
 <span class="go">False</span>
 </pre></div>
@@ -1717,9 +1718,9 @@ salt the table was not computed with.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">:</span> <span class="s2">&quot;kabo&quot;</span><span class="p">})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">precomputed_attack</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;tusemi&quot;</span><span class="p">,</span> <span class="s2">&quot;kabo&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">cracked</span><span class="p">)</span>
-<span class="go">[&#39;alice&#39;, &#39;bob&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"kabo"</span><span class="p">,</span> <span class="s2">"bob"</span><span class="p">:</span> <span class="s2">"kabo"</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">precomputed_attack</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="p">[</span><span class="s2">"tusemi"</span><span class="p">,</span> <span class="s2">"kabo"</span><span class="p">])</span><span class="o">.</span><span class="n">cracked</span><span class="p">)</span>
+<span class="go">['alice', 'bob']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1745,8 +1746,8 @@ salt the table was not computed with.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;kabo&quot;</span><span class="p">},</span> <span class="n">salt_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">verify_password</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;kabo&quot;</span><span class="p">),</span> <span class="n">auth</span><span class="o">.</span><span class="n">verify_password</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"kabo"</span><span class="p">},</span> <span class="n">salt_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">verify_password</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"kabo"</span><span class="p">),</span> <span class="n">auth</span><span class="o">.</span><span class="n">verify_password</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">)</span>
 <span class="go">(True, False)</span>
 </pre></div>
 </div>
@@ -1818,7 +1819,7 @@ h = H(s_{2^c} \| \texttt{OrpheanBeholderScryDoubt})\]</div>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">eks_hash</span><span class="p">(</span><span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;salt&quot;</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">work</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">eks_hash</span><span class="p">(</span><span class="s2">"kabo"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"salt"</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">work</span>
 <span class="go">34</span>
 </pre></div>
 </div>
@@ -1861,7 +1862,7 @@ Argon2i, so it leaks nothing about the password through memory access.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">memory_hard_hash</span><span class="p">(</span><span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;salt&quot;</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">references</span><span class="p">[:</span><span class="mi">2</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">memory_hard_hash</span><span class="p">(</span><span class="s2">"kabo"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"salt"</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">references</span><span class="p">[:</span><span class="mi">2</span><span class="p">]</span>
 <span class="go">(-1, -1)</span>
 </pre></div>
 </div>
@@ -1892,7 +1893,7 @@ not stored.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">memory_hard_hash</span><span class="p">(</span><span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;salt&quot;</span><span class="p">,</span> <span class="mi">64</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">memory_hard_hash</span><span class="p">(</span><span class="s2">"kabo"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"salt"</span><span class="p">,</span> <span class="mi">64</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">tradeoff_attack</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">stored_every</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">penalty</span>
 <span class="go">1.0</span>
 </pre></div>
@@ -1934,8 +1935,8 @@ on <a class="reference internal" href="#cybersecuritykit.auth.systems.dictionary
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">&quot;alice&quot;</span><span class="p">:</span> <span class="s2">&quot;Kabo&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">:</span> <span class="s2">&quot;obak&quot;</span><span class="p">},</span> <span class="n">salt_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;kabo&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">fraction</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">file</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">password_file</span><span class="p">({</span><span class="s2">"alice"</span><span class="p">:</span> <span class="s2">"Kabo"</span><span class="p">,</span> <span class="s2">"bob"</span><span class="p">:</span> <span class="s2">"obak"</span><span class="p">},</span> <span class="n">salt_bits</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">dictionary_attack</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="p">[</span><span class="s2">"kabo"</span><span class="p">])</span><span class="o">.</span><span class="n">fraction</span>
 <span class="go">1.0</span>
 </pre></div>
 </div>
@@ -1963,8 +1964,8 @@ moving on, so the most likely guesses come first.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">mangle</span><span class="p">([</span><span class="s2">&quot;kabo&quot;</span><span class="p">],</span> <span class="p">[</span><span class="s2">&quot;identity&quot;</span><span class="p">,</span> <span class="s2">&quot;reverse&quot;</span><span class="p">,</span> <span class="s2">&quot;leet&quot;</span><span class="p">])</span>
-<span class="go">(&#39;kabo&#39;, &#39;obak&#39;, &#39;k4b0&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">mangle</span><span class="p">([</span><span class="s2">"kabo"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"identity"</span><span class="p">,</span> <span class="s2">"reverse"</span><span class="p">,</span> <span class="s2">"leet"</span><span class="p">])</span>
+<span class="go">('kabo', 'obak', 'k4b0')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1996,7 +1997,7 @@ checked exhaustively; salts defeat it, as they do the real thing.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">rainbow_table</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">chains</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">chain_length</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">alphabet</span><span class="o">=</span><span class="s2">&quot;abc&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">rainbow_table</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">chains</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">chain_length</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">alphabet</span><span class="o">=</span><span class="s2">"abc"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">rainbow_coverage</span><span class="p">(</span><span class="n">table</span><span class="p">),</span> <span class="mi">3</span><span class="p">)</span>
 <span class="go">0.889</span>
 </pre></div>
@@ -2028,9 +2029,9 @@ not contain the password is a false alarm.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">rainbow_table</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">chains</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">chain_length</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">alphabet</span><span class="o">=</span><span class="s2">&quot;abc&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">rainbow_lookup</span><span class="p">(</span><span class="n">table</span><span class="p">,</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;ca&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">digest</span><span class="p">())</span><span class="o">.</span><span class="n">password</span>
-<span class="go">&#39;ca&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">rainbow_table</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">chains</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">chain_length</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">alphabet</span><span class="o">=</span><span class="s2">"abc"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">rainbow_lookup</span><span class="p">(</span><span class="n">table</span><span class="p">,</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">(</span><span class="sa">b</span><span class="s2">"ca"</span><span class="p">)</span><span class="o">.</span><span class="n">digest</span><span class="p">())</span><span class="o">.</span><span class="n">password</span>
+<span class="go">'ca'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2061,7 +2062,7 @@ kept. Chains that reach an endpoint already stored are dropped as merges.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">rainbow_table</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">chains</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">chain_length</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">alphabet</span><span class="o">=</span><span class="s2">&quot;abcd&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">table</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">rainbow_table</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">chains</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">chain_length</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">alphabet</span><span class="o">=</span><span class="s2">"abcd"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">table</span><span class="o">.</span><span class="n">space</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">table</span><span class="o">.</span><span class="n">endpoints</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">20</span>
 <span class="go">(64, True)</span>
 </pre></div>
@@ -2103,9 +2104,9 @@ vector then has exactly one parent.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">model</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">train_pcfg</span><span class="p">([</span><span class="s2">&quot;kabo12&quot;</span><span class="p">,</span> <span class="s2">&quot;kabo12&quot;</span><span class="p">,</span> <span class="s2">&quot;tusi12&quot;</span><span class="p">,</span> <span class="s2">&quot;tusi99&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">model</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">train_pcfg</span><span class="p">([</span><span class="s2">"kabo12"</span><span class="p">,</span> <span class="s2">"kabo12"</span><span class="p">,</span> <span class="s2">"tusi12"</span><span class="p">,</span> <span class="s2">"tusi99"</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">pcfg_guesses</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">limit</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">guesses</span>
-<span class="go">(&#39;kabo12&#39;, &#39;tusi12&#39;, &#39;kabo99&#39;)</span>
+<span class="go">('kabo12', 'tusi12', 'kabo99')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2127,8 +2128,8 @@ vector then has exactly one parent.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">segment</span><span class="p">(</span><span class="s2">&quot;Kabo12!&quot;</span><span class="p">)</span>
-<span class="go">((&#39;L4&#39;, &#39;Kabo&#39;), (&#39;D2&#39;, &#39;12&#39;), (&#39;S1&#39;, &#39;!&#39;))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">segment</span><span class="p">(</span><span class="s2">"Kabo12!"</span><span class="p">)</span>
+<span class="go">(('L4', 'Kabo'), ('D2', '12'), ('S1', '!'))</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2152,9 +2153,9 @@ vector then has exactly one parent.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">model</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">train_pcfg</span><span class="p">([</span><span class="s2">&quot;kabo12&quot;</span><span class="p">,</span> <span class="s2">&quot;tusi12&quot;</span><span class="p">,</span> <span class="s2">&quot;kabo!&quot;</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">model</span><span class="o">.</span><span class="n">structures</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span> <span class="n">model</span><span class="o">.</span><span class="n">terminals</span><span class="p">[</span><span class="s2">&quot;D2&quot;</span><span class="p">]</span>
-<span class="go">((&#39;L4&#39;, &#39;D2&#39;), ((&#39;12&#39;, 1.0),))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">model</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">train_pcfg</span><span class="p">([</span><span class="s2">"kabo12"</span><span class="p">,</span> <span class="s2">"tusi12"</span><span class="p">,</span> <span class="s2">"kabo!"</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">model</span><span class="o">.</span><span class="n">structures</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span> <span class="n">model</span><span class="o">.</span><span class="n">terminals</span><span class="p">[</span><span class="s2">"D2"</span><span class="p">]</span>
+<span class="go">(('L4', 'D2'), (('12', 1.0),))</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2197,7 +2198,7 @@ forbids dictionary words, which the toy leaves out.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">complies</span><span class="p">(</span><span class="s2">&quot;Password1!&quot;</span><span class="p">,</span> <span class="s2">&quot;comprehensive8&quot;</span><span class="p">),</span> <span class="n">auth</span><span class="o">.</span><span class="n">complies</span><span class="p">(</span><span class="s2">&quot;password&quot;</span><span class="p">,</span> <span class="s2">&quot;basic16&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">complies</span><span class="p">(</span><span class="s2">"Password1!"</span><span class="p">,</span> <span class="s2">"comprehensive8"</span><span class="p">),</span> <span class="n">auth</span><span class="o">.</span><span class="n">complies</span><span class="p">(</span><span class="s2">"password"</span><span class="p">,</span> <span class="s2">"basic16"</span><span class="p">)</span>
 <span class="go">(True, False)</span>
 </pre></div>
 </div>
@@ -2233,8 +2234,8 @@ symbol, the predictable compliance Komanduri et al. observed.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">corpus</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">synthetic_corpus</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="n">policy</span><span class="o">=</span><span class="s2">&quot;comprehensive8&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">all</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">complies</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;comprehensive8&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">corpus</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">corpus</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">synthetic_corpus</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="n">policy</span><span class="o">=</span><span class="s2">"comprehensive8"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">all</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">complies</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">"comprehensive8"</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">corpus</span><span class="p">)</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2261,7 +2262,7 @@ symbol, the predictable compliance Komanduri et al. observed.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">synthetic_vocabulary</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="go">(&#39;raka&#39;, &#39;vono&#39;, &#39;dobo&#39;)</span>
+<span class="go">('raka', 'vono', 'dobo')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2297,7 +2298,7 @@ passwords scores <span class="math notranslate nohighlight">\(k\)</span> on ever
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">guessing_metrics</span><span class="p">([</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="s2">&quot;c&quot;</span><span class="p">],</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">beta</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">guessing_metrics</span><span class="p">([</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">,</span> <span class="s2">"c"</span><span class="p">],</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">beta</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">min_entropy</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">success_rate</span>
 <span class="go">(1.0, 1.0)</span>
 </pre></div>
@@ -2480,7 +2481,7 @@ taught in blockchainkit.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">lamport_chain</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;secret&quot;</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">lamport_chain</span><span class="p">(</span><span class="sa">b</span><span class="s2">"secret"</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
 <span class="go">4</span>
 </pre></div>
 </div>
@@ -2506,7 +2507,7 @@ taught in blockchainkit.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">lamport_server</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;secret&quot;</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">remaining</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">lamport_server</span><span class="p">(</span><span class="sa">b</span><span class="s2">"secret"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">remaining</span>
 <span class="go">3</span>
 </pre></div>
 </div>
@@ -2532,8 +2533,8 @@ taught in blockchainkit.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">chain</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">lamport_chain</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;secret&quot;</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">server</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">lamport_server</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;secret&quot;</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">chain</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">lamport_chain</span><span class="p">(</span><span class="sa">b</span><span class="s2">"secret"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">server</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">lamport_server</span><span class="p">(</span><span class="sa">b</span><span class="s2">"secret"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">lamport_verify</span><span class="p">(</span><span class="n">server</span><span class="p">,</span> <span class="n">chain</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span><span class="o">.</span><span class="n">accepted</span>
 <span class="go">True</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">lamport_verify</span><span class="p">(</span><span class="n">server</span><span class="p">,</span> <span class="n">chain</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span><span class="o">.</span><span class="n">accepted</span>
@@ -2580,8 +2581,8 @@ the number of time steps since <span class="math notranslate nohighlight">\(T_0\
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">hotp</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;12345678901234567890&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
-<span class="go">&#39;755224&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">hotp</span><span class="p">(</span><span class="sa">b</span><span class="s2">"12345678901234567890"</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="go">'755224'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2644,7 +2645,7 @@ ahead of the server’s. RFC 4226 section 7.4 lets the server try the next
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">hotp_verify</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;12345678901234567890&quot;</span><span class="p">,</span> <span class="s2">&quot;969429&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">hotp_verify</span><span class="p">(</span><span class="sa">b</span><span class="s2">"12345678901234567890"</span><span class="p">,</span> <span class="s2">"969429"</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
 <span class="go">4</span>
 </pre></div>
 </div>
@@ -2676,8 +2677,8 @@ ahead of the server’s. RFC 4226 section 7.4 lets the server try the next
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">totp</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;12345678901234567890&quot;</span><span class="p">,</span> <span class="mi">59</span><span class="p">,</span> <span class="n">digits</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
-<span class="go">&#39;94287082&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">totp</span><span class="p">(</span><span class="sa">b</span><span class="s2">"12345678901234567890"</span><span class="p">,</span> <span class="mi">59</span><span class="p">,</span> <span class="n">digits</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="go">'94287082'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2710,7 +2711,7 @@ window on it, as RFC 6238 section 6 suggests.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">totp_drift</span><span class="p">(</span><span class="sa">b</span><span class="s2">&quot;secret&quot;</span><span class="p">,</span> <span class="n">drift</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">days</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">totp_drift</span><span class="p">(</span><span class="sa">b</span><span class="s2">"secret"</span><span class="p">,</span> <span class="n">drift</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">days</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">accepted</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">result</span><span class="o">.</span><span class="n">accepted</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
 <span class="go">(True, False)</span>
 </pre></div>
@@ -2745,7 +2746,7 @@ of the server’s own, and remembering the offset that matched.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;12345678901234567890&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"12345678901234567890"</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">totp_verify</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">auth</span><span class="o">.</span><span class="n">totp</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="mi">1000</span><span class="p">),</span> <span class="mi">1030</span><span class="p">)</span>
 <span class="go">-1</span>
 </pre></div>
@@ -2808,9 +2809,9 @@ exchange not yet cracked.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">exchange</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">chap_exchange</span><span class="p">(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;kabo&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">chap_dictionary_attack</span><span class="p">([</span><span class="n">exchange</span><span class="p">],</span> <span class="p">[</span><span class="s2">&quot;tusi&quot;</span><span class="p">,</span> <span class="s2">&quot;kabo&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">cracked</span><span class="p">)</span>
-<span class="go">{&#39;alice&#39;: &#39;kabo&#39;}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">exchange</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">chap_exchange</span><span class="p">(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"kabo"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">chap_dictionary_attack</span><span class="p">([</span><span class="n">exchange</span><span class="p">],</span> <span class="p">[</span><span class="s2">"tusi"</span><span class="p">,</span> <span class="s2">"kabo"</span><span class="p">])</span><span class="o">.</span><span class="n">cracked</span><span class="p">)</span>
+<span class="go">{'alice': 'kabo'}</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2837,8 +2838,8 @@ exchange not yet cracked.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">chap_exchange</span><span class="p">(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;kabo&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">user</span>
-<span class="go">&#39;alice&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">chap_exchange</span><span class="p">(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"kabo"</span><span class="p">)</span><span class="o">.</span><span class="n">user</span>
+<span class="go">'alice'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2864,7 +2865,7 @@ exchange not yet cracked.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">chap_response</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;challenge&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">chap_response</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"kabo"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"challenge"</span><span class="p">))</span>
 <span class="go">16</span>
 </pre></div>
 </div>
@@ -2893,7 +2894,7 @@ exchange not yet cracked.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">chap_challenge</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">chap_verify</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">auth</span><span class="o">.</span><span class="n">chap_response</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;kabo&quot;</span><span class="p">,</span> <span class="n">c</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">chap_verify</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"kabo"</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">auth</span><span class="o">.</span><span class="n">chap_response</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"kabo"</span><span class="p">,</span> <span class="n">c</span><span class="p">))</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2929,8 +2930,8 @@ one of the same class, drawn from a seeded generator.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">honeychecker_login</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">honeywords</span><span class="p">(</span><span class="s2">&quot;raka7&quot;</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span> <span class="s2">&quot;raka7&quot;</span><span class="p">)</span>
-<span class="go">&#39;accept&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">honeychecker_login</span><span class="p">(</span><span class="n">auth</span><span class="o">.</span><span class="n">honeywords</span><span class="p">(</span><span class="s2">"raka7"</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span> <span class="s2">"raka7"</span><span class="p">)</span>
+<span class="go">'accept'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2993,9 +2994,9 @@ upper case or symbol).</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">s</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">honeywords</span><span class="p">(</span><span class="s2">&quot;raka7&quot;</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">s</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">honeywords</span><span class="p">(</span><span class="s2">"raka7"</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">s</span><span class="o">.</span><span class="n">sweetwords</span><span class="p">[</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">],</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">sweetwords</span><span class="p">))</span>
-<span class="go">(&#39;raka7&#39;, 4)</span>
+<span class="go">('raka7', 4)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3188,8 +3189,8 @@ ID.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">webauthn_register</span><span class="p">(</span><span class="s2">&quot;example.test&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">webauthn_get</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="s2">&quot;https://login-example.test&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;c&quot;</span><span class="p">)</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">webauthn_register</span><span class="p">(</span><span class="s2">"example.test"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">webauthn_get</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="s2">"https://login-example.test"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"c"</span><span class="p">)</span> <span class="ow">is</span> <span class="kc">None</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -3215,8 +3216,8 @@ ID.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">webauthn_register</span><span class="p">(</span><span class="s2">&quot;example.test&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">credential</span><span class="o">.</span><span class="n">rp_id</span>
-<span class="go">&#39;example.test&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">webauthn_register</span><span class="p">(</span><span class="s2">"example.test"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">credential</span><span class="o">.</span><span class="n">rp_id</span>
+<span class="go">'example.test'</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3243,9 +3244,9 @@ ID.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">auth</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">webauthn_register</span><span class="p">(</span><span class="s2">&quot;example.test&quot;</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">got</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">webauthn_get</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="s2">&quot;https://example.test&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;c&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">webauthn_verify</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">credential</span><span class="p">,</span> <span class="n">got</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;c&quot;</span><span class="p">,</span> <span class="s2">&quot;https://example.test&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">webauthn_register</span><span class="p">(</span><span class="s2">"example.test"</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">got</span> <span class="o">=</span> <span class="n">auth</span><span class="o">.</span><span class="n">webauthn_get</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="s2">"https://example.test"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"c"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">auth</span><span class="o">.</span><span class="n">webauthn_verify</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">credential</span><span class="p">,</span> <span class="n">got</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"c"</span><span class="p">,</span> <span class="s2">"https://example.test"</span><span class="p">)</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -3314,7 +3315,7 @@ padding beyond hashing the message with SHA-256.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit.auth.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">rsa</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">key</span> <span class="o">=</span> <span class="n">rsa</span><span class="o">.</span><span class="n">rsa_keypair</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">rsa</span><span class="o">.</span><span class="n">rsa_verify</span><span class="p">(</span><span class="n">key</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="n">key</span><span class="o">.</span><span class="n">e</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hi&quot;</span><span class="p">,</span> <span class="n">rsa</span><span class="o">.</span><span class="n">rsa_sign</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;hi&quot;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rsa</span><span class="o">.</span><span class="n">rsa_verify</span><span class="p">(</span><span class="n">key</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="n">key</span><span class="o">.</span><span class="n">e</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hi"</span><span class="p">,</span> <span class="n">rsa</span><span class="o">.</span><span class="n">rsa_sign</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"hi"</span><span class="p">))</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -3656,7 +3657,7 @@ sequence of <a class="reference internal" href="#cybersecuritykit.auth.core.base
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -3947,9 +3948,9 @@ sequence of <a class="reference internal" href="#cybersecuritykit.auth.core.base
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -3969,8 +3970,7 @@ sequence of <a class="reference internal" href="#cybersecuritykit.auth.core.base
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -3983,7 +3983,7 @@ sequence of <a class="reference internal" href="#cybersecuritykit.auth.core.base
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

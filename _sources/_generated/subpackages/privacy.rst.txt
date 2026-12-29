@@ -1,5 +1,8 @@
-cybersecuritykit.privacy
-========================
+cybersecuritykit.privacy: Data privacy
+======================================
+
+.. image:: /_static/images/readme_privacy.png
+   :align: center
 
 Re-identification by linkage, k-anonymity, l-diversity and t-closeness, randomized response, differential privacy and its composition, and membership inference.
 
@@ -17,6 +20,12 @@ Re-identification by linkage, k-anonymity, l-diversity and t-closeness, randomiz
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/privacy
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/privacy

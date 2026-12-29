@@ -1,5 +1,8 @@
-cybersecuritykit.network
-========================
+cybersecuritykit.network: Network security
+==========================================
+
+.. image:: /_static/images/readme_network.png
+   :align: center
 
 Packet filters and rule conflicts, simulated port scans, SYN floods and SYN cookies, ARP and DNS spoofing, and traceback, all on synthetic traffic.
 
@@ -17,6 +20,12 @@ Packet filters and rule conflicts, simulated port scans, SYN floods and SYN cook
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/network
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/network

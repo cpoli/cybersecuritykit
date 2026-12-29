@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.094** total execution time for 2 files **from api/gallery/access/safety**:
+**00:00.278** total execution time for 2 files **from api/gallery/access/safety**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_access_safety_plot_06_harrison_ruzzo_ullman_safety.py` (``plot_06_harrison_ruzzo_ullman_safety.py``)
-     - 00:00.068
+     - 00:00.206
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_safety_plot_07_take_grant_model.py` (``plot_07_take_grant_model.py``)
-     - 00:00.026
+     - 00:00.073
      - 0.0

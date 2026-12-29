@@ -1,3 +1,3 @@
 .. container:: subpkg-nav
 
-   :doc:`cybersecuritykit.risk hub </_generated/subpackages/risk>` · :doc:`History </history/risk_breakthroughs>` · :doc:`Examples </api/gallery/risk/index>` · :doc:`API reference </api/risk>`
+   :doc:`cybersecuritykit.risk hub </_generated/subpackages/risk>` · :doc:`History </history/risk_breakthroughs>` · :doc:`Examples </api/gallery/risk/index>` · :doc:`Exercises </exercises/risk>` · :doc:`API reference </api/risk>`

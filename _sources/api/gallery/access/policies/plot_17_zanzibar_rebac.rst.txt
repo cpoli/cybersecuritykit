@@ -162,7 +162,7 @@ A worked solution is in :doc:`/exercises/access`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.029 seconds)
+   **Total running time of the script:** (0 minutes 0.092 seconds)
 
 
 .. _sphx_glr_download_api_gallery_access_policies_plot_17_zanzibar_rebac.py:

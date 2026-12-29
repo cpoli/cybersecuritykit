@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.724** total execution time for 4 files **from api/gallery/software/defences**:
+**00:02.459** total execution time for 4 files **from api/gallery/software/defences**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_software_defences_plot_11_pax_aslr.py` (``plot_11_pax_aslr.py``)
-     - 00:00.570
+     - 00:01.863
      - 0.0
    * - :ref:`sphx_glr_api_gallery_software_defences_plot_12_wx_non_executable_memory.py` (``plot_12_wx_non_executable_memory.py``)
-     - 00:00.063
+     - 00:00.215
      - 0.0
    * - :ref:`sphx_glr_api_gallery_software_defences_plot_07_stackguard_canaries.py` (``plot_07_stackguard_canaries.py``)
-     - 00:00.048
+     - 00:00.200
      - 0.0
    * - :ref:`sphx_glr_api_gallery_software_defences_plot_13_control_flow_integrity.py` (``plot_13_control_flow_integrity.py``)
-     - 00:00.043
+     - 00:00.181
      - 0.0

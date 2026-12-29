@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.987** total execution time for 2 files **from api/gallery/symmetric/standards**:
+**00:01.941** total execution time for 2 files **from api/gallery/symmetric/standards**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_symmetric_standards_plot_04_des.py` (``plot_04_des.py``)
-     - 00:00.624
+     - 00:01.174
      - 0.0
    * - :ref:`sphx_glr_api_gallery_symmetric_standards_plot_14_aes.py` (``plot_14_aes.py``)
-     - 00:00.362
+     - 00:00.767
      - 0.0

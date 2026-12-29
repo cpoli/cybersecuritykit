@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -34,32 +33,32 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
-    <script src="../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../_static/documentation_options.js?v=95e61db4"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'exercises/detection';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
@@ -70,6 +69,7 @@
     <link rel="next" title="Exercises: cybersecuritykit.privacy" href="privacy.html" />
     <link rel="prev" title="Exercises: cybersecuritykit.network" href="network.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -93,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -108,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -119,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -211,10 +212,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -222,15 +223,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -267,16 +268,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -290,7 +291,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -360,15 +361,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -403,7 +404,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -426,7 +427,7 @@
 <li class="toctree-l1"><a class="reference internal" href="sidechannel.html">Exercises: cybersecuritykit.sidechannel</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware.html">Exercises: cybersecuritykit.malware</a></li>
 <li class="toctree-l1"><a class="reference internal" href="network.html">Exercises: cybersecuritykit.network</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Exercises: cybersecuritykit.detection</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Exercises: cybersecuritykit.detection</a></li>
 <li class="toctree-l1"><a class="reference internal" href="privacy.html">Exercises: cybersecuritykit.privacy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="risk.html">Exercises: cybersecuritykit.risk</a></li>
 </ul>
@@ -466,7 +467,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -504,18 +505,18 @@ twice?</p>
 <summary class="sd-summary-title sd-card-header">
 <span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
 <div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">signatures</span> <span class="o">=</span> <span class="p">[</span><span class="sa">b</span><span class="s2">&quot;/etc/passwd&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;cmd.exe&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;&lt;script&gt;&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;TOY-EXPLOIT&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;../&quot;</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">signatures</span> <span class="o">=</span> <span class="p">[</span><span class="sa">b</span><span class="s2">"/etc/passwd"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"cmd.exe"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"&lt;script&gt;"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"TOY-EXPLOIT"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"../"</span><span class="p">]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="p">(</span>
-<span class="gp">... </span>    <span class="sa">b</span><span class="s2">&quot;GET /index.html HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span>
-<span class="gp">... </span>    <span class="sa">b</span><span class="s2">&quot;GET /cgi-bin/view?file=../../etc/passwd HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span>
-<span class="gp">... </span>    <span class="sa">b</span><span class="s2">&quot;POST /form HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">name=&lt;script&gt;alert(1)&lt;/script&gt;&quot;</span>
+<span class="gp">... </span>    <span class="sa">b</span><span class="s2">"GET /index.html HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">"</span>
+<span class="gp">... </span>    <span class="sa">b</span><span class="s2">"GET /cgi-bin/view?file=../../etc/passwd HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">"</span>
+<span class="gp">... </span>    <span class="sa">b</span><span class="s2">"POST /form HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">name=&lt;script&gt;alert(1)&lt;/script&gt;"</span>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">five</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick_search</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">(</span><span class="n">signatures</span><span class="p">),</span> <span class="n">text</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">six</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick_search</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">(</span><span class="n">signatures</span> <span class="o">+</span> <span class="p">[</span><span class="sa">b</span><span class="s2">&quot;passwd&quot;</span><span class="p">]),</span> <span class="n">text</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">six</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick_search</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">aho_corasick</span><span class="p">(</span><span class="n">signatures</span> <span class="o">+</span> <span class="p">[</span><span class="sa">b</span><span class="s2">"passwd"</span><span class="p">]),</span> <span class="n">text</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">text</span><span class="p">),</span> <span class="n">five</span><span class="o">.</span><span class="n">steps</span><span class="p">,</span> <span class="n">six</span><span class="o">.</span><span class="n">steps</span>
 <span class="go">(205, 240, 245)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">((</span><span class="n">m</span><span class="o">.</span><span class="n">start</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">pattern</span><span class="p">)</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">six</span><span class="o">.</span><span class="n">matches</span> <span class="k">if</span> <span class="sa">b</span><span class="s2">&quot;passwd&quot;</span> <span class="ow">in</span> <span class="n">m</span><span class="o">.</span><span class="n">pattern</span><span class="p">)</span>
-<span class="go">[(80, b&#39;/etc/passwd&#39;), (85, b&#39;passwd&#39;)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">((</span><span class="n">m</span><span class="o">.</span><span class="n">start</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">pattern</span><span class="p">)</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">six</span><span class="o">.</span><span class="n">matches</span> <span class="k">if</span> <span class="sa">b</span><span class="s2">"passwd"</span> <span class="ow">in</span> <span class="n">m</span><span class="o">.</span><span class="n">pattern</span><span class="p">)</span>
+<span class="go">[(80, b'/etc/passwd'), (85, b'passwd')]</span>
 </pre></div>
 </div>
 <p class="sd-card-text">The automaton still reads each of the 205 bytes once; the few extra steps
@@ -536,9 +537,9 @@ byte. Which rule fails to give a long shift there?</p>
 <summary class="sd-summary-title sd-card-header">
 <span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
 <div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;a&quot;</span> <span class="o">*</span> <span class="mi">1000</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">p</span><span class="p">:</span> <span class="n">detection</span><span class="o">.</span><span class="n">boyer_moore</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span><span class="o">.</span><span class="n">steps</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="p">(</span><span class="sa">b</span><span class="s2">&quot;b&quot;</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">&quot;a&quot;</span> <span class="o">*</span> <span class="mi">9</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;ab&quot;</span> <span class="o">*</span> <span class="mi">5</span><span class="p">)}</span>
-<span class="go">{b&#39;baaaaaaaaa&#39;: 1000, b&#39;ababababab&#39;: 991}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"a"</span> <span class="o">*</span> <span class="mi">1000</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">p</span><span class="p">:</span> <span class="n">detection</span><span class="o">.</span><span class="n">boyer_moore</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span><span class="o">.</span><span class="n">steps</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="p">(</span><span class="sa">b</span><span class="s2">"b"</span> <span class="o">+</span> <span class="sa">b</span><span class="s2">"a"</span> <span class="o">*</span> <span class="mi">9</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"ab"</span> <span class="o">*</span> <span class="mi">5</span><span class="p">)}</span>
+<span class="go">{b'baaaaaaaaa': 1000, b'ababababab': 991}</span>
 </pre></div>
 </div>
 <p class="sd-card-text">With <code class="docutils literal notranslate"><span class="pre">b</span></code> followed by nine <code class="docutils literal notranslate"><span class="pre">a</span></code> the comparison from the right matches
@@ -564,16 +565,16 @@ against a scanner that changes it?</p>
 <div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">servers</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">({</span><span class="n">p</span><span class="o">.</span><span class="n">dst</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">normal</span><span class="o">.</span><span class="n">packets</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">dport</span> <span class="o">==</span> <span class="mi">80</span><span class="p">})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">servers</span><span class="p">[:</span><span class="mi">1</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">41</span><span class="p">),</span> <span class="n">start</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="n">servers</span><span class="p">[:</span><span class="mi">1</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">41</span><span class="p">),</span> <span class="n">start</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">traffic</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">scan</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">({</span><span class="n">p</span><span class="o">.</span><span class="n">dport</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">normal</span><span class="o">.</span><span class="n">packets</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">dst</span> <span class="ow">in</span> <span class="n">servers</span><span class="p">})</span>
 <span class="go">[80]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">fired</span><span class="p">(</span><span class="n">rule</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">alerts</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">snort</span><span class="p">(</span><span class="n">traffic</span><span class="p">,</span> <span class="p">[</span><span class="n">rule</span><span class="p">])</span><span class="o">.</span><span class="n">alerts</span>
 <span class="gp">... </span>    <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="n">alerts</span><span class="p">),</span> <span class="nb">sum</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">is_attack</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">alerts</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">fired</span><span class="p">(</span><span class="s1">&#39;alert tcp any any -&gt; any 1:79 (msg:&quot;low port SYN&quot;; flags:S; sid:2;)&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fired</span><span class="p">(</span><span class="s1">'alert tcp any any -&gt; any 1:79 (msg:"low port SYN"; flags:S; sid:2;)'</span><span class="p">)</span>
 <span class="go">(40, 40)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">fired</span><span class="p">(</span><span class="s1">&#39;alert tcp 198.51.100.0/24 any -&gt; any any (msg:&quot;outside SYN&quot;; flags:S; sid:2;)&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fired</span><span class="p">(</span><span class="s1">'alert tcp 198.51.100.0/24 any -&gt; any any (msg:"outside SYN"; flags:S; sid:2;)'</span><span class="p">)</span>
 <span class="go">(40, 40)</span>
 </pre></div>
 </div>
@@ -599,15 +600,15 @@ class gains false positives, and why do the other two keep none?</p>
 <div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">worms</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">polymorphic_worm</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">benign</span> <span class="o">=</span> <span class="p">[</span>
-<span class="gp">... </span>    <span class="sa">b</span><span class="s2">&quot;GET /</span><span class="si">%s</span><span class="s2"> HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span> <span class="o">%</span> <span class="n">page</span>
-<span class="gp">... </span>    <span class="k">for</span> <span class="n">page</span> <span class="ow">in</span> <span class="p">(</span><span class="sa">b</span><span class="s2">&quot;index.html&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;news&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;about&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;toy.cgi?q=weather&quot;</span><span class="p">,</span> <span class="sa">b</span><span class="s2">&quot;style.css&quot;</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="sa">b</span><span class="s2">"GET /</span><span class="si">%s</span><span class="s2"> HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">"</span> <span class="o">%</span> <span class="n">page</span>
+<span class="gp">... </span>    <span class="k">for</span> <span class="n">page</span> <span class="ow">in</span> <span class="p">(</span><span class="sa">b</span><span class="s2">"index.html"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"news"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"about"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"toy.cgi?q=weather"</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"style.css"</span><span class="p">)</span>
 <span class="gp">... </span><span class="p">]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">upload</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;GET /files/key</span><span class="se">\x13\x37\x13\x37</span><span class="s2"> HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">upload</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"GET /files/key</span><span class="se">\x13\x37\x13\x37</span><span class="s2"> HTTP/1.1</span><span class="se">\r\n</span><span class="s2">Host: www.example.test</span><span class="se">\r\n\r\n</span><span class="s2">"</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">{</span>
 <span class="gp">... </span>    <span class="n">kind</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">polygraph_signature</span><span class="p">(</span><span class="n">worms</span><span class="p">,</span> <span class="n">benign</span> <span class="o">+</span> <span class="p">[</span><span class="n">upload</span><span class="p">],</span> <span class="n">kind</span><span class="o">=</span><span class="n">kind</span><span class="p">)</span><span class="o">.</span><span class="n">false_positives</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="k">for</span> <span class="n">kind</span> <span class="ow">in</span> <span class="n">detection</span><span class="o">.</span><span class="n">SIGNATURE_KINDS</span>
 <span class="gp">... </span><span class="p">}</span>
-<span class="go">{&#39;longest&#39;: 0.167, &#39;conjunction&#39;: 0.0, &#39;subsequence&#39;: 0.0}</span>
+<span class="go">{'longest': 0.167, 'conjunction': 0.0, 'subsequence': 0.0}</span>
 </pre></div>
 </div>
 <p class="sd-card-text">The longest-substring signature is a single token, and the upload contains
@@ -634,7 +635,7 @@ catches the masqueraders with the fewest false alarms at d = 2, and why?</p>
 <span class="go">Confusion(tp=4, fp=26, tn=50, fn=0)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">metric</span> <span class="ow">in</span> <span class="n">detection</span><span class="o">.</span><span class="n">AUDIT_METRICS</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">c</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">denning_model</span><span class="p">(</span><span class="n">train</span><span class="p">,</span> <span class="n">test</span><span class="p">,</span> <span class="n">d</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="n">metric</span><span class="p">])</span><span class="o">.</span><span class="n">confusion</span>
-<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">metric</span><span class="si">:</span><span class="s2">&gt;8</span><span class="si">}</span><span class="s2">: caught </span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">tp</span><span class="si">}</span><span class="s2">/4, false alarms </span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">fp</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">metric</span><span class="si">:</span><span class="s2">&gt;8</span><span class="si">}</span><span class="s2">: caught </span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">tp</span><span class="si">}</span><span class="s2">/4, false alarms </span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">fp</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="go">    hour: caught 4/4, false alarms 7</span>
 <span class="go">     cpu: caught 4/4, false alarms 10</span>
 <span class="go">   files: caught 4/4, false alarms 12</span>
@@ -747,7 +748,7 @@ detection rate matter compared with the false-alarm rate?</p>
 <span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
 <div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">tpr</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.7</span><span class="p">):</span>
-<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">tpr</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">detection</span><span class="o">.</span><span class="n">required_false_alarm_rate</span><span class="p">(</span><span class="mf">2e-5</span><span class="p">,</span><span class="w"> </span><span class="n">tpr</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="si">:</span><span class="s2">.2e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">tpr</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">detection</span><span class="o">.</span><span class="n">required_false_alarm_rate</span><span class="p">(</span><span class="mf">2e-5</span><span class="p">,</span><span class="w"> </span><span class="n">tpr</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span><span class="si">:</span><span class="s2">.2e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="go">1.0 1.00e-05</span>
 <span class="go">0.7 7.00e-06</span>
 </pre></div>
@@ -774,7 +775,7 @@ raising the drift do to it?</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">10.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">alarm</span><span class="p">(</span><span class="n">rate</span><span class="p">,</span> <span class="n">drift</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">flood</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">syn_flood_traffic</span><span class="p">(</span>
-<span class="gp">... </span>        <span class="s2">&quot;203.0.113.10&quot;</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mf">30.0</span><span class="p">,</span> <span class="n">duration</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">rate</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span>
+<span class="gp">... </span>        <span class="s2">"203.0.113.10"</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mf">30.0</span><span class="p">,</span> <span class="n">duration</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">rate</span><span class="p">),</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span>
 <span class="gp">... </span>    <span class="p">)</span>
 <span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">syn_fin_cusum</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">flood</span><span class="p">),</span> <span class="n">drift</span><span class="o">=</span><span class="n">drift</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="k">return</span> <span class="n">result</span><span class="o">.</span><span class="n">alarm_time</span> <span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">detected</span> <span class="k">else</span> <span class="kc">None</span>
@@ -807,17 +808,17 @@ a scanner whose success rate equals that fraction?</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">live</span> <span class="o">=</span> <span class="n">targets</span><span class="p">[::</span><span class="mi">3</span><span class="p">]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span>
 <span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span>
-<span class="gp">... </span>        <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">live</span><span class="p">,</span> <span class="p">[</span><span class="mi">445</span><span class="p">],</span> <span class="n">open_ports</span><span class="o">=</span><span class="p">[</span><span class="mi">445</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span>
+<span class="gp">... </span>        <span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="n">live</span><span class="p">,</span> <span class="p">[</span><span class="mi">445</span><span class="p">],</span> <span class="n">open_ports</span><span class="o">=</span><span class="p">[</span><span class="mi">445</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span>
 <span class="gp">... </span>    <span class="p">),</span>
 <span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span>
-<span class="gp">... </span>        <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">t</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">targets</span> <span class="k">if</span> <span class="n">t</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">live</span><span class="p">],</span> <span class="p">[</span><span class="mi">445</span><span class="p">],</span>
+<span class="gp">... </span>        <span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="p">[</span><span class="n">t</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">targets</span> <span class="k">if</span> <span class="n">t</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">live</span><span class="p">],</span> <span class="p">[</span><span class="mi">445</span><span class="p">],</span>
 <span class="gp">... </span>        <span class="n">start</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rate</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
 <span class="gp">... </span>    <span class="p">),</span>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">5.0</span><span class="p">,</span> <span class="n">servers</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">threshold_random_walk</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">scan</span><span class="p">))</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">d</span><span class="o">.</span><span class="n">decision</span><span class="p">,</span> <span class="n">d</span><span class="o">.</span><span class="n">attempts</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">decisions</span> <span class="k">if</span> <span class="n">d</span><span class="o">.</span><span class="n">source</span> <span class="o">==</span> <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">]</span>
-<span class="go">[(&#39;scanner&#39;, 32)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">d</span><span class="o">.</span><span class="n">decision</span><span class="p">,</span> <span class="n">d</span><span class="o">.</span><span class="n">attempts</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">decisions</span> <span class="k">if</span> <span class="n">d</span><span class="o">.</span><span class="n">source</span> <span class="o">==</span> <span class="s2">"198.51.100.7"</span><span class="p">]</span>
+<span class="go">[('scanner', 32)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">live</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">targets</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
 <span class="go">0.35</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">trw_expected_attempts</span><span class="p">(</span><span class="n">theta1</span><span class="o">=</span><span class="mf">0.35</span><span class="p">)</span><span class="o">.</span><span class="n">scanner</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
@@ -845,16 +846,16 @@ Stoll’s SDInet files, would draw him in?</p>
 <span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
 <div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">known</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">({</span><span class="n">p</span><span class="o">.</span><span class="n">dst</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">normal</span><span class="o">.</span><span class="n">packets</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">dst</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;203.&quot;</span><span class="p">)})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">known</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">({</span><span class="n">p</span><span class="o">.</span><span class="n">dst</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">normal</span><span class="o">.</span><span class="n">packets</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">dst</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"203."</span><span class="p">)})</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">known</span>
-<span class="go">[&#39;203.0.113.10&#39;, &#39;203.0.113.11&#39;, &#39;203.0.113.53&#39;]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">careful</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">known</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">missed</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">honeypot</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">careful</span><span class="p">),</span> <span class="p">[</span><span class="s2">&quot;203.0.113.44&quot;</span><span class="p">])</span>
+<span class="go">['203.0.113.10', '203.0.113.11', '203.0.113.53']</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">careful</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="n">known</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">missed</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">honeypot</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">careful</span><span class="p">),</span> <span class="p">[</span><span class="s2">"203.0.113.44"</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">missed</span><span class="o">.</span><span class="n">sources</span><span class="p">,</span> <span class="n">missed</span><span class="o">.</span><span class="n">confusion</span><span class="o">.</span><span class="n">fn</span>
 <span class="go">((), 1)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">baited</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">known</span> <span class="o">+</span> <span class="p">[</span><span class="s2">&quot;203.0.113.44&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">honeypot</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">baited</span><span class="p">),</span> <span class="p">[</span><span class="s2">&quot;203.0.113.44&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">sources</span>
-<span class="go">(&#39;198.51.100.7&#39;,)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">baited</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="n">known</span> <span class="o">+</span> <span class="p">[</span><span class="s2">"203.0.113.44"</span><span class="p">],</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">honeypot</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">baited</span><span class="p">),</span> <span class="p">[</span><span class="s2">"203.0.113.44"</span><span class="p">])</span><span class="o">.</span><span class="n">sources</span>
+<span class="go">('198.51.100.7',)</span>
 </pre></div>
 </div>
 <p class="sd-card-text">The intruder probes only the two web servers and the resolver, so the
@@ -880,7 +881,7 @@ would, and say what it costs in false alarms.</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">scans</span> <span class="o">=</span> <span class="p">[</span>
 <span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span>
-<span class="gp">... </span>        <span class="sa">f</span><span class="s2">&quot;198.51.100.</span><span class="si">{</span><span class="mi">7</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">i</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">*</span> <span class="n">i</span><span class="p">,</span> <span class="mi">11</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">*</span> <span class="n">i</span><span class="p">),</span>
+<span class="gp">... </span>        <span class="sa">f</span><span class="s2">"198.51.100.</span><span class="si">{</span><span class="mi">7</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">i</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"203.0.113.10"</span><span class="p">],</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">*</span> <span class="n">i</span><span class="p">,</span> <span class="mi">11</span> <span class="o">+</span> <span class="mi">10</span> <span class="o">*</span> <span class="n">i</span><span class="p">),</span>
 <span class="gp">... </span>        <span class="n">start</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span> <span class="o">+</span> <span class="n">i</span><span class="p">,</span>
 <span class="gp">... </span>    <span class="p">)</span>
 <span class="gp">... </span>    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
@@ -888,12 +889,12 @@ would, and say what it costs in false alarms.</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">traffic</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="o">*</span><span class="n">scans</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">scanners</span><span class="p">(</span><span class="n">threshold</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">notices</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">bro</span><span class="p">(</span><span class="n">traffic</span><span class="p">,</span> <span class="n">scan_threshold</span><span class="o">=</span><span class="n">threshold</span><span class="p">)</span><span class="o">.</span><span class="n">notices</span>
-<span class="gp">... </span>    <span class="k">return</span> <span class="nb">sorted</span><span class="p">((</span><span class="n">a</span><span class="o">.</span><span class="n">src</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">is_attack</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">notices</span> <span class="k">if</span> <span class="n">a</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">&quot;PortScan&quot;</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="k">return</span> <span class="nb">sorted</span><span class="p">((</span><span class="n">a</span><span class="o">.</span><span class="n">src</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">is_attack</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">notices</span> <span class="k">if</span> <span class="n">a</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"PortScan"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">scanners</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span>
 <span class="go">[]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">scanners</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
-<span class="go">[(&#39;198.51.100.10&#39;, True), (&#39;198.51.100.7&#39;, True),</span>
-<span class="go"> (&#39;198.51.100.8&#39;, True), (&#39;198.51.100.9&#39;, True)]</span>
+<span class="go">[('198.51.100.10', True), ('198.51.100.7', True),</span>
+<span class="go"> ('198.51.100.8', True), ('198.51.100.9', True)]</span>
 </pre></div>
 </div>
 <p class="sd-card-text">Each source fails only ten times, half the default threshold of 20, so the
@@ -917,14 +918,14 @@ active mapping) avoid normalizing?</p>
 <summary class="sd-summary-title sd-card-header">
 <span class="sd-summary-text">Solution</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
 <div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">trick</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">&quot;first&quot;</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">&quot;last&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">trick</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">"first"</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">"last"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">[(</span><span class="n">p</span><span class="o">.</span><span class="n">seq</span><span class="p">,</span> <span class="n">p</span><span class="o">.</span><span class="n">payload</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">trick</span><span class="o">.</span><span class="n">packets</span><span class="p">]</span>
-<span class="go">[(1000, b&#39;TOY-E&#39;), (1005, b&#39;xxxxxx&#39;), (1005, b&#39;XPLOIT&#39;)]</span>
+<span class="go">[(1000, b'TOY-E'), (1005, b'xxxxxx'), (1005, b'XPLOIT')]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">trick</span><span class="o">.</span><span class="n">nids_stream</span><span class="p">,</span> <span class="n">trick</span><span class="o">.</span><span class="n">host_stream</span>
-<span class="go">(b&#39;TOY-Exxxxxx&#39;, b&#39;TOY-EXPLOIT&#39;)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">mapped</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">&quot;last&quot;</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">&quot;last&quot;</span><span class="p">)</span>
+<span class="go">(b'TOY-Exxxxxx', b'TOY-EXPLOIT')</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mapped</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">overlap_evasion</span><span class="p">(</span><span class="n">nids_policy</span><span class="o">=</span><span class="s2">"last"</span><span class="p">,</span> <span class="n">host_policy</span><span class="o">=</span><span class="s2">"last"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">mapped</span><span class="o">.</span><span class="n">evaded</span><span class="p">,</span> <span class="n">mapped</span><span class="o">.</span><span class="n">nids_stream</span>
-<span class="go">(False, b&#39;TOY-EXPLOIT&#39;)</span>
+<span class="go">(False, b'TOY-EXPLOIT')</span>
 </pre></div>
 </div>
 <p class="sd-card-text">The decoy is the second segment, <code class="docutils literal notranslate"><span class="pre">xxxxxx</span></code> at sequence number 1005. The
@@ -948,9 +949,9 @@ scanner however many hosts it touches?</p>
 <div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="p">,</span> <span class="n">network</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">detection</span><span class="p">,</span> <span class="n">csk</span><span class="o">.</span><span class="n">network</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">normal</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">targets</span> <span class="o">=</span> <span class="p">[</span><span class="n">network</span><span class="o">.</span><span class="n">host_address</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">)]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">,</span> <span class="mi">23</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">scan</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">,</span> <span class="mi">23</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">traffic</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span><span class="n">normal</span><span class="p">,</span> <span class="n">scan</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="s1">&#39;alert tcp 198.51.100.0/24 any -&gt; 203.0.113.0/24 any (msg:&quot;scan&quot;; flags:S;)&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="s1">'alert tcp 198.51.100.0/24 any -&gt; 203.0.113.0/24 any (msg:"scan"; flags:S;)'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stream</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span>
 <span class="gp">... </span>    <span class="n">detection</span><span class="o">.</span><span class="n">snort</span><span class="p">(</span><span class="n">traffic</span><span class="p">,</span> <span class="p">[</span><span class="n">rule</span><span class="p">])</span><span class="o">.</span><span class="n">alerts</span>
 <span class="gp">... </span>    <span class="o">+</span> <span class="n">detection</span><span class="o">.</span><span class="n">bro</span><span class="p">(</span><span class="n">traffic</span><span class="p">,</span> <span class="n">scan_threshold</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">notices</span><span class="p">,</span>
@@ -958,7 +959,7 @@ scanner however many hosts it touches?</p>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">{</span><span class="n">t</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">correlate_alerts</span><span class="p">(</span><span class="n">stream</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="n">t</span><span class="p">)</span><span class="o">.</span><span class="n">meta_alerts</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.85</span><span class="p">,</span> <span class="mf">0.9</span><span class="p">)}</span>
 <span class="go">{0.85: 1, 0.9: 21}</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">weights</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;src&quot;</span><span class="p">:</span> <span class="mf">3.0</span><span class="p">,</span> <span class="s2">&quot;dst&quot;</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span> <span class="s2">&quot;dport&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">&quot;kind&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">&quot;time&quot;</span><span class="p">:</span> <span class="mf">2.0</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">weights</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"src"</span><span class="p">:</span> <span class="mf">3.0</span><span class="p">,</span> <span class="s2">"dst"</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span> <span class="s2">"dport"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"kind"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"time"</span><span class="p">:</span> <span class="mf">2.0</span><span class="p">}</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">detection</span><span class="o">.</span><span class="n">correlate_alerts</span><span class="p">(</span><span class="n">stream</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">weights</span><span class="o">=</span><span class="n">weights</span><span class="p">)</span><span class="o">.</span><span class="n">meta_alerts</span><span class="p">)</span>
 <span class="go">1</span>
 </pre></div>
@@ -986,23 +987,23 @@ in the field, and what benign traffic would make it fail too?</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lab</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
 <span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span>
 <span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span>
-<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">),</span>
 <span class="gp">... </span>    <span class="p">)</span>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">field</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
 <span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">merge_traffic</span><span class="p">(</span>
 <span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
-<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;192.0.2.77&quot;</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span><span class="p">),</span>
+<span class="gp">... </span>        <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"192.0.2.77"</span><span class="p">,</span> <span class="n">targets</span><span class="p">,</span> <span class="p">[</span><span class="mi">22</span><span class="p">],</span> <span class="n">start</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span><span class="p">),</span>
 <span class="gp">... </span>    <span class="p">)</span>
 <span class="gp">... </span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">one_feature_rule</span><span class="p">(</span><span class="n">lab</span><span class="p">,</span> <span class="n">field</span><span class="p">,</span> <span class="s2">&quot;state&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">one_feature_rule</span><span class="p">(</span><span class="n">lab</span><span class="p">,</span> <span class="n">field</span><span class="p">,</span> <span class="s2">"state"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">rule</span><span class="o">.</span><span class="n">attack_values</span><span class="p">),</span> <span class="n">rule</span><span class="o">.</span><span class="n">test</span><span class="o">.</span><span class="n">fpr</span>
-<span class="go">([&#39;REJ&#39;], 0.0)</span>
+<span class="go">(['REJ'], 0.0)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">refused</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;192.0.2.12&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"192.0.2.12"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"203.0.113.10"</span><span class="p">],</span> <span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
 <span class="gp">... </span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">down</span> <span class="o">=</span> <span class="p">[</span><span class="n">dataclasses</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;benign&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">refused</span><span class="p">]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">one_feature_rule</span><span class="p">(</span><span class="n">lab</span><span class="p">,</span> <span class="n">field</span> <span class="o">+</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">down</span><span class="p">),</span> <span class="s2">&quot;state&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">test</span><span class="o">.</span><span class="n">fp</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">down</span> <span class="o">=</span> <span class="p">[</span><span class="n">dataclasses</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"benign"</span><span class="p">)</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">refused</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">one_feature_rule</span><span class="p">(</span><span class="n">lab</span><span class="p">,</span> <span class="n">field</span> <span class="o">+</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">down</span><span class="p">),</span> <span class="s2">"state"</span><span class="p">)</span><span class="o">.</span><span class="n">test</span><span class="o">.</span><span class="n">fp</span>
 <span class="go">1</span>
 </pre></div>
 </div>
@@ -1029,7 +1030,7 @@ could hide inside the services it has learned?</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">week2</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">servers</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">week3</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">benign_traffic</span><span class="p">(</span><span class="mf">60.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">servers</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">attack</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.99&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">23</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span><span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"203.0.113.99"</span><span class="p">],</span> <span class="p">[</span><span class="mi">23</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">train</span> <span class="ow">in</span> <span class="p">(</span><span class="n">week1</span><span class="p">,</span> <span class="n">week1</span> <span class="o">+</span> <span class="n">week2</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">result</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">closed_world_detector</span><span class="p">(</span><span class="n">train</span><span class="p">,</span> <span class="n">week3</span> <span class="o">+</span> <span class="n">attack</span><span class="p">)</span>
@@ -1038,7 +1039,7 @@ could hide inside the services it has learned?</p>
 <span class="go">1 24 2</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">inside</span> <span class="o">=</span> <span class="n">detection</span><span class="o">.</span><span class="n">flows</span><span class="p">(</span>
 <span class="gp">... </span>    <span class="n">network</span><span class="o">.</span><span class="n">scan_traffic</span><span class="p">(</span>
-<span class="gp">... </span>        <span class="s2">&quot;198.51.100.7&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;203.0.113.10&quot;</span><span class="p">],</span> <span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">open_ports</span><span class="o">=</span><span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span>
+<span class="gp">... </span>        <span class="s2">"198.51.100.7"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"203.0.113.10"</span><span class="p">],</span> <span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">open_ports</span><span class="o">=</span><span class="p">[</span><span class="mi">80</span><span class="p">],</span> <span class="n">seed</span><span class="o">=</span><span class="mi">4</span>
 <span class="gp">... </span>    <span class="p">)</span>
 <span class="gp">... </span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">detection</span><span class="o">.</span><span class="n">closed_world_detector</span><span class="p">(</span><span class="n">week1</span> <span class="o">+</span> <span class="n">week2</span><span class="p">,</span> <span class="n">inside</span><span class="p">)</span><span class="o">.</span><span class="n">confusion</span><span class="o">.</span><span class="n">fn</span>
@@ -1091,7 +1092,7 @@ detection works when the normal world is closed, and networks are not.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1144,9 +1145,9 @@ detection works when the normal world is closed, and networks are not.</p>
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1166,8 +1167,7 @@ detection works when the normal world is closed, and networks are not.</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -1180,7 +1180,7 @@ detection works when the normal world is closed, and networks are not.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

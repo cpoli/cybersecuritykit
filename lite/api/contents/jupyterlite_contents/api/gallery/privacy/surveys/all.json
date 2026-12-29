@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.981384Z",
+      "created": "2026-12-29T04:27:47.811486Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.981384Z",
+      "last_modified": "2026-12-29T04:27:44.265200Z",
       "mimetype": null,
       "name": "plot_01_randomized_response.ipynb",
       "path": "jupyterlite_contents/api/gallery/privacy/surveys/plot_01_randomized_response.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T06:32:25.021061Z",
+  "created": "2026-12-29T04:27:47.811486Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T06:32:25.021127Z",
+  "last_modified": "2026-12-29T04:27:47.811486Z",
   "mimetype": null,
   "name": "surveys",
   "path": "jupyterlite_contents/api/gallery/privacy/surveys",

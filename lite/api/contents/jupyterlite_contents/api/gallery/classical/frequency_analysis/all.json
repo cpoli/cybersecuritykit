@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.968410Z",
+      "created": "2026-12-29T04:27:47.777350Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.968410Z",
+      "last_modified": "2026-12-29T04:27:44.237401Z",
       "mimetype": null,
       "name": "plot_01_al_kindi.ipynb",
       "path": "jupyterlite_contents/api/gallery/classical/frequency_analysis/plot_01_al_kindi.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T06:32:24.997823Z",
+  "created": "2026-12-29T04:27:47.777350Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T06:32:24.997884Z",
+  "last_modified": "2026-12-29T04:27:47.777350Z",
   "mimetype": null,
   "name": "frequency_analysis",
   "path": "jupyterlite_contents/api/gallery/classical/frequency_analysis",

@@ -71,7 +71,7 @@ says the preference is significant.
 
  .. code-block:: none
 
-    lognormal 468.0 1.4690530797738804e-50
+    lognormal 468.0 1.4690530797738802e-50
 
 
 
@@ -133,7 +133,7 @@ A worked solution is in :doc:`/exercises/risk`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.188 seconds)
+   **Total running time of the script:** (0 minutes 0.490 seconds)
 
 
 .. _sphx_glr_download_api_gallery_risk_economics_plot_06_breach_sizes.py:

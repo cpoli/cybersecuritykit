@@ -1,5 +1,8 @@
-cybersecuritykit.access
-=======================
+cybersecuritykit.access: Access control
+=======================================
+
+.. image:: /_static/images/readme_access.png
+   :align: center
 
 Lampson's access matrix, Bell-LaPadula and Biba, Clark-Wilson, the HRU safety problem, role-based access control, and capability systems.
 
@@ -17,6 +20,12 @@ Lampson's access matrix, Bell-LaPadula and Biba, Clark-Wilson, the HRU safety pr
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/access
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/access

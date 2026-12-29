@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -11,10 +10,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://cpoli.github.io/cybersecuritykit/api/access.html" />
 <meta property="og:site_name" content="cybersecuritykit" />
-<meta property="og:description" content="cybersecuritykit.access hub · History · Examples · API reference Access control: security models, policies, and their decidability. Who may do what to which object: Dennis and Van Horn’s capabiliti..." />
+<meta property="og:description" content="cybersecuritykit.access hub · History · Examples · Exercises · API reference Access control: security models, policies, and their decidability. Who may do what to which object: Dennis and Van Horn’..." />
 <meta property="og:image" content="https://cpoli.github.io/cybersecuritykit/_static/images/cybersecuritykit_logo.png" />
 <meta property="og:image:alt" content="cybersecuritykit" />
-<meta name="description" content="cybersecuritykit.access hub · History · Examples · API reference Access control: security models, policies, and their decidability. Who may do what to which object: Dennis and Van Horn’s capabiliti..." />
+<meta name="description" content="cybersecuritykit.access hub · History · Examples · Exercises · API reference Access control: security models, policies, and their decidability. Who may do what to which object: Dennis and Van Horn’..." />
 
     <title>cybersecuritykit.access &#8212; cybersecuritykit</title>
   
@@ -34,32 +33,32 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=fd6457a4" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=865bd79b" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
-    <script src="../_static/documentation_options.js?v=38b66d78"></script>
+    <script src="../_static/documentation_options.js?v=95e61db4"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/access';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
@@ -70,6 +69,7 @@
     <link rel="next" title="cybersecuritykit.software" href="software.html" />
     <link rel="prev" title="cybersecuritykit.auth" href="auth.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -93,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -108,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -119,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -211,10 +212,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -222,15 +223,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -267,16 +268,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -290,7 +291,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -360,15 +361,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -403,7 +404,7 @@
   </div>
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
-        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
   <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
     <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
   </svg>
@@ -421,7 +422,7 @@
 <li class="toctree-l1"><a class="reference internal" href="pqc.html">cybersecuritykit.pqc</a></li>
 <li class="toctree-l1"><a class="reference internal" href="protocols.html">cybersecuritykit.protocols</a></li>
 <li class="toctree-l1"><a class="reference internal" href="auth.html">cybersecuritykit.auth</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">cybersecuritykit.access</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">cybersecuritykit.access</a></li>
 <li class="toctree-l1"><a class="reference internal" href="software.html">cybersecuritykit.software</a></li>
 <li class="toctree-l1"><a class="reference internal" href="sidechannel.html">cybersecuritykit.sidechannel</a></li>
 <li class="toctree-l1"><a class="reference internal" href="malware.html">cybersecuritykit.malware</a></li>
@@ -466,7 +467,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -492,7 +493,7 @@
   <section id="cybersecuritykit-access">
 <h1>cybersecuritykit.access<a class="headerlink" href="#cybersecuritykit-access" title="Link to this heading">#</a></h1>
 <div class="subpkg-nav docutils container">
-<p><a class="reference internal" href="../_generated/subpackages/access.html"><span class="doc">cybersecuritykit.access hub</span></a> · <a class="reference internal" href="../history/access_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/access/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
+<p><a class="reference internal" href="../_generated/subpackages/access.html"><span class="doc">cybersecuritykit.access hub</span></a> · <a class="reference internal" href="../history/access_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/access/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="../exercises/access.html"><span class="doc">Exercises</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
 </div>
 <p id="module-cybersecuritykit.access">Access control: security models, policies, and their decidability.</p>
 <p>Who may do what to which object: Dennis and Van Horn’s capabilities,
@@ -1824,8 +1825,8 @@ pass on a capability with fewer rights, never more.</p>
 <dd><p>A capability for <code class="docutils literal notranslate"><span class="pre">obj</span></code> conveying <code class="docutils literal notranslate"><span class="pre">rights</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">capability</span><span class="p">(</span><span class="s2">&quot;draft&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">})</span>
-<span class="go">Capability(obj=&#39;draft&#39;, rights=frozenset({&#39;read&#39;}))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">capability</span><span class="p">(</span><span class="s2">"draft"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">})</span>
+<span class="go">Capability(obj='draft', rights=frozenset({'read'}))</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -1861,9 +1862,9 @@ pass on a capability with fewer rights, never more.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">cap</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">capability</span><span class="p">(</span><span class="s2">&quot;draft&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">capability_attenuate</span><span class="p">(</span><span class="n">cap</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">})</span><span class="o">.</span><span class="n">rights</span><span class="p">)</span>
-<span class="go">[&#39;read&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">cap</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">capability</span><span class="p">(</span><span class="s2">"draft"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">,</span> <span class="s2">"write"</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">capability_attenuate</span><span class="p">(</span><span class="n">cap</span><span class="p">,</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">})</span><span class="o">.</span><span class="n">rights</span><span class="p">)</span>
+<span class="go">['read']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1874,8 +1875,8 @@ pass on a capability with fewer rights, never more.</p>
 <dd><p>Whether entry <code class="docutils literal notranslate"><span class="pre">index</span></code> of the C-list exists and conveys <code class="docutils literal notranslate"><span class="pre">right</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">clist</span> <span class="o">=</span> <span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">capability</span><span class="p">(</span><span class="s2">&quot;draft&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">}),)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">capability_invoke</span><span class="p">(</span><span class="n">clist</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">capability_invoke</span><span class="p">(</span><span class="n">clist</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">clist</span> <span class="o">=</span> <span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">capability</span><span class="p">(</span><span class="s2">"draft"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">}),)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">capability_invoke</span><span class="p">(</span><span class="n">clist</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">capability_invoke</span><span class="p">(</span><span class="n">clist</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"write"</span><span class="p">)</span>
 <span class="go">(True, False)</span>
 </pre></div>
 </div>
@@ -1899,9 +1900,9 @@ pass on a capability with fewer rights, never more.</p>
 <dd><p>Each subject’s C-list: its row of the access matrix, object by object.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;p1&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">matrix_to_capabilities</span><span class="p">(</span><span class="n">m</span><span class="p">)[</span><span class="s2">&quot;p1&quot;</span><span class="p">]</span>
-<span class="go">(Capability(obj=&#39;f&#39;, rights=frozenset({&#39;read&#39;})),)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"p1"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">matrix_to_capabilities</span><span class="p">(</span><span class="n">m</span><span class="p">)[</span><span class="s2">"p1"</span><span class="p">]</span>
+<span class="go">(Capability(obj='f', rights=frozenset({'read'})),)</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -1943,9 +1944,9 @@ and a holder of the <em>copy flag</em> <code class="docutils literal notranslate
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;own&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">subjects</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">objects</span><span class="p">,</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">))</span>
-<span class="go">((&#39;alice&#39;,), (&#39;report&#39;,), [&#39;own&#39;, &#39;read&#39;])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"report"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"own"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">subjects</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">objects</span><span class="p">,</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"report"</span><span class="p">))</span>
+<span class="go">(('alice',), ('report',), ['own', 'read'])</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1956,9 +1957,9 @@ and a holder of the <em>copy flag</em> <code class="docutils literal notranslate
 <dd><p>The access control list of <code class="docutils literal notranslate"><span class="pre">obj</span></code>: its column, subject to rights.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">},</span> <span class="p">(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;write&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">acl</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">))</span>
-<span class="go">[&#39;alice&#39;, &#39;bob&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">},</span> <span class="p">(</span><span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"write"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">acl</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">))</span>
+<span class="go">['alice', 'bob']</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -1980,9 +1981,9 @@ and a holder of the <em>copy flag</em> <code class="docutils literal notranslate
 <dd><p>The capability list of <code class="docutils literal notranslate"><span class="pre">subject</span></code>: its row, object to rights.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">},</span> <span class="p">(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;g&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;write&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">capability_list</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">))</span>
-<span class="go">[&#39;f&#39;, &#39;g&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">},</span> <span class="p">(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"g"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"write"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">capability_list</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">))</span>
+<span class="go">['f', 'g']</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2004,8 +2005,8 @@ and a holder of the <em>copy flag</em> <code class="docutils literal notranslate
 <dd><p>Whether <code class="docutils literal notranslate"><span class="pre">right</span></code> is in cell <code class="docutils literal notranslate"><span class="pre">(subject,</span> <span class="pre">obj)</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">matrix_allows</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;report&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"report"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">matrix_allows</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"report"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">)</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2048,9 +2049,9 @@ and a holder of the <em>copy flag</em> <code class="docutils literal notranslate
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;own&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">matrix_grant</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">subjects</span><span class="p">)</span>
-<span class="go">[&#39;alice&#39;, &#39;bob&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"own"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">matrix_grant</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">)</span><span class="o">.</span><span class="n">subjects</span><span class="p">)</span>
+<span class="go">['alice', 'bob']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2078,9 +2079,9 @@ and a holder of the <em>copy flag</em> <code class="docutils literal notranslate
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;own&quot;</span><span class="p">},</span> <span class="p">(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">matrix_revoke</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">cells</span><span class="p">)</span>
-<span class="go">{(&#39;alice&#39;, &#39;f&#39;): frozenset({&#39;own&#39;})}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"own"</span><span class="p">},</span> <span class="p">(</span><span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">matrix_revoke</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">)</span><span class="o">.</span><span class="n">cells</span><span class="p">)</span>
+<span class="go">{('alice', 'f'): frozenset({'own'})}</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2111,8 +2112,8 @@ on a path it does not mediate go through unchecked and leave no audit trail.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">trace</span> <span class="o">=</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span><span class="p">(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;payroll&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="s2">&quot;dma&quot;</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"payroll"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">trace</span> <span class="o">=</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span><span class="p">(</span><span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"payroll"</span><span class="p">,</span> <span class="s2">"write"</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="s2">"dma"</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">reference_monitor</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">trace</span><span class="p">)</span><span class="o">.</span><span class="n">violations</span>
 <span class="go">1</span>
 </pre></div>
@@ -2143,7 +2144,7 @@ lattice. The <em>simple security property</em> forbids reading up and the
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">high</span><span class="p">,</span> <span class="n">low</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">&quot;append&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">blp_allows</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">"append"</span><span class="p">)</span>
 <span class="go">(True, False)</span>
 </pre></div>
 </div>
@@ -2167,7 +2168,7 @@ lattice. The <em>simple security property</em> forbids reading up and the
 <dd><p>Whether <code class="docutils literal notranslate"><span class="pre">a</span></code> is at or above <code class="docutils literal notranslate"><span class="pre">b</span></code>: higher rank and every category of <code class="docutils literal notranslate"><span class="pre">b</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">dominates</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;NATO&quot;</span><span class="p">}))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">dominates</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">"NATO"</span><span class="p">}))</span>
 <span class="go">False</span>
 </pre></div>
 </div>
@@ -2190,7 +2191,7 @@ lattice. The <em>simple security property</em> forbids reading up and the
 <dd><p>The least level dominating both: maximum rank, union of categories.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">level_join</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;A&quot;</span><span class="p">}),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;B&quot;</span><span class="p">}))</span><span class="o">.</span><span class="n">rank</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">level_join</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">"A"</span><span class="p">}),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">{</span><span class="s2">"B"</span><span class="p">}))</span><span class="o">.</span><span class="n">rank</span>
 <span class="go">2</span>
 </pre></div>
 </div>
@@ -2213,7 +2214,7 @@ lattice. The <em>simple security property</em> forbids reading up and the
 <dd><p>The greatest level both dominate: minimum rank, shared categories.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">level_meet</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;A&quot;</span><span class="p">}),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;B&quot;</span><span class="p">}))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">level_meet</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">{</span><span class="s2">"A"</span><span class="p">}),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">{</span><span class="s2">"B"</span><span class="p">}))</span>
 <span class="go">SecurityLevel(rank=1, categories=frozenset())</span>
 </pre></div>
 </div>
@@ -2238,7 +2239,7 @@ lattice. The <em>simple security property</em> forbids reading up and the
 and the top last.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">security_lattice</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;NATO&quot;</span><span class="p">,</span> <span class="s2">&quot;NUCLEAR&quot;</span><span class="p">]))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">security_lattice</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="p">[</span><span class="s2">"NATO"</span><span class="p">,</span> <span class="s2">"NUCLEAR"</span><span class="p">]))</span>
 <span class="go">12</span>
 </pre></div>
 </div>
@@ -2261,8 +2262,8 @@ and the top last.</p>
 <dd><p>A level of rank <code class="docutils literal notranslate"><span class="pre">rank</span></code> (0 lowest) in <code class="docutils literal notranslate"><span class="pre">categories</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;NATO&quot;</span><span class="p">})</span>
-<span class="go">SecurityLevel(rank=2, categories=frozenset({&#39;NATO&#39;}))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">{</span><span class="s2">"NATO"</span><span class="p">})</span>
+<span class="go">SecurityLevel(rank=2, categories=frozenset({'NATO'}))</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2304,8 +2305,8 @@ default at work.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">}})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">audit</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">least_privilege_audit</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span><span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"backup"</span><span class="p">,</span> <span class="s2">"home"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"read"</span><span class="p">,</span> <span class="s2">"write"</span><span class="p">}})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">audit</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">least_privilege_audit</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span><span class="p">(</span><span class="s2">"backup"</span><span class="p">,</span> <span class="s2">"home"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">)])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">audit</span><span class="o">.</span><span class="n">granted</span><span class="p">,</span> <span class="n">audit</span><span class="o">.</span><span class="n">used</span>
 <span class="go">(2, 1)</span>
 </pre></div>
@@ -2318,9 +2319,9 @@ default at work.</p>
 <dd><p>The smallest matrix that lets every request of <code class="docutils literal notranslate"><span class="pre">workload</span></code> through.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">least_privilege_matrix</span><span class="p">([</span><span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span><span class="p">(</span><span class="s2">&quot;backup&quot;</span><span class="p">,</span> <span class="s2">&quot;home&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">least_privilege_matrix</span><span class="p">([</span><span class="n">access</span><span class="o">.</span><span class="n">AccessRequest</span><span class="p">(</span><span class="s2">"backup"</span><span class="p">,</span> <span class="s2">"home"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">)])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">cells</span><span class="p">)</span>
-<span class="go">{(&#39;backup&#39;, &#39;home&#39;): frozenset({&#39;read&#39;})}</span>
+<span class="go">{('backup', 'home'): frozenset({'read'})}</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2372,11 +2373,11 @@ search bounded by depth, creations and states, and
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">confer</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_command</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="s2">&quot;confer_read&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;owner&quot;</span><span class="p">,</span> <span class="s2">&quot;friend&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">),</span>
-<span class="gp">... </span>    <span class="p">[(</span><span class="s2">&quot;own&quot;</span><span class="p">,</span> <span class="s2">&quot;owner&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">&quot;enter&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;friend&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">)])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">):</span> <span class="p">{</span><span class="s2">&quot;own&quot;</span><span class="p">}},</span> <span class="n">subjects</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;bob&quot;</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">hru_apply</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">confer</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;alice&quot;</span><span class="p">,</span> <span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">))</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">))</span>
-<span class="go">[&#39;read&#39;]</span>
+<span class="gp">... </span>    <span class="s2">"confer_read"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"owner"</span><span class="p">,</span> <span class="s2">"friend"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="p">[(</span><span class="s2">"own"</span><span class="p">,</span> <span class="s2">"owner"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">"enter"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">,</span> <span class="s2">"friend"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">):</span> <span class="p">{</span><span class="s2">"own"</span><span class="p">}},</span> <span class="n">subjects</span><span class="o">=</span><span class="p">[</span><span class="s2">"bob"</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">hru_apply</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">confer</span><span class="p">,</span> <span class="p">(</span><span class="s2">"alice"</span><span class="p">,</span> <span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">))</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">))</span>
+<span class="go">['read']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2408,10 +2409,10 @@ and <code class="docutils literal notranslate"><span class="pre">o</span></code>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">confer</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_command</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="s2">&quot;confer_read&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;owner&quot;</span><span class="p">,</span> <span class="s2">&quot;friend&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">),</span>
-<span class="gp">... </span>    <span class="p">[(</span><span class="s2">&quot;own&quot;</span><span class="p">,</span> <span class="s2">&quot;owner&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">&quot;enter&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;friend&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">)])</span>
+<span class="gp">... </span>    <span class="s2">"confer_read"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"owner"</span><span class="p">,</span> <span class="s2">"friend"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">),</span>
+<span class="gp">... </span>    <span class="p">[(</span><span class="s2">"own"</span><span class="p">,</span> <span class="s2">"owner"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">"enter"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">,</span> <span class="s2">"friend"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">)])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">confer</span><span class="o">.</span><span class="n">parameters</span>
-<span class="go">(&#39;owner&#39;, &#39;friend&#39;, &#39;f&#39;)</span>
+<span class="go">('owner', 'friend', 'f')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2446,11 +2447,11 @@ the depth or state bound proves the system safe.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">create</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_command</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="s2">&quot;create&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;p&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">),</span> <span class="p">[],</span> <span class="p">[(</span><span class="s2">&quot;create_object&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;enter&quot;</span><span class="p">,</span> <span class="s2">&quot;own&quot;</span><span class="p">,</span> <span class="s2">&quot;p&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">)])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">system</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_system</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({},</span> <span class="n">subjects</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;alice&quot;</span><span class="p">]),</span> <span class="p">[</span><span class="n">create</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_safety</span><span class="p">(</span><span class="n">system</span><span class="p">,</span> <span class="s2">&quot;own&quot;</span><span class="p">,</span> <span class="n">max_depth</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_creates</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="s2">"create"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"p"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">),</span> <span class="p">[],</span> <span class="p">[(</span><span class="s2">"create_object"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"enter"</span><span class="p">,</span> <span class="s2">"own"</span><span class="p">,</span> <span class="s2">"p"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">system</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_system</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({},</span> <span class="n">subjects</span><span class="o">=</span><span class="p">[</span><span class="s2">"alice"</span><span class="p">]),</span> <span class="p">[</span><span class="n">create</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">result</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_safety</span><span class="p">(</span><span class="n">system</span><span class="p">,</span> <span class="s2">"own"</span><span class="p">,</span> <span class="n">max_depth</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_creates</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">result</span><span class="o">.</span><span class="n">leaked</span><span class="p">,</span> <span class="p">[</span><span class="n">step</span><span class="o">.</span><span class="n">command</span> <span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">witness</span><span class="p">]</span>
-<span class="go">(True, [&#39;create&#39;])</span>
+<span class="go">(True, ['create'])</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2462,9 +2463,9 @@ the depth or state bound proves the system safe.</p>
 <p>Every subject is added as an object too, as in HRU.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">system</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_system</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({},</span> <span class="n">subjects</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;alice&quot;</span><span class="p">]),</span> <span class="p">[])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">system</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">hru_system</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">access_matrix</span><span class="p">({},</span> <span class="n">subjects</span><span class="o">=</span><span class="p">[</span><span class="s2">"alice"</span><span class="p">]),</span> <span class="p">[])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">system</span><span class="o">.</span><span class="n">matrix</span><span class="o">.</span><span class="n">objects</span>
-<span class="go">(&#39;alice&#39;,)</span>
+<span class="go">('alice',)</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2512,9 +2513,9 @@ the end becomes a command that creates a new cell. The system leaks
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">system</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">turing_machine_hru</span><span class="p">({(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;0&quot;</span><span class="p">):</span> <span class="p">(</span><span class="s2">&quot;H&quot;</span><span class="p">,</span> <span class="s2">&quot;1&quot;</span><span class="p">,</span> <span class="s2">&quot;R&quot;</span><span class="p">)},</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;H&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;0&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">system</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">turing_machine_hru</span><span class="p">({(</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"0"</span><span class="p">):</span> <span class="p">(</span><span class="s2">"H"</span><span class="p">,</span> <span class="s2">"1"</span><span class="p">,</span> <span class="s2">"R"</span><span class="p">)},</span> <span class="s2">"A"</span><span class="p">,</span> <span class="s2">"H"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"0"</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">c</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">system</span><span class="o">.</span><span class="n">commands</span><span class="p">]</span>
-<span class="go">[&#39;A0R&#39;, &#39;A0R_end&#39;]</span>
+<span class="go">['A0R', 'A0R_end']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2557,8 +2558,8 @@ edges in either direction.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">({</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="s2">&quot;c&quot;</span><span class="p">},</span> <span class="nb">set</span><span class="p">(),</span> <span class="p">[(</span><span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;g&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="s2">&quot;c&quot;</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">)])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">take_grant_can_share</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">,</span> <span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;c&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">({</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">,</span> <span class="s2">"c"</span><span class="p">},</span> <span class="nb">set</span><span class="p">(),</span> <span class="p">[(</span><span class="s2">"b"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">,</span> <span class="s2">"g"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"b"</span><span class="p">,</span> <span class="s2">"c"</span><span class="p">,</span> <span class="s2">"r"</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">take_grant_can_share</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="s2">"r"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">,</span> <span class="s2">"c"</span><span class="p">)</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -2586,9 +2587,9 @@ edges in either direction.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">({</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="s2">&quot;y&quot;</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;f&quot;</span><span class="p">},</span> <span class="p">[(</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="s2">&quot;y&quot;</span><span class="p">,</span> <span class="s2">&quot;t&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;y&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">({</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">},</span> <span class="p">{</span><span class="s2">"f"</span><span class="p">},</span> <span class="p">[(</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">,</span> <span class="s2">"t"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"y"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">,</span> <span class="s2">"r"</span><span class="p">)])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">edges</span><span class="p">)</span>
-<span class="go">[(&#39;x&#39;, &#39;y&#39;, &#39;t&#39;), (&#39;y&#39;, &#39;f&#39;, &#39;r&#39;)]</span>
+<span class="go">[('x', 'y', 't'), ('y', 'f', 'r')]</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2600,9 +2601,9 @@ edges in either direction.</p>
 <p>Sorted by their smallest member.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">({</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="s2">&quot;c&quot;</span><span class="p">},</span> <span class="nb">set</span><span class="p">(),</span> <span class="p">[(</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="s2">&quot;g&quot;</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">({</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">,</span> <span class="s2">"c"</span><span class="p">},</span> <span class="nb">set</span><span class="p">(),</span> <span class="p">[(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">,</span> <span class="s2">"g"</span><span class="p">)])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="nb">sorted</span><span class="p">(</span><span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_islands</span><span class="p">(</span><span class="n">g</span><span class="p">)]</span>
-<span class="go">[[&#39;a&#39;, &#39;b&#39;], [&#39;c&#39;]]</span>
+<span class="go">[['a', 'b'], ['c']]</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2643,9 +2644,9 @@ never helps sharing and is not applied.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">({</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="s2">&quot;y&quot;</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;f&quot;</span><span class="p">},</span> <span class="p">[(</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="s2">&quot;y&quot;</span><span class="p">,</span> <span class="s2">&quot;t&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;y&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">)])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">step</span><span class="o">.</span><span class="n">rule</span> <span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_share</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">,</span> <span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="s2">&quot;f&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">derivation</span><span class="p">]</span>
-<span class="go">[&#39;take&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">g</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_graph</span><span class="p">({</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">},</span> <span class="p">{</span><span class="s2">"f"</span><span class="p">},</span> <span class="p">[(</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">,</span> <span class="s2">"t"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"y"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">,</span> <span class="s2">"r"</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">step</span><span class="o">.</span><span class="n">rule</span> <span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="n">access</span><span class="o">.</span><span class="n">take_grant_share</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="s2">"r"</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">)</span><span class="o">.</span><span class="n">derivation</span><span class="p">]</span>
+<span class="go">['take']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2674,7 +2675,7 @@ the invoked subject (no write up).</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">high</span><span class="p">,</span> <span class="n">low</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">security_level</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">biba_allows</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">biba_allows</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">biba_allows</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">),</span> <span class="n">access</span><span class="o">.</span><span class="n">biba_allows</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="s2">"write"</span><span class="p">)</span>
 <span class="go">(False, True)</span>
 </pre></div>
 </div>
@@ -2759,9 +2760,9 @@ compared. Shorter sequences come first, so a counterexample is shortest.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">shared_file_machine</span><span class="p">(</span><span class="s2">&quot;none&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">noninterference</span><span class="p">(</span><span class="n">machine</span><span class="p">,</span> <span class="n">access</span><span class="o">.</span><span class="n">SHARED_FILE_COMMANDS</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;low&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">counterexample</span>
-<span class="go">((&#39;high&#39;, &#39;write&#39;),)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">shared_file_machine</span><span class="p">(</span><span class="s2">"none"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">noninterference</span><span class="p">(</span><span class="n">machine</span><span class="p">,</span> <span class="n">access</span><span class="o">.</span><span class="n">SHARED_FILE_COMMANDS</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"low"</span><span class="p">)</span><span class="o">.</span><span class="n">counterexample</span>
+<span class="go">(('high', 'write'),)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2778,9 +2779,9 @@ one lock, so low can still tell whether high holds it. Under
 <code class="docutils literal notranslate"><span class="pre">&quot;partitioned&quot;</span></code> each level also has its own lock.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">shared_file_machine</span><span class="p">(</span><span class="s2">&quot;blp&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span><span class="o">.</span><span class="n">observe</span><span class="p">(</span><span class="n">machine</span><span class="o">.</span><span class="n">initial</span><span class="p">,</span> <span class="s2">&quot;low&quot;</span><span class="p">)</span>
-<span class="go">(&#39;&#39;, True)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">shared_file_machine</span><span class="p">(</span><span class="s2">"blp"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">machine</span><span class="o">.</span><span class="n">observe</span><span class="p">(</span><span class="n">machine</span><span class="o">.</span><span class="n">initial</span><span class="p">,</span> <span class="s2">"low"</span><span class="p">)</span>
+<span class="go">('', True)</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2799,8 +2800,8 @@ one lock, so low can still tell whether high holds it. Under
 <dd><p>A deterministic machine whose users sit at integer <code class="docutils literal notranslate"><span class="pre">levels</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">state_machine</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">,</span> <span class="n">u</span><span class="p">,</span> <span class="n">c</span><span class="p">:</span> <span class="n">s</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">,</span> <span class="n">u</span><span class="p">:</span> <span class="n">s</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">initial</span><span class="p">,</span> <span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;tick&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">state_machine</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">,</span> <span class="n">u</span><span class="p">,</span> <span class="n">c</span><span class="p">:</span> <span class="n">s</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">,</span> <span class="n">u</span><span class="p">:</span> <span class="n">s</span><span class="p">,</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">:</span> <span class="mi">0</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">initial</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">,</span> <span class="s2">"tick"</span><span class="p">)</span>
 <span class="go">1</span>
 </pre></div>
 </div>
@@ -2852,8 +2853,8 @@ testing against each class.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">tcsec_rating</span><span class="p">({</span><span class="s2">&quot;discretionary_access_control&quot;</span><span class="p">,</span> <span class="s2">&quot;identification_authentication&quot;</span><span class="p">})</span>
-<span class="go">TCSECRating(rating=&#39;C1&#39;, satisfied=(&#39;discretionary_access_control&#39;, &#39;identification_authentication&#39;), missing=(&#39;audit&#39;, &#39;object_reuse&#39;), next_class=&#39;C2&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">tcsec_rating</span><span class="p">({</span><span class="s2">"discretionary_access_control"</span><span class="p">,</span> <span class="s2">"identification_authentication"</span><span class="p">})</span>
+<span class="go">TCSECRating(rating='C1', satisfied=('discretionary_access_control', 'identification_authentication'), missing=('audit', 'object_reuse'), next_class='C2')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2875,9 +2876,9 @@ money is neither created nor destroyed and no balance is negative.</p>
 <dd><p>Whether <code class="docutils literal notranslate"><span class="pre">user</span></code> may run <code class="docutils literal notranslate"><span class="pre">tp</span></code> on <code class="docutils literal notranslate"><span class="pre">cdis</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_policy</span><span class="p">({</span><span class="s2">&quot;transfer&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">}},</span> <span class="p">[(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">})])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_check</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;auditor&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">})</span><span class="o">.</span><span class="n">reason</span>
-<span class="go">&#39;unauthorized&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_policy</span><span class="p">({</span><span class="s2">"transfer"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">}},</span> <span class="p">[(</span><span class="s2">"clerk"</span><span class="p">,</span> <span class="s2">"transfer"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">})])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_check</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">"auditor"</span><span class="p">,</span> <span class="s2">"transfer"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">})</span><span class="o">.</span><span class="n">reason</span>
+<span class="go">'unauthorized'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -2915,9 +2916,9 @@ money is neither created nor destroyed and no balance is negative.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_policy</span><span class="p">({</span><span class="s2">&quot;transfer&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">}},</span> <span class="p">[(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">})])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_policy</span><span class="p">({</span><span class="s2">"transfer"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">}},</span> <span class="p">[(</span><span class="s2">"clerk"</span><span class="p">,</span> <span class="s2">"transfer"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">})])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">certified</span><span class="p">)</span>
-<span class="go">[(&#39;transfer&#39;, &#39;a&#39;), (&#39;transfer&#39;, &#39;b&#39;)]</span>
+<span class="go">[('transfer', 'a'), ('transfer', 'b')]</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2949,10 +2950,10 @@ the IVP checks the total and the signs.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_policy</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="p">{</span><span class="s2">&quot;transfer&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">}},</span> <span class="p">[(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">})])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">run</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_run</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">},</span> <span class="p">[(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;transfer&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;b&quot;</span><span class="p">),</span> <span class="mi">2</span><span class="p">)])</span>
+<span class="gp">... </span>    <span class="p">{</span><span class="s2">"transfer"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">}},</span> <span class="p">[(</span><span class="s2">"clerk"</span><span class="p">,</span> <span class="s2">"transfer"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">})])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">run</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_run</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">:</span> <span class="mi">0</span><span class="p">},</span> <span class="p">[(</span><span class="s2">"clerk"</span><span class="p">,</span> <span class="s2">"transfer"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">),</span> <span class="mi">2</span><span class="p">)])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">(</span><span class="n">run</span><span class="o">.</span><span class="n">state</span><span class="p">),</span> <span class="n">run</span><span class="o">.</span><span class="n">valid</span>
-<span class="go">({&#39;a&#39;: 3, &#39;b&#39;: 2}, (True,))</span>
+<span class="go">({'a': 3, 'b': 2}, (True,))</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -2964,10 +2965,10 @@ the IVP checks the total and the signs.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">clark_wilson_policy</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="p">{</span><span class="s2">&quot;pay&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">},</span> <span class="s2">&quot;approve&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">}},</span>
-<span class="gp">... </span>    <span class="p">[(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;pay&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">}),</span> <span class="p">(</span><span class="s2">&quot;clerk&quot;</span><span class="p">,</span> <span class="s2">&quot;approve&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;a&quot;</span><span class="p">})])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">separation_of_duty_violations</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;pay&quot;</span><span class="p">,</span> <span class="s2">&quot;approve&quot;</span><span class="p">])</span>
-<span class="go">(&#39;clerk&#39;,)</span>
+<span class="gp">... </span>    <span class="p">{</span><span class="s2">"pay"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">},</span> <span class="s2">"approve"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">}},</span>
+<span class="gp">... </span>    <span class="p">[(</span><span class="s2">"clerk"</span><span class="p">,</span> <span class="s2">"pay"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">}),</span> <span class="p">(</span><span class="s2">"clerk"</span><span class="p">,</span> <span class="s2">"approve"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"a"</span><span class="p">})])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">separation_of_duty_violations</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="p">[</span><span class="s2">"pay"</span><span class="p">,</span> <span class="s2">"approve"</span><span class="p">])</span>
+<span class="go">('clerk',)</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3024,7 +3025,7 @@ the caller passes, so it can write only what the caller could.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">confused_deputy</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">hardy_matrix</span><span class="p">(),</span> <span class="s2">&quot;user&quot;</span><span class="p">,</span> <span class="s2">&quot;compiler&quot;</span><span class="p">,</span> <span class="s2">&quot;SYSX/BILL&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">misused</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">confused_deputy</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">hardy_matrix</span><span class="p">(),</span> <span class="s2">"user"</span><span class="p">,</span> <span class="s2">"compiler"</span><span class="p">,</span> <span class="s2">"SYSX/BILL"</span><span class="p">)</span><span class="o">.</span><span class="n">misused</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -3037,7 +3038,7 @@ the caller passes, so it can write only what the caller could.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">hardy_matrix</span><span class="p">()</span><span class="o">.</span><span class="n">objects</span><span class="p">)</span>
-<span class="go">[&#39;SYSX/BILL&#39;, &#39;SYSX/STAT&#39;, &#39;compiler&#39;, &#39;user/out&#39;]</span>
+<span class="go">['SYSX/BILL', 'SYSX/STAT', 'compiler', 'user/out']</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3078,8 +3079,8 @@ across the wall. Unlike Bell-LaPadula the permissions depend on history.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">wall</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">chinese_wall</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="p">[(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;a.txt&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;b.txt&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)],</span>
-<span class="gp">... </span>    <span class="p">{</span><span class="s2">&quot;a.txt&quot;</span><span class="p">:</span> <span class="s2">&quot;BankA&quot;</span><span class="p">,</span> <span class="s2">&quot;b.txt&quot;</span><span class="p">:</span> <span class="s2">&quot;BankB&quot;</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;BankA&quot;</span><span class="p">:</span> <span class="s2">&quot;banks&quot;</span><span class="p">,</span> <span class="s2">&quot;BankB&quot;</span><span class="p">:</span> <span class="s2">&quot;banks&quot;</span><span class="p">})</span>
+<span class="gp">... </span>    <span class="p">[(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"a.txt"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"b.txt"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">)],</span>
+<span class="gp">... </span>    <span class="p">{</span><span class="s2">"a.txt"</span><span class="p">:</span> <span class="s2">"BankA"</span><span class="p">,</span> <span class="s2">"b.txt"</span><span class="p">:</span> <span class="s2">"BankB"</span><span class="p">},</span> <span class="p">{</span><span class="s2">"BankA"</span><span class="p">:</span> <span class="s2">"banks"</span><span class="p">,</span> <span class="s2">"BankB"</span><span class="p">:</span> <span class="s2">"banks"</span><span class="p">})</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">wall</span><span class="o">.</span><span class="n">decisions</span>
 <span class="go">(True, False)</span>
 </pre></div>
@@ -3103,8 +3104,8 @@ separation of duty, either static (on assignment) or dynamic (on activation).</p
 <dd><p>Whether <code class="docutils literal notranslate"><span class="pre">user</span></code> (in <code class="docutils literal notranslate"><span class="pre">session</span></code>, if given) may exercise <code class="docutils literal notranslate"><span class="pre">right</span></code> on <code class="docutils literal notranslate"><span class="pre">obj</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">&quot;nurse&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;chart&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">))])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">rbac_check</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;chart&quot;</span><span class="p">,</span> <span class="s2">&quot;write&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"nurse"</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">"nurse"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"chart"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">))])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">rbac_check</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"chart"</span><span class="p">,</span> <span class="s2">"write"</span><span class="p">)</span>
 <span class="go">False</span>
 </pre></div>
 </div>
@@ -3147,9 +3148,9 @@ separation of duty, either static (on assignment) or dynamic (on activation).</p
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">&quot;nurse&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;chart&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">))])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">rbac_permissions</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;ann&quot;</span><span class="p">))</span>
-<span class="go">[(&#39;chart&#39;, &#39;read&#39;)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"nurse"</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">"nurse"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"chart"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">))])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">rbac_permissions</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">"ann"</span><span class="p">))</span>
+<span class="go">[('chart', 'read')]</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3182,8 +3183,8 @@ Separation-of-duty limits: no user holds (<code class="docutils literal notransl
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">&quot;nurse&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;chart&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">))])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">rbac_check</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;chart&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"nurse"</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">"nurse"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"chart"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">))])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">rbac_check</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"chart"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">)</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -3195,9 +3196,9 @@ Separation-of-duty limits: no user holds (<code class="docutils literal notransl
 <dd><p>The roles <code class="docutils literal notranslate"><span class="pre">user</span></code> holds, directly or through the hierarchy.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;doctor&quot;</span><span class="p">)],</span> <span class="p">[],</span> <span class="n">hierarchy</span><span class="o">=</span><span class="p">[(</span><span class="s2">&quot;doctor&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">)])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">rbac_roles</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;ann&quot;</span><span class="p">))</span>
-<span class="go">[&#39;doctor&#39;, &#39;nurse&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"doctor"</span><span class="p">)],</span> <span class="p">[],</span> <span class="n">hierarchy</span><span class="o">=</span><span class="p">[(</span><span class="s2">"doctor"</span><span class="p">,</span> <span class="s2">"nurse"</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">rbac_roles</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">"ann"</span><span class="p">))</span>
+<span class="go">['doctor', 'nurse']</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3220,7 +3221,7 @@ Separation-of-duty limits: no user holds (<code class="docutils literal notransl
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">(</span>
-<span class="gp">... </span>    <span class="p">[(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;staff&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;bob&quot;</span><span class="p">,</span> <span class="s2">&quot;staff&quot;</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">&quot;staff&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;door&quot;</span><span class="p">,</span> <span class="s2">&quot;open&quot;</span><span class="p">))])</span>
+<span class="gp">... </span>    <span class="p">[(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"staff"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"bob"</span><span class="p">,</span> <span class="s2">"staff"</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">"staff"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"door"</span><span class="p">,</span> <span class="s2">"open"</span><span class="p">))])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">rbac_size</span><span class="p">(</span><span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">matrix_entries</span>
 <span class="go">2</span>
 </pre></div>
@@ -3241,9 +3242,9 @@ Separation-of-duty limits: no user holds (<code class="docutils literal notransl
 <dd><p>Flatten the policy to the Lampson matrix it grants.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">&quot;nurse&quot;</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;chart&quot;</span><span class="p">,</span> <span class="s2">&quot;read&quot;</span><span class="p">))])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">rbac_to_matrix</span><span class="p">(</span><span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">&quot;ann&quot;</span><span class="p">,</span> <span class="s2">&quot;chart&quot;</span><span class="p">))</span>
-<span class="go">[&#39;read&#39;]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">p</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">rbac_policy</span><span class="p">([(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"nurse"</span><span class="p">)],</span> <span class="p">[(</span><span class="s2">"nurse"</span><span class="p">,</span> <span class="p">(</span><span class="s2">"chart"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">))])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">rbac_to_matrix</span><span class="p">(</span><span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">rights</span><span class="p">(</span><span class="s2">"ann"</span><span class="p">,</span> <span class="s2">"chart"</span><span class="p">))</span>
+<span class="go">['read']</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3295,9 +3296,9 @@ belongs to blockchainkit.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">assertion</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">POLICY</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;k1&quot;</span><span class="p">,</span> <span class="s2">&quot;k2&quot;</span><span class="p">],</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;pay&quot;</span><span class="p">}},</span> <span class="n">threshold</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">assertion</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">POLICY</span><span class="p">,</span> <span class="p">[</span><span class="s2">"k1"</span><span class="p">,</span> <span class="s2">"k2"</span><span class="p">],</span> <span class="p">{</span><span class="s2">"action"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"pay"</span><span class="p">}},</span> <span class="n">threshold</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">a</span><span class="o">.</span><span class="n">licensees</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">threshold</span>
-<span class="go">((&#39;k1&#39;, &#39;k2&#39;), 2)</span>
+<span class="go">(('k1', 'k2'), 2)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3311,8 +3312,8 @@ match <code class="docutils literal notranslate"><span class="pre">action</span>
 authorizer. Passes repeat until nothing changes.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">chain</span> <span class="o">=</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">assertion</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">POLICY</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;bank&quot;</span><span class="p">]),</span> <span class="n">access</span><span class="o">.</span><span class="n">assertion</span><span class="p">(</span><span class="s2">&quot;bank&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;alice&quot;</span><span class="p">])]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">compliance_check</span><span class="p">(</span><span class="n">chain</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;alice&quot;</span><span class="p">],</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;pay&quot;</span><span class="p">})</span><span class="o">.</span><span class="n">complies</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">chain</span> <span class="o">=</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">assertion</span><span class="p">(</span><span class="n">access</span><span class="o">.</span><span class="n">POLICY</span><span class="p">,</span> <span class="p">[</span><span class="s2">"bank"</span><span class="p">]),</span> <span class="n">access</span><span class="o">.</span><span class="n">assertion</span><span class="p">(</span><span class="s2">"bank"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"alice"</span><span class="p">])]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">compliance_check</span><span class="p">(</span><span class="n">chain</span><span class="p">,</span> <span class="p">[</span><span class="s2">"alice"</span><span class="p">],</span> <span class="p">{</span><span class="s2">"action"</span><span class="p">:</span> <span class="s2">"pay"</span><span class="p">})</span><span class="o">.</span><span class="n">complies</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -3367,9 +3368,9 @@ Indeterminate results: a missing or mistyped attribute simply fails to match.</p
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_condition</span><span class="p">(</span><span class="s2">&quot;subject.role&quot;</span><span class="p">,</span> <span class="s2">&quot;in&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;doctor&quot;</span><span class="p">,</span> <span class="s2">&quot;nurse&quot;</span><span class="p">])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_condition</span><span class="p">(</span><span class="s2">"subject.role"</span><span class="p">,</span> <span class="s2">"in"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"doctor"</span><span class="p">,</span> <span class="s2">"nurse"</span><span class="p">])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">sorted</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
-<span class="go">[&#39;doctor&#39;, &#39;nurse&#39;]</span>
+<span class="go">['doctor', 'nurse']</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3383,10 +3384,10 @@ permit-overrides a matching Permit does; first-applicable stops at the
 first rule that matches.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_rule</span><span class="p">(</span><span class="s2">&quot;Permit&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">abac_condition</span><span class="p">(</span><span class="s2">&quot;subject.role&quot;</span><span class="p">,</span> <span class="s2">&quot;==&quot;</span><span class="p">,</span> <span class="s2">&quot;doctor&quot;</span><span class="p">)])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">policy</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_policy</span><span class="p">([</span><span class="n">rule</span><span class="p">],</span> <span class="s2">&quot;first-applicable&quot;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">abac_decide</span><span class="p">(</span><span class="n">policy</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;subject.role&quot;</span><span class="p">:</span> <span class="s2">&quot;doctor&quot;</span><span class="p">})</span>
-<span class="go">ABACDecision(decision=&#39;Permit&#39;, rule=0, evaluated=1)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">rule</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_rule</span><span class="p">(</span><span class="s2">"Permit"</span><span class="p">,</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">abac_condition</span><span class="p">(</span><span class="s2">"subject.role"</span><span class="p">,</span> <span class="s2">"=="</span><span class="p">,</span> <span class="s2">"doctor"</span><span class="p">)])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">policy</span> <span class="o">=</span> <span class="n">access</span><span class="o">.</span><span class="n">abac_policy</span><span class="p">([</span><span class="n">rule</span><span class="p">],</span> <span class="s2">"first-applicable"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">abac_decide</span><span class="p">(</span><span class="n">policy</span><span class="p">,</span> <span class="p">{</span><span class="s2">"subject.role"</span><span class="p">:</span> <span class="s2">"doctor"</span><span class="p">})</span>
+<span class="go">ABACDecision(decision='Permit', rule=0, evaluated=1)</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3408,8 +3409,8 @@ first rule that matches.</p>
 <dd><p>Rules combined by <code class="docutils literal notranslate"><span class="pre">&quot;deny-overrides&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;permit-overrides&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;first-applicable&quot;</span></code>.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">abac_policy</span><span class="p">([],</span> <span class="s2">&quot;deny-overrides&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">combining</span>
-<span class="go">&#39;deny-overrides&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">abac_policy</span><span class="p">([],</span> <span class="s2">"deny-overrides"</span><span class="p">)</span><span class="o">.</span><span class="n">combining</span>
+<span class="go">'deny-overrides'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3431,8 +3432,8 @@ first rule that matches.</p>
 <dd><p>A rule with <code class="docutils literal notranslate"><span class="pre">effect</span></code> <code class="docutils literal notranslate"><span class="pre">&quot;Permit&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;Deny&quot;</span></code> when all conditions match.</p>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">abac_rule</span><span class="p">(</span><span class="s2">&quot;Permit&quot;</span><span class="p">,</span> <span class="p">[])</span><span class="o">.</span><span class="n">effect</span>
-<span class="go">&#39;Permit&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">abac_rule</span><span class="p">(</span><span class="s2">"Permit"</span><span class="p">,</span> <span class="p">[])</span><span class="o">.</span><span class="n">effect</span>
+<span class="go">'Permit'</span>
 </pre></div>
 </div>
 <dl class="field-list simple">
@@ -3477,8 +3478,8 @@ the data model and the rewrite rules.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">relation_tuple</span><span class="p">(</span><span class="s2">&quot;doc:readme#owner@alice&quot;</span><span class="p">)</span>
-<span class="go">RelationTuple(obj=&#39;doc:readme&#39;, relation=&#39;owner&#39;, user=&#39;alice&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">relation_tuple</span><span class="p">(</span><span class="s2">"doc:readme#owner@alice"</span><span class="p">)</span>
+<span class="go">RelationTuple(obj='doc:readme', relation='owner', user='alice')</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -3510,9 +3511,9 @@ tuple-store reads.</p>
 </dl>
 <p class="rubric">Examples</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="kn">import</span> <span class="n">access</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">store</span> <span class="o">=</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">relation_tuple</span><span class="p">(</span><span class="s2">&quot;doc:a#owner@alice&quot;</span><span class="p">)]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">config</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;doc&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;viewer&quot;</span><span class="p">:</span> <span class="p">[(</span><span class="s2">&quot;this&quot;</span><span class="p">,),</span> <span class="p">(</span><span class="s2">&quot;computed_userset&quot;</span><span class="p">,</span> <span class="s2">&quot;owner&quot;</span><span class="p">)]}}</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">zanzibar_check</span><span class="p">(</span><span class="n">store</span><span class="p">,</span> <span class="n">config</span><span class="p">,</span> <span class="s2">&quot;doc:a&quot;</span><span class="p">,</span> <span class="s2">&quot;viewer&quot;</span><span class="p">,</span> <span class="s2">&quot;alice&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">allowed</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">store</span> <span class="o">=</span> <span class="p">[</span><span class="n">access</span><span class="o">.</span><span class="n">relation_tuple</span><span class="p">(</span><span class="s2">"doc:a#owner@alice"</span><span class="p">)]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">config</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"doc"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"viewer"</span><span class="p">:</span> <span class="p">[(</span><span class="s2">"this"</span><span class="p">,),</span> <span class="p">(</span><span class="s2">"computed_userset"</span><span class="p">,</span> <span class="s2">"owner"</span><span class="p">)]}}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">access</span><span class="o">.</span><span class="n">zanzibar_check</span><span class="p">(</span><span class="n">store</span><span class="p">,</span> <span class="n">config</span><span class="p">,</span> <span class="s2">"doc:a"</span><span class="p">,</span> <span class="s2">"viewer"</span><span class="p">,</span> <span class="s2">"alice"</span><span class="p">)</span><span class="o">.</span><span class="n">allowed</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -3731,7 +3732,7 @@ the same categories, or one more category at the same rank.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -4047,9 +4048,9 @@ the same categories, or one more category at the same rank.</p>
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -4069,8 +4070,7 @@ the same categories, or one more category at the same rank.</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -4083,7 +4083,7 @@ the same categories, or one more category at the same rank.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

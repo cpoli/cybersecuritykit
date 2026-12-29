@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.990378Z",
+      "created": "2026-12-29T04:27:47.834636Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.990378Z",
+      "last_modified": "2026-12-29T04:27:44.282767Z",
       "mimetype": null,
       "name": "plot_10_cross_site_scripting.ipynb",
       "path": "jupyterlite_contents/api/gallery/software/web/plot_10_cross_site_scripting.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.990199Z",
+      "created": "2026-12-29T04:27:47.834332Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.990199Z",
+      "last_modified": "2026-12-29T04:27:44.282488Z",
       "mimetype": null,
       "name": "plot_08_sql_injection.ipynb",
       "path": "jupyterlite_contents/api/gallery/software/web/plot_08_sql_injection.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T06:32:25.038210Z",
+  "created": "2026-12-29T04:27:47.834636Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T06:32:25.038586Z",
+  "last_modified": "2026-12-29T04:27:47.834636Z",
   "mimetype": null,
   "name": "web",
   "path": "jupyterlite_contents/api/gallery/software/web",

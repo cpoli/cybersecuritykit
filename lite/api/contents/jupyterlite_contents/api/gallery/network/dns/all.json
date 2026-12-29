@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.974367Z",
+      "created": "2026-12-29T04:27:47.792976Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.974367Z",
+      "last_modified": "2026-12-29T04:27:44.250134Z",
       "mimetype": null,
       "name": "plot_01_kaminsky.ipynb",
       "path": "jupyterlite_contents/api/gallery/network/dns/plot_01_kaminsky.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.974475Z",
+      "created": "2026-12-29T04:27:47.793297Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.974475Z",
+      "last_modified": "2026-12-29T04:27:44.250381Z",
       "mimetype": null,
       "name": "plot_02_doh.ipynb",
       "path": "jupyterlite_contents/api/gallery/network/dns/plot_02_doh.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T06:32:25.008699Z",
+  "created": "2026-12-29T04:27:47.793297Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T06:32:25.008954Z",
+  "last_modified": "2026-12-29T04:27:47.793297Z",
   "mimetype": null,
   "name": "dns",
   "path": "jupyterlite_contents/api/gallery/network/dns",

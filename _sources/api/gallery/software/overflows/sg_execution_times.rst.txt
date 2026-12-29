@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.216** total execution time for 3 files **from api/gallery/software/overflows**:
+**00:00.654** total execution time for 3 files **from api/gallery/software/overflows**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_software_overflows_plot_05_aleph_one_stack_smashing.py` (``plot_05_aleph_one_stack_smashing.py``)
-     - 00:00.150
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_software_overflows_plot_01_anderson_overflow.py` (``plot_01_anderson_overflow.py``)
-     - 00:00.035
+     - 00:00.469
      - 0.0
    * - :ref:`sphx_glr_api_gallery_software_overflows_plot_03_morris_worm_fingerd.py` (``plot_03_morris_worm_fingerd.py``)
-     - 00:00.030
+     - 00:00.105
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_software_overflows_plot_01_anderson_overflow.py` (``plot_01_anderson_overflow.py``)
+     - 00:00.080
      - 0.0

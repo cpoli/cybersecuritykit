@@ -172,7 +172,7 @@ A worked solution is in :doc:`/exercises/auth`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.030 seconds)
+   **Total running time of the script:** (0 minutes 0.084 seconds)
 
 
 .. _sphx_glr_download_api_gallery_auth_challenge_plot_15_webauthn_origin_binding.py:

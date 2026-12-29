@@ -137,7 +137,7 @@ A worked solution is in :doc:`/exercises/software`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.390 seconds)
+   **Total running time of the script:** (0 minutes 1.276 seconds)
 
 
 .. _sphx_glr_download_api_gallery_software_bug_finding_plot_16_afl_coverage_fuzzing.py:

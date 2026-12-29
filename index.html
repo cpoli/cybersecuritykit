@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -34,32 +33,32 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  
+  <link href="_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
     <link rel="stylesheet" type="text/css" href="_static/jupyterlite_sphinx.css?v=f676e775" />
-    <link rel="stylesheet" type="text/css" href="_static/sg_gallery.css?v=fd6457a4" />
+    <link rel="stylesheet" type="text/css" href="_static/sg_gallery.css?v=c83e6b79" />
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/custom.css?v=865bd79b" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  
+  <script defer src="_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
-    <script src="_static/documentation_options.js?v=38b66d78"></script>
+    <script src="_static/documentation_options.js?v=95e61db4"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'index';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
@@ -68,6 +67,7 @@
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="Subpackages" href="subpackages/index.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -91,7 +91,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="search.html"
@@ -106,7 +107,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -117,7 +118,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -209,10 +210,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -220,15 +221,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -265,16 +266,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -290,7 +291,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
         
 
@@ -360,15 +361,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -441,7 +442,7 @@ curious learners who want to see how an attack actually works, and educators
 building a demonstration. Every construction is written out in plain Python on
 the standard library, with parameters small enough that each value can be
 inspected.</p>
-<a class="reference internal image-reference" href="_images/readme_hero.png"><img alt="A Caesar shift keeping English's letter frequencies, an AES key byte recovered from power traces, and worm containment as an epidemic, all drawn with cybersecuritykit" src="_images/readme_hero.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_hero.png"><img alt="Al-Kindi's letter frequencies of a shifted text against English, a differential-power-analysis peak at the correct AES key byte, and a worm contained by content filtering but not by address blacklisting, all drawn with cybersecuritykit" src="_images/readme_hero.png" style="width: 100%;" />
 </a>
 <p>Every subpackage is grounded in the attacks and defences it implements, not
 just coded against them: public functions carry runnable, CI-checked examples,
@@ -451,55 +452,55 @@ encryption – each one linked to the code and the gallery experiment that
 reproduce it:</p>
 <ul>
 <li><p><a class="reference internal" href="api/classical.html#module-cybersecuritykit.classical" title="cybersecuritykit.classical"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.classical</span></code></a> – classical ciphers and their cryptanalysis, from frequency analysis to Enigma and Lorenz</p>
-<a class="reference internal image-reference" href="_images/readme_classical.png"><img alt="Letter frequencies, the index of coincidence, and a hill-climbing break" src="_images/readme_classical.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_classical.png"><img alt="Letter frequencies of a Caesar ciphertext against English, the index of coincidence peaking at the Vigenère period, and a hill-climbing attack raising its bigram log-likelihood" src="_images/readme_classical.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/symmetric.html#module-cybersecuritykit.symmetric" title="cybersecuritykit.symmetric"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.symmetric</span></code></a> – block and stream ciphers, modes of operation, and differential and linear cryptanalysis</p>
-<a class="reference internal image-reference" href="_images/readme_symmetric.png"><img alt="The avalanche effect, an ECB pattern, and Sweet32 birthday collisions" src="_images/readme_symmetric.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_symmetric.png"><img alt="Bit flips spreading through four rounds of a substitution-permutation network, an image whose outline survives ECB encryption, and Sweet32 birthday collisions in a 24-bit block cipher" src="_images/readme_symmetric.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/pqc.html#module-cybersecuritykit.pqc" title="cybersecuritykit.pqc"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.pqc</span></code></a> – post-quantum cryptography: codes, hashes, lattices, multivariate schemes and quantum attacks</p>
-<a class="reference internal image-reference" href="_images/readme_pqc.png"><img alt="Shor's period distribution, Grover's success probability, and an LLL-reduced basis" src="_images/readme_pqc.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_pqc.png"><img alt="Shor's measured outcomes revealing the period of 7 mod 15, Grover's success probability over 256 items, and the Gram-Schmidt profile of a basis before and after LLL" src="_images/readme_pqc.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/protocols.html#module-cybersecuritykit.protocols" title="cybersecuritykit.protocols"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.protocols</span></code></a> – key exchange and authentication protocols, their formal analysis, and the attacks on them</p>
-<a class="reference internal image-reference" href="_images/readme_protocols.png"><img alt="A Needham-Schroeder sequence diagram, Bleichenbacher's interval narrowing, and ratchet compromise" src="_images/readme_protocols.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_protocols.png"><img alt="The Needham-Schroeder message sequence, Bleichenbacher's padding oracle narrowing the plaintext interval, and the Double Ratchet limiting a stolen state to two messages" src="_images/readme_protocols.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/auth.html#module-cybersecuritykit.auth" title="cybersecuritykit.auth"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.auth</span></code></a> – password storage and cracking, one-time passwords, biometrics and WebAuthn</p>
-<a class="reference internal image-reference" href="_images/readme_auth.png"><img alt="Dictionary cracking curves, Argon2's memory trade-off, and biometric FAR/FRR" src="_images/readme_auth.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_auth.png"><img alt="Offline dictionary guessing against recorded CHAP exchanges, Argon2's recomputation penalty for storing fewer blocks, and iris-code false accept and reject rates meeting at the equal error rate" src="_images/readme_auth.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/access.html#module-cybersecuritykit.access" title="cybersecuritykit.access"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.access</span></code></a> – access-control models, from the access matrix and Bell-LaPadula to RBAC, ABAC and Zanzibar</p>
-<a class="reference internal image-reference" href="_images/readme_access.png"><img alt="An access matrix, the Bell-LaPadula lattice, and RBAC scaling" src="_images/readme_access.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_access.png"><img alt="Lampson's access matrix after a delegated grant, the Bell-LaPadula lattice of security levels, and RBAC needing far fewer assignments than a full matrix" src="_images/readme_access.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/software.html#module-cybersecuritykit.software" title="cybersecuritykit.software"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.software</span></code></a> – memory-safety exploits, fuzzing, injection and their defences on a toy virtual machine</p>
-<a class="reference internal image-reference" href="_images/readme_software.png"><img alt="A toy-VM memory map, stack-smash success, and ASLR brute-force attempts" src="_images/readme_software.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_software.png"><img alt="Aleph One's NOP sled against an unknown stack shift, coverage-guided fuzzing finding edges random fuzzing misses, and brute-forcing ASLR on a fork server" src="_images/readme_software.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/sidechannel.html#module-cybersecuritykit.sidechannel" title="cybersecuritykit.sidechannel"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.sidechannel</span></code></a> – timing, power, fault, cache and acoustic side channels and their countermeasures</p>
-<a class="reference internal image-reference" href="_images/readme_sidechannel.png"><img alt="Timing margins per key bit, CPA and DPA key rank, and a TVLA test" src="_images/readme_sidechannel.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_sidechannel.png"><img alt="Kocher's timing margin recovering each exponent bit, a differential-power-analysis peak at the correct key byte, and CPA reaching rank zero in fewer traces than DPA" src="_images/readme_sidechannel.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/malware.html#module-cybersecuritykit.malware" title="cybersecuritykit.malware"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.malware</span></code></a> – worms, viruses and botnets as epidemic models, with scanning and containment</p>
-<a class="reference internal image-reference" href="_images/readme_malware.png"><img alt="Containment strategies, the Morris worm's load, and scan redundancy" src="_images/readme_malware.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_malware.png"><img alt="The Morris worm's logistic spread, its load exploding as the reinfection probability grows, and containment by content filtering against address blacklisting" src="_images/readme_malware.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/network.html#module-cybersecuritykit.network" title="cybersecuritykit.network"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.network</span></code></a> – spoofing, flooding, scanning, DNS and BGP attacks on simulated host stacks</p>
-<a class="reference internal image-reference" href="_images/readme_network.png"><img alt="A SYN flood, amplification factors, and a BGP prefix hijack" src="_images/readme_network.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_network.png"><img alt="A SYN flood swamping benign traffic, bandwidth amplification factors of UDP protocols, and a more-specific BGP prefix hijacking every autonomous system" src="_images/readme_network.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/detection.html#module-cybersecuritykit.detection" title="cybersecuritykit.detection"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.detection</span></code></a> – intrusion detection: signature matching, anomaly detection, evaluation and evasion</p>
-<a class="reference internal image-reference" href="_images/readme_detection.png"><img alt="An ROC curve, the base-rate fallacy, and a CUSUM alarm" src="_images/readme_detection.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_detection.png"><img alt="ROC curves for four detector separations, the base-rate fallacy for a perfect detector, and a CUSUM statistic raising an alarm during a SYN flood" src="_images/readme_detection.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/privacy.html#module-cybersecuritykit.privacy" title="cybersecuritykit.privacy"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.privacy</span></code></a> – anonymization, reconstruction attacks, differential privacy and membership inference</p>
-<a class="reference internal image-reference" href="_images/readme_privacy.png"><img alt="Randomized response, Laplace releases, and membership-inference scores" src="_images/readme_privacy.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_privacy.png"><img alt="Randomized-response estimates of a sensitive fraction, Laplace-mechanism releases of a count, and a membership-inference threshold separating members from outsiders" src="_images/readme_privacy.png" style="width: 100%;" />
 </a>
 </li>
 <li><p><a class="reference internal" href="api/risk.html#module-cybersecuritykit.risk" title="cybersecuritykit.risk"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cybersecuritykit.risk</span></code></a> – risk analysis, attack trees, vulnerability scoring and the economics of security</p>
-<a class="reference internal image-reference" href="_images/readme_risk.png"><img alt="The Gordon-Loeb investment curve, a FAIR loss exceedance curve, and the kill chain" src="_images/readme_risk.png" style="width: 100%;" />
+<a class="reference internal image-reference" href="_images/readme_risk.png"><img alt="Gordon and Loeb's optimal security investment, a FAIR loss exceedance curve with its percentiles, and where the kill chain stops intrusions" src="_images/readme_risk.png" style="width: 100%;" />
 </a>
 </li>
 </ul>
@@ -533,7 +534,7 @@ notebooks. New to the topic? Begin with <a class="reference internal" href="star
 <p>Conventionally imported as <code class="docutils literal notranslate"><span class="pre">csk</span></code>:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">cybersecuritykit</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">csk</span>
 
-<span class="n">ciphertext</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">classical</span><span class="o">.</span><span class="n">shift_encrypt</span><span class="p">(</span><span class="s2">&quot;attack the eastern gate at dawn&quot;</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="n">ciphertext</span> <span class="o">=</span> <span class="n">csk</span><span class="o">.</span><span class="n">classical</span><span class="o">.</span><span class="n">shift_encrypt</span><span class="p">(</span><span class="s2">"attack the eastern gate at dawn"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">csk</span><span class="o">.</span><span class="n">classical</span><span class="o">.</span><span class="n">break_shift_cipher</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">)</span><span class="o">.</span><span class="n">shift</span><span class="p">)</span>  <span class="c1"># 3</span>
 </pre></div>
 </div>
@@ -552,8 +553,10 @@ notebooks. New to the topic? Begin with <a class="reference internal" href="star
 <ul class="simple">
 <li><p><a class="reference external" href="https://cpoli.github.io/blockchainkit/">blockchainkit</a> – cryptography and blockchains</p></li>
 <li><p><a class="reference external" href="https://cpoli.github.io/chemistrykit/">chemistrykit</a> – computational chemistry</p></li>
+<li><p><a class="reference external" href="https://cpoli.github.io/earthsciencekit/">earthsciencekit</a> – Earth-system science</p></li>
 <li><p><a class="reference external" href="https://cpoli.github.io/engineeringkit/">engineeringkit</a> – computational engineering</p></li>
 <li><p><a class="reference external" href="https://cpoli.github.io/financialkit/">financialkit</a> – quantitative finance</p></li>
+<li><p><a class="reference external" href="https://cpoli.github.io/generativeaikit/">generativeaikit</a> – language models and generative AI</p></li>
 <li><p><a class="reference external" href="https://cpoli.github.io/mathematicskit/">mathematicskit</a> – computational mathematics</p></li>
 <li><p><a class="reference external" href="https://cpoli.github.io/physicskit/">physicskit</a> – computational physics</p></li>
 <li><p><a class="reference external" href="https://cpoli.github.io/tbkit/">tbkit</a> – tight-binding models, band topology and quantum transport</p></li>
@@ -587,7 +590,7 @@ notebooks. New to the topic? Begin with <a class="reference internal" href="star
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -626,9 +629,9 @@ notebooks. New to the topic? Begin with <a class="reference internal" href="star
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  
+  <script defer src="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -648,8 +651,7 @@ notebooks. New to the topic? Begin with <a class="reference internal" href="star
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -662,7 +664,7 @@ notebooks. New to the topic? Begin with <a class="reference internal" href="star
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

@@ -1,5 +1,8 @@
-cybersecuritykit.symmetric
-==========================
+cybersecuritykit.symmetric: Block ciphers, modes and their attacks
+==================================================================
+
+.. image:: /_static/images/readme_symmetric.png
+   :align: center
 
 Feistel networks and toy DES and AES, differential and linear cryptanalysis, modes of operation, padding oracles, MACs and authenticated encryption.
 
@@ -17,6 +20,12 @@ Feistel networks and toy DES and AES, differential and linear cryptanalysis, mod
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/symmetric
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/symmetric

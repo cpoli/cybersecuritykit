@@ -1,3 +1,3 @@
 .. container:: subpkg-nav
 
-   :doc:`cybersecuritykit.privacy hub </_generated/subpackages/privacy>` · :doc:`History </history/privacy_breakthroughs>` · :doc:`Examples </api/gallery/privacy/index>` · :doc:`API reference </api/privacy>`
+   :doc:`cybersecuritykit.privacy hub </_generated/subpackages/privacy>` · :doc:`History </history/privacy_breakthroughs>` · :doc:`Examples </api/gallery/privacy/index>` · :doc:`Exercises </exercises/privacy>` · :doc:`API reference </api/privacy>`

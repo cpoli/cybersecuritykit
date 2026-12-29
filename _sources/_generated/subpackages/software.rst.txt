@@ -1,5 +1,8 @@
-cybersecuritykit.software
-=========================
+cybersecuritykit.software: Software security
+============================================
+
+.. image:: /_static/images/readme_software.png
+   :align: center
 
 Stack smashing and return-oriented programming on a toy VM, canaries, W^X and ASLR, fuzzing, symbolic execution, and injection attacks.
 
@@ -17,6 +20,12 @@ Stack smashing and return-oriented programming on a toy VM, canaries, W^X and AS
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/software
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/software

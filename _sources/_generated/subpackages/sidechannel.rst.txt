@@ -1,5 +1,8 @@
-cybersecuritykit.sidechannel
-============================
+cybersecuritykit.sidechannel: Side channels
+===========================================
+
+.. image:: /_static/images/readme_sidechannel.png
+   :align: center
 
 Kocher's timing attack, simple and differential power analysis on synthetic traces, cache timing, fault attacks, and constant-time countermeasures.
 
@@ -17,6 +20,12 @@ Kocher's timing attack, simple and differential power analysis on synthetic trac
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/sidechannel
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/sidechannel

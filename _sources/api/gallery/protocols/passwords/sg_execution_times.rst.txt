@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.190** total execution time for 1 file **from api/gallery/protocols/passwords**:
+**00:00.173** total execution time for 1 file **from api/gallery/protocols/passwords**:
 
 .. container::
 
@@ -33,5 +33,5 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_protocols_passwords_plot_01_eke.py` (``plot_01_eke.py``)
-     - 00:00.190
+     - 00:00.173
      - 0.0

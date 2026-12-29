@@ -1,5 +1,8 @@
-cybersecuritykit.auth
-=====================
+cybersecuritykit.auth: Authentication
+=====================================
+
+.. image:: /_static/images/readme_auth.png
+   :align: center
 
 Password entropy and guessing, salted and slow hashing from crypt to Argon2, rainbow tables, HOTP and TOTP, and challenge-response.
 
@@ -17,6 +20,12 @@ Password entropy and guessing, salted and slow hashing from crypt to Argon2, rai
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/auth
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/auth

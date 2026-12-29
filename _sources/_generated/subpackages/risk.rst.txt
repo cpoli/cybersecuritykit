@@ -1,5 +1,8 @@
-cybersecuritykit.risk
-=====================
+cybersecuritykit.risk: Risk and economics
+=========================================
+
+.. image:: /_static/images/readme_risk.png
+   :align: center
 
 Attack trees and graphs, CVSS scoring, annualized loss expectancy, the Gordon-Loeb investment model, and Stackelberg security games.
 
@@ -17,6 +20,12 @@ Attack trees and graphs, CVSS scoring, annualized loss expectancy, the Gordon-Lo
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/risk
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/risk

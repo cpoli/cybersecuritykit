@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.196** total execution time for 1 file **from api/gallery/protocols/wireless**:
+**00:00.207** total execution time for 1 file **from api/gallery/protocols/wireless**:
 
 .. container::
 
@@ -33,5 +33,5 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_protocols_wireless_plot_01_krack.py` (``plot_01_krack.py``)
-     - 00:00.196
+     - 00:00.207
      - 0.0

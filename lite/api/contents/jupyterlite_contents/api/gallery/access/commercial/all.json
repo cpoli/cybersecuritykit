@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.963284Z",
+      "created": "2026-12-29T04:27:47.763440Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.963284Z",
+      "last_modified": "2026-12-29T04:27:44.225385Z",
       "mimetype": null,
       "name": "plot_11_clark_wilson.ipynb",
       "path": "jupyterlite_contents/api/gallery/access/commercial/plot_11_clark_wilson.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-06T06:32:22.963437Z",
+      "created": "2026-12-29T04:27:47.763821Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T06:32:22.963437Z",
+      "last_modified": "2026-12-29T04:27:44.225743Z",
       "mimetype": null,
       "name": "plot_13_brewer_nash_chinese_wall.ipynb",
       "path": "jupyterlite_contents/api/gallery/access/commercial/plot_13_brewer_nash_chinese_wall.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T06:32:24.986827Z",
+  "created": "2026-12-29T04:27:47.763821Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T06:32:24.987240Z",
+  "last_modified": "2026-12-29T04:27:47.763821Z",
   "mimetype": null,
   "name": "commercial",
   "path": "jupyterlite_contents/api/gallery/access/commercial",

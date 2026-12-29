@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.315** total execution time for 2 files **from api/gallery/auth/challenge**:
+**00:00.541** total execution time for 2 files **from api/gallery/auth/challenge**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_auth_challenge_plot_14_chap_challenge_response.py` (``plot_14_chap_challenge_response.py``)
-     - 00:00.285
+     - 00:00.458
      - 0.0
    * - :ref:`sphx_glr_api_gallery_auth_challenge_plot_15_webauthn_origin_binding.py` (``plot_15_webauthn_origin_binding.py``)
-     - 00:00.030
+     - 00:00.084
      - 0.0

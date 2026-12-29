@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.235** total execution time for 2 files **from api/gallery/network/routing**:
+**00:00.380** total execution time for 2 files **from api/gallery/network/routing**:
 
 .. container::
 
@@ -32,9 +32,9 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_network_routing_plot_01_bellovin_rip_host_route.py` (``plot_01_bellovin_rip_host_route.py``)
-     - 00:00.126
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_network_routing_plot_02_youtube_bgp_hijack.py` (``plot_02_youtube_bgp_hijack.py``)
-     - 00:00.109
+     - 00:00.310
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_routing_plot_01_bellovin_rip_host_route.py` (``plot_01_bellovin_rip_host_route.py``)
+     - 00:00.070
      - 0.0

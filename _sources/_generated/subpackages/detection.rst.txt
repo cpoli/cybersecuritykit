@@ -1,5 +1,8 @@
-cybersecuritykit.detection
-==========================
+cybersecuritykit.detection: Intrusion detection
+===============================================
+
+.. image:: /_static/images/readme_detection.png
+   :align: center
 
 Denning's IDS model, Aho-Corasick signature matching, anomaly scores, the base-rate fallacy, ROC curves, and alert correlation on synthetic logs.
 
@@ -17,6 +20,12 @@ Denning's IDS model, Aho-Corasick signature matching, anomaly scores, the base-r
       :link-type: doc
 
       The runnable example gallery.
+
+   .. grid-item-card:: Exercises
+      :link: /exercises/detection
+      :link-type: doc
+
+      Exercises with worked solutions.
 
    .. grid-item-card:: API reference
       :link: /api/detection

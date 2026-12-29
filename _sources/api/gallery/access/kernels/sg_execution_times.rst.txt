@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.078** total execution time for 3 files **from api/gallery/access/kernels**:
+**00:00.269** total execution time for 3 files **from api/gallery/access/kernels**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_access_kernels_plot_05_saltzer_schroeder_least_privilege.py` (``plot_05_saltzer_schroeder_least_privilege.py``)
-     - 00:00.033
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_access_kernels_plot_10_orange_book_tcsec.py` (``plot_10_orange_book_tcsec.py``)
-     - 00:00.023
+     - 00:00.094
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_kernels_plot_03_anderson_reference_monitor.py` (``plot_03_anderson_reference_monitor.py``)
-     - 00:00.022
+     - 00:00.093
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_kernels_plot_05_saltzer_schroeder_least_privilege.py` (``plot_05_saltzer_schroeder_least_privilege.py``)
+     - 00:00.082
      - 0.0

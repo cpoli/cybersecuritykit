@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.944** total execution time for 4 files **from api/gallery/protocols/authentication**:
+**00:00.790** total execution time for 4 files **from api/gallery/protocols/authentication**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_03_kerberos.py` (``plot_03_kerberos.py``)
-     - 00:00.342
+     - 00:00.267
      - 0.0
    * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_02_denning_sacco.py` (``plot_02_denning_sacco.py``)
-     - 00:00.205
+     - 00:00.203
      - 0.0
    * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_04_bellare_rogaway.py` (``plot_04_bellare_rogaway.py``)
-     - 00:00.199
+     - 00:00.195
      - 0.0
    * - :ref:`sphx_glr_api_gallery_protocols_authentication_plot_01_needham_schroeder.py` (``plot_01_needham_schroeder.py``)
-     - 00:00.197
+     - 00:00.124
      - 0.0

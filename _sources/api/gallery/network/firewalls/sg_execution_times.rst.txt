@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.156** total execution time for 2 files **from api/gallery/network/firewalls**:
+**00:00.158** total execution time for 2 files **from api/gallery/network/firewalls**:
 
 .. container::
 
@@ -32,9 +32,9 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_network_firewalls_plot_01_packet_filters.py` (``plot_01_packet_filters.py``)
-     - 00:00.122
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_network_firewalls_plot_02_rule_anomalies.py` (``plot_02_rule_anomalies.py``)
-     - 00:00.035
+     - 00:00.101
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_network_firewalls_plot_01_packet_filters.py` (``plot_01_packet_filters.py``)
+     - 00:00.057
      - 0.0

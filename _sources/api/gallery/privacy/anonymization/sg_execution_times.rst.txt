@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.267** total execution time for 3 files **from api/gallery/privacy/anonymization**:
+**00:00.883** total execution time for 3 files **from api/gallery/privacy/anonymization**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_07_t_closeness.py` (``plot_07_t_closeness.py``)
-     - 00:00.105
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_05_k_anonymity.py` (``plot_05_k_anonymity.py``)
-     - 00:00.084
+     - 00:00.370
      - 0.0
    * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_06_l_diversity.py` (``plot_06_l_diversity.py``)
-     - 00:00.079
+     - 00:00.314
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_privacy_anonymization_plot_05_k_anonymity.py` (``plot_05_k_anonymity.py``)
+     - 00:00.199
      - 0.0

@@ -144,7 +144,7 @@ A worked solution is in :doc:`/exercises/symmetric`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 3.385 seconds)
+   **Total running time of the script:** (0 minutes 6.767 seconds)
 
 
 .. _sphx_glr_download_api_gallery_symmetric_modes_plot_07_modes_ecb_penguin.py:

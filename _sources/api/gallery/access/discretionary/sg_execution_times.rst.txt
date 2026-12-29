@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.110** total execution time for 3 files **from api/gallery/access/discretionary**:
+**00:00.324** total execution time for 3 files **from api/gallery/access/discretionary**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_02_lampson_access_matrix.py` (``plot_02_lampson_access_matrix.py``)
-     - 00:00.041
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_12_hardy_confused_deputy.py` (``plot_12_hardy_confused_deputy.py``)
-     - 00:00.038
+     - 00:00.132
      - 0.0
    * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_01_dennis_van_horn_capabilities.py` (``plot_01_dennis_van_horn_capabilities.py``)
-     - 00:00.031
+     - 00:00.098
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_access_discretionary_plot_12_hardy_confused_deputy.py` (``plot_12_hardy_confused_deputy.py``)
+     - 00:00.094
      - 0.0

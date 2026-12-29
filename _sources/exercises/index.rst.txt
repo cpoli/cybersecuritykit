@@ -3,6 +3,8 @@ Exercises
 
 Exercises with worked solutions, one page per subpackage.
 
+.. include:: /_generated/grid_exercises.rst
+
 .. toctree::
    :hidden:
    :maxdepth: 1
