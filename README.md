@@ -6,6 +6,7 @@
 
 | | |
 |:--|:-:|
+| Package | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25738557.svg)](https://doi.org/10.5281/zenodo.25738557) |
 | Quality | [![License](https://img.shields.io/github/license/cpoli/cybersecuritykit)](https://github.com/cpoli/cybersecuritykit/blob/main/LICENSE) [![CI](https://github.com/cpoli/cybersecuritykit/actions/workflows/ci.yml/badge.svg)](https://github.com/cpoli/cybersecuritykit/actions/workflows/ci.yml) [![Coverage](https://badgen.net/badge/coverage/100%25/green)](#development) |
 | Documentation | [![Docs](https://badgen.net/badge/docs/cpoli.github.io%2Fcybersecuritykit/blue)](https://cpoli.github.io/cybersecuritykit/) |
 | Code style | [![Ruff](https://badgen.net/badge/code%20style/ruff/purple)](https://github.com/astral-sh/ruff) |

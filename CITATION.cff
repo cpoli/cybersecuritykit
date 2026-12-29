@@ -3,8 +3,10 @@ message: "If you use cybersecuritykit in your research or teaching, please cite 
 title: "cybersecuritykit: cybersecurity breakthroughs, explained through reproducible and simulated Python experiments"
 type: software
 version: 0.2.0
-# Add this release's own Zenodo version DOI (never the concept DOI) once
-# Zenodo has archived the first GitHub Release, as `doi:` with `date-released:`.
+# This release's own Zenodo version DOI, not the concept DOI. Update both
+# lines with every release.
+doi: 10.5281/zenodo.25738557
+date-released: 2026-12-29
 license: MIT
 repository-code: "https://github.com/cpoli/cybersecuritykit"
 url: "https://cpoli.github.io/cybersecuritykit/"
