@@ -31,18 +31,19 @@ workflows. No domain code yet. Version `0.1.0`, unreleased.
 
 - **Phase 0, repository.** `git init`, GitHub repo `cpoli/cybersecuritykit`,
   PyPI trusted publisher (environment `pypi`), gh-pages, Zenodo hook.
-  Status: the user's step; not started.
+  Status: done (2026-12-29).
 - **Phase 1, scaffold.** Status: done 2026-11-22.
 - **Phase 2, domains.** One session per domain (S1-S13): systems modules,
   results, plots, tests at 100%, history page with 15+ breakthroughs, one
-  gallery example per breakthrough, exercise page. Status: not started.
+  gallery example per breakthrough, exercise page. Status: done (2026-11-27).
 - **Phase 3, integration.** Shared `napoleon_type_aliases`/`nitpick_ignore`
   cleanup, README and index bullets and hero images per subpackage,
   `docs/source/glossary.rst`, `start_here.rst`, `quickstart.rst`,
-  `notebooks/quickstart.ipynb`, cross-subpackage tutorials, logo. Status: not
-  started.
+  `notebooks/quickstart.ipynb`, cross-subpackage tutorials, logo. Status: done
+  (2026-11-27).
 - **Phase 4, release 0.2.0.** CHANGELOG section, CITATION.cff, tag. Then add
-  the Zenodo version DOI to CITATION.cff and README. Status: not started.
+  the Zenodo version DOI to CITATION.cff and README. Status: done
+  (2026-12-29), 10.5281/zenodo.25738557.
 
 ## Parallel work plan
 
